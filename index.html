@@ -489,6 +489,12 @@
             opacity: 1;
         }
 
+        /* TAP link checked dead (check-tap-links.js): greyed card, not selectable */
+        .product-card.link-dead { opacity: 0.45; cursor: not-allowed; }
+        .product-card.link-dead:hover { transform: none; }
+        .product-card.link-dead .genie-badge-row { display: none; }
+        .link-dead-badge { position: absolute; top: 10px; left: 10px; z-index: 3; background: #3a1418; color: #ff8a8a; border: 1px solid #7a2a30; font-size: 10px; font-weight: 700; letter-spacing: 0.3px; padding: 4px 8px; border-radius: 6px; }
+
         .rank-badge {
             position: absolute;
             top: 10px;
@@ -1052,6 +1058,7 @@
             <button id="footer-logout" type="button" style="display:none; margin-top:18px; padding:10px 22px; background:transparent; border:1px solid rgba(255,255,255,0.2); border-radius:8px; color:#ccc; font-size:14px; font-weight:600; cursor:pointer;">↪ Log out</button>
         </footer>
     </div>
+    <script src="js/tap-link-status.js?v=bc159c58"></script>
     <script src="js/product-data-midmonth.js?v=6a898994"></script>
     <script src="js/product-data-monthend.js?v=6a898994"></script>
     <script src="js/scoring.js?v=20260625"></script>
@@ -1120,7 +1127,17 @@
         }
 
         // TABOOST Top Pick — only for products with a Rating (score) of 5+
+        // Dead TAP links (window.TAP_LINK_STATUS from js/tap-link-status.js, written by
+        // check-tap-links.js). On a phone these links fail with "too many redirects".
+        const _deadTapLinks = new Set((window.TAP_LINK_STATUS && window.TAP_LINK_STATUS.dead) || []);
+        function isLinkDead(link) { return _deadTapLinks.has(link); }
+        // Working links first, dead ones after, order otherwise unchanged.
+        function deadLinksLast(items) {
+            return items.filter(i => !isLinkDead(i.link)).concat(items.filter(i => isLinkDead(i.link)));
+        }
+
         function getBadgeHtml(item) {
+            if (isLinkDead(item.link)) return '<div class="link-dead-badge">Link not working</div>';
             if ((item.score || 0) >= 5) return '<div class="rank-badge taboost-pick">TABOOST Top Pick</div>';
             return '';
         }
@@ -1167,7 +1184,7 @@
                 : `<div style="display:flex;align-items:center;justify-content:center;width:100%;height:100%;background:#151520;font-size:50px;">${catIcon}</div>`;
 
             return `
-                <div class="product-card" id="card-${item.id}" onclick="toggleProductSelection('${item.id}', this, ${rawCommNum || 0}, '${item.price}', '${item.link}')">
+                <div class="product-card${isLinkDead(item.link) ? ' link-dead' : ''}" id="card-${item.id}" onclick="if (isLinkDead('${item.link}')) return; toggleProductSelection('${item.id}', this, ${rawCommNum || 0}, '${item.price}', '${item.link}')">
                     ${getBadgeHtml(item)}
                     <div class="genie-badge-row">${newDropBadge}${genieScriptBadgeHtml()}</div>
                     <div class="product-image">
@@ -1206,7 +1223,8 @@
             }
             return a;
         }
-        function scoreTierShuffle(items) {
+        function scoreTierShuffle(items) { return deadLinksLast(_scoreTierShuffle(items)); }
+        function _scoreTierShuffle(items) {
             // Personalized path: Creator Revenue Score (js/scoring.js). Drives every
             // product render (search + campaign). Falls back to the original static
             // Sheet-score tiering if scoring.js failed to load.
@@ -1236,7 +1254,7 @@
                 : `<div style="display:flex;align-items:center;justify-content:center;width:100%;height:100%;background:#151520;font-size:50px;">🎯</div>`;
             return `
                 <div class="product-card campaign-card" data-cid="${escHtml(c.id)}" data-cname="${nameSafe}">
-                    <div class="campaign-badge">🎯 Campaign</div>
+                    ${isLinkDead(c.link) ? '<div class="link-dead-badge">Link not working</div>' : '<div class="campaign-badge">🎯 Campaign</div>'}
                     <div class="product-image">${imgHtml}</div>
                     <div class="product-info">
                         <div class="product-name">${nameSafe}</div>
@@ -1259,7 +1277,7 @@
             const all = (window.TAP_CAMPAIGNS || []);
             const featured = all.filter(c => c.featured);
             const others = all.filter(c => !c.featured);
-            let list = shuffle(featured.slice()).concat(shuffle(others.slice())).slice(0, 12);
+            let list = deadLinksLast(shuffle(featured.slice()).concat(shuffle(others.slice()))).slice(0, 12);
             if (!list.length) {
                 // Fallback: if no TAP campaigns are present, show top campaign products
                 featuredGrid.innerHTML = campaigns.slice(0, 8).map(createProductCard).join('');
