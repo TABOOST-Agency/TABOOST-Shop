@@ -1,5 +1,5 @@
 // Taboost Agency - Multi-Sheet Merged Shop Data
-// Generated: 2026-12-01T17:29:37.233Z
+// Generated: 2026-12-02T23:36:51.520Z
 // Total Mapped: 145 unique shop creators
 // History months detected dynamically from CSV headers
 

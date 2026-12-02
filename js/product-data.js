@@ -1,5 +1,5 @@
 // TABOOST Discovery Platform - Product & Campaign Data Pipeline
-// Generated: 2026-12-02T20:37:54.550Z
+// Generated: 2026-12-02T23:36:52.307Z
 // Dataset: midmonth
 // Total Products: 2958 | Active Campaigns: 2958 | TAP Campaigns: 103
 // Unique de-duped names: 2958
