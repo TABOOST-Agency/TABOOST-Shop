@@ -120,6 +120,30 @@ for (let i = 1; i < tl.rows.length; i++) {
     campaigns[id] = { link: (r[cLinkIdx] || '').trim(), brand: (r[cNameIdx] || '').trim() };
 }
 
+// ── local link overrides (data/shop/tap-links-local.csv, written by the Shop-api tool) ──
+// Precedence: local product row > local campaign row > Sheet link. Only the link changes.
+// Missing or header-only file = no change.
+const localProductLinks = new Map();
+const localPath = path.join(shopDir, 'tap-links-local.csv');
+if (fs.existsSync(localPath)) {
+    const lrows = parseCSV(fs.readFileSync(localPath, 'utf8'));
+    const lh = (lrows[0] || []).map(h => h.trim().toLowerCase());
+    const lc = lh.indexOf('campaign id'), lp = lh.indexOf('product id'), ll = lh.indexOf('link');
+    for (let i = 1; i < lrows.length; i++) {
+        const r = lrows[i];
+        const cid = lc >= 0 ? (r[lc] || '').trim() : '';
+        const pid = lp >= 0 ? (r[lp] || '').trim() : '';
+        const link = ll >= 0 ? (r[ll] || '').trim() : '';
+        if (!cid || !link) continue;
+        if (!campaigns[cid]) {
+            console.warn(`Warning: tap-links-local.csv campaign ${cid} is not in tap-links.csv - ignored`);
+            continue;
+        }
+        if (pid) localProductLinks.set(cid + '|' + pid, link);
+        else campaigns[cid].link = link;
+    }
+}
+
 // ── product images ──────────────────────────────────────────────────────────
 const imgPath = path.join(shopDir, 'product-images.json');
 const images = fs.existsSync(imgPath) ? JSON.parse(fs.readFileSync(imgPath, 'utf8')) : {};
@@ -160,7 +184,7 @@ for (let i = 1; i < tp.rows.length; i++) {
     // surface its TAP link, so an empty image never suppresses the rest of the record.
     const rec = {
         image: decodeEntities(images[id] || ''),
-        link: camp.link || '',
+        link: localProductLinks.get((r[pCid] || '').trim() + '|' + id) || camp.link || '',
         commission: commission,
         brand: brand,
         vs: pVs >= 0 ? (r[pVs] || '').split('\n')[0].trim() : '',

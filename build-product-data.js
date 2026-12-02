@@ -369,6 +369,36 @@ for (const row of linksRows) {
 
 console.log(`Active campaign links loaded: ${linksMap.size} (expired filtered: ${expiredLinksSkipped})`);
 
+// -- 1A. LOCAL LINK OVERRIDES -------------------------------------------------
+// data/shop/tap-links-local.csv (Campaign ID, Product ID, Link, ...) is owned by the
+// Shop-api "links" tool, not the Sheet sync, so a sync never overwrites it. Precedence:
+// local product row (Campaign ID + Product ID) > local campaign row > Sheet link.
+// Only the link is replaced; name, priority and dates stay from the Sheet. A missing or
+// header-only file changes nothing.
+const localProductLinks = new Map();
+const localLinksPath = path.join(csvDir, 'tap-links-local.csv');
+if (fs.existsSync(localLinksPath)) {
+    const localRows = parseCSV(fs.readFileSync(localLinksPath, 'utf8'));
+    let localCampaign = 0, localProduct = 0;
+    for (const raw of localRows) {
+        const row = {};
+        for (const k of Object.keys(raw)) row[k.trim().toLowerCase()] = strip(raw[k]);
+        const cid = row['campaign id'];
+        const pid = row['product id'];
+        const link = row['link'];
+        if (!cid || !link) continue;
+        if (!linksMap.has(cid)) {
+            console.warn(`Warning: tap-links-local.csv campaign ${cid} is not an active campaign in tap-links.csv - ignored`);
+            continue;
+        }
+        if (pid) { localProductLinks.set(cid + '|' + pid, link); localProduct++; }
+        else { linksMap.get(cid).link = link; localCampaign++; }
+    }
+    if (localCampaign || localProduct) {
+        console.log(`Local link overrides applied: ${localCampaign} campaign-level, ${localProduct} product-level`);
+    }
+}
+
 // -- 1B. LOAD IMAGE CACHE -----------------------------------------------------
 const imageCacheFile = path.join(csvDir, 'product-images.json');
 let imageCache = {};
@@ -399,7 +429,7 @@ for (const row of productsRows) {
     const cid = strip(get(row, 'Campaign ID'));
 
     const linkInfo = linksMap.get(cid) || {};
-    const productLink = linkInfo.link || '#';
+    const productLink = localProductLinks.get(cid + '|' + pid) || linkInfo.link || '#';
     if (productLink === '#') continue;
     const isPriority = true;
 

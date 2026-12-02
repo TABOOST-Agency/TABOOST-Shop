@@ -11,6 +11,8 @@ on:
       - 'data/shop/current.csv'
       - 'data/shop/history.csv'
       - 'data/shop/tap-links.csv'
+      # Local link overrides written by the Shop-api tool; the Sheet sync never touches it.
+      - 'data/shop/tap-links-local.csv'
       - 'data/shop/tap-products.csv'
       - 'data/shop/shop-current.csv'
       - 'data/shop/sugg-products.csv'
