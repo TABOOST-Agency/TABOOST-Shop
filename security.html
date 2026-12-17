@@ -4,87 +4,159 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Information Security Policy — TABOOST Shop</title>
-<meta name="description" content="TABOOST's information security program for shop.taboost.me and the TABOOST TikTok Shop partner app.">
+<meta name="description" content="TAB-POL-001, TABOOST's Information Security and Privacy Policy for TAP Automation, and the security controls for shop.taboost.me.">
 <link rel="icon" type="image/jpeg" href="images/taboost-genie.jpg">
 <link rel="stylesheet" href="css/policy.css">
+<style>
+table { width: 100%; border-collapse: collapse; margin: 12px 0; font-size: 0.92rem; }
+th, td { text-align: left; vertical-align: top; padding: 8px 10px; border: 1px solid #26263a; }
+th { color: #fff; background: #11111c; }
+</style>
 </head>
 <body>
 <main>
 <p class="nav"><a href="/">TABOOST Shop</a> · <a href="privacy.html">Privacy Policy</a> · <strong>Information Security Policy</strong></p>
 <h1>Information Security Policy</h1>
-<p class="meta">Effective December 16, 2026 · Reviewed at least once a year</p>
 
-<h2>1. Purpose and scope</h2>
-<p>This policy sets out how TABOOST protects the data it handles on shop.taboost.me (the "Site") and through its TikTok Shop partner app, TABOOST TAP Automation (the "App"), including data received from the TikTok Shop Partner API. It applies to all TABOOST staff, contractors and systems that handle that data.</p>
+<table>
+<tr><th>Document ID</th><td>TAB-POL-001</td></tr>
+<tr><th>Version</th><td>1.0</td></tr>
+<tr><th>Classification</th><td>Public</td></tr>
+<tr><th>Effective</th><td>December 4, 2026</td></tr>
+<tr><th>Next review</th><td>December 4, 2027</td></tr>
+<tr><th>Document Owner</th><td>Colin Eyre (Engineering Lead)</td></tr>
+<tr><th>Approved By</th><td>Marco T. Perez (Chief Executive Officer)</td></tr>
+</table>
 
-<h2>2. Roles and responsibilities</h2>
+<p>This page publishes TAB-POL-001, TABOOST's Information Security and Privacy Policy, which governs TAP Automation (Part A). Part B sets out the controls TABOOST applies to the Site, which is outside the scope of TAB-POL-001.</p>
 <ul>
-<li>The TABOOST technical lead owns this policy and the security program: access reviews, incident response and the yearly review of this policy.</li>
-<li>Everyone with access must follow this policy and report suspected security problems right away to <a href="mailto:support@taboost.me">support@taboost.me</a>.</li>
+<li><strong>TAP Automation</strong>: TABOOST TAP Automation, a command-line application registered on the TikTok Shop Open Platform under service ID 7697634255962965774, its local database, the Designated Workstation it runs on, and its private source code repository.</li>
+<li><strong>The Site</strong>: shop.taboost.me, its sign-in (Google Firebase Authentication), its creator dashboards and its hosting (GitHub Pages).</li>
 </ul>
 
-<h2>3. Data classification and minimization</h2>
-<ul>
-<li><strong>Restricted:</strong> API keys, app secrets and TikTok Shop access/refresh tokens.</li>
-<li><strong>Confidential:</strong> affiliate order and commission data, creator account and contact data.</li>
-<li><strong>Internal:</strong> aggregated performance reports.</li>
-</ul>
-<p>We collect only the fields we need. The App stores a fixed list of named fields and discards everything else TikTok's API returns, including raw responses. We never collect buyer (shopper) personal data. Automated tests fail the build if an unlisted field would be stored. Adding a stored field requires a privacy review.</p>
+<h2>Part A — TAP Automation (TAB-POL-001)</h2>
 
-<h2>4. Access control</h2>
+<h3>A1. Purpose and deployment model</h3>
+<p>TABOOST protects the confidentiality, integrity and availability of information entrusted to it, including data obtained through the TikTok Shop Open Platform ("Protected Data"). TAP Automation runs as a command-line application on a single Designated Workstation located in the United States. <strong>It runs no server infrastructure</strong>: there are no production servers, staging environments, cloud-hosted databases or multi-tenant systems. It initiates only outbound HTTPS connections to TikTok Shop APIs, <strong>accepts no inbound connections</strong> from other machines, and <strong>stores its data only on that one workstation</strong>. This policy is revised before any change to that model.</p>
+
+<h3>A2. Roles and governance</h3>
+<table>
+<tr><th>Role</th><th>Holder</th><th>Responsibilities</th></tr>
+<tr><td>Chief Executive Officer</td><td>Marco T. Perez</td><td>Approves this policy and material changes; Executive Sponsor during Security Incidents; approves external notifications.</td></tr>
+<tr><td>Engineering Lead</td><td>Colin Eyre</td><td>Owns this policy; implements and operates its controls; Incident Lead; performs the required reviews.</td></tr>
+<tr><td>Authorized Users</td><td>As listed in A3</td><td>Comply with this policy, report suspected incidents immediately, complete required acknowledgements.</td></tr>
+</table>
+<p>The policy is reviewed at least once every twelve (12) months and before any material change to hosting, architecture or data flows. Each review is recorded in the revision history (A11). Authorized Users acknowledge the policy before access is granted and at each annual review.</p>
+
+<h3>A3. Access control</h3>
 <ul>
-<li>Least privilege: people get only the access their job needs, and it is removed when they leave or change roles.</li>
-<li>Multi-factor authentication is required on all administrative accounts (code hosting, cloud, email and TikTok Shop Partner Center).</li>
-<li>Site accounts are role-based (creator, manager, admin), and database rules limit each user to the data their role allows.</li>
-<li>Access is reviewed at least every quarter.</li>
+<li>Least privilege: each person receives only the access their role requires, approved by the Engineering Lead. Shared accounts and shared credentials are prohibited.</li>
+<li>Current access: local database and API credentials: Colin Eyre, on the Designated Workstation only. Source code repository: Colin Eyre, no other collaborators. TikTok Shop Partner Center main account: Marco T. Perez. Partner Center developer sub-account: Colin Eyre.</li>
+<li>API credentials and tokens are stored in local files excluded from version control and readable only by the owning operating-system account. They are never stored in source code, documents or messaging tools.</li>
+<li>Access is revoked within one (1) business day of a departure or change of role.</li>
+<li>Access assignments are reviewed <strong>at least annually, and in practice quarterly</strong>; each review date is recorded.</li>
+<li>Access events are recorded in the macOS system log (workstation sign-ins), the GitHub security log (repository sign-ins and security events) and the TikTok Shop Partner Center (application authorizations).</li>
 </ul>
 
-<h2>5. Secrets and credentials</h2>
+<h3>A4. Data classification</h3>
+<table>
+<tr><th>Level</th><th>Description</th><th>Handling</th></tr>
+<tr><td>Restricted</td><td>Protected Data, including creator usernames, video and LIVE identifiers, affiliate orders, and commission and settlement figures.</td><td>Stored only on the Designated Workstation. Accessible only to Authorized Users. Never copied to cloud storage, spreadsheets, removable media or messaging tools.</td></tr>
+<tr><td>Internal</td><td>Campaign and product catalogue data maintained by TABOOST, containing no Personal Data.</td><td>Accessible to TABOOST personnel only.</td></tr>
+<tr><td>Public</td><td>Information approved for publication, including this policy.</td><td>No restriction.</td></tr>
+</table>
+
+<h3>A5. Encryption and data minimization</h3>
 <ul>
-<li>Secrets and tokens are never committed to source code, printed in logs or shared in chat or email.</li>
-<li>They are kept in environment files and token files readable only by the service's own account (file mode 600, data folder 700, enforced each time the App starts).</li>
-<li>Access tokens are refreshed automatically before expiry; secrets are rotated at once if exposure is suspected.</li>
+<li><strong>At rest:</strong> Restricted data is stored only on storage with full-disk encryption using AES with a key of at least 128 bits. The Designated Workstation uses FileVault, which applies XTS-AES-128 encryption with a 256-bit key.</li>
+<li><strong>In transit:</strong> TLS 1.2 or higher. TAP Automation talks to TikTok Shop APIs over HTTPS only and makes no unencrypted connections.</li>
+<li><strong>Minimization:</strong> only the fields needed for reporting are stored; API responses are reduced to those fields and all other content is discarded. Complete API responses are never kept in the database, the token store or error records. Creator identifiers are removed from screenshots and support material before they leave the workstation.</li>
 </ul>
 
-<h2>6. Data protection</h2>
+<h3>A6. Network security</h3>
 <ul>
-<li><strong>In transit:</strong> all traffic to the Site, Firebase and the TikTok Shop API uses HTTPS/TLS.</li>
-<li><strong>At rest:</strong> App data and tokens are stored on devices with full-disk encryption (FileVault) and screen lock; cloud data is stored with the provider's encryption at rest (Google Firebase).</li>
+<li>No server infrastructure, so network protection is applied at the workstation: the host firewall is on and blocks unsolicited inbound connections.</li>
+<li>Protected Data is not accessed over public or untrusted networks except through a VPN.</li>
+<li>The OAuth callback resolves to the workstation's loopback address. Its listener binds to 127.0.0.1 only, runs only while an authorization is in progress, rejects any callback without the state value issued for that authorization, and closes before the code is exchanged. No externally hosted service receives authorization codes.</li>
+<li>If TAP Automation is ever deployed to servers or opened to more users, network segregation, inbound traffic monitoring and intrusion detection are put in place first, and this policy is revised.</li>
+</ul>
+
+<h3>A7. Endpoint and workplace security</h3>
+<ul>
+<li>The Designated Workstation has malware protection (macOS XProtect, auto-updated), Gatekeeper, the host firewall, a supported OS with automatic security updates, and full-disk encryption.</li>
+<li>Passwords are at least 14 characters with upper- and lower-case letters, a number and a special character; never reused; kept in a password manager.</li>
+<li>Multi-factor authentication is on for Google Workspace, GitHub and the TikTok Shop Partner Center.</li>
+<li>Screens lock after at most 15 minutes (the Designated Workstation: 5 minutes) and need a password to unlock.</li>
+<li>Prohibited on the workstation: unlicensed software, unapproved browser extensions with page access, and copying Protected Data to removable media or personal accounts.</li>
+<li>Loss or theft is reported the same day: credentials rotated, TikTok Shop authorizations revoked, device locked or erased via Find My. No other device stores Protected Data unless approved and brought into compliance first.</li>
+</ul>
+
+<h3>A8. Vulnerability and threat management</h3>
+<ul>
+<li>GitHub Dependabot alerting is enabled on the repository; the OS is kept current through automatic updates; advisories for the runtime and libraries in use are monitored.</li>
+<li>Remediation timeframes: Critical 7 days, High 30 days, Medium 90 days, Low next scheduled change.</li>
+<li>A documented security review of the authorization flow, credential handling and data storage is done at least every 12 months. Findings, severity, remediation and closure dates are kept for at least 24 months.</li>
+<li>TAP Automation exposes no public-facing service. If it is ever offered as a hosted service, an external penetration test is done before launch.</li>
+</ul>
+
+<h3>A9. Incident response and business continuity</h3>
+<table>
+<tr><th>Severity</th><th>Definition</th><th>Acknowledge</th><th>Contain</th></tr>
+<tr><td>SEV1</td><td>Protected Data exposed; workstation lost or stolen; credentials suspected compromised.</td><td>1 hour</td><td>24 hours</td></tr>
+<tr><td>SEV2</td><td>Service unavailable, no exposure of Protected Data.</td><td>1 business day</td><td>5 business days</td></tr>
+<tr><td>SEV3</td><td>Defect, no exposure of Protected Data.</td><td>1 business day</td><td>Next scheduled change</td></tr>
+</table>
+<ul>
+<li>On a SEV1 the Incident Lead revokes the app's credentials in Partner Center and rotates API keys, removes the app authorization so issued tokens are invalidated, locks or erases a lost workstation, records the Protected Data held, and notifies the Executive Sponsor.</li>
+<li>Reporting: internally to the Incident Lead by phone or direct message; externally to the security contact below; a confirmed incident affecting TikTok Shop Protected Data is reported through the TikTok Shop Partner Center within the timeframe of the TikTok Shop partner terms. Notification of affected people is described in the <a href="privacy.html">Privacy Policy</a> section 8.</li>
+<li>TikTok Shop is the system of record; no separate backup copy of Protected Data is kept. Recovery Point Objective 24 hours; Recovery Time Objective 48 hours, by reinstalling from the source repository and rebuilding the database from TikTok Shop APIs and the TABOOST catalogue.</li>
+<li>A recovery test and a SEV1 tabletop exercise are each done at least every 12 months. Incident records and exercise reports are kept for at least 24 months.</li>
+</ul>
+
+<h3>A10. Personal data, subprocessors and retention</h3>
+<ul>
+<li>Personal Data is limited to creator TikTok usernames and attributable video or LIVE identifiers. No seller order scopes; no buyer names, addresses, phone numbers or payment information.</li>
+<li><strong>No subprocessors.</strong> No analytics service, error-reporting service, cloud database or hosting provider is in the data path. Personal Data is not shared with any third party, sold, used to train machine-learning models, or used for unrelated marketing.</li>
+<li>Retention: for the duration of the TABOOST authorization plus thirty (30) days; deletion within thirty (30) days of revocation or a verified deletion request. Aggregated data that cannot identify an individual may be kept.</li>
+<li>Exceptions to this policy are documented with the requirement affected, the risk, the compensating control and an expiry date, approved by the Engineering Lead (and by the CEO where Restricted data is affected). Violations may lead to loss of access and termination of employment or engagement.</li>
+</ul>
+
+<h3>A11. Revision history</h3>
+<table>
+<tr><th>Version</th><th>Date</th><th>Author</th><th>Description</th><th>Approved By</th></tr>
+<tr><td>1.0</td><td>December 4, 2026</td><td>Colin Eyre</td><td>Initial release</td><td>Marco T. Perez</td></tr>
+</table>
+
+<h2>Part B — The Site (shop.taboost.me)</h2>
+<p>Part B is not part of TAB-POL-001. It describes the separate controls for the Site, which uses hosted services that TAP Automation does not.</p>
+
+<h3>B1. Infrastructure and subprocessors</h3>
+<ul>
+<li>Hosting: GitHub Pages (static files; TABOOST runs no servers for the Site).</li>
+<li>Sign-in and account records: Google Firebase (Authentication and Firestore).</li>
+<li>Internal reporting and email: Google Workspace.</li>
+<li>Source of shop performance data: TikTok Shop.</li>
+</ul>
+
+<h3>B2. Encryption</h3>
+<ul>
+<li><strong>At rest:</strong> account records are encrypted by Google Firebase's managed encryption.</li>
+<li><strong>In transit:</strong> all traffic to the Site and to Firebase uses HTTPS.</li>
 <li>Passwords are handled by Firebase Authentication; TABOOST never sees or stores them.</li>
 </ul>
 
-<h2>7. Secure development and change management</h2>
+<h3>B3. Access control</h3>
 <ul>
-<li>All code is kept in version control; every change is traceable to a commit.</li>
-<li>Changes are reviewed and tested before they go live, and can be rolled back.</li>
-<li>Third-party dependencies are kept to a minimum and updated when security fixes are released.</li>
+<li>Site accounts are role-based (creator, manager, admin). Firestore security rules let each user read only their own account record; administrators can read all.</li>
+<li>Multi-factor authentication is required on the administrative accounts behind the Site (GitHub, Google).</li>
+<li>Administrative access is reviewed <strong>at least annually, and in practice quarterly</strong>, and removed within one business day of a departure or change of role.</li>
 </ul>
 
-<h2>8. Vendor management</h2>
-<p>We use established providers with their own security programs (Google, GitHub, TikTok Shop). We share with them only the data needed for the service they provide.</p>
+<h3>B4. Change management</h3>
+<p>All Site code is in version control and every change is traceable to a commit. Changes are tested before they go live and can be rolled back by reverting the commit.</p>
 
-<h2>9. Logging and monitoring</h2>
-<p>The App records failures using fixed reason codes rather than raw API replies, so logs do not hold personal data. Token expiry is checked and flagged to the technical lead before re-authorization is needed.</p>
-
-<h2>10. Incident response</h2>
-<ol>
-<li><strong>Contain:</strong> revoke exposed tokens or keys, disable affected accounts, take affected services offline if needed.</li>
-<li><strong>Assess:</strong> find what data and which people are affected.</li>
-<li><strong>Notify:</strong> tell affected creators, partners and TikTok Shop without undue delay, and within any deadline set by law or by TikTok Shop's terms.</li>
-<li><strong>Fix and learn:</strong> remove the cause, record what happened, and update this policy if needed.</li>
-</ol>
-
-<h2>11. Retention and disposal</h2>
-<p>Data is kept only as long as described in our <a href="privacy.html">Privacy Policy</a>. Revoked tokens are deleted. When data is no longer needed it is deleted, including from devices before they are reused or disposed of.</p>
-
-<h2>12. Business continuity</h2>
-<p>Source code is kept in remote version control, and the Site runs on managed hosting, so it can be restored or redeployed from a clean copy.</p>
-
-<h2>13. Training and enforcement</h2>
-<p>Everyone with access is briefed on this policy when given access and when it changes. Breaking this policy can lead to loss of access and the end of the working relationship.</p>
-
-<h2>14. Contact</h2>
-<p>Security questions or reports: <a href="mailto:support@taboost.me">support@taboost.me</a></p>
+<h2>Contact</h2>
+<p>Security questions and reports: <a href="mailto:support@taboost.me?subject=Security%20report">support@taboost.me</a>, subject line "Security report".</p>
 </main>
 </body>
 </html>

@@ -4,75 +4,122 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Privacy Policy — TABOOST Shop</title>
-<meta name="description" content="How TABOOST collects, uses, stores and protects data on shop.taboost.me and in the TABOOST TikTok Shop partner app.">
+<meta name="description" content="How TABOOST collects, uses, stores and protects data on shop.taboost.me and in the TABOOST TAP Automation app for TikTok Shop.">
 <link rel="icon" type="image/jpeg" href="images/taboost-genie.jpg">
 <link rel="stylesheet" href="css/policy.css">
+<style>
+table { width: 100%; border-collapse: collapse; margin: 12px 0; font-size: 0.92rem; }
+th, td { text-align: left; vertical-align: top; padding: 8px 10px; border: 1px solid #26263a; }
+th { color: #fff; background: #11111c; }
+</style>
 </head>
 <body>
 <main>
 <p class="nav"><a href="/">TABOOST Shop</a> · <strong>Privacy Policy</strong> · <a href="security.html">Information Security Policy</a></p>
 <h1>Privacy Policy</h1>
-<p class="meta">Effective December 16, 2026 · Applies to shop.taboost.me and the TABOOST TAP Automation app on TikTok Shop Partner Center</p>
+<p class="meta">Version 1.1 · Last updated December 16, 2026 · Consistent with TAB-POL-001, Information Security and Privacy Policy, Version 1.0 (effective December 4, 2026)</p>
 
-<p>TABOOST ("we", "us") is a creator agency. This policy explains what data we collect through shop.taboost.me (the "Site") and through our TikTok Shop partner app, TABOOST TAP Automation (the "App"), why we collect it, and the choices you have.</p>
+<p>TABOOST ("we", "us") is a creator agency based in the United States. This policy covers two separate systems. Each statement below says which one it applies to.</p>
+<ul>
+<li><strong>The Site</strong>: shop.taboost.me, its sign-in (Google Firebase Authentication), its creator dashboards and its hosting (GitHub Pages).</li>
+<li><strong>TAP Automation</strong>: TABOOST TAP Automation, a command-line application registered on the TikTok Shop Open Platform under service ID 7697634255962965774. It runs on one TABOOST workstation in the United States and handles data received from TikTok Shop APIs. It is governed by TAB-POL-001.</li>
+</ul>
 
 <h2>1. Data we collect</h2>
-<h3>On the Site</h3>
+<h3>The Site</h3>
 <ul>
-<li><strong>Account data:</strong> your email address, a sign-in credential managed by Google Firebase Authentication (we never see or store your password), and your role (creator, manager or admin).</li>
+<li><strong>Account data:</strong> your email address, your role (creator, manager or admin) and a sign-in credential held by Firebase Authentication. We never see or store your password.</li>
 <li><strong>Creator performance data:</strong> for creators we manage or who use our TAP links: TikTok handle and profile link, display name, and shop performance figures such as GMV, commissions, units sold, views, click-through rate, video and LIVE counts, and monthly history.</li>
 </ul>
-<h3>Through the App (TikTok Shop Partner API)</h3>
+<h3>TAP Automation</h3>
 <ul>
-<li><strong>Affiliate campaign and order data:</strong> order, campaign, product and SKU IDs; creator username; content ID and type; product name; amount, currency and quantity; settlement status; commission rates; and order time.</li>
-<li><strong>Authorization tokens:</strong> the access and refresh tokens TikTok Shop issues to us, with their expiry times.</li>
-<li>We do <strong>not</strong> collect or store buyer (shopper) data: no buyer names, addresses, phone numbers, emails or payment details. We do not store TikTok's raw API responses; we keep only the named fields listed above.</li>
-</ul>
-<h3>What we do not use</h3>
-<ul>
-<li>No advertising cookies, tracking pixels or third-party analytics on the Site.</li>
-<li>No sale of personal data, and no use of data for targeted advertising.</li>
+<li><strong>Campaign and affiliate order data from TikTok Shop APIs:</strong> campaign, product, SKU and order IDs; product name; amount, currency and quantity; settlement status; commission rates; and order time.</li>
+<li><strong>Personal Data</strong> is limited to creator TikTok usernames and the video or LIVE identifiers attributable to those creators.</li>
+<li><strong>Authorization tokens</strong> issued by TikTok Shop, with their expiry times.</li>
+<li>TAP Automation does not request seller order scopes and does <strong>not</strong> collect buyer (shopper) names, addresses, telephone numbers, email addresses or payment information. Complete API responses are not kept; only the named fields above are stored and everything else is discarded.</li>
 </ul>
 
-<h2>2. How we use data</h2>
+<h2>2. How we use data, and our legal basis</h2>
+<p>Neither system sells personal data, uses it to train machine-learning models, or uses it for advertising or unrelated marketing.</p>
+<table>
+<tr><th>Use</th><th>System</th><th>Legal basis (EU/UK GDPR)</th></tr>
+<tr><td>Signing you in and showing you your own dashboard</td><td>Site</td><td>Performance of a contract (your account)</td></tr>
+<tr><td>Showing creators and their TABOOST managers performance, commissions and rewards; paying out rewards</td><td>Site</td><td>Performance of a contract (management or TAP agreement); legitimate interests for creators who use TAP links without a management agreement</td></tr>
+<tr><td>Reporting affiliate and campaign performance to TABOOST and the sellers it represents; managing TAP promotion links</td><td>TAP Automation</td><td>Legitimate interests (running the affiliate campaigns creators and sellers joined through TABOOST)</td></tr>
+<tr><td>Keeping both systems secure and working</td><td>Both</td><td>Legitimate interests</td></tr>
+<tr><td>Keeping payout and accounting records</td><td>Site</td><td>Legal obligation</td></tr>
+</table>
+<p>We do not rely on consent for any of the above. Where we rely on legitimate interests, you may object (section 9).</p>
+
+<h2>3. Cookies and browser storage</h2>
 <ul>
-<li>To sign you in and show you your own dashboard.</li>
-<li>To show creators and their TABOOST managers shop performance, commissions and rewards.</li>
-<li>To create and manage TikTok Shop affiliate (TAP) promotion links and track the campaigns creators join through us.</li>
-<li>To pay out and verify creator rewards and commissions.</li>
-<li>To keep the Site and App secure and working.</li>
+<li><strong>(Site)</strong> The Site uses only strictly necessary browser storage. Firebase Authentication keeps your sign-in session in your browser (in IndexedDB and local storage); it works as an essential session cookie and is needed to keep you signed in. The Site also saves your display settings in local storage. None of this is used to track you. Sign-in data is removed when you sign out, and all of it when you clear your browser data.</li>
+<li><strong>(Site)</strong> No advertising cookies, tracking pixels or third-party analytics.</li>
+<li><strong>(TAP Automation)</strong> TAP Automation is not a website and sets no cookies.</li>
 </ul>
 
-<h2>3. Who we share data with</h2>
-<p>We do not sell personal data. We share it only with service providers that run the Site and App for us, and only as needed:</p>
+<h2>4. Sharing and subprocessors</h2>
+<p>We do not sell personal data.</p>
+<h3>The Site</h3>
+<p>The Site uses these providers, each only for the service named:</p>
 <ul>
-<li><strong>Google (Firebase, Google Workspace):</strong> sign-in, account records and internal reporting spreadsheets.</li>
-<li><strong>GitHub (GitHub Pages):</strong> hosts the Site.</li>
-<li><strong>TikTok Shop:</strong> the platform the App connects to, under TikTok Shop's own terms.</li>
+<li><strong>Google</strong>: Firebase (sign-in and account records) and Google Workspace (internal reporting spreadsheets and email).</li>
+<li><strong>GitHub</strong>: GitHub Pages hosts the Site.</li>
+<li><strong>TikTok Shop</strong>: the source of shop performance data.</li>
 </ul>
-<p>We may disclose data if the law requires it or to protect the rights and safety of our creators, partners or TABOOST.</p>
+<h3>TAP Automation</h3>
+<p>TAP Automation uses <strong>no subprocessors</strong>. No analytics service, error-reporting service, cloud database or hosting provider is in its data path: data travels only between TikTok Shop APIs and the TABOOST workstation. Personal Data from TAP Automation is not shared with any third party. Before any subprocessor is added, TAB-POL-001 and this page will be updated and a list of subprocessors published.</p>
+<h3>Both</h3>
+<p>We may disclose data if the law requires it.</p>
 
-<h2>4. How long we keep data</h2>
+<h2>5. Where data is stored (international transfers)</h2>
+<p>Data is stored and processed in the United States. <strong>(TAP Automation)</strong> on one encrypted TABOOST workstation located in the United States. <strong>(Site)</strong> with the providers in section 4. If you are in the EU, UK or elsewhere outside the United States, your data is transferred to the United States. Where the law requires a transfer safeguard, we rely on our providers' Standard Contractual Clauses or their certification under the EU-U.S. Data Privacy Framework (and its UK extension).</p>
+
+<h2>6. How long we keep data</h2>
+<table>
+<tr><th>Data</th><th>System</th><th>Kept for</th></tr>
+<tr><td>Account data</td><td>Site</td><td>While your account is open. Deleted within thirty (30) days of account closure or a verified deletion request.</td></tr>
+<tr><td>Creator performance data</td><td>Site</td><td>While you work with TABOOST or use TAP links, plus thirty (30) days. Payout and accounting records are kept for up to seven (7) years where tax or accounting law requires, then deleted.</td></tr>
+<tr><td>Campaign, affiliate order and creator data from TikTok Shop</td><td>TAP Automation</td><td>For the duration of TABOOST's TikTok Shop authorization, plus thirty (30) days. Deleted within thirty (30) days of the authorization being revoked or a verified deletion request. Aggregated data that cannot identify anyone may be kept.</td></tr>
+<tr><td>TikTok Shop authorization tokens</td><td>TAP Automation</td><td>Until they expire or the authorization is revoked. Revoked tokens are deleted.</td></tr>
+</table>
+
+<h2>7. How we protect data</h2>
 <ul>
-<li>Account data: while your account is active, and deleted within 30 days of a verified deletion request.</li>
-<li>Performance and affiliate order data: as long as needed for reporting, commission and reward payouts, and our legal and accounting obligations.</li>
-<li>TikTok Shop tokens: until they expire or the authorization is revoked; revoked tokens are deleted.</li>
+<li><strong>(TAP Automation)</strong> Encrypted at rest with FileVault full-disk encryption (XTS-AES-128 with a 256-bit key) on the one workstation that holds it; sent only over HTTPS (TLS 1.2 or higher); accessible only to the Authorized User named in TAB-POL-001.</li>
+<li><strong>(Site)</strong> Account records are encrypted at rest by Google Firebase's managed encryption and are readable only by the account owner and TABOOST administrators, enforced by database security rules. All traffic uses HTTPS.</li>
 </ul>
+<p>Details are in our <a href="security.html">Information Security Policy</a>.</p>
 
-<h2>5. How we protect data</h2>
-<p>Access is limited to TABOOST staff who need it, connections use HTTPS, and App data is held on encrypted, access-controlled storage. Details are in our <a href="security.html">Information Security Policy</a>.</p>
+<h2>8. If there is a data breach</h2>
+<ul>
+<li><strong>You:</strong> if a breach is likely to affect your personal data, we will email you at the address we hold for you (or, if we hold none, contact you through TikTok or a notice on this Site) without undue delay, and within seventy-two (72) hours of confirming the breach. We will say what happened, what data was involved, what we have done and what you can do.</li>
+<li><strong>TikTok Shop (TAP Automation):</strong> a confirmed incident affecting TikTok Shop data is reported through the TikTok Shop Partner Center within the timeframe set by the TikTok Shop partner terms.</li>
+<li><strong>Sellers:</strong> sellers whose data is affected are notified by email within the same seventy-two (72) hours.</li>
+<li><strong>Regulators:</strong> where the law requires it, we notify the competent data protection authority within seventy-two (72) hours of becoming aware of the breach.</li>
+</ul>
+<p>External notifications are approved by TABOOST's Chief Executive Officer, as set out in TAB-POL-001 section 11.</p>
 
-<h2>6. Your choices and rights</h2>
-<p>You can ask us to show you, correct, export or delete your personal data, or to stop processing it. Email <a href="mailto:support@taboost.me">support@taboost.me</a> from the address on your account. We reply within 30 days. Depending on where you live (for example California or the EU/UK), you may have further rights under local law, and you may complain to your local data protection authority.</p>
+<h2>9. Your rights</h2>
+<p>You can ask us to give you access to, correct, export or delete your personal data, or object to or restrict how we use it. Send your request to our privacy contact (section 12). We verify your identity first, usually by replying to the email address on your account, and answer within thirty (30) days of verification. Each request, our decision and the dates are logged. Depending on where you live (for example California or the EU/UK), you may have further rights under local law, and you may complain to your local data protection authority.</p>
 
-<h2>7. Children</h2>
-<p>The Site and App are not meant for anyone under 18, and we do not knowingly collect data from children.</p>
+<h2>10. Children</h2>
+<p>The Site and TAP Automation are not meant for anyone under 18, and we do not knowingly collect data from children.</p>
 
-<h2>8. Changes</h2>
-<p>If we change this policy we will update the date at the top of this page. Material changes will be announced on the Site.</p>
+<h2>11. Changes to this policy</h2>
+<p>If we change this policy we update the version and date at the top of this page and record the change below. Material changes are announced on the Site.</p>
+<table>
+<tr><th>Version</th><th>Date</th><th>Change</th></tr>
+<tr><td>1.0</td><td>December 16, 2026</td><td>First publication.</td></tr>
+<tr><td>1.1</td><td>December 16, 2026</td><td>Aligned with TAB-POL-001: separated the Site and TAP Automation; added legal basis, cookies, international transfers, retention periods, breach notification and a privacy contact.</td></tr>
+</table>
 
-<h2>9. Contact</h2>
-<p>TABOOST · <a href="mailto:support@taboost.me">support@taboost.me</a></p>
+<h2>12. Contact</h2>
+<ul>
+<li><strong>Privacy and data requests:</strong> <a href="mailto:support@taboost.me?subject=Privacy%20request">support@taboost.me</a>, subject line "Privacy request".</li>
+<li><strong>Security reports:</strong> <a href="mailto:support@taboost.me?subject=Security%20report">support@taboost.me</a>, subject line "Security report".</li>
+</ul>
+<p>TABOOST, United States.</p>
 </main>
 </body>
 </html>
