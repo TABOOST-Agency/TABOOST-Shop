@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Information Security Policy — TABOOST Shop</title>
+<meta name="description" content="TABOOST's information security program for shop.taboost.me and the TABOOST TikTok Shop partner app.">
+<link rel="icon" type="image/jpeg" href="images/taboost-genie.jpg">
+<link rel="stylesheet" href="css/policy.css">
+</head>
+<body>
+<main>
+<p class="nav"><a href="/">TABOOST Shop</a> · <a href="privacy.html">Privacy Policy</a> · <strong>Information Security Policy</strong></p>
+<h1>Information Security Policy</h1>
+<p class="meta">Effective December 16, 2026 · Reviewed at least once a year</p>
+
+<h2>1. Purpose and scope</h2>
+<p>This policy sets out how TABOOST protects the data it handles on shop.taboost.me (the "Site") and through its TikTok Shop partner app, TABOOST TAP Automation (the "App"), including data received from the TikTok Shop Partner API. It applies to all TABOOST staff, contractors and systems that handle that data.</p>
+
+<h2>2. Roles and responsibilities</h2>
+<ul>
+<li>The TABOOST technical lead owns this policy and the security program: access reviews, incident response and the yearly review of this policy.</li>
+<li>Everyone with access must follow this policy and report suspected security problems right away to <a href="mailto:support@taboost.me">support@taboost.me</a>.</li>
+</ul>
+
+<h2>3. Data classification and minimization</h2>
+<ul>
+<li><strong>Restricted:</strong> API keys, app secrets and TikTok Shop access/refresh tokens.</li>
+<li><strong>Confidential:</strong> affiliate order and commission data, creator account and contact data.</li>
+<li><strong>Internal:</strong> aggregated performance reports.</li>
+</ul>
+<p>We collect only the fields we need. The App stores a fixed list of named fields and discards everything else TikTok's API returns, including raw responses. We never collect buyer (shopper) personal data. Automated tests fail the build if an unlisted field would be stored. Adding a stored field requires a privacy review.</p>
+
+<h2>4. Access control</h2>
+<ul>
+<li>Least privilege: people get only the access their job needs, and it is removed when they leave or change roles.</li>
+<li>Multi-factor authentication is required on all administrative accounts (code hosting, cloud, email and TikTok Shop Partner Center).</li>
+<li>Site accounts are role-based (creator, manager, admin), and database rules limit each user to the data their role allows.</li>
+<li>Access is reviewed at least every quarter.</li>
+</ul>
+
+<h2>5. Secrets and credentials</h2>
+<ul>
+<li>Secrets and tokens are never committed to source code, printed in logs or shared in chat or email.</li>
+<li>They are kept in environment files and token files readable only by the service's own account (file mode 600, data folder 700, enforced each time the App starts).</li>
+<li>Access tokens are refreshed automatically before expiry; secrets are rotated at once if exposure is suspected.</li>
+</ul>
+
+<h2>6. Data protection</h2>
+<ul>
+<li><strong>In transit:</strong> all traffic to the Site, Firebase and the TikTok Shop API uses HTTPS/TLS.</li>
+<li><strong>At rest:</strong> App data and tokens are stored on devices with full-disk encryption (FileVault) and screen lock; cloud data is stored with the provider's encryption at rest (Google Firebase).</li>
+<li>Passwords are handled by Firebase Authentication; TABOOST never sees or stores them.</li>
+</ul>
+
+<h2>7. Secure development and change management</h2>
+<ul>
+<li>All code is kept in version control; every change is traceable to a commit.</li>
+<li>Changes are reviewed and tested before they go live, and can be rolled back.</li>
+<li>Third-party dependencies are kept to a minimum and updated when security fixes are released.</li>
+</ul>
+
+<h2>8. Vendor management</h2>
+<p>We use established providers with their own security programs (Google, GitHub, TikTok Shop). We share with them only the data needed for the service they provide.</p>
+
+<h2>9. Logging and monitoring</h2>
+<p>The App records failures using fixed reason codes rather than raw API replies, so logs do not hold personal data. Token expiry is checked and flagged to the technical lead before re-authorization is needed.</p>
+
+<h2>10. Incident response</h2>
+<ol>
+<li><strong>Contain:</strong> revoke exposed tokens or keys, disable affected accounts, take affected services offline if needed.</li>
+<li><strong>Assess:</strong> find what data and which people are affected.</li>
+<li><strong>Notify:</strong> tell affected creators, partners and TikTok Shop without undue delay, and within any deadline set by law or by TikTok Shop's terms.</li>
+<li><strong>Fix and learn:</strong> remove the cause, record what happened, and update this policy if needed.</li>
+</ol>
+
+<h2>11. Retention and disposal</h2>
+<p>Data is kept only as long as described in our <a href="privacy.html">Privacy Policy</a>. Revoked tokens are deleted. When data is no longer needed it is deleted, including from devices before they are reused or disposed of.</p>
+
+<h2>12. Business continuity</h2>
+<p>Source code is kept in remote version control, and the Site runs on managed hosting, so it can be restored or redeployed from a clean copy.</p>
+
+<h2>13. Training and enforcement</h2>
+<p>Everyone with access is briefed on this policy when given access and when it changes. Breaking this policy can lead to loss of access and the end of the working relationship.</p>
+
+<h2>14. Contact</h2>
+<p>Security questions or reports: <a href="mailto:support@taboost.me">support@taboost.me</a></p>
+</main>
+</body>
+</html>
