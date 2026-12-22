@@ -1,5 +1,5 @@
 // Taboost Agency - Multi-Sheet Merged Shop Data
-// Generated: 2026-12-19T04:55:00.747Z
+// Generated: 2026-12-22T03:15:40.345Z
 // Total Mapped: 129 unique shop creators
 // History months detected dynamically from CSV headers
 
@@ -13,21 +13,21 @@ const allShopData = [
       {
         "handle": "bkewwwl1507",
         "tiktokLink": "https://www.tiktok.com/@bkewwwl1507",
-        "sv": 50,
+        "sv": 52,
         "tap": 5,
-        "tapGMV": 139897.1,
+        "tapGMV": 151002.55,
         "ls": 0,
         "liveHours": 0,
         "liveMinutes": 0,
-        "ctr": "1.80%",
+        "ctr": "1.86%",
         "views": 0,
-        "sold": 13391,
-        "gmv": 424511.44,
-        "commDollars": 55491.75,
+        "sold": 14626,
+        "gmv": 465110.49,
+        "commDollars": 60724.03,
         "bonus": 0,
         "gmvLM": 510463.51,
-        "gmvPace": 774109.1,
-        "commPct": "13.07%",
+        "gmvPace": 720921.26,
+        "commPct": "13.06%",
         "tier": "Select+",
         "acctRank": 1
       },
@@ -40,7 +40,7 @@ const allShopData = [
         "ls": 0,
         "liveHours": 0,
         "liveMinutes": 0,
-        "ctr": "2.54%",
+        "ctr": "1.18%",
         "views": 0,
         "sold": 0,
         "gmv": 0,
@@ -63,7 +63,7 @@ const allShopData = [
           151099.03,
           182457.11,
           510463.51,
-          424511.44
+          465110.49
         ],
         "tap": [
           29709.5,
@@ -72,7 +72,7 @@ const allShopData = [
           49605.69,
           46477.87,
           111997.7,
-          139897.1
+          151002.55
         ],
         "comm": [
           16334.64,
@@ -81,7 +81,7 @@ const allShopData = [
           18147.79,
           22535.09,
           65481.41,
-          55491.75
+          60724.03
         ]
       },
       {
@@ -122,12 +122,12 @@ const allShopData = [
       49605.69,
       46477.87,
       111997.7,
-      139897.1
+      151002.55
     ],
-    "points": 2580,
-    "totalGMV": 424511.44,
-    "totalComm": 55491.75,
-    "avgComm": 13.07,
+    "points": 2771,
+    "totalGMV": 465110.49,
+    "totalComm": 60724.03,
+    "avgComm": 13.06,
     "levelLabel": "L6",
     "productRank": "1",
     "cashBonus": 0,
@@ -137,15 +137,15 @@ const allShopData = [
     "tapGoalM": 50000,
     "tapLQ": 0,
     "tapGoalQ": 0,
-    "tapTotalTQ": 298372.67,
-    "totalSV": 51,
+    "tapTotalTQ": 309478.12,
+    "totalSV": 53,
     "totalTaP": 5,
     "totalLS": 0,
-    "totalCTR": 2.17,
-    "totalViews": 10804551,
-    "totalSold": 13391,
-    "tapGMV": 139897.1,
-    "tapYTD": 626647.67,
+    "totalCTR": 1.52,
+    "totalViews": 11645821,
+    "totalSold": 14626,
+    "tapGMV": 151002.55,
+    "tapYTD": 637753.12,
     "manager": "EMILEE",
     "joined": "Dec 2024",
     "tier": "Select+",
@@ -155,12 +155,12 @@ const allShopData = [
     "tapMLabel": "",
     "tapLLabel": "",
     "livesLabel": "",
-    "agg_sv": 51,
+    "agg_sv": 53,
     "agg_tap": 5,
     "agg_ls": 0,
     "agg_views": 0,
-    "agg_sold": 13391,
-    "gmvPace": 774109.1,
+    "agg_sold": 14626,
+    "gmvPace": 720921.26,
     "historyMonths": [
       "Jun 2026",
       "Jul 2026",
@@ -168,7 +168,7 @@ const allShopData = [
       "Sep 2026",
       "Oct 2026",
       "Nov 2026",
-      "Dec 17"
+      "Dec 20"
     ],
     "commHistory": [
       16347.14,
@@ -177,7 +177,7 @@ const allShopData = [
       18147.79,
       22536.77,
       65485.01,
-      55491.75
+      60724.03
     ],
     "bonusHistory": [
       3500,
@@ -198,21 +198,21 @@ const allShopData = [
       {
         "handle": "michelledemoda",
         "tiktokLink": "https://www.tiktok.com/@michelledemoda",
-        "sv": 38,
-        "tap": 11,
-        "tapGMV": 82799.85,
+        "sv": 44,
+        "tap": 15,
+        "tapGMV": 97784.89,
         "ls": 0,
         "liveHours": 0,
         "liveMinutes": 0,
-        "ctr": "2.82%",
+        "ctr": "2.75%",
         "views": 0,
-        "sold": 4154,
-        "gmv": 156880.49,
-        "commDollars": 27205.47,
+        "sold": 4730,
+        "gmv": 181024.81,
+        "commDollars": 31216.09,
         "bonus": 0,
         "gmvLM": 299909.81,
-        "gmvPace": 286076.19,
-        "commPct": "17.34%",
+        "gmvPace": 280588.46,
+        "commPct": "17.24%",
         "tier": "Select",
         "acctRank": 1
       }
@@ -227,7 +227,7 @@ const allShopData = [
           108167.58,
           153073.5,
           299909.81,
-          156880.49
+          181024.81
         ],
         "tap": [
           57027.68,
@@ -236,7 +236,7 @@ const allShopData = [
           64322.03,
           95002.76,
           181715.8,
-          82799.85
+          97784.89
         ],
         "comm": [
           19907.02,
@@ -245,7 +245,7 @@ const allShopData = [
           17411.57,
           24883.91,
           55622.08,
-          27205.47
+          31216.09
         ]
       }
     ],
@@ -256,12 +256,12 @@ const allShopData = [
       64322.03,
       95002.76,
       181715.8,
-      82799.85
+      97784.89
     ],
-    "points": 1463,
-    "totalGMV": 156880.49,
-    "totalComm": 27205.47,
-    "avgComm": 17.34,
+    "points": 1720,
+    "totalGMV": 181024.81,
+    "totalComm": 31216.09,
+    "avgComm": 17.24,
     "levelLabel": "L5",
     "productRank": "2",
     "cashBonus": 0,
@@ -271,15 +271,15 @@ const allShopData = [
     "tapGoalM": 50000,
     "tapLQ": 0,
     "tapGoalQ": 0,
-    "tapTotalTQ": 359518.41,
-    "totalSV": 38,
-    "totalTaP": 11,
+    "tapTotalTQ": 374503.45,
+    "totalSV": 44,
+    "totalTaP": 15,
     "totalLS": 0,
-    "totalCTR": 2.82,
-    "totalViews": 1961937,
-    "totalSold": 4154,
-    "tapGMV": 82799.85,
-    "tapYTD": 773352.22,
+    "totalCTR": 2.75,
+    "totalViews": 2305229,
+    "totalSold": 4730,
+    "tapGMV": 97784.89,
+    "tapYTD": 788337.26,
     "manager": "LETICIA",
     "joined": "Feb 2024",
     "tier": "Select",
@@ -289,12 +289,12 @@ const allShopData = [
     "tapMLabel": "",
     "tapLLabel": "",
     "livesLabel": "",
-    "agg_sv": 38,
-    "agg_tap": 11,
+    "agg_sv": 44,
+    "agg_tap": 15,
     "agg_ls": 0,
     "agg_views": 0,
-    "agg_sold": 4154,
-    "gmvPace": 286076.19,
+    "agg_sold": 4730,
+    "gmvPace": 280588.46,
     "historyMonths": [
       "Jun 2026",
       "Jul 2026",
@@ -302,7 +302,7 @@ const allShopData = [
       "Sep 2026",
       "Oct 2026",
       "Nov 2026",
-      "Dec 17"
+      "Dec 20"
     ],
     "commHistory": [
       19907.02,
@@ -311,7 +311,7 @@ const allShopData = [
       17411.57,
       24883.91,
       55622.08,
-      27205.47
+      31216.09
     ],
     "bonusHistory": [
       3850,
@@ -332,21 +332,21 @@ const allShopData = [
       {
         "handle": "lizzmi45",
         "tiktokLink": "https://www.tiktok.com/@lizzmi45",
-        "sv": 118,
-        "tap": 14,
-        "tapGMV": 60562.32,
+        "sv": 134,
+        "tap": 17,
+        "tapGMV": 68603.72,
         "ls": 0,
         "liveHours": 0,
         "liveMinutes": 0,
-        "ctr": "4.24%",
+        "ctr": "4.14%",
         "views": 0,
-        "sold": 7838,
-        "gmv": 277866.58,
-        "commDollars": 31626.39,
+        "sold": 8871,
+        "gmv": 316592.77,
+        "commDollars": 36003.49,
         "bonus": 0,
         "gmvLM": 635464.44,
-        "gmvPace": 506697.88,
-        "commPct": "11.38%",
+        "gmvPace": 490718.79,
+        "commPct": "11.37%",
         "tier": "Talent",
         "acctRank": 1
       }
@@ -361,7 +361,7 @@ const allShopData = [
           403516.66,
           433391.44,
           635464.44,
-          277866.58
+          316592.77
         ],
         "tap": [
           34969.01,
@@ -370,7 +370,7 @@ const allShopData = [
           66814.67,
           96722.98,
           100249.77,
-          60562.32
+          68603.72
         ],
         "comm": [
           55137,
@@ -379,7 +379,7 @@ const allShopData = [
           46357.11,
           49971.91,
           72345.99,
-          31626.39
+          36003.49
         ]
       }
     ],
@@ -390,12 +390,12 @@ const allShopData = [
       66814.67,
       96722.98,
       100249.77,
-      60562.32
+      68603.72
     ],
-    "points": 1127,
-    "totalGMV": 277866.58,
-    "totalComm": 31626.39,
-    "avgComm": 11.38,
+    "points": 1258,
+    "totalGMV": 316592.77,
+    "totalComm": 36003.49,
+    "avgComm": 11.37,
     "levelLabel": "L6",
     "productRank": "3",
     "cashBonus": 0,
@@ -405,15 +405,15 @@ const allShopData = [
     "tapGoalM": 50000,
     "tapLQ": 0,
     "tapGoalQ": 0,
-    "tapTotalTQ": 257535.07,
-    "totalSV": 118,
-    "totalTaP": 14,
+    "tapTotalTQ": 265576.47,
+    "totalSV": 134,
+    "totalTaP": 17,
     "totalLS": 0,
-    "totalCTR": 4.24,
-    "totalViews": 6383477,
-    "totalSold": 7838,
-    "tapGMV": 60562.32,
-    "tapYTD": 876970.89,
+    "totalCTR": 4.14,
+    "totalViews": 7679539,
+    "totalSold": 8871,
+    "tapGMV": 68603.72,
+    "tapYTD": 885012.29,
     "manager": "EMILEE",
     "joined": "Feb 2025",
     "tier": "Talent",
@@ -423,12 +423,12 @@ const allShopData = [
     "tapMLabel": "",
     "tapLLabel": "",
     "livesLabel": "",
-    "agg_sv": 118,
-    "agg_tap": 14,
+    "agg_sv": 134,
+    "agg_tap": 17,
     "agg_ls": 0,
     "agg_views": 0,
-    "agg_sold": 7838,
-    "gmvPace": 506697.88,
+    "agg_sold": 8871,
+    "gmvPace": 490718.79,
     "historyMonths": [
       "Jun 2026",
       "Jul 2026",
@@ -436,7 +436,7 @@ const allShopData = [
       "Sep 2026",
       "Oct 2026",
       "Nov 2026",
-      "Dec 17"
+      "Dec 20"
     ],
     "commHistory": [
       55137,
@@ -445,7 +445,7 @@ const allShopData = [
       46357.11,
       49971.91,
       72345.99,
-      31626.39
+      36003.49
     ],
     "bonusHistory": [
       0,
@@ -466,21 +466,21 @@ const allShopData = [
       {
         "handle": "amanda_pac",
         "tiktokLink": "https://www.tiktok.com/@amanda_pac",
-        "sv": 257,
+        "sv": 285,
         "tap": 29,
-        "tapGMV": 51554.25,
+        "tapGMV": 59666.44,
         "ls": 0,
         "liveHours": 0,
         "liveMinutes": 0,
-        "ctr": "2.19%",
+        "ctr": "2.18%",
         "views": 0,
-        "sold": 4596,
-        "gmv": 169695.04,
-        "commDollars": 19718.06,
+        "sold": 5141,
+        "gmv": 191026.58,
+        "commDollars": 22108.34,
         "bonus": 0,
         "gmvLM": 414273.05,
-        "gmvPace": 309443.9,
-        "commPct": "11.62%",
+        "gmvPace": 296091.2,
+        "commPct": "11.57%",
         "tier": "Core",
         "acctRank": 1
       },
@@ -493,15 +493,15 @@ const allShopData = [
         "ls": 0,
         "liveHours": 0,
         "liveMinutes": 0,
-        "ctr": "1.25%",
+        "ctr": "1.18%",
         "views": 0,
-        "sold": 677,
-        "gmv": 25341.34,
-        "commDollars": 2223.45,
+        "sold": 810,
+        "gmv": 30656.85,
+        "commDollars": 2623.19,
         "bonus": 0,
         "gmvLM": 37407.72,
-        "gmvPace": 46210.68,
-        "commPct": "8.77%",
+        "gmvPace": 47518.12,
+        "commPct": "8.56%",
         "tier": "Core",
         "acctRank": 1
       }
@@ -516,7 +516,7 @@ const allShopData = [
           138995.95,
           188328.05,
           414273.05,
-          169695.04
+          191026.58
         ],
         "tap": [
           454.05,
@@ -525,7 +525,7 @@ const allShopData = [
           7204.7,
           24552.21,
           191968.73,
-          51554.25
+          59666.44
         ],
         "comm": [
           8589.35,
@@ -534,7 +534,7 @@ const allShopData = [
           18011.7,
           23000.58,
           55520.79,
-          19718.06
+          22108.34
         ]
       },
       {
@@ -546,7 +546,7 @@ const allShopData = [
           0,
           25100.34,
           37407.72,
-          25341.34
+          30656.85
         ],
         "tap": [
           0,
@@ -564,7 +564,7 @@ const allShopData = [
           0,
           3886.66,
           5340.68,
-          2223.45
+          2623.19
         ]
       }
     ],
@@ -575,12 +575,12 @@ const allShopData = [
       7204.7,
       24552.21,
       191968.73,
-      51554.25
+      59666.44
     ],
-    "points": 976,
-    "totalGMV": 195036.38,
-    "totalComm": 21941.51,
-    "avgComm": 11.25,
+    "points": 1121,
+    "totalGMV": 221683.43,
+    "totalComm": 24731.53,
+    "avgComm": 11.16,
     "levelLabel": "L6",
     "productRank": "4",
     "cashBonus": 0,
@@ -590,15 +590,15 @@ const allShopData = [
     "tapGoalM": 50000,
     "tapLQ": 0,
     "tapGoalQ": 0,
-    "tapTotalTQ": 268075.19,
-    "totalSV": 272,
+    "tapTotalTQ": 276187.38,
+    "totalSV": 300,
     "totalTaP": 29,
     "totalLS": 0,
-    "totalCTR": 1.72,
-    "totalViews": 6860567,
-    "totalSold": 5273,
-    "tapGMV": 51554.25,
-    "tapYTD": 283941.6,
+    "totalCTR": 1.68,
+    "totalViews": 7712370,
+    "totalSold": 5951,
+    "tapGMV": 59666.44,
+    "tapYTD": 292053.79,
     "manager": "Genie",
     "joined": "Nov 2024",
     "tier": "Core",
@@ -608,12 +608,12 @@ const allShopData = [
     "tapMLabel": "",
     "tapLLabel": "",
     "livesLabel": "",
-    "agg_sv": 272,
+    "agg_sv": 300,
     "agg_tap": 29,
     "agg_ls": 0,
     "agg_views": 0,
-    "agg_sold": 5273,
-    "gmvPace": 309443.9,
+    "agg_sold": 5951,
+    "gmvPace": 296091.2,
     "historyMonths": [
       "Jun 2026",
       "Jul 2026",
@@ -621,7 +621,7 @@ const allShopData = [
       "Sep 2026",
       "Oct 2026",
       "Nov 2026",
-      "Dec 17"
+      "Dec 20"
     ],
     "commHistory": [
       8589.35,
@@ -630,7 +630,7 @@ const allShopData = [
       18011.7,
       26887.24,
       60861.47,
-      21941.510000000002
+      24731.53
     ],
     "bonusHistory": [
       0,
@@ -651,63 +651,63 @@ const allShopData = [
       {
         "handle": "ababyandabulldog",
         "tiktokLink": "https://www.tiktok.com/@ababyandabulldog",
-        "sv": 93,
+        "sv": 104,
         "tap": 0,
-        "tapGMV": 28474.52,
+        "tapGMV": 30874.77,
         "ls": 0,
         "liveHours": 0,
         "liveMinutes": 0,
         "ctr": "2.02%",
         "views": 0,
-        "sold": 7627,
-        "gmv": 236087.82,
-        "commDollars": 31394.49,
+        "sold": 8240,
+        "gmv": 257916.9,
+        "commDollars": 33845.11,
         "bonus": 0,
         "gmvLM": 291131.76,
-        "gmvPace": 430513.08,
-        "commPct": "13.30%",
+        "gmvPace": 399771.2,
+        "commPct": "13.12%",
         "tier": "Talent",
         "acctRank": 1
       },
       {
         "handle": "shopaholicallee",
         "tiktokLink": "https://www.tiktok.com/@shopaholicallee",
-        "sv": 48,
+        "sv": 50,
         "tap": 0,
-        "tapGMV": 779.52,
+        "tapGMV": 942.78,
         "ls": 0,
         "liveHours": 0,
         "liveMinutes": 0,
-        "ctr": "2.32%",
+        "ctr": "2.35%",
         "views": 0,
-        "sold": 2560,
-        "gmv": 56161.42,
-        "commDollars": 7148.36,
+        "sold": 2724,
+        "gmv": 60410.28,
+        "commDollars": 7660.16,
         "bonus": 0,
         "gmvLM": 81871.48,
-        "gmvPace": 102412,
-        "commPct": "12.73%",
+        "gmvPace": 93635.93,
+        "commPct": "12.68%",
         "tier": "Talent",
         "acctRank": 1
       },
       {
         "handle": "shopaholicallee2",
         "tiktokLink": "https://www.tiktok.com/@shopaholicallee2",
-        "sv": 28,
+        "sv": 30,
         "tap": 0,
-        "tapGMV": 3311.39,
+        "tapGMV": 3537.1,
         "ls": 0,
         "liveHours": 0,
         "liveMinutes": 0,
-        "ctr": "1.80%",
+        "ctr": "1.78%",
         "views": 0,
-        "sold": 2028,
-        "gmv": 70816.86,
-        "commDollars": 8215.82,
+        "sold": 2199,
+        "gmv": 78843.44,
+        "commDollars": 9104.38,
         "bonus": 0,
         "gmvLM": 71302.01,
-        "gmvPace": 129136.63,
-        "commPct": "11.60%",
+        "gmvPace": 122207.33,
+        "commPct": "11.55%",
         "tier": "Talent",
         "acctRank": 1
       }
@@ -722,7 +722,7 @@ const allShopData = [
           265863.86,
           261501.51,
           291131.76,
-          236087.82
+          257916.9
         ],
         "tap": [
           20473.4,
@@ -731,7 +731,7 @@ const allShopData = [
           31601.12,
           19610.03,
           25930.95,
-          28474.52
+          30874.77
         ],
         "comm": [
           45234.25,
@@ -740,7 +740,7 @@ const allShopData = [
           31485.8,
           33151.92,
           36932.98,
-          31394.49
+          33845.11
         ]
       },
       {
@@ -752,7 +752,7 @@ const allShopData = [
           123615.09,
           105098.17,
           81871.48,
-          56161.42
+          60410.28
         ],
         "tap": [
           7342.37,
@@ -761,7 +761,7 @@ const allShopData = [
           12164.93,
           2854.17,
           2284.71,
-          779.52
+          942.78
         ],
         "comm": [
           27953.95,
@@ -770,7 +770,7 @@ const allShopData = [
           15987.93,
           13442.99,
           11042.41,
-          7148.36
+          7660.16
         ]
       },
       {
@@ -782,7 +782,7 @@ const allShopData = [
           52875.43,
           49693.27,
           71302.01,
-          70816.86
+          78843.44
         ],
         "tap": [
           1628.68,
@@ -791,7 +791,7 @@ const allShopData = [
           10779.16,
           3278.05,
           1848.03,
-          3311.39
+          3537.1
         ],
         "comm": [
           11736.93,
@@ -800,7 +800,7 @@ const allShopData = [
           5974.66,
           5779.91,
           9049.14,
-          8215.82
+          9104.38
         ]
       }
     ],
@@ -811,12 +811,12 @@ const allShopData = [
       54545.21000000001,
       25742.249999999996,
       30063.69,
-      32565.43
+      35354.65
     ],
-    "points": 618,
-    "totalGMV": 363066.1,
-    "totalComm": 46758.67,
-    "avgComm": 12.88,
+    "points": 668,
+    "totalGMV": 397170.62,
+    "totalComm": 50609.65,
+    "avgComm": 12.74,
     "levelLabel": "L5",
     "productRank": "5",
     "cashBonus": 0,
@@ -826,15 +826,15 @@ const allShopData = [
     "tapGoalM": 50000,
     "tapLQ": 0,
     "tapGoalQ": 0,
-    "tapTotalTQ": 88371.37,
-    "totalSV": 169,
+    "tapTotalTQ": 91160.59,
+    "totalSV": 184,
     "totalTaP": 0,
     "totalLS": 0,
     "totalCTR": 2.05,
-    "totalViews": 10102863,
-    "totalSold": 12215,
-    "tapGMV": 32565.43,
-    "tapYTD": 566570.09,
+    "totalViews": 11038109,
+    "totalSold": 13163,
+    "tapGMV": 35354.65,
+    "tapYTD": 569359.31,
     "manager": "EMILEE",
     "joined": "Sep 2024",
     "tier": "Talent",
@@ -844,12 +844,12 @@ const allShopData = [
     "tapMLabel": "",
     "tapLLabel": "",
     "livesLabel": "",
-    "agg_sv": 169,
+    "agg_sv": 184,
     "agg_tap": 0,
     "agg_ls": 0,
     "agg_views": 0,
-    "agg_sold": 12215,
-    "gmvPace": 430513.08,
+    "agg_sold": 13163,
+    "gmvPace": 399771.2,
     "historyMonths": [
       "Jun 2026",
       "Jul 2026",
@@ -857,7 +857,7 @@ const allShopData = [
       "Sep 2026",
       "Oct 2026",
       "Nov 2026",
-      "Dec 17"
+      "Dec 20"
     ],
     "commHistory": [
       84925.13,
@@ -866,7 +866,7 @@ const allShopData = [
       53448.39,
       52374.81999999999,
       57024.53,
-      46758.67
+      50609.65
     ],
     "bonusHistory": [
       0,
@@ -887,21 +887,21 @@ const allShopData = [
       {
         "handle": "kelliecrowther",
         "tiktokLink": "https://www.tiktok.com/@kelliecrowther",
-        "sv": 94,
-        "tap": 41,
-        "tapGMV": 22588.22,
+        "sv": 120,
+        "tap": 53,
+        "tapGMV": 27276.05,
         "ls": 0,
         "liveHours": 0,
         "liveMinutes": 0,
-        "ctr": "2.37%",
+        "ctr": "2.26%",
         "views": 0,
-        "sold": 1216,
-        "gmv": 38522.23,
-        "commDollars": 7530.18,
+        "sold": 1473,
+        "gmv": 47193.38,
+        "commDollars": 9237.16,
         "bonus": 0,
         "gmvLM": 179340.65,
-        "gmvPace": 70246.42,
-        "commPct": "19.55%",
+        "gmvPace": 73149.74,
+        "commPct": "19.57%",
         "tier": "VIP",
         "acctRank": 1
       },
@@ -914,7 +914,7 @@ const allShopData = [
         "ls": 0,
         "liveHours": 0,
         "liveMinutes": 0,
-        "ctr": "1.52%",
+        "ctr": "1.51%",
         "views": 0,
         "sold": 0,
         "gmv": 0,
@@ -937,7 +937,7 @@ const allShopData = [
           46474.95,
           191827.41,
           179340.65,
-          38522.23
+          47193.38
         ],
         "tap": [
           218810.71,
@@ -946,7 +946,7 @@ const allShopData = [
           35015.13,
           161843.1,
           118306.66,
-          22588.22
+          27276.05
         ],
         "comm": [
           48045.34,
@@ -955,7 +955,7 @@ const allShopData = [
           9655.42,
           38268.53,
           33455.55,
-          7530.18
+          9237.16
         ]
       },
       {
@@ -996,12 +996,12 @@ const allShopData = [
       35040.63,
       161843.1,
       118306.66,
-      22588.22
+      27276.05
     ],
-    "points": 448,
-    "totalGMV": 38522.23,
-    "totalComm": 7530.18,
-    "avgComm": 19.55,
+    "points": 542,
+    "totalGMV": 47193.38,
+    "totalComm": 9237.16,
+    "avgComm": 19.57,
     "levelLabel": "L5",
     "productRank": "6",
     "cashBonus": 0,
@@ -1011,15 +1011,15 @@ const allShopData = [
     "tapGoalM": 50000,
     "tapLQ": 0,
     "tapGoalQ": 0,
-    "tapTotalTQ": 302737.98,
-    "totalSV": 95,
-    "totalTaP": 41,
+    "tapTotalTQ": 307425.81,
+    "totalSV": 121,
+    "totalTaP": 53,
     "totalLS": 0,
-    "totalCTR": 1.95,
-    "totalViews": 930725,
-    "totalSold": 1216,
-    "tapGMV": 22588.22,
-    "tapYTD": 1387776.81,
+    "totalCTR": 1.89,
+    "totalViews": 1175294,
+    "totalSold": 1473,
+    "tapGMV": 27276.05,
+    "tapYTD": 1392464.64,
     "manager": "LETICIA",
     "joined": "Jan 2026",
     "tier": "VIP",
@@ -1029,12 +1029,12 @@ const allShopData = [
     "tapMLabel": "",
     "tapLLabel": "",
     "livesLabel": "",
-    "agg_sv": 95,
-    "agg_tap": 41,
+    "agg_sv": 121,
+    "agg_tap": 53,
     "agg_ls": 0,
     "agg_views": 0,
-    "agg_sold": 1216,
-    "gmvPace": 70246.42,
+    "agg_sold": 1473,
+    "gmvPace": 73149.74,
     "historyMonths": [
       "Jun 2026",
       "Jul 2026",
@@ -1042,7 +1042,7 @@ const allShopData = [
       "Sep 2026",
       "Oct 2026",
       "Nov 2026",
-      "Dec 17"
+      "Dec 20"
     ],
     "commHistory": [
       48045.34,
@@ -1051,7 +1051,7 @@ const allShopData = [
       9666.49,
       38268.53,
       33455.55,
-      7530.18
+      9237.16
     ],
     "bonusHistory": [
       300,
@@ -1072,21 +1072,21 @@ const allShopData = [
       {
         "handle": "brehyah",
         "tiktokLink": "https://www.tiktok.com/@brehyah",
-        "sv": 28,
+        "sv": 31,
         "tap": 0,
-        "tapGMV": 6970.68,
+        "tapGMV": 7906.64,
         "ls": 0,
         "liveHours": 0,
         "liveMinutes": 0,
-        "ctr": "2.98%",
+        "ctr": "2.87%",
         "views": 0,
-        "sold": 385,
-        "gmv": 20690.69,
-        "commDollars": 2504.07,
+        "sold": 453,
+        "gmv": 23781.57,
+        "commDollars": 2910.61,
         "bonus": 0,
         "gmvLM": 49768.24,
-        "gmvPace": 37730.08,
-        "commPct": "12.10%",
+        "gmvPace": 36861.43,
+        "commPct": "12.24%",
         "tier": "Select",
         "acctRank": 1
       },
@@ -1099,7 +1099,7 @@ const allShopData = [
         "ls": 0,
         "liveHours": 0,
         "liveMinutes": 0,
-        "ctr": "0.00%",
+        "ctr": "2.78%",
         "views": 0,
         "sold": 0,
         "gmv": 0,
@@ -1122,7 +1122,7 @@ const allShopData = [
           22937.95,
           25491.28,
           49768.24,
-          20690.69
+          23781.57
         ],
         "tap": [
           9653.06,
@@ -1131,7 +1131,7 @@ const allShopData = [
           7779.45,
           9330.17,
           12949.52,
-          6970.68
+          7906.64
         ],
         "comm": [
           2760.46,
@@ -1140,7 +1140,7 @@ const allShopData = [
           3313.23,
           3250.14,
           6025.75,
-          2504.07
+          2910.61
         ]
       },
       {
@@ -1181,12 +1181,12 @@ const allShopData = [
       7779.45,
       9330.17,
       12949.52,
-      6970.68
+      7906.64
     ],
-    "points": 295,
-    "totalGMV": 20690.69,
-    "totalComm": 2504.07,
-    "avgComm": 12.1,
+    "points": 329,
+    "totalGMV": 23781.57,
+    "totalComm": 2910.61,
+    "avgComm": 12.24,
     "levelLabel": "L3",
     "productRank": "7",
     "cashBonus": 0,
@@ -1196,15 +1196,15 @@ const allShopData = [
     "tapGoalM": 50000,
     "tapLQ": 0,
     "tapGoalQ": 0,
-    "tapTotalTQ": 29250.37,
-    "totalSV": 28,
+    "tapTotalTQ": 30186.33,
+    "totalSV": 31,
     "totalTaP": 0,
     "totalLS": 0,
-    "totalCTR": 1.49,
-    "totalViews": 914096,
-    "totalSold": 385,
-    "tapGMV": 6970.68,
-    "tapYTD": 139857.61,
+    "totalCTR": 2.83,
+    "totalViews": 1086399,
+    "totalSold": 453,
+    "tapGMV": 7906.64,
+    "tapYTD": 140793.57,
     "manager": "EMILEE",
     "joined": "Sep 2024",
     "tier": "Select",
@@ -1214,12 +1214,12 @@ const allShopData = [
     "tapMLabel": "",
     "tapLLabel": "",
     "livesLabel": "",
-    "agg_sv": 28,
+    "agg_sv": 31,
     "agg_tap": 0,
     "agg_ls": 0,
     "agg_views": 0,
-    "agg_sold": 385,
-    "gmvPace": 37730.08,
+    "agg_sold": 453,
+    "gmvPace": 36861.43,
     "historyMonths": [
       "Jun 2026",
       "Jul 2026",
@@ -1227,7 +1227,7 @@ const allShopData = [
       "Sep 2026",
       "Oct 2026",
       "Nov 2026",
-      "Dec 17"
+      "Dec 20"
     ],
     "commHistory": [
       2760.46,
@@ -1236,7 +1236,7 @@ const allShopData = [
       3313.23,
       3250.14,
       6025.75,
-      2504.07
+      2910.61
     ],
     "bonusHistory": [
       0,
@@ -1257,21 +1257,21 @@ const allShopData = [
       {
         "handle": "jenn_lyles",
         "tiktokLink": "https://www.tiktok.com/@jenn_lyles",
-        "sv": 69,
+        "sv": 77,
         "tap": 2,
-        "tapGMV": 6749.21,
+        "tapGMV": 7626.27,
         "ls": 0,
         "liveHours": 0,
         "liveMinutes": 0,
-        "ctr": "3.91%",
+        "ctr": "3.97%",
         "views": 0,
-        "sold": 2925,
-        "gmv": 122599.08,
-        "commDollars": 15636.01,
+        "sold": 3330,
+        "gmv": 140431.15,
+        "commDollars": 17915.86,
         "bonus": 0,
         "gmvLM": 209587.72,
-        "gmvPace": 223563.03,
-        "commPct": "12.75%",
+        "gmvPace": 217668.28,
+        "commPct": "12.76%",
         "tier": "Select+",
         "acctRank": 1
       }
@@ -1286,7 +1286,7 @@ const allShopData = [
           206992.72,
           186501.11,
           209587.72,
-          122599.08
+          140431.15
         ],
         "tap": [
           23719.65,
@@ -1295,7 +1295,7 @@ const allShopData = [
           22498.99,
           20273.66,
           15960.92,
-          6749.21
+          7626.27
         ],
         "comm": [
           29418.05,
@@ -1304,7 +1304,7 @@ const allShopData = [
           24668.58,
           22869.14,
           26200.49,
-          15636.01
+          17915.86
         ]
       }
     ],
@@ -1315,12 +1315,12 @@ const allShopData = [
       22498.99,
       20273.66,
       15960.92,
-      6749.21
+      7626.27
     ],
-    "points": 265,
-    "totalGMV": 122599.08,
-    "totalComm": 15636.01,
-    "avgComm": 12.75,
+    "points": 294,
+    "totalGMV": 140431.15,
+    "totalComm": 17915.86,
+    "avgComm": 12.76,
     "levelLabel": "L5",
     "productRank": "8",
     "cashBonus": 0,
@@ -1330,15 +1330,15 @@ const allShopData = [
     "tapGoalM": 50000,
     "tapLQ": 0,
     "tapGoalQ": 0,
-    "tapTotalTQ": 42983.79,
-    "totalSV": 69,
+    "tapTotalTQ": 43860.85,
+    "totalSV": 77,
     "totalTaP": 2,
     "totalLS": 0,
-    "totalCTR": 3.91,
-    "totalViews": 1909659,
-    "totalSold": 2925,
-    "tapGMV": 6749.21,
-    "tapYTD": 287074.5,
+    "totalCTR": 3.97,
+    "totalViews": 2259414,
+    "totalSold": 3330,
+    "tapGMV": 7626.27,
+    "tapYTD": 287951.56,
     "manager": "EMILEE",
     "joined": "Jan 2024",
     "tier": "Select+",
@@ -1348,12 +1348,12 @@ const allShopData = [
     "tapMLabel": "",
     "tapLLabel": "",
     "livesLabel": "",
-    "agg_sv": 69,
+    "agg_sv": 77,
     "agg_tap": 2,
     "agg_ls": 0,
     "agg_views": 0,
-    "agg_sold": 2925,
-    "gmvPace": 223563.03,
+    "agg_sold": 3330,
+    "gmvPace": 217668.28,
     "historyMonths": [
       "Jun 2026",
       "Jul 2026",
@@ -1361,7 +1361,7 @@ const allShopData = [
       "Sep 2026",
       "Oct 2026",
       "Nov 2026",
-      "Dec 17"
+      "Dec 20"
     ],
     "commHistory": [
       29418.05,
@@ -1370,7 +1370,7 @@ const allShopData = [
       24668.58,
       22869.14,
       26200.49,
-      15636.01
+      17915.86
     ],
     "bonusHistory": [
       0,
@@ -1391,21 +1391,21 @@ const allShopData = [
       {
         "handle": "soyabundanciaa",
         "tiktokLink": "https://www.tiktok.com/@soyabundanciaa",
-        "sv": 266,
-        "tap": 10,
-        "tapGMV": 16922.57,
+        "sv": 308,
+        "tap": 13,
+        "tapGMV": 18840.06,
         "ls": 0,
         "liveHours": 0,
         "liveMinutes": 0,
-        "ctr": "2.91%",
+        "ctr": "2.86%",
         "views": 0,
-        "sold": 5306,
-        "gmv": 123108.25,
-        "commDollars": 14386.79,
+        "sold": 6045,
+        "gmv": 139906.22,
+        "commDollars": 16230.52,
         "bonus": 0,
         "gmvLM": 226684.71,
-        "gmvPace": 224491.51,
-        "commPct": "11.69%",
+        "gmvPace": 216854.64,
+        "commPct": "11.60%",
         "tier": "Core",
         "acctRank": 1
       }
@@ -1420,7 +1420,7 @@ const allShopData = [
           226759.35,
           313023.79,
           226684.71,
-          123108.25
+          139906.22
         ],
         "tap": [
           0,
@@ -1429,7 +1429,7 @@ const allShopData = [
           63021.41,
           69492.8,
           32403.54,
-          16922.57
+          18840.06
         ],
         "comm": [
           0,
@@ -1438,7 +1438,7 @@ const allShopData = [
           24615.87,
           34314.89,
           26520.43,
-          14386.79
+          16230.52
         ]
       }
     ],
@@ -1449,12 +1449,12 @@ const allShopData = [
       63021.41,
       69492.8,
       32403.54,
-      16922.57
+      18840.06
     ],
-    "points": 240,
-    "totalGMV": 123108.25,
-    "totalComm": 14386.79,
-    "avgComm": 11.69,
+    "points": 268,
+    "totalGMV": 139906.22,
+    "totalComm": 16230.52,
+    "avgComm": 11.6,
     "levelLabel": "L5",
     "productRank": "9",
     "cashBonus": 0,
@@ -1464,15 +1464,15 @@ const allShopData = [
     "tapGoalM": 50000,
     "tapLQ": 0,
     "tapGoalQ": 0,
-    "tapTotalTQ": 118818.91,
-    "totalSV": 266,
-    "totalTaP": 10,
+    "tapTotalTQ": 120736.4,
+    "totalSV": 308,
+    "totalTaP": 13,
     "totalLS": 0,
-    "totalCTR": 2.91,
-    "totalViews": 5140108,
-    "totalSold": 5306,
-    "tapGMV": 16922.57,
-    "tapYTD": 209602.67,
+    "totalCTR": 2.86,
+    "totalViews": 5923857,
+    "totalSold": 6045,
+    "tapGMV": 18840.06,
+    "tapYTD": 211520.16,
     "manager": "Genie",
     "joined": "Jul 2026",
     "tier": "Core",
@@ -1482,12 +1482,12 @@ const allShopData = [
     "tapMLabel": "",
     "tapLLabel": "",
     "livesLabel": "",
-    "agg_sv": 266,
-    "agg_tap": 10,
+    "agg_sv": 308,
+    "agg_tap": 13,
     "agg_ls": 0,
     "agg_views": 0,
-    "agg_sold": 5306,
-    "gmvPace": 224491.51,
+    "agg_sold": 6045,
+    "gmvPace": 216854.64,
     "historyMonths": [
       "Jun 2026",
       "Jul 2026",
@@ -1495,7 +1495,7 @@ const allShopData = [
       "Sep 2026",
       "Oct 2026",
       "Nov 2026",
-      "Dec 17"
+      "Dec 20"
     ],
     "commHistory": [
       0,
@@ -1504,7 +1504,7 @@ const allShopData = [
       24615.87,
       34314.89,
       26520.43,
-      14386.79
+      16230.52
     ],
     "bonusHistory": [
       0,
@@ -1525,42 +1525,42 @@ const allShopData = [
       {
         "handle": "sylviavanhoevenbeauty",
         "tiktokLink": "https://www.tiktok.com/@sylviavanhoevenbeauty",
-        "sv": 108,
-        "tap": 28,
-        "tapGMV": 14016.42,
+        "sv": 127,
+        "tap": 35,
+        "tapGMV": 16642.44,
         "ls": 0,
         "liveHours": 0,
         "liveMinutes": 0,
-        "ctr": "2.90%",
+        "ctr": "2.82%",
         "views": 0,
-        "sold": 3779,
-        "gmv": 52748.68,
-        "commDollars": 8629.37,
+        "sold": 4381,
+        "gmv": 62543.17,
+        "commDollars": 10068.71,
         "bonus": 0,
         "gmvLM": 125066.74,
-        "gmvPace": 96188.77,
-        "commPct": "16.36%",
+        "gmvPace": 96941.91,
+        "commPct": "16.10%",
         "tier": "Talent",
         "acctRank": 1
       },
       {
         "handle": "sylviavanhoeven",
         "tiktokLink": "https://www.tiktok.com/@sylviavanhoeven",
-        "sv": 12,
+        "sv": 14,
         "tap": 0,
         "tapGMV": 0,
         "ls": 0,
         "liveHours": 0,
         "liveMinutes": 0,
-        "ctr": "3.94%",
+        "ctr": "3.91%",
         "views": 0,
-        "sold": 86,
-        "gmv": 2859.64,
-        "commDollars": 403.11,
+        "sold": 97,
+        "gmv": 3154.81,
+        "commDollars": 444.6,
         "bonus": 0,
         "gmvLM": 7953.29,
-        "gmvPace": 5214.64,
-        "commPct": "14.10%",
+        "gmvPace": 4889.96,
+        "commPct": "14.09%",
         "tier": "Talent",
         "acctRank": 1
       }
@@ -1575,7 +1575,7 @@ const allShopData = [
           75650.56,
           73379.51,
           125066.74,
-          52748.68
+          62543.17
         ],
         "tap": [
           33829.4,
@@ -1584,7 +1584,7 @@ const allShopData = [
           16888.97,
           11581.28,
           29732.01,
-          14016.42
+          16642.44
         ],
         "comm": [
           10298.15,
@@ -1593,7 +1593,7 @@ const allShopData = [
           11884.4,
           12272.02,
           22262.99,
-          8629.37
+          10068.71
         ]
       },
       {
@@ -1605,7 +1605,7 @@ const allShopData = [
           8302.39,
           7506.55,
           7953.29,
-          2859.64
+          3154.81
         ],
         "tap": [
           0,
@@ -1623,7 +1623,7 @@ const allShopData = [
           1011.9,
           965.7,
           1085.94,
-          403.11
+          444.6
         ]
       }
     ],
@@ -1634,12 +1634,12 @@ const allShopData = [
       16888.97,
       11585.380000000001,
       29732.01,
-      14016.42
+      16642.44
     ],
-    "points": 212,
-    "totalGMV": 55608.32,
-    "totalComm": 9032.48,
-    "avgComm": 16.24,
+    "points": 254,
+    "totalGMV": 65697.98,
+    "totalComm": 10513.31,
+    "avgComm": 16,
     "levelLabel": "L4",
     "productRank": "10",
     "cashBonus": 0,
@@ -1649,15 +1649,15 @@ const allShopData = [
     "tapGoalM": 50000,
     "tapLQ": 0,
     "tapGoalQ": 0,
-    "tapTotalTQ": 55333.81,
-    "totalSV": 120,
-    "totalTaP": 28,
+    "tapTotalTQ": 57959.83,
+    "totalSV": 141,
+    "totalTaP": 35,
     "totalLS": 0,
-    "totalCTR": 3.42,
-    "totalViews": 2519395,
-    "totalSold": 3865,
-    "tapGMV": 14016.42,
-    "tapYTD": 628639.15,
+    "totalCTR": 3.37,
+    "totalViews": 3020878,
+    "totalSold": 4478,
+    "tapGMV": 16642.44,
+    "tapYTD": 631265.17,
     "manager": "EMILEE",
     "joined": "Jun 2024",
     "tier": "Talent",
@@ -1667,12 +1667,12 @@ const allShopData = [
     "tapMLabel": "",
     "tapLLabel": "",
     "livesLabel": "",
-    "agg_sv": 120,
-    "agg_tap": 28,
+    "agg_sv": 141,
+    "agg_tap": 35,
     "agg_ls": 0,
     "agg_views": 0,
-    "agg_sold": 3865,
-    "gmvPace": 96188.77,
+    "agg_sold": 4478,
+    "gmvPace": 96941.91,
     "historyMonths": [
       "Jun 2026",
       "Jul 2026",
@@ -1680,7 +1680,7 @@ const allShopData = [
       "Sep 2026",
       "Oct 2026",
       "Nov 2026",
-      "Dec 17"
+      "Dec 20"
     ],
     "commHistory": [
       12119.939999999999,
@@ -1689,7 +1689,7 @@ const allShopData = [
       12896.3,
       13237.720000000001,
       23348.93,
-      9032.480000000001
+      10513.31
     ],
     "bonusHistory": [
       0,
@@ -1710,21 +1710,21 @@ const allShopData = [
       {
         "handle": "angelacallisto123",
         "tiktokLink": "https://www.tiktok.com/@angelacallisto123",
-        "sv": 69,
-        "tap": 6,
-        "tapGMV": 12503.65,
+        "sv": 79,
+        "tap": 7,
+        "tapGMV": 13574.31,
         "ls": 0,
         "liveHours": 0,
         "liveMinutes": 0,
-        "ctr": "6.30%",
+        "ctr": "6.24%",
         "views": 0,
-        "sold": 2960,
-        "gmv": 128828.01,
-        "commDollars": 16083.72,
+        "sold": 3445,
+        "gmv": 149083.88,
+        "commDollars": 18665.18,
         "bonus": 0,
         "gmvLM": 279798.2,
-        "gmvPace": 234921.67,
-        "commPct": "12.48%",
+        "gmvPace": 231080.01,
+        "commPct": "12.52%",
         "tier": "Talent",
         "acctRank": 1
       },
@@ -1737,14 +1737,14 @@ const allShopData = [
         "ls": 0,
         "liveHours": 0,
         "liveMinutes": 0,
-        "ctr": "10.00%",
+        "ctr": "8.70%",
         "views": 0,
         "sold": 0,
         "gmv": 102.19,
         "commDollars": 5.25,
         "bonus": 0,
         "gmvLM": 297.38,
-        "gmvPace": 186.35,
+        "gmvPace": 158.39,
         "commPct": "5.14%",
         "tier": "Talent",
         "acctRank": 1
@@ -1760,7 +1760,7 @@ const allShopData = [
           361524.07,
           329294.7,
           279798.2,
-          128828.01
+          149083.88
         ],
         "tap": [
           8785.38,
@@ -1769,7 +1769,7 @@ const allShopData = [
           32715.92,
           40597.45,
           26187.05,
-          12503.65
+          13574.31
         ],
         "comm": [
           16533.91,
@@ -1778,7 +1778,7 @@ const allShopData = [
           46716.54,
           40384.97,
           37355.13,
-          16083.72
+          18665.18
         ]
       },
       {
@@ -1819,12 +1819,12 @@ const allShopData = [
       32752.739999999998,
       40597.45,
       26217.64,
-      12503.65
+      13574.31
     ],
-    "points": 206,
-    "totalGMV": 128930.2,
-    "totalComm": 16088.97,
-    "avgComm": 12.48,
+    "points": 226,
+    "totalGMV": 149186.07,
+    "totalComm": 18670.43,
+    "avgComm": 12.51,
     "levelLabel": "L5",
     "productRank": "11",
     "cashBonus": 0,
@@ -1834,15 +1834,15 @@ const allShopData = [
     "tapGoalM": 50000,
     "tapLQ": 0,
     "tapGoalQ": 0,
-    "tapTotalTQ": 79318.74,
-    "totalSV": 69,
-    "totalTaP": 6,
+    "tapTotalTQ": 80389.4,
+    "totalSV": 79,
+    "totalTaP": 7,
     "totalLS": 0,
-    "totalCTR": 8.15,
-    "totalViews": 1044006,
-    "totalSold": 2960,
-    "tapGMV": 12503.65,
-    "tapYTD": 398037.07,
+    "totalCTR": 7.47,
+    "totalViews": 1235009,
+    "totalSold": 3445,
+    "tapGMV": 13574.31,
+    "tapYTD": 399107.73,
     "manager": "EMILEE",
     "joined": "Aug 2025",
     "tier": "Talent",
@@ -1852,12 +1852,12 @@ const allShopData = [
     "tapMLabel": "",
     "tapLLabel": "",
     "livesLabel": "",
-    "agg_sv": 69,
-    "agg_tap": 6,
+    "agg_sv": 79,
+    "agg_tap": 7,
     "agg_ls": 0,
     "agg_views": 0,
-    "agg_sold": 2960,
-    "gmvPace": 234921.67,
+    "agg_sold": 3445,
+    "gmvPace": 231080.01,
     "historyMonths": [
       "Jun 2026",
       "Jul 2026",
@@ -1865,7 +1865,7 @@ const allShopData = [
       "Sep 2026",
       "Oct 2026",
       "Nov 2026",
-      "Dec 17"
+      "Dec 20"
     ],
     "commHistory": [
       16564.06,
@@ -1874,145 +1874,11 @@ const allShopData = [
       46724.200000000004,
       40384.97,
       37390.939999999995,
-      16088.97
+      18670.43
     ],
     "bonusHistory": [
       0,
       1000,
-      0,
-      0,
-      0,
-      0,
-      0
-    ]
-  },
-  {
-    "username": "createdbyalliee@gmail.com",
-    "email": "createdbyalliee@gmail.com",
-    "name": "Alia Farrell",
-    "topLevel": "L4",
-    "accounts": [
-      {
-        "handle": "pinspo.girl",
-        "tiktokLink": "https://www.tiktok.com/@pinspo.girl",
-        "sv": 74,
-        "tap": 18,
-        "tapGMV": 10555.62,
-        "ls": 0,
-        "liveHours": 0,
-        "liveMinutes": 0,
-        "ctr": "3.41%",
-        "views": 0,
-        "sold": 1212,
-        "gmv": 54157.47,
-        "commDollars": 6598.51,
-        "bonus": 0,
-        "gmvLM": 140329.46,
-        "gmvPace": 98757.74,
-        "commPct": "12.18%",
-        "tier": "Select",
-        "acctRank": 1
-      }
-    ],
-    "accountsHistory": [
-      {
-        "handle": "pinspo.girl",
-        "gmv": [
-          82631.31,
-          79934.22,
-          53406.11,
-          61772.86,
-          204287.86,
-          140329.46,
-          54157.47
-        ],
-        "tap": [
-          4893.76,
-          3990.2,
-          6335.98,
-          3710.04,
-          106967.82,
-          61657.61,
-          10555.62
-        ],
-        "comm": [
-          8635.83,
-          7873.85,
-          6858.92,
-          7635.8,
-          26458.32,
-          20059.95,
-          6598.51
-        ]
-      }
-    ],
-    "tapHistory": [
-      4893.76,
-      3990.2,
-      6335.98,
-      3710.04,
-      106967.82,
-      61657.61,
-      10555.62
-    ],
-    "points": 198,
-    "totalGMV": 54157.47,
-    "totalComm": 6598.51,
-    "avgComm": 12.18,
-    "levelLabel": "L4",
-    "productRank": "12",
-    "cashBonus": 0,
-    "bonusMTD": 0,
-    "bonusYTD": 3250,
-    "tapLM": 61657.61,
-    "tapGoalM": 50000,
-    "tapLQ": 0,
-    "tapGoalQ": 0,
-    "tapTotalTQ": 179181.05,
-    "totalSV": 74,
-    "totalTaP": 18,
-    "totalLS": 0,
-    "totalCTR": 3.41,
-    "totalViews": 1159740,
-    "totalSold": 1212,
-    "tapGMV": 10555.62,
-    "tapYTD": 218499.68,
-    "manager": "EMILEE",
-    "joined": "Apr 2025",
-    "tier": "Select",
-    "accts": "1",
-    "score": 0,
-    "detailsLabel": "",
-    "tapMLabel": "",
-    "tapLLabel": "",
-    "livesLabel": "",
-    "agg_sv": 74,
-    "agg_tap": 18,
-    "agg_ls": 0,
-    "agg_views": 0,
-    "agg_sold": 1212,
-    "gmvPace": 98757.74,
-    "historyMonths": [
-      "Jun 2026",
-      "Jul 2026",
-      "Aug 2026",
-      "Sep 2026",
-      "Oct 2026",
-      "Nov 2026",
-      "Dec 17"
-    ],
-    "commHistory": [
-      8635.83,
-      7873.85,
-      6858.92,
-      7635.8,
-      26458.32,
-      20059.95,
-      6598.51
-    ],
-    "bonusHistory": [
-      1500,
-      0,
       0,
       0,
       0,
@@ -2029,20 +1895,20 @@ const allShopData = [
       {
         "handle": "lesettey",
         "tiktokLink": "https://www.tiktok.com/@lesettey",
-        "sv": 39,
+        "sv": 48,
         "tap": 0,
-        "tapGMV": 7674.06,
+        "tapGMV": 9436.81,
         "ls": 0,
         "liveHours": 0,
         "liveMinutes": 0,
-        "ctr": "3.40%",
+        "ctr": "3.32%",
         "views": 0,
-        "sold": 1514,
-        "gmv": 71746.24,
-        "commDollars": 9190.84,
+        "sold": 1788,
+        "gmv": 80689.29,
+        "commDollars": 10340.3,
         "bonus": 0,
         "gmvLM": 173567.18,
-        "gmvPace": 130831.38,
+        "gmvPace": 125068.4,
         "commPct": "12.81%",
         "tier": "Select",
         "acctRank": 1
@@ -2058,7 +1924,7 @@ const allShopData = [
           138704.54,
           133494.53,
           173567.18,
-          71746.24
+          80689.29
         ],
         "tap": [
           9608.03,
@@ -2067,7 +1933,7 @@ const allShopData = [
           12304.27,
           13933.04,
           14803.59,
-          7674.06
+          9436.81
         ],
         "comm": [
           11706.33,
@@ -2076,7 +1942,7 @@ const allShopData = [
           20732.59,
           18235.81,
           21932.38,
-          9190.84
+          10340.3
         ]
       }
     ],
@@ -2087,14 +1953,14 @@ const allShopData = [
       12304.27,
       13933.04,
       14803.59,
-      7674.06
+      9436.81
     ],
-    "points": 182,
-    "totalGMV": 71746.24,
-    "totalComm": 9190.84,
+    "points": 226,
+    "totalGMV": 80689.29,
+    "totalComm": 10340.3,
     "avgComm": 12.81,
     "levelLabel": "L5",
-    "productRank": "13",
+    "productRank": "12",
     "cashBonus": 0,
     "bonusMTD": 0,
     "bonusYTD": 6300,
@@ -2102,15 +1968,15 @@ const allShopData = [
     "tapGoalM": 50000,
     "tapLQ": 0,
     "tapGoalQ": 0,
-    "tapTotalTQ": 36410.69,
-    "totalSV": 39,
+    "tapTotalTQ": 38173.44,
+    "totalSV": 48,
     "totalTaP": 0,
     "totalLS": 0,
-    "totalCTR": 3.4,
-    "totalViews": 1190527,
-    "totalSold": 1514,
-    "tapGMV": 7674.06,
-    "tapYTD": 89659.56,
+    "totalCTR": 3.32,
+    "totalViews": 1380463,
+    "totalSold": 1788,
+    "tapGMV": 9436.81,
+    "tapYTD": 91422.31,
     "manager": "EMILEE",
     "joined": "Jul 2024",
     "tier": "Select",
@@ -2120,12 +1986,12 @@ const allShopData = [
     "tapMLabel": "",
     "tapLLabel": "",
     "livesLabel": "",
-    "agg_sv": 39,
+    "agg_sv": 48,
     "agg_tap": 0,
     "agg_ls": 0,
     "agg_views": 0,
-    "agg_sold": 1514,
-    "gmvPace": 130831.38,
+    "agg_sold": 1788,
+    "gmvPace": 125068.4,
     "historyMonths": [
       "Jun 2026",
       "Jul 2026",
@@ -2133,7 +1999,7 @@ const allShopData = [
       "Sep 2026",
       "Oct 2026",
       "Nov 2026",
-      "Dec 17"
+      "Dec 20"
     ],
     "commHistory": [
       11706.33,
@@ -2142,7 +2008,7 @@ const allShopData = [
       20732.59,
       18235.81,
       21932.38,
-      9190.84
+      10340.3
     ],
     "bonusHistory": [
       2200,
@@ -2150,6 +2016,140 @@ const allShopData = [
       900,
       0,
       1000,
+      0,
+      0
+    ]
+  },
+  {
+    "username": "createdbyalliee@gmail.com",
+    "email": "createdbyalliee@gmail.com",
+    "name": "Alia Farrell",
+    "topLevel": "L4",
+    "accounts": [
+      {
+        "handle": "pinspo.girl",
+        "tiktokLink": "https://www.tiktok.com/@pinspo.girl",
+        "sv": 77,
+        "tap": 18,
+        "tapGMV": 12031.85,
+        "ls": 0,
+        "liveHours": 0,
+        "liveMinutes": 0,
+        "ctr": "3.44%",
+        "views": 0,
+        "sold": 1392,
+        "gmv": 63519.95,
+        "commDollars": 7657.09,
+        "bonus": 0,
+        "gmvLM": 140329.46,
+        "gmvPace": 98455.92,
+        "commPct": "12.05%",
+        "tier": "Select",
+        "acctRank": 1
+      }
+    ],
+    "accountsHistory": [
+      {
+        "handle": "pinspo.girl",
+        "gmv": [
+          82631.31,
+          79934.22,
+          53406.11,
+          61772.86,
+          204287.86,
+          140329.46,
+          63519.95
+        ],
+        "tap": [
+          4893.76,
+          3990.2,
+          6335.98,
+          3710.04,
+          106967.82,
+          61657.61,
+          12031.85
+        ],
+        "comm": [
+          8635.83,
+          7873.85,
+          6858.92,
+          7635.8,
+          26458.32,
+          20059.95,
+          7657.09
+        ]
+      }
+    ],
+    "tapHistory": [
+      4893.76,
+      3990.2,
+      6335.98,
+      3710.04,
+      106967.82,
+      61657.61,
+      12031.85
+    ],
+    "points": 224,
+    "totalGMV": 63519.95,
+    "totalComm": 7657.09,
+    "avgComm": 12.05,
+    "levelLabel": "L4",
+    "productRank": "13",
+    "cashBonus": 0,
+    "bonusMTD": 0,
+    "bonusYTD": 3250,
+    "tapLM": 61657.61,
+    "tapGoalM": 50000,
+    "tapLQ": 0,
+    "tapGoalQ": 0,
+    "tapTotalTQ": 180657.28,
+    "totalSV": 77,
+    "totalTaP": 18,
+    "totalLS": 0,
+    "totalCTR": 3.44,
+    "totalViews": 1334863,
+    "totalSold": 1392,
+    "tapGMV": 12031.85,
+    "tapYTD": 219975.91,
+    "manager": "EMILEE",
+    "joined": "Apr 2025",
+    "tier": "Select",
+    "accts": "1",
+    "score": 0,
+    "detailsLabel": "",
+    "tapMLabel": "",
+    "tapLLabel": "",
+    "livesLabel": "",
+    "agg_sv": 77,
+    "agg_tap": 18,
+    "agg_ls": 0,
+    "agg_views": 0,
+    "agg_sold": 1392,
+    "gmvPace": 98455.92,
+    "historyMonths": [
+      "Jun 2026",
+      "Jul 2026",
+      "Aug 2026",
+      "Sep 2026",
+      "Oct 2026",
+      "Nov 2026",
+      "Dec 20"
+    ],
+    "commHistory": [
+      8635.83,
+      7873.85,
+      6858.92,
+      7635.8,
+      26458.32,
+      20059.95,
+      7657.09
+    ],
+    "bonusHistory": [
+      1500,
+      0,
+      0,
+      0,
+      0,
       0,
       0
     ]
@@ -2163,21 +2163,21 @@ const allShopData = [
       {
         "handle": "bestiebriitt",
         "tiktokLink": "https://www.tiktok.com/@bestiebriitt",
-        "sv": 119,
+        "sv": 130,
         "tap": 6,
-        "tapGMV": 10833.26,
+        "tapGMV": 12085.48,
         "ls": 0,
         "liveHours": 0,
         "liveMinutes": 0,
-        "ctr": "2.43%",
+        "ctr": "2.42%",
         "views": 0,
-        "sold": 11776,
-        "gmv": 463337.07,
-        "commDollars": 56877.11,
+        "sold": 12972,
+        "gmv": 523812.49,
+        "commDollars": 64117.77,
         "bonus": 0,
         "gmvLM": 683218.14,
-        "gmvPace": 844908.77,
-        "commPct": "12.28%",
+        "gmvPace": 811909.36,
+        "commPct": "12.24%",
         "tier": "Talent",
         "acctRank": 1
       }
@@ -2192,7 +2192,7 @@ const allShopData = [
           306682.02,
           270427.89,
           683218.14,
-          463337.07
+          523812.49
         ],
         "tap": [
           16592.74,
@@ -2201,7 +2201,7 @@ const allShopData = [
           14821.24,
           19011.68,
           18213.68,
-          10833.26
+          12085.48
         ],
         "comm": [
           43247.2,
@@ -2210,7 +2210,7 @@ const allShopData = [
           35671.54,
           32458.1,
           85960.64,
-          56877.11
+          64117.77
         ]
       }
     ],
@@ -2221,12 +2221,12 @@ const allShopData = [
       14821.24,
       19011.68,
       18213.68,
-      10833.26
+      12085.48
     ],
-    "points": 176,
-    "totalGMV": 463337.07,
-    "totalComm": 56877.11,
-    "avgComm": 12.28,
+    "points": 198,
+    "totalGMV": 523812.49,
+    "totalComm": 64117.77,
+    "avgComm": 12.24,
     "levelLabel": "L6",
     "productRank": "14",
     "cashBonus": 0,
@@ -2236,15 +2236,15 @@ const allShopData = [
     "tapGoalM": 50000,
     "tapLQ": 0,
     "tapGoalQ": 0,
-    "tapTotalTQ": 48058.62,
-    "totalSV": 119,
+    "tapTotalTQ": 49310.84,
+    "totalSV": 130,
     "totalTaP": 6,
     "totalLS": 0,
-    "totalCTR": 2.43,
-    "totalViews": 9817679,
-    "totalSold": 11776,
-    "tapGMV": 10833.26,
-    "tapYTD": 276826.58,
+    "totalCTR": 2.42,
+    "totalViews": 11092785,
+    "totalSold": 12972,
+    "tapGMV": 12085.48,
+    "tapYTD": 278078.8,
     "manager": "EMILEE",
     "joined": "Aug 2024",
     "tier": "Talent",
@@ -2254,12 +2254,12 @@ const allShopData = [
     "tapMLabel": "",
     "tapLLabel": "",
     "livesLabel": "",
-    "agg_sv": 119,
+    "agg_sv": 130,
     "agg_tap": 6,
     "agg_ls": 0,
     "agg_views": 0,
-    "agg_sold": 11776,
-    "gmvPace": 844908.77,
+    "agg_sold": 12972,
+    "gmvPace": 811909.36,
     "historyMonths": [
       "Jun 2026",
       "Jul 2026",
@@ -2267,7 +2267,7 @@ const allShopData = [
       "Sep 2026",
       "Oct 2026",
       "Nov 2026",
-      "Dec 17"
+      "Dec 20"
     ],
     "commHistory": [
       43247.2,
@@ -2276,7 +2276,7 @@ const allShopData = [
       35671.54,
       32458.1,
       85960.64,
-      56877.11
+      64117.77
     ],
     "bonusHistory": [
       0,
@@ -2285,140 +2285,6 @@ const allShopData = [
       0,
       0,
       0,
-      0
-    ]
-  },
-  {
-    "username": "tinamarielux@gmail.com",
-    "email": "tinamarielux@gmail.com",
-    "name": "Jalisa Washington",
-    "topLevel": "L5",
-    "accounts": [
-      {
-        "handle": "jalisasahm",
-        "tiktokLink": "https://www.tiktok.com/@jalisasahm",
-        "sv": 69,
-        "tap": 5,
-        "tapGMV": 1212.56,
-        "ls": 12,
-        "liveHours": 0,
-        "liveMinutes": 0,
-        "ctr": "5.38%",
-        "views": 0,
-        "sold": 1349,
-        "gmv": 127167.76,
-        "commDollars": 15831.38,
-        "bonus": 0,
-        "gmvLM": 216257.85,
-        "gmvPace": 231894.15,
-        "commPct": "12.45%",
-        "tier": "Core",
-        "acctRank": 1
-      }
-    ],
-    "accountsHistory": [
-      {
-        "handle": "jalisasahm",
-        "gmv": [
-          102977.11,
-          100480.53,
-          102237.91,
-          95002.94,
-          114990.33,
-          216257.85,
-          127167.76
-        ],
-        "tap": [
-          7815.85,
-          4980.7,
-          4184.7,
-          1788.3,
-          1576.47,
-          2957.9,
-          1212.56
-        ],
-        "comm": [
-          12909.86,
-          11923.94,
-          11797.28,
-          11432.34,
-          13572.16,
-          26160.12,
-          15831.38
-        ]
-      }
-    ],
-    "tapHistory": [
-      7815.85,
-      4980.7,
-      4184.7,
-      1788.3,
-      1576.47,
-      2957.9,
-      1212.56
-    ],
-    "points": 159,
-    "totalGMV": 127167.76,
-    "totalComm": 15831.38,
-    "avgComm": 12.45,
-    "levelLabel": "L5",
-    "productRank": "15",
-    "cashBonus": 0,
-    "bonusMTD": 0,
-    "bonusYTD": 1550,
-    "tapLM": 2957.9,
-    "tapGoalM": 10000,
-    "tapLQ": 0,
-    "tapGoalQ": 0,
-    "tapTotalTQ": 5746.93,
-    "totalSV": 69,
-    "totalTaP": 5,
-    "totalLS": 12,
-    "totalCTR": 5.38,
-    "totalViews": 2238311,
-    "totalSold": 1349,
-    "tapGMV": 1212.56,
-    "tapYTD": 104123.43,
-    "manager": "Genie",
-    "joined": "Jul 2025",
-    "tier": "Core",
-    "accts": "1",
-    "score": 0,
-    "detailsLabel": "",
-    "tapMLabel": "",
-    "tapLLabel": "",
-    "livesLabel": "",
-    "agg_sv": 69,
-    "agg_tap": 5,
-    "agg_ls": 12,
-    "agg_views": 0,
-    "agg_sold": 1349,
-    "gmvPace": 231894.15,
-    "historyMonths": [
-      "Jun 2026",
-      "Jul 2026",
-      "Aug 2026",
-      "Sep 2026",
-      "Oct 2026",
-      "Nov 2026",
-      "Dec 17"
-    ],
-    "commHistory": [
-      12909.86,
-      11923.94,
-      11797.28,
-      11432.34,
-      13572.16,
-      26160.12,
-      15831.38
-    ],
-    "bonusHistory": [
-      0,
-      0,
-      0,
-      0,
-      1050,
-      500,
       0
     ]
   },
@@ -2433,7 +2299,7 @@ const allShopData = [
         "tiktokLink": "https://www.tiktok.com/@brandienicole27",
         "sv": 53,
         "tap": 6,
-        "tapGMV": 6858.2,
+        "tapGMV": 8573.76,
         "ls": 0,
         "liveHours": 0,
         "liveMinutes": 0,
@@ -2444,7 +2310,7 @@ const allShopData = [
         "commDollars": 6729.17,
         "bonus": 0,
         "gmvLM": 224752.45,
-        "gmvPace": 79412.44,
+        "gmvPace": 67500.58,
         "commPct": "15.45%",
         "tier": "Select",
         "acctRank": 1
@@ -2469,7 +2335,7 @@ const allShopData = [
           27108.88,
           33102.18,
           26116.65,
-          6858.2
+          8573.76
         ],
         "comm": [
           50716.79,
@@ -2489,14 +2355,14 @@ const allShopData = [
       27108.88,
       33102.18,
       26116.65,
-      6858.2
+      8573.76
     ],
-    "points": 150,
+    "points": 185,
     "totalGMV": 43548.76,
     "totalComm": 6729.17,
     "avgComm": 15.45,
     "levelLabel": "L5",
-    "productRank": "16",
+    "productRank": "15",
     "cashBonus": 0,
     "bonusMTD": 0,
     "bonusYTD": 4000,
@@ -2504,15 +2370,15 @@ const allShopData = [
     "tapGoalM": 50000,
     "tapLQ": 0,
     "tapGoalQ": 0,
-    "tapTotalTQ": 66077.03,
+    "tapTotalTQ": 67792.59,
     "totalSV": 53,
     "totalTaP": 6,
     "totalLS": 0,
     "totalCTR": 3.44,
     "totalViews": 876043,
     "totalSold": 1741,
-    "tapGMV": 6858.2,
-    "tapYTD": 427206.08,
+    "tapGMV": 8573.76,
+    "tapYTD": 428921.64,
     "manager": "EMILEE",
     "joined": "Oct 2025",
     "tier": "Select",
@@ -2527,7 +2393,7 @@ const allShopData = [
     "agg_ls": 0,
     "agg_views": 0,
     "agg_sold": 1741,
-    "gmvPace": 79412.44,
+    "gmvPace": 67500.58,
     "historyMonths": [
       "Jun 2026",
       "Jul 2026",
@@ -2535,7 +2401,7 @@ const allShopData = [
       "Sep 2026",
       "Oct 2026",
       "Nov 2026",
-      "Dec 17"
+      "Dec 20"
     ],
     "commHistory": [
       50716.79,
@@ -2565,42 +2431,42 @@ const allShopData = [
       {
         "handle": "justjessyxo",
         "tiktokLink": "https://www.tiktok.com/@justjessyxo",
-        "sv": 206,
+        "sv": 226,
         "tap": 0,
         "tapGMV": 0,
-        "ls": 13,
+        "ls": 16,
         "liveHours": 0,
         "liveMinutes": 0,
-        "ctr": "3.68%",
+        "ctr": "3.72%",
         "views": 0,
-        "sold": 2367,
-        "gmv": 168157.83,
-        "commDollars": 25365.62,
+        "sold": 2689,
+        "gmv": 200378.86,
+        "commDollars": 30204.83,
         "bonus": 0,
         "gmvLM": 336498.63,
-        "gmvPace": 306640.75,
-        "commPct": "15.08%",
+        "gmvPace": 310587.23,
+        "commPct": "15.07%",
         "tier": "Select+",
         "acctRank": 1
       },
       {
         "handle": "petitewithjessy",
         "tiktokLink": "https://www.tiktok.com/@petitewithjessy",
-        "sv": 108,
+        "sv": 0,
         "tap": 0,
         "tapGMV": 0,
         "ls": 0,
         "liveHours": 0,
         "liveMinutes": 0,
-        "ctr": "2.66%",
+        "ctr": "0.00%",
         "views": 0,
-        "sold": 552,
-        "gmv": 19582.47,
-        "commDollars": 2791.77,
+        "sold": 0,
+        "gmv": 0,
+        "commDollars": 0,
         "bonus": 0,
         "gmvLM": 9744.65,
-        "gmvPace": 35709.21,
-        "commPct": "14.26%",
+        "gmvPace": 0,
+        "commPct": "0%",
         "tier": "Select+",
         "acctRank": 1
       }
@@ -2615,7 +2481,7 @@ const allShopData = [
           245238.38,
           415848.22,
           336498.63,
-          168157.83
+          200378.86
         ],
         "tap": [
           1087.68,
@@ -2633,37 +2499,7 @@ const allShopData = [
           35361.19,
           58532.93,
           49534.65,
-          25365.62
-        ]
-      },
-      {
-        "handle": "petitewithjessy",
-        "gmv": [
-          6550.77,
-          2841.94,
-          2203.66,
-          1165.79,
-          522.56,
-          9744.65,
-          19582.47
-        ],
-        "tap": [
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0
-        ],
-        "comm": [
-          723.52,
-          296.71,
-          225.94,
-          126.38,
-          54.11,
-          1467.15,
-          2791.77
+          30204.83
         ]
       }
     ],
@@ -2676,12 +2512,12 @@ const allShopData = [
       0,
       0
     ],
-    "points": 149,
-    "totalGMV": 187740.3,
-    "totalComm": 28157.39,
-    "avgComm": 15,
+    "points": 181,
+    "totalGMV": 200378.86,
+    "totalComm": 30204.83,
+    "avgComm": 15.07,
     "levelLabel": "L5",
-    "productRank": "17",
+    "productRank": "16",
     "cashBonus": 0,
     "bonusMTD": 0,
     "bonusYTD": 0,
@@ -2690,12 +2526,12 @@ const allShopData = [
     "tapLQ": 0,
     "tapGoalQ": 0,
     "tapTotalTQ": 0,
-    "totalSV": 314,
+    "totalSV": 226,
     "totalTaP": 0,
-    "totalLS": 13,
-    "totalCTR": 3.17,
-    "totalViews": 1985959,
-    "totalSold": 2919,
+    "totalLS": 16,
+    "totalCTR": 1.86,
+    "totalViews": 1814739,
+    "totalSold": 2689,
     "tapGMV": 0,
     "tapYTD": 1458.23,
     "manager": "LETICIA",
@@ -2707,12 +2543,12 @@ const allShopData = [
     "tapMLabel": "",
     "tapLLabel": "",
     "livesLabel": "",
-    "agg_sv": 314,
+    "agg_sv": 226,
     "agg_tap": 0,
-    "agg_ls": 13,
+    "agg_ls": 16,
     "agg_views": 0,
-    "agg_sold": 2919,
-    "gmvPace": 306640.75,
+    "agg_sold": 2689,
+    "gmvPace": 310587.23,
     "historyMonths": [
       "Jun 2026",
       "Jul 2026",
@@ -2720,16 +2556,16 @@ const allShopData = [
       "Sep 2026",
       "Oct 2026",
       "Nov 2026",
-      "Dec 17"
+      "Dec 20"
     ],
     "commHistory": [
-      29973.94,
-      35204.96,
-      32101.34,
-      35487.57,
-      58587.04,
-      51001.8,
-      28157.39
+      29250.42,
+      34908.25,
+      31875.4,
+      35361.19,
+      58532.93,
+      49534.65,
+      30204.83
     ],
     "bonusHistory": [
       0,
@@ -2742,6 +2578,140 @@ const allShopData = [
     ]
   },
   {
+    "username": "tinamarielux@gmail.com",
+    "email": "tinamarielux@gmail.com",
+    "name": "Jalisa Washington",
+    "topLevel": "L5",
+    "accounts": [
+      {
+        "handle": "jalisasahm",
+        "tiktokLink": "https://www.tiktok.com/@jalisasahm",
+        "sv": 81,
+        "tap": 6,
+        "tapGMV": 1332.57,
+        "ls": 13,
+        "liveHours": 0,
+        "liveMinutes": 0,
+        "ctr": "5.53%",
+        "views": 0,
+        "sold": 1522,
+        "gmv": 141153.94,
+        "commDollars": 17372.02,
+        "bonus": 0,
+        "gmvLM": 216257.85,
+        "gmvPace": 218788.61,
+        "commPct": "12.31%",
+        "tier": "Core",
+        "acctRank": 1
+      }
+    ],
+    "accountsHistory": [
+      {
+        "handle": "jalisasahm",
+        "gmv": [
+          102977.11,
+          100480.53,
+          102237.91,
+          95002.94,
+          114990.33,
+          216257.85,
+          141153.94
+        ],
+        "tap": [
+          7815.85,
+          4980.7,
+          4184.7,
+          1788.3,
+          1576.47,
+          2957.9,
+          1332.57
+        ],
+        "comm": [
+          12909.86,
+          11923.94,
+          11797.28,
+          11432.34,
+          13572.16,
+          26160.12,
+          17372.02
+        ]
+      }
+    ],
+    "tapHistory": [
+      7815.85,
+      4980.7,
+      4184.7,
+      1788.3,
+      1576.47,
+      2957.9,
+      1332.57
+    ],
+    "points": 172,
+    "totalGMV": 141153.94,
+    "totalComm": 17372.02,
+    "avgComm": 12.31,
+    "levelLabel": "L5",
+    "productRank": "17",
+    "cashBonus": 0,
+    "bonusMTD": 0,
+    "bonusYTD": 1550,
+    "tapLM": 2957.9,
+    "tapGoalM": 10000,
+    "tapLQ": 0,
+    "tapGoalQ": 0,
+    "tapTotalTQ": 5866.94,
+    "totalSV": 81,
+    "totalTaP": 6,
+    "totalLS": 13,
+    "totalCTR": 5.53,
+    "totalViews": 2420026,
+    "totalSold": 1522,
+    "tapGMV": 1332.57,
+    "tapYTD": 104243.44,
+    "manager": "Genie",
+    "joined": "Jul 2025",
+    "tier": "Core",
+    "accts": "1",
+    "score": 0,
+    "detailsLabel": "",
+    "tapMLabel": "",
+    "tapLLabel": "",
+    "livesLabel": "",
+    "agg_sv": 81,
+    "agg_tap": 6,
+    "agg_ls": 13,
+    "agg_views": 0,
+    "agg_sold": 1522,
+    "gmvPace": 218788.61,
+    "historyMonths": [
+      "Jun 2026",
+      "Jul 2026",
+      "Aug 2026",
+      "Sep 2026",
+      "Oct 2026",
+      "Nov 2026",
+      "Dec 20"
+    ],
+    "commHistory": [
+      12909.86,
+      11923.94,
+      11797.28,
+      11432.34,
+      13572.16,
+      26160.12,
+      17372.02
+    ],
+    "bonusHistory": [
+      0,
+      0,
+      0,
+      0,
+      1050,
+      500,
+      0
+    ]
+  },
+  {
     "username": "arcalviello@gmail.com",
     "email": "arcalviello@gmail.com",
     "name": "Alana Calviello",
@@ -2750,21 +2720,21 @@ const allShopData = [
       {
         "handle": "_alanacalvs",
         "tiktokLink": "https://www.tiktok.com/@_alanacalvs",
-        "sv": 84,
+        "sv": 98,
         "tap": 0,
-        "tapGMV": 5697.39,
+        "tapGMV": 6409.27,
         "ls": 0,
         "liveHours": 0,
         "liveMinutes": 0,
-        "ctr": "3.42%",
+        "ctr": "3.38%",
         "views": 0,
-        "sold": 5008,
-        "gmv": 236169.4,
-        "commDollars": 28206.1,
+        "sold": 5671,
+        "gmv": 267875.6,
+        "commDollars": 31756.89,
         "bonus": 0,
         "gmvLM": 513188.43,
-        "gmvPace": 430661.85,
-        "commPct": "11.94%",
+        "gmvPace": 415207.18,
+        "commPct": "11.86%",
         "tier": "Talent",
         "acctRank": 1
       }
@@ -2779,7 +2749,7 @@ const allShopData = [
           227126.44,
           357170.83,
           513188.43,
-          236169.4
+          267875.6
         ],
         "tap": [
           48551.19,
@@ -2788,7 +2758,7 @@ const allShopData = [
           19030.86,
           27664.73,
           19208.37,
-          5697.39
+          6409.27
         ],
         "comm": [
           24840.12,
@@ -2797,7 +2767,7 @@ const allShopData = [
           28944.67,
           44688.48,
           65042.18,
-          28206.1
+          31756.89
         ]
       }
     ],
@@ -2808,12 +2778,12 @@ const allShopData = [
       19030.86,
       27664.73,
       19208.37,
-      5697.39
+      6409.27
     ],
-    "points": 123,
-    "totalGMV": 236169.4,
-    "totalComm": 28206.1,
-    "avgComm": 11.94,
+    "points": 138,
+    "totalGMV": 267875.6,
+    "totalComm": 31756.89,
+    "avgComm": 11.86,
     "levelLabel": "L6",
     "productRank": "18",
     "cashBonus": 0,
@@ -2823,15 +2793,15 @@ const allShopData = [
     "tapGoalM": 50000,
     "tapLQ": 0,
     "tapGoalQ": 0,
-    "tapTotalTQ": 52570.49,
-    "totalSV": 84,
+    "tapTotalTQ": 53282.37,
+    "totalSV": 98,
     "totalTaP": 0,
     "totalLS": 0,
-    "totalCTR": 3.42,
-    "totalViews": 5069955,
-    "totalSold": 5008,
-    "tapGMV": 5697.39,
-    "tapYTD": 264557.94,
+    "totalCTR": 3.38,
+    "totalViews": 5779573,
+    "totalSold": 5671,
+    "tapGMV": 6409.27,
+    "tapYTD": 265269.82,
     "manager": "EMILEE",
     "joined": "Jan 2025",
     "tier": "Talent",
@@ -2841,12 +2811,12 @@ const allShopData = [
     "tapMLabel": "",
     "tapLLabel": "",
     "livesLabel": "",
-    "agg_sv": 84,
+    "agg_sv": 98,
     "agg_tap": 0,
     "agg_ls": 0,
     "agg_views": 0,
-    "agg_sold": 5008,
-    "gmvPace": 430661.85,
+    "agg_sold": 5671,
+    "gmvPace": 415207.18,
     "historyMonths": [
       "Jun 2026",
       "Jul 2026",
@@ -2854,7 +2824,7 @@ const allShopData = [
       "Sep 2026",
       "Oct 2026",
       "Nov 2026",
-      "Dec 17"
+      "Dec 20"
     ],
     "commHistory": [
       24840.12,
@@ -2863,7 +2833,7 @@ const allShopData = [
       28944.67,
       44688.48,
       65042.18,
-      28206.1
+      31756.89
     ],
     "bonusHistory": [
       500,
@@ -2884,21 +2854,21 @@ const allShopData = [
       {
         "handle": "justjonxx",
         "tiktokLink": "https://www.tiktok.com/@justjonxx",
-        "sv": 48,
+        "sv": 49,
         "tap": 0,
         "tapGMV": 0,
-        "ls": 12,
+        "ls": 13,
         "liveHours": 0,
         "liveMinutes": 0,
-        "ctr": "2.56%",
+        "ctr": "2.52%",
         "views": 0,
-        "sold": 12,
-        "gmv": 8213.24,
-        "commDollars": 1291.92,
+        "sold": 13,
+        "gmv": 9053.85,
+        "commDollars": 1428.17,
         "bonus": 0,
         "gmvLM": 11944.67,
-        "gmvPace": 14977.08,
-        "commPct": "15.73%",
+        "gmvPace": 14033.47,
+        "commPct": "15.77%",
         "tier": "Core",
         "acctRank": 1
       }
@@ -2913,7 +2883,7 @@ const allShopData = [
           6764.58,
           18304.54,
           11944.67,
-          8213.24
+          9053.85
         ],
         "tap": [
           0,
@@ -2931,7 +2901,7 @@ const allShopData = [
           913.08,
           2695.56,
           1791.58,
-          1291.92
+          1428.17
         ]
       }
     ],
@@ -2944,10 +2914,10 @@ const allShopData = [
       0,
       0
     ],
-    "points": 121,
-    "totalGMV": 8213.24,
-    "totalComm": 1291.92,
-    "avgComm": 15.73,
+    "points": 131,
+    "totalGMV": 9053.85,
+    "totalComm": 1428.17,
+    "avgComm": 15.77,
     "levelLabel": "L2",
     "productRank": "19",
     "cashBonus": 0,
@@ -2958,12 +2928,12 @@ const allShopData = [
     "tapLQ": 0,
     "tapGoalQ": 0,
     "tapTotalTQ": 0,
-    "totalSV": 48,
+    "totalSV": 49,
     "totalTaP": 0,
-    "totalLS": 12,
-    "totalCTR": 2.56,
-    "totalViews": 25067,
-    "totalSold": 12,
+    "totalLS": 13,
+    "totalCTR": 2.52,
+    "totalViews": 26663,
+    "totalSold": 13,
     "tapGMV": 0,
     "tapYTD": 0,
     "manager": "Genie",
@@ -2975,12 +2945,12 @@ const allShopData = [
     "tapMLabel": "",
     "tapLLabel": "",
     "livesLabel": "",
-    "agg_sv": 48,
+    "agg_sv": 49,
     "agg_tap": 0,
-    "agg_ls": 12,
+    "agg_ls": 13,
     "agg_views": 0,
-    "agg_sold": 12,
-    "gmvPace": 14977.08,
+    "agg_sold": 13,
+    "gmvPace": 14033.47,
     "historyMonths": [
       "Jun 2026",
       "Jul 2026",
@@ -2988,7 +2958,7 @@ const allShopData = [
       "Sep 2026",
       "Oct 2026",
       "Nov 2026",
-      "Dec 17"
+      "Dec 20"
     ],
     "commHistory": [
       0,
@@ -2997,7 +2967,7 @@ const allShopData = [
       913.08,
       2695.56,
       1791.58,
-      1291.92
+      1428.17
     ],
     "bonusHistory": [
       0,
@@ -3018,21 +2988,21 @@ const allShopData = [
       {
         "handle": "peytonxblack",
         "tiktokLink": "https://www.tiktok.com/@peytonxblack",
-        "sv": 56,
+        "sv": 65,
         "tap": 18,
-        "tapGMV": 4448.22,
+        "tapGMV": 5368.96,
         "ls": 0,
         "liveHours": 0,
         "liveMinutes": 0,
-        "ctr": "3.18%",
+        "ctr": "2.97%",
         "views": 0,
-        "sold": 918,
-        "gmv": 13850.06,
-        "commDollars": 2656.19,
+        "sold": 1074,
+        "gmv": 16137.29,
+        "commDollars": 3097.41,
         "bonus": 0,
         "gmvLM": 33031.65,
-        "gmvPace": 25255.99,
-        "commPct": "19.18%",
+        "gmvPace": 25012.8,
+        "commPct": "19.19%",
         "tier": "Select",
         "acctRank": 1
       },
@@ -3068,7 +3038,7 @@ const allShopData = [
           33134.2,
           43254.88,
           33031.65,
-          13850.06
+          16137.29
         ],
         "tap": [
           22646.64,
@@ -3077,7 +3047,7 @@ const allShopData = [
           18420.02,
           27423.11,
           16627.98,
-          4448.22
+          5368.96
         ],
         "comm": [
           8611.84,
@@ -3086,7 +3056,7 @@ const allShopData = [
           6002.06,
           8432.69,
           6454.98,
-          2656.19
+          3097.41
         ]
       },
       {
@@ -3127,12 +3097,12 @@ const allShopData = [
       18420.02,
       27423.11,
       16627.98,
-      4448.22
+      5368.96
     ],
-    "points": 100,
-    "totalGMV": 13850.06,
-    "totalComm": 2656.19,
-    "avgComm": 19.18,
+    "points": 121,
+    "totalGMV": 16137.29,
+    "totalComm": 3097.41,
+    "avgComm": 19.19,
     "levelLabel": "L3",
     "productRank": "20",
     "cashBonus": 0,
@@ -3142,15 +3112,15 @@ const allShopData = [
     "tapGoalM": 50000,
     "tapLQ": 0,
     "tapGoalQ": 0,
-    "tapTotalTQ": 48499.31,
-    "totalSV": 56,
+    "tapTotalTQ": 49420.05,
+    "totalSV": 65,
     "totalTaP": 18,
     "totalLS": 0,
-    "totalCTR": 1.59,
-    "totalViews": 378016,
-    "totalSold": 918,
-    "tapGMV": 4448.22,
-    "tapYTD": 924818.52,
+    "totalCTR": 1.49,
+    "totalViews": 462062,
+    "totalSold": 1074,
+    "tapGMV": 5368.96,
+    "tapYTD": 925739.26,
     "manager": "EMILEE",
     "joined": "Mar 2024",
     "tier": "Select",
@@ -3160,12 +3130,12 @@ const allShopData = [
     "tapMLabel": "",
     "tapLLabel": "",
     "livesLabel": "",
-    "agg_sv": 56,
+    "agg_sv": 65,
     "agg_tap": 18,
     "agg_ls": 0,
     "agg_views": 0,
-    "agg_sold": 918,
-    "gmvPace": 25255.99,
+    "agg_sold": 1074,
+    "gmvPace": 25012.8,
     "historyMonths": [
       "Jun 2026",
       "Jul 2026",
@@ -3173,7 +3143,7 @@ const allShopData = [
       "Sep 2026",
       "Oct 2026",
       "Nov 2026",
-      "Dec 17"
+      "Dec 20"
     ],
     "commHistory": [
       8611.84,
@@ -3182,145 +3152,11 @@ const allShopData = [
       6002.06,
       8432.69,
       6454.98,
-      2656.19
+      3097.41
     ],
     "bonusHistory": [
       125,
       0,
-      0,
-      0,
-      0,
-      0,
-      0
-    ]
-  },
-  {
-    "username": "shilohstemple@gmail.com",
-    "email": "shilohstemple@gmail.com",
-    "name": "Sade Goodman",
-    "topLevel": "L4",
-    "accounts": [
-      {
-        "handle": "shilohstemple",
-        "tiktokLink": "https://www.tiktok.com/@shilohstemple",
-        "sv": 62,
-        "tap": 2,
-        "tapGMV": 5340.77,
-        "ls": 0,
-        "liveHours": 0,
-        "liveMinutes": 0,
-        "ctr": "4.01%",
-        "views": 0,
-        "sold": 2727,
-        "gmv": 72211.47,
-        "commDollars": 8803.92,
-        "bonus": 0,
-        "gmvLM": 118744.5,
-        "gmvPace": 131679.74,
-        "commPct": "12.19%",
-        "tier": "Select",
-        "acctRank": 1
-      }
-    ],
-    "accountsHistory": [
-      {
-        "handle": "shilohstemple",
-        "gmv": [
-          182639.82,
-          143951.91,
-          141621.64,
-          90989.8,
-          99599.14,
-          118744.5,
-          72211.47
-        ],
-        "tap": [
-          13957.34,
-          11170.44,
-          15662.95,
-          8071.99,
-          9187.61,
-          12988.16,
-          5340.77
-        ],
-        "comm": [
-          25229.03,
-          20713.25,
-          20270.25,
-          11518.64,
-          13009.64,
-          15189.51,
-          8803.92
-        ]
-      }
-    ],
-    "tapHistory": [
-      13957.34,
-      11170.44,
-      15662.95,
-      8071.99,
-      9187.61,
-      12988.16,
-      5340.77
-    ],
-    "points": 96,
-    "totalGMV": 72211.47,
-    "totalComm": 8803.92,
-    "avgComm": 12.19,
-    "levelLabel": "L4",
-    "productRank": "21",
-    "cashBonus": 0,
-    "bonusMTD": 0,
-    "bonusYTD": 9138,
-    "tapLM": 12988.16,
-    "tapGoalM": 50000,
-    "tapLQ": 0,
-    "tapGoalQ": 0,
-    "tapTotalTQ": 27516.54,
-    "totalSV": 62,
-    "totalTaP": 2,
-    "totalLS": 0,
-    "totalCTR": 4.01,
-    "totalViews": 1545412,
-    "totalSold": 2727,
-    "tapGMV": 5340.77,
-    "tapYTD": 181545.1,
-    "manager": "LETICIA",
-    "joined": "Mar 2025",
-    "tier": "Select",
-    "accts": "1",
-    "score": 0,
-    "detailsLabel": "",
-    "tapMLabel": "",
-    "tapLLabel": "",
-    "livesLabel": "",
-    "agg_sv": 62,
-    "agg_tap": 2,
-    "agg_ls": 0,
-    "agg_views": 0,
-    "agg_sold": 2727,
-    "gmvPace": 131679.74,
-    "historyMonths": [
-      "Jun 2026",
-      "Jul 2026",
-      "Aug 2026",
-      "Sep 2026",
-      "Oct 2026",
-      "Nov 2026",
-      "Dec 17"
-    ],
-    "commHistory": [
-      25229.03,
-      20713.25,
-      20270.25,
-      11518.64,
-      13009.64,
-      15189.51,
-      8803.92
-    ],
-    "bonusHistory": [
-      3400,
-      3200,
       0,
       0,
       0,
@@ -3337,21 +3173,21 @@ const allShopData = [
       {
         "handle": "vanessaanaya30",
         "tiktokLink": "https://www.tiktok.com/@vanessaanaya30",
-        "sv": 68,
+        "sv": 82,
         "tap": 2,
-        "tapGMV": 6162.66,
+        "tapGMV": 7147.68,
         "ls": 0,
         "liveHours": 0,
         "liveMinutes": 0,
-        "ctr": "2.59%",
+        "ctr": "2.52%",
         "views": 0,
-        "sold": 5431,
-        "gmv": 193352.51,
-        "commDollars": 20126.82,
+        "sold": 6290,
+        "gmv": 222774.36,
+        "commDollars": 23235.74,
         "bonus": 0,
         "gmvLM": 438538.68,
-        "gmvPace": 352583.99,
-        "commPct": "10.41%",
+        "gmvPace": 345300.26,
+        "commPct": "10.43%",
         "tier": "Select",
         "acctRank": 1
       }
@@ -3366,7 +3202,7 @@ const allShopData = [
           278135.3,
           347384.07,
           438538.68,
-          193352.51
+          222774.36
         ],
         "tap": [
           4715.82,
@@ -3375,7 +3211,7 @@ const allShopData = [
           13648.4,
           18284.43,
           18260.7,
-          6162.66
+          7147.68
         ],
         "comm": [
           16885.46,
@@ -3384,7 +3220,7 @@ const allShopData = [
           29514.61,
           35215.49,
           48330.06,
-          20126.82
+          23235.74
         ]
       }
     ],
@@ -3395,14 +3231,14 @@ const allShopData = [
       13648.4,
       18284.43,
       18260.7,
-      6162.66
+      7147.68
     ],
-    "points": 92,
-    "totalGMV": 193352.51,
-    "totalComm": 20126.82,
-    "avgComm": 10.41,
+    "points": 108,
+    "totalGMV": 222774.36,
+    "totalComm": 23235.74,
+    "avgComm": 10.43,
     "levelLabel": "L6",
-    "productRank": "22",
+    "productRank": "21",
     "cashBonus": 0,
     "bonusMTD": 0,
     "bonusYTD": 7080,
@@ -3410,15 +3246,15 @@ const allShopData = [
     "tapGoalM": 50000,
     "tapLQ": 0,
     "tapGoalQ": 0,
-    "tapTotalTQ": 42707.79,
-    "totalSV": 68,
+    "tapTotalTQ": 43692.81,
+    "totalSV": 82,
     "totalTaP": 2,
     "totalLS": 0,
-    "totalCTR": 2.59,
-    "totalViews": 8316022,
-    "totalSold": 5431,
-    "tapGMV": 6162.66,
-    "tapYTD": 117572.58,
+    "totalCTR": 2.52,
+    "totalViews": 9918001,
+    "totalSold": 6290,
+    "tapGMV": 7147.68,
+    "tapYTD": 118557.6,
     "manager": "LETICIA",
     "joined": "Dec 2024",
     "tier": "Select",
@@ -3428,12 +3264,12 @@ const allShopData = [
     "tapMLabel": "",
     "tapLLabel": "",
     "livesLabel": "",
-    "agg_sv": 68,
+    "agg_sv": 82,
     "agg_tap": 2,
     "agg_ls": 0,
     "agg_views": 0,
-    "agg_sold": 5431,
-    "gmvPace": 352583.99,
+    "agg_sold": 6290,
+    "gmvPace": 345300.26,
     "historyMonths": [
       "Jun 2026",
       "Jul 2026",
@@ -3441,7 +3277,7 @@ const allShopData = [
       "Sep 2026",
       "Oct 2026",
       "Nov 2026",
-      "Dec 17"
+      "Dec 20"
     ],
     "commHistory": [
       16885.46,
@@ -3450,7 +3286,7 @@ const allShopData = [
       29514.61,
       35215.49,
       48330.06,
-      20126.82
+      23235.74
     ],
     "bonusHistory": [
       2100,
@@ -3463,6 +3299,140 @@ const allShopData = [
     ]
   },
   {
+    "username": "shilohstemple@gmail.com",
+    "email": "shilohstemple@gmail.com",
+    "name": "Sade Goodman",
+    "topLevel": "L4",
+    "accounts": [
+      {
+        "handle": "shilohstemple",
+        "tiktokLink": "https://www.tiktok.com/@shilohstemple",
+        "sv": 74,
+        "tap": 2,
+        "tapGMV": 5959.3,
+        "ls": 0,
+        "liveHours": 0,
+        "liveMinutes": 0,
+        "ctr": "3.89%",
+        "views": 0,
+        "sold": 3217,
+        "gmv": 84352.75,
+        "commDollars": 10280.13,
+        "bonus": 0,
+        "gmvLM": 118744.5,
+        "gmvPace": 130746.76,
+        "commPct": "12.19%",
+        "tier": "Select",
+        "acctRank": 1
+      }
+    ],
+    "accountsHistory": [
+      {
+        "handle": "shilohstemple",
+        "gmv": [
+          182639.82,
+          143951.91,
+          141621.64,
+          90989.8,
+          99599.14,
+          118744.5,
+          84352.75
+        ],
+        "tap": [
+          13957.34,
+          11170.44,
+          15662.95,
+          8071.99,
+          9187.61,
+          12988.16,
+          5959.3
+        ],
+        "comm": [
+          25229.03,
+          20713.25,
+          20270.25,
+          11518.64,
+          13009.64,
+          15189.51,
+          10280.13
+        ]
+      }
+    ],
+    "tapHistory": [
+      13957.34,
+      11170.44,
+      15662.95,
+      8071.99,
+      9187.61,
+      12988.16,
+      5959.3
+    ],
+    "points": 107,
+    "totalGMV": 84352.75,
+    "totalComm": 10280.13,
+    "avgComm": 12.19,
+    "levelLabel": "L4",
+    "productRank": "22",
+    "cashBonus": 0,
+    "bonusMTD": 0,
+    "bonusYTD": 9138,
+    "tapLM": 12988.16,
+    "tapGoalM": 50000,
+    "tapLQ": 0,
+    "tapGoalQ": 0,
+    "tapTotalTQ": 28135.07,
+    "totalSV": 74,
+    "totalTaP": 2,
+    "totalLS": 0,
+    "totalCTR": 3.89,
+    "totalViews": 1850520,
+    "totalSold": 3217,
+    "tapGMV": 5959.3,
+    "tapYTD": 182163.63,
+    "manager": "LETICIA",
+    "joined": "Mar 2025",
+    "tier": "Select",
+    "accts": "1",
+    "score": 0,
+    "detailsLabel": "",
+    "tapMLabel": "",
+    "tapLLabel": "",
+    "livesLabel": "",
+    "agg_sv": 74,
+    "agg_tap": 2,
+    "agg_ls": 0,
+    "agg_views": 0,
+    "agg_sold": 3217,
+    "gmvPace": 130746.76,
+    "historyMonths": [
+      "Jun 2026",
+      "Jul 2026",
+      "Aug 2026",
+      "Sep 2026",
+      "Oct 2026",
+      "Nov 2026",
+      "Dec 20"
+    ],
+    "commHistory": [
+      25229.03,
+      20713.25,
+      20270.25,
+      11518.64,
+      13009.64,
+      15189.51,
+      10280.13
+    ],
+    "bonusHistory": [
+      3400,
+      3200,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
     "username": "singleonthemovecollab@gmail.com",
     "email": "singleonthemovecollab@gmail.com",
     "name": "Ashley Simon",
@@ -3471,21 +3441,21 @@ const allShopData = [
       {
         "handle": "ashleyinfl",
         "tiktokLink": "https://www.tiktok.com/@ashleyinfl",
-        "sv": 67,
+        "sv": 87,
         "tap": 0,
         "tapGMV": 0,
-        "ls": 9,
+        "ls": 10,
         "liveHours": 0,
         "liveMinutes": 0,
-        "ctr": "3.28%",
+        "ctr": "3.34%",
         "views": 0,
-        "sold": 60,
-        "gmv": 5106.53,
-        "commDollars": 623.07,
+        "sold": 90,
+        "gmv": 5830.35,
+        "commDollars": 699.93,
         "bonus": 0,
         "gmvLM": 5639.38,
-        "gmvPace": 9311.91,
-        "commPct": "12.20%",
+        "gmvPace": 9037.04,
+        "commPct": "12.00%",
         "tier": "Core",
         "acctRank": 1
       }
@@ -3500,7 +3470,7 @@ const allShopData = [
           3907.75,
           3678.17,
           5639.38,
-          5106.53
+          5830.35
         ],
         "tap": [
           0,
@@ -3518,7 +3488,7 @@ const allShopData = [
           369.28,
           366.95,
           663.36,
-          623.07
+          699.93
         ]
       }
     ],
@@ -3531,10 +3501,10 @@ const allShopData = [
       0,
       0
     ],
-    "points": 91,
-    "totalGMV": 5106.53,
-    "totalComm": 623.07,
-    "avgComm": 12.2,
+    "points": 101,
+    "totalGMV": 5830.35,
+    "totalComm": 699.93,
+    "avgComm": 12,
     "levelLabel": "L2",
     "productRank": "23",
     "cashBonus": 0,
@@ -3545,12 +3515,12 @@ const allShopData = [
     "tapLQ": 0,
     "tapGoalQ": 0,
     "tapTotalTQ": 0,
-    "totalSV": 67,
+    "totalSV": 87,
     "totalTaP": 0,
-    "totalLS": 9,
-    "totalCTR": 3.28,
-    "totalViews": 110598,
-    "totalSold": 60,
+    "totalLS": 10,
+    "totalCTR": 3.34,
+    "totalViews": 133037,
+    "totalSold": 90,
     "tapGMV": 0,
     "tapYTD": 18.99,
     "manager": "Genie",
@@ -3562,12 +3532,12 @@ const allShopData = [
     "tapMLabel": "",
     "tapLLabel": "",
     "livesLabel": "",
-    "agg_sv": 67,
+    "agg_sv": 87,
     "agg_tap": 0,
-    "agg_ls": 9,
+    "agg_ls": 10,
     "agg_views": 0,
-    "agg_sold": 60,
-    "gmvPace": 9311.91,
+    "agg_sold": 90,
+    "gmvPace": 9037.04,
     "historyMonths": [
       "Jun 2026",
       "Jul 2026",
@@ -3575,7 +3545,7 @@ const allShopData = [
       "Sep 2026",
       "Oct 2026",
       "Nov 2026",
-      "Dec 17"
+      "Dec 20"
     ],
     "commHistory": [
       337.14,
@@ -3584,7 +3554,7 @@ const allShopData = [
       369.28,
       366.95,
       663.36,
-      623.07
+      699.93
     ],
     "bonusHistory": [
       0,
@@ -3605,21 +3575,21 @@ const allShopData = [
       {
         "handle": "cassycass00",
         "tiktokLink": "https://www.tiktok.com/@cassycass00",
-        "sv": 50,
+        "sv": 58,
         "tap": 3,
-        "tapGMV": 4960.35,
+        "tapGMV": 5563.94,
         "ls": 0,
         "liveHours": 0,
         "liveMinutes": 0,
-        "ctr": "2.52%",
+        "ctr": "2.43%",
         "views": 0,
-        "sold": 2293,
-        "gmv": 79131.37,
-        "commDollars": 10682.46,
+        "sold": 2641,
+        "gmv": 90608.35,
+        "commDollars": 12295.76,
         "bonus": 0,
         "gmvLM": 74344.83,
-        "gmvPace": 144298.38,
-        "commPct": "13.50%",
+        "gmvPace": 140442.94,
+        "commPct": "13.57%",
         "tier": "Core",
         "acctRank": 1
       }
@@ -3634,7 +3604,7 @@ const allShopData = [
           61942.18,
           39226.48,
           74344.83,
-          79131.37
+          90608.35
         ],
         "tap": [
           430.02,
@@ -3643,7 +3613,7 @@ const allShopData = [
           24342.66,
           1094.6,
           14477.66,
-          4960.35
+          5563.94
         ],
         "comm": [
           11528.19,
@@ -3652,7 +3622,7 @@ const allShopData = [
           10019.48,
           4637.84,
           10689.77,
-          10682.46
+          12295.76
         ]
       }
     ],
@@ -3663,12 +3633,12 @@ const allShopData = [
       24342.66,
       1094.6,
       14477.66,
-      4960.35
+      5563.94
     ],
-    "points": 82,
-    "totalGMV": 79131.37,
-    "totalComm": 10682.46,
-    "avgComm": 13.5,
+    "points": 90,
+    "totalGMV": 90608.35,
+    "totalComm": 12295.76,
+    "avgComm": 13.57,
     "levelLabel": "L4",
     "productRank": "24",
     "cashBonus": 0,
@@ -3678,15 +3648,15 @@ const allShopData = [
     "tapGoalM": 50000,
     "tapLQ": 0,
     "tapGoalQ": 0,
-    "tapTotalTQ": 20532.61,
-    "totalSV": 50,
+    "tapTotalTQ": 21136.2,
+    "totalSV": 58,
     "totalTaP": 3,
     "totalLS": 0,
-    "totalCTR": 2.52,
-    "totalViews": 1977768,
-    "totalSold": 2293,
-    "tapGMV": 4960.35,
-    "tapYTD": 118007.4,
+    "totalCTR": 2.43,
+    "totalViews": 2349339,
+    "totalSold": 2641,
+    "tapGMV": 5563.94,
+    "tapYTD": 118610.99,
     "manager": "Genie",
     "joined": "May 2025",
     "tier": "Core",
@@ -3696,12 +3666,12 @@ const allShopData = [
     "tapMLabel": "",
     "tapLLabel": "",
     "livesLabel": "",
-    "agg_sv": 50,
+    "agg_sv": 58,
     "agg_tap": 3,
     "agg_ls": 0,
     "agg_views": 0,
-    "agg_sold": 2293,
-    "gmvPace": 144298.38,
+    "agg_sold": 2641,
+    "gmvPace": 140442.94,
     "historyMonths": [
       "Jun 2026",
       "Jul 2026",
@@ -3709,7 +3679,7 @@ const allShopData = [
       "Sep 2026",
       "Oct 2026",
       "Nov 2026",
-      "Dec 17"
+      "Dec 20"
     ],
     "commHistory": [
       11528.19,
@@ -3718,7 +3688,7 @@ const allShopData = [
       10019.48,
       4637.84,
       10689.77,
-      10682.46
+      12295.76
     ],
     "bonusHistory": [
       0,
@@ -3739,21 +3709,21 @@ const allShopData = [
       {
         "handle": "_karina.michelle",
         "tiktokLink": "https://www.tiktok.com/@_karina.michelle",
-        "sv": 158,
+        "sv": 173,
         "tap": 0,
         "tapGMV": 1244.24,
         "ls": 0,
         "liveHours": 0,
         "liveMinutes": 0,
-        "ctr": "4.33%",
+        "ctr": "4.17%",
         "views": 0,
-        "sold": 11726,
-        "gmv": 516241.4,
-        "commDollars": 51229.13,
+        "sold": 13280,
+        "gmv": 587545.31,
+        "commDollars": 58089.14,
         "bonus": 0,
         "gmvLM": 371804.34,
-        "gmvPace": 941381.38,
-        "commPct": "9.92%",
+        "gmvPace": 910695.23,
+        "commPct": "9.89%",
         "tier": "Select",
         "acctRank": 1
       }
@@ -3768,7 +3738,7 @@ const allShopData = [
           123928.52,
           184531.25,
           371804.34,
-          516241.4
+          587545.31
         ],
         "tap": [
           2446.8,
@@ -3786,7 +3756,7 @@ const allShopData = [
           20000.54,
           27604.86,
           48710.19,
-          51229.13
+          58089.14
         ]
       }
     ],
@@ -3799,10 +3769,10 @@ const allShopData = [
       5254.89,
       1244.24
     ],
-    "points": 78,
-    "totalGMV": 516241.4,
-    "totalComm": 51229.13,
-    "avgComm": 9.92,
+    "points": 85,
+    "totalGMV": 587545.31,
+    "totalComm": 58089.14,
+    "avgComm": 9.89,
     "levelLabel": "L6",
     "productRank": "25",
     "cashBonus": 0,
@@ -3813,12 +3783,12 @@ const allShopData = [
     "tapLQ": 0,
     "tapGoalQ": 0,
     "tapTotalTQ": 9767.03,
-    "totalSV": 158,
+    "totalSV": 173,
     "totalTaP": 0,
     "totalLS": 0,
-    "totalCTR": 4.33,
-    "totalViews": 11200777,
-    "totalSold": 11726,
+    "totalCTR": 4.17,
+    "totalViews": 13089206,
+    "totalSold": 13280,
     "tapGMV": 1244.24,
     "tapYTD": 28819.56,
     "manager": "LETICIA",
@@ -3830,12 +3800,12 @@ const allShopData = [
     "tapMLabel": "",
     "tapLLabel": "",
     "livesLabel": "",
-    "agg_sv": 158,
+    "agg_sv": 173,
     "agg_tap": 0,
     "agg_ls": 0,
     "agg_views": 0,
-    "agg_sold": 11726,
-    "gmvPace": 941381.38,
+    "agg_sold": 13280,
+    "gmvPace": 910695.23,
     "historyMonths": [
       "Jun 2026",
       "Jul 2026",
@@ -3843,7 +3813,7 @@ const allShopData = [
       "Sep 2026",
       "Oct 2026",
       "Nov 2026",
-      "Dec 17"
+      "Dec 20"
     ],
     "commHistory": [
       15485.9,
@@ -3852,7 +3822,7 @@ const allShopData = [
       20000.54,
       27604.86,
       48710.19,
-      51229.13
+      58089.14
     ],
     "bonusHistory": [
       2225,
@@ -3873,21 +3843,21 @@ const allShopData = [
       {
         "handle": "nataleezyy",
         "tiktokLink": "https://www.tiktok.com/@nataleezyy",
-        "sv": 128,
-        "tap": 3,
-        "tapGMV": 5187.81,
+        "sv": 144,
+        "tap": 4,
+        "tapGMV": 5681.94,
         "ls": 0,
         "liveHours": 0,
         "liveMinutes": 0,
-        "ctr": "2.93%",
+        "ctr": "2.94%",
         "views": 0,
-        "sold": 6086,
-        "gmv": 126293.06,
-        "commDollars": 13575.7,
+        "sold": 7113,
+        "gmv": 148816.25,
+        "commDollars": 15588.48,
         "bonus": 0,
         "gmvLM": 123822.08,
-        "gmvPace": 230299.11,
-        "commPct": "10.75%",
+        "gmvPace": 230665.19,
+        "commPct": "10.47%",
         "tier": "Select",
         "acctRank": 1
       },
@@ -3900,15 +3870,15 @@ const allShopData = [
         "ls": 0,
         "liveHours": 0,
         "liveMinutes": 0,
-        "ctr": "4.47%",
+        "ctr": "4.63%",
         "views": 0,
-        "sold": 12,
-        "gmv": 170.95,
-        "commDollars": 19.4,
+        "sold": 13,
+        "gmv": 200.09,
+        "commDollars": 22.04,
         "bonus": 0,
         "gmvLM": 527.89,
-        "gmvPace": 311.73,
-        "commPct": "11.35%",
+        "gmvPace": 310.14,
+        "commPct": "11.02%",
         "tier": "Select",
         "acctRank": 1
       }
@@ -3923,7 +3893,7 @@ const allShopData = [
           66144.68,
           93331.02,
           123822.08,
-          126293.06
+          148816.25
         ],
         "tap": [
           6902.86,
@@ -3932,7 +3902,7 @@ const allShopData = [
           4110.73,
           8210.3,
           16169.93,
-          5187.81
+          5681.94
         ],
         "comm": [
           13334.2,
@@ -3941,7 +3911,7 @@ const allShopData = [
           9915.71,
           12601.23,
           18137,
-          13575.7
+          15588.48
         ]
       },
       {
@@ -3953,7 +3923,7 @@ const allShopData = [
           5163.43,
           1717.4,
           527.89,
-          170.95
+          200.09
         ],
         "tap": [
           0,
@@ -3971,7 +3941,7 @@ const allShopData = [
           638.51,
           194.1,
           67.85,
-          19.4
+          22.04
         ]
       }
     ],
@@ -3982,12 +3952,12 @@ const allShopData = [
       4110.73,
       8210.3,
       16169.93,
-      5187.81
+      5681.94
     ],
-    "points": 70,
-    "totalGMV": 126464.01,
-    "totalComm": 13595.1,
-    "avgComm": 10.75,
+    "points": 78,
+    "totalGMV": 149016.34,
+    "totalComm": 15610.52,
+    "avgComm": 10.48,
     "levelLabel": "L4",
     "productRank": "26",
     "cashBonus": 0,
@@ -3997,15 +3967,15 @@ const allShopData = [
     "tapGoalM": 50000,
     "tapLQ": 0,
     "tapGoalQ": 0,
-    "tapTotalTQ": 29568.04,
-    "totalSV": 128,
-    "totalTaP": 3,
+    "tapTotalTQ": 30062.17,
+    "totalSV": 144,
+    "totalTaP": 4,
     "totalLS": 0,
-    "totalCTR": 3.7,
-    "totalViews": 3513692,
-    "totalSold": 6098,
-    "tapGMV": 5187.81,
-    "tapYTD": 97586.33,
+    "totalCTR": 3.79,
+    "totalViews": 4069456,
+    "totalSold": 7126,
+    "tapGMV": 5681.94,
+    "tapYTD": 98080.46,
     "manager": "EMILEE",
     "joined": "Jan 2024",
     "tier": "Select",
@@ -4015,12 +3985,12 @@ const allShopData = [
     "tapMLabel": "",
     "tapLLabel": "",
     "livesLabel": "",
-    "agg_sv": 128,
-    "agg_tap": 3,
+    "agg_sv": 144,
+    "agg_tap": 4,
     "agg_ls": 0,
     "agg_views": 0,
-    "agg_sold": 6098,
-    "gmvPace": 230299.11,
+    "agg_sold": 7126,
+    "gmvPace": 230665.19,
     "historyMonths": [
       "Jun 2026",
       "Jul 2026",
@@ -4028,7 +3998,7 @@ const allShopData = [
       "Sep 2026",
       "Oct 2026",
       "Nov 2026",
-      "Dec 17"
+      "Dec 20"
     ],
     "commHistory": [
       13373.76,
@@ -4037,7 +4007,7 @@ const allShopData = [
       10554.22,
       12795.33,
       18204.85,
-      13595.1
+      15610.52
     ],
     "bonusHistory": [
       5200,
@@ -4046,6 +4016,140 @@ const allShopData = [
       900,
       0,
       1200,
+      0
+    ]
+  },
+  {
+    "username": "helloashleywill@gmail.com",
+    "email": "helloashleywill@gmail.com",
+    "name": "Ashley Will",
+    "topLevel": "L5",
+    "accounts": [
+      {
+        "handle": "theashleywill",
+        "tiktokLink": "https://www.tiktok.com/@theashleywill",
+        "sv": 201,
+        "tap": 1,
+        "tapGMV": 1953.21,
+        "ls": 0,
+        "liveHours": 0,
+        "liveMinutes": 0,
+        "ctr": "4.17%",
+        "views": 0,
+        "sold": 5663,
+        "gmv": 261663.14,
+        "commDollars": 31985.9,
+        "bonus": 0,
+        "gmvLM": 372456.3,
+        "gmvPace": 405577.87,
+        "commPct": "12.22%",
+        "tier": "Select",
+        "acctRank": 1
+      }
+    ],
+    "accountsHistory": [
+      {
+        "handle": "theashleywill",
+        "gmv": [
+          47451.35,
+          37370.54,
+          135876.73,
+          209692.12,
+          240963.99,
+          372456.3,
+          261663.14
+        ],
+        "tap": [
+          2667.37,
+          950.32,
+          2220.38,
+          6831.45,
+          7191.51,
+          5697.95,
+          1953.21
+        ],
+        "comm": [
+          6077.11,
+          5056.29,
+          17530,
+          27336.35,
+          28509.71,
+          47190.28,
+          31985.9
+        ]
+      }
+    ],
+    "tapHistory": [
+      2667.37,
+      950.32,
+      2220.38,
+      6831.45,
+      7191.51,
+      5697.95,
+      1953.21
+    ],
+    "points": 65,
+    "totalGMV": 261663.14,
+    "totalComm": 31985.9,
+    "avgComm": 12.22,
+    "levelLabel": "L5",
+    "productRank": "27",
+    "cashBonus": 0,
+    "bonusMTD": 0,
+    "bonusYTD": 3400,
+    "tapLM": 5697.95,
+    "tapGoalM": 10000,
+    "tapLQ": 0,
+    "tapGoalQ": 0,
+    "tapTotalTQ": 14842.67,
+    "totalSV": 201,
+    "totalTaP": 1,
+    "totalLS": 0,
+    "totalCTR": 4.17,
+    "totalViews": 4374374,
+    "totalSold": 5663,
+    "tapGMV": 1953.21,
+    "tapYTD": 53468.07,
+    "manager": "LETICIA",
+    "joined": "Feb 2025",
+    "tier": "Select",
+    "accts": "1",
+    "score": 0,
+    "detailsLabel": "",
+    "tapMLabel": "",
+    "tapLLabel": "",
+    "livesLabel": "",
+    "agg_sv": 201,
+    "agg_tap": 1,
+    "agg_ls": 0,
+    "agg_views": 0,
+    "agg_sold": 5663,
+    "gmvPace": 405577.87,
+    "historyMonths": [
+      "Jun 2026",
+      "Jul 2026",
+      "Aug 2026",
+      "Sep 2026",
+      "Oct 2026",
+      "Nov 2026",
+      "Dec 20"
+    ],
+    "commHistory": [
+      6077.11,
+      5056.29,
+      17530,
+      27336.35,
+      28509.71,
+      47190.28,
+      31985.9
+    ],
+    "bonusHistory": [
+      1700,
+      0,
+      0,
+      0,
+      0,
+      0,
       0
     ]
   },
@@ -4060,7 +4164,7 @@ const allShopData = [
         "tiktokLink": "https://www.tiktok.com/@sam_joness_",
         "sv": 72,
         "tap": 1,
-        "tapGMV": 2816.85,
+        "tapGMV": 2977.51,
         "ls": 0,
         "liveHours": 0,
         "liveMinutes": 0,
@@ -4071,7 +4175,7 @@ const allShopData = [
         "commDollars": 6888.43,
         "bonus": 0,
         "gmvLM": 202205.86,
-        "gmvPace": 98894.01,
+        "gmvPace": 84059.91,
         "commPct": "12.70%",
         "tier": "Talent",
         "acctRank": 1
@@ -4117,7 +4221,7 @@ const allShopData = [
           2232.46,
           1726.73,
           5056.34,
-          2816.85
+          2977.51
         ],
         "comm": [
           18069.66,
@@ -4167,14 +4271,14 @@ const allShopData = [
       2238.46,
       1726.73,
       5056.34,
-      2816.85
+      2977.51
     ],
-    "points": 60,
+    "points": 65,
     "totalGMV": 54232.2,
     "totalComm": 6888.43,
     "avgComm": 12.7,
     "levelLabel": "L5",
-    "productRank": "27",
+    "productRank": "28",
     "cashBonus": 0,
     "bonusMTD": 0,
     "bonusYTD": 0,
@@ -4182,15 +4286,15 @@ const allShopData = [
     "tapGoalM": 10000,
     "tapLQ": 0,
     "tapGoalQ": 0,
-    "tapTotalTQ": 9599.92,
+    "tapTotalTQ": 9760.58,
     "totalSV": 72,
     "totalTaP": 1,
     "totalLS": 0,
     "totalCTR": 3.24,
     "totalViews": 1164207,
     "totalSold": 3034,
-    "tapGMV": 2816.85,
-    "tapYTD": 86997.41,
+    "tapGMV": 2977.51,
+    "tapYTD": 87158.07,
     "manager": "EMILEE",
     "joined": "Aug 2024",
     "tier": "Talent",
@@ -4205,7 +4309,7 @@ const allShopData = [
     "agg_ls": 0,
     "agg_views": 0,
     "agg_sold": 3034,
-    "gmvPace": 98894.01,
+    "gmvPace": 84059.91,
     "historyMonths": [
       "Jun 2026",
       "Jul 2026",
@@ -4213,7 +4317,7 @@ const allShopData = [
       "Sep 2026",
       "Oct 2026",
       "Nov 2026",
-      "Dec 17"
+      "Dec 20"
     ],
     "commHistory": [
       18196.77,
@@ -4235,140 +4339,6 @@ const allShopData = [
     ]
   },
   {
-    "username": "helloashleywill@gmail.com",
-    "email": "helloashleywill@gmail.com",
-    "name": "Ashley Will",
-    "topLevel": "L5",
-    "accounts": [
-      {
-        "handle": "theashleywill",
-        "tiktokLink": "https://www.tiktok.com/@theashleywill",
-        "sv": 171,
-        "tap": 1,
-        "tapGMV": 1812.01,
-        "ls": 0,
-        "liveHours": 0,
-        "liveMinutes": 0,
-        "ctr": "4.11%",
-        "views": 0,
-        "sold": 4781,
-        "gmv": 222132.1,
-        "commDollars": 27121.37,
-        "bonus": 0,
-        "gmvLM": 372456.3,
-        "gmvPace": 405064.42,
-        "commPct": "12.21%",
-        "tier": "Select",
-        "acctRank": 1
-      }
-    ],
-    "accountsHistory": [
-      {
-        "handle": "theashleywill",
-        "gmv": [
-          47451.35,
-          37370.54,
-          135876.73,
-          209692.12,
-          240963.99,
-          372456.3,
-          222132.1
-        ],
-        "tap": [
-          2667.37,
-          950.32,
-          2220.38,
-          6831.45,
-          7191.51,
-          5697.95,
-          1812.01
-        ],
-        "comm": [
-          6077.11,
-          5056.29,
-          17530,
-          27336.35,
-          28509.71,
-          47190.28,
-          27121.37
-        ]
-      }
-    ],
-    "tapHistory": [
-      2667.37,
-      950.32,
-      2220.38,
-      6831.45,
-      7191.51,
-      5697.95,
-      1812.01
-    ],
-    "points": 58,
-    "totalGMV": 222132.1,
-    "totalComm": 27121.37,
-    "avgComm": 12.21,
-    "levelLabel": "L5",
-    "productRank": "28",
-    "cashBonus": 0,
-    "bonusMTD": 0,
-    "bonusYTD": 3400,
-    "tapLM": 5697.95,
-    "tapGoalM": 10000,
-    "tapLQ": 0,
-    "tapGoalQ": 0,
-    "tapTotalTQ": 14701.47,
-    "totalSV": 171,
-    "totalTaP": 1,
-    "totalLS": 0,
-    "totalCTR": 4.11,
-    "totalViews": 3718566,
-    "totalSold": 4781,
-    "tapGMV": 1812.01,
-    "tapYTD": 53326.87,
-    "manager": "LETICIA",
-    "joined": "Feb 2025",
-    "tier": "Select",
-    "accts": "1",
-    "score": 0,
-    "detailsLabel": "",
-    "tapMLabel": "",
-    "tapLLabel": "",
-    "livesLabel": "",
-    "agg_sv": 171,
-    "agg_tap": 1,
-    "agg_ls": 0,
-    "agg_views": 0,
-    "agg_sold": 4781,
-    "gmvPace": 405064.42,
-    "historyMonths": [
-      "Jun 2026",
-      "Jul 2026",
-      "Aug 2026",
-      "Sep 2026",
-      "Oct 2026",
-      "Nov 2026",
-      "Dec 17"
-    ],
-    "commHistory": [
-      6077.11,
-      5056.29,
-      17530,
-      27336.35,
-      28509.71,
-      47190.28,
-      27121.37
-    ],
-    "bonusHistory": [
-      1700,
-      0,
-      0,
-      0,
-      0,
-      0,
-      0
-    ]
-  },
-  {
     "username": "michaelashaescott@gmail.com",
     "email": "michaelashaescott@gmail.com",
     "name": "Michaela Scott",
@@ -4379,40 +4349,40 @@ const allShopData = [
         "tiktokLink": "https://www.tiktok.com/@michaelascott20",
         "sv": 4,
         "tap": 0,
-        "tapGMV": 3426.86,
+        "tapGMV": 4130.33,
         "ls": 0,
         "liveHours": 0,
         "liveMinutes": 0,
-        "ctr": "2.85%",
+        "ctr": "2.81%",
         "views": 0,
-        "sold": 1439,
-        "gmv": 31619.55,
-        "commDollars": 4912.75,
+        "sold": 1630,
+        "gmv": 36391.23,
+        "commDollars": 5647.53,
         "bonus": 0,
         "gmvLM": 59910.68,
-        "gmvPace": 57659.18,
-        "commPct": "15.54%",
+        "gmvPace": 56406.41,
+        "commPct": "15.52%",
         "tier": "Select",
         "acctRank": 1
       },
       {
         "handle": "michaelashops",
         "tiktokLink": "https://www.tiktok.com/@michaelashops",
-        "sv": 2,
+        "sv": 3,
         "tap": 0,
         "tapGMV": 0,
         "ls": 0,
         "liveHours": 0,
         "liveMinutes": 0,
-        "ctr": "2.85%",
+        "ctr": "2.86%",
         "views": 0,
-        "sold": 232,
-        "gmv": 3377.29,
-        "commDollars": 523.06,
+        "sold": 275,
+        "gmv": 4075.64,
+        "commDollars": 635.1,
         "bonus": 0,
         "gmvLM": 11272.9,
-        "gmvPace": 6158.59,
-        "commPct": "15.49%",
+        "gmvPace": 6317.24,
+        "commPct": "15.58%",
         "tier": "Select",
         "acctRank": 1
       }
@@ -4427,7 +4397,7 @@ const allShopData = [
           42925.06,
           40941.49,
           59910.68,
-          31619.55
+          36391.23
         ],
         "tap": [
           6750.78,
@@ -4436,7 +4406,7 @@ const allShopData = [
           7570.38,
           4742.66,
           7552.34,
-          3426.86
+          4130.33
         ],
         "comm": [
           8549.32,
@@ -4445,7 +4415,7 @@ const allShopData = [
           6061.9,
           6284.22,
           9399.85,
-          4912.75
+          5647.53
         ]
       },
       {
@@ -4457,7 +4427,7 @@ const allShopData = [
           2762.75,
           4048.47,
           11272.9,
-          3377.29
+          4075.64
         ],
         "tap": [
           0,
@@ -4475,7 +4445,7 @@ const allShopData = [
           371.36,
           473.9,
           1781.13,
-          523.06
+          635.1
         ]
       }
     ],
@@ -4486,11 +4456,11 @@ const allShopData = [
       7570.38,
       4742.66,
       7569.76,
-      3426.86
+      4130.33
     ],
-    "points": 53,
-    "totalGMV": 34996.84,
-    "totalComm": 5435.81,
+    "points": 64,
+    "totalGMV": 40466.87,
+    "totalComm": 6282.63,
     "avgComm": 15.53,
     "levelLabel": "L3",
     "productRank": "29",
@@ -4501,15 +4471,15 @@ const allShopData = [
     "tapGoalM": 10000,
     "tapLQ": 0,
     "tapGoalQ": 0,
-    "tapTotalTQ": 15739.28,
-    "totalSV": 6,
+    "tapTotalTQ": 16442.75,
+    "totalSV": 7,
     "totalTaP": 0,
     "totalLS": 0,
-    "totalCTR": 2.85,
-    "totalViews": 1571003,
-    "totalSold": 1671,
-    "tapGMV": 3426.86,
-    "tapYTD": 166446.79,
+    "totalCTR": 2.84,
+    "totalViews": 1840531,
+    "totalSold": 1905,
+    "tapGMV": 4130.33,
+    "tapYTD": 167150.26,
     "manager": "EMILEE",
     "joined": "Nov 2024",
     "tier": "Select",
@@ -4519,12 +4489,12 @@ const allShopData = [
     "tapMLabel": "",
     "tapLLabel": "",
     "livesLabel": "",
-    "agg_sv": 6,
+    "agg_sv": 7,
     "agg_tap": 0,
     "agg_ls": 0,
     "agg_views": 0,
-    "agg_sold": 1671,
-    "gmvPace": 57659.18,
+    "agg_sold": 1905,
+    "gmvPace": 56406.41,
     "historyMonths": [
       "Jun 2026",
       "Jul 2026",
@@ -4532,7 +4502,7 @@ const allShopData = [
       "Sep 2026",
       "Oct 2026",
       "Nov 2026",
-      "Dec 17"
+      "Dec 20"
     ],
     "commHistory": [
       8549.32,
@@ -4541,7 +4511,7 @@ const allShopData = [
       6433.259999999999,
       6758.12,
       11180.98,
-      5435.8099999999995
+      6282.63
     ],
     "bonusHistory": [
       0,
@@ -4562,21 +4532,21 @@ const allShopData = [
       {
         "handle": "honeyquiche",
         "tiktokLink": "https://www.tiktok.com/@honeyquiche",
-        "sv": 26,
+        "sv": 33,
         "tap": 0,
         "tapGMV": 28.28,
         "ls": 0,
         "liveHours": 0,
         "liveMinutes": 0,
-        "ctr": "2.08%",
+        "ctr": "2.03%",
         "views": 0,
-        "sold": 14150,
-        "gmv": 423419.22,
-        "commDollars": 64971.47,
+        "sold": 17196,
+        "gmv": 511457.32,
+        "commDollars": 78537.94,
         "bonus": 0,
         "gmvLM": 970096.25,
-        "gmvPace": 772117.4,
-        "commPct": "15.34%",
+        "gmvPace": 792758.85,
+        "commPct": "15.36%",
         "tier": "Select",
         "acctRank": 1
       },
@@ -4585,19 +4555,19 @@ const allShopData = [
         "tiktokLink": "https://www.tiktok.com/@hkapproved",
         "sv": 0,
         "tap": 0,
-        "tapGMV": 128.69,
+        "tapGMV": 146.01,
         "ls": 0,
         "liveHours": 0,
         "liveMinutes": 0,
-        "ctr": "2.74%",
+        "ctr": "2.68%",
         "views": 0,
-        "sold": 1060,
-        "gmv": 31524.87,
-        "commDollars": 5215.16,
+        "sold": 1249,
+        "gmv": 36897.77,
+        "commDollars": 6111.85,
         "bonus": 0,
         "gmvLM": 66701.86,
-        "gmvPace": 57486.53,
-        "commPct": "16.54%",
+        "gmvPace": 57191.54,
+        "commPct": "16.56%",
         "tier": "Select",
         "acctRank": 1
       }
@@ -4612,7 +4582,7 @@ const allShopData = [
           59972.25,
           45616.84,
           66701.86,
-          31524.87
+          36897.77
         ],
         "tap": [
           593.55,
@@ -4621,7 +4591,7 @@ const allShopData = [
           814.74,
           1486.6,
           1410.81,
-          128.69
+          146.01
         ],
         "comm": [
           32633.54,
@@ -4630,7 +4600,7 @@ const allShopData = [
           8806.45,
           7133.23,
           11873.83,
-          5215.16
+          6111.85
         ]
       },
       {
@@ -4642,7 +4612,7 @@ const allShopData = [
           979660.92,
           986864.27,
           970096.25,
-          423419.22
+          511457.32
         ],
         "tap": [
           20.9,
@@ -4660,7 +4630,7 @@ const allShopData = [
           154406.23,
           154422.27,
           155406.27,
-          64971.47
+          78537.94
         ]
       }
     ],
@@ -4671,12 +4641,12 @@ const allShopData = [
       814.74,
       1621.11,
       1617.35,
-      156.97
+      174.29
     ],
-    "points": 49,
-    "totalGMV": 454944.09,
-    "totalComm": 70186.63,
-    "avgComm": 15.43,
+    "points": 60,
+    "totalGMV": 548355.09,
+    "totalComm": 84649.79,
+    "avgComm": 15.44,
     "levelLabel": "L6",
     "productRank": "30",
     "cashBonus": 0,
@@ -4686,15 +4656,15 @@ const allShopData = [
     "tapGoalM": 10000,
     "tapLQ": 0,
     "tapGoalQ": 0,
-    "tapTotalTQ": 3395.43,
-    "totalSV": 26,
+    "tapTotalTQ": 3412.75,
+    "totalSV": 33,
     "totalTaP": 0,
     "totalLS": 0,
-    "totalCTR": 2.41,
-    "totalViews": 16707444,
-    "totalSold": 15210,
-    "tapGMV": 156.97,
-    "tapYTD": 42668.4,
+    "totalCTR": 2.36,
+    "totalViews": 20674171,
+    "totalSold": 18445,
+    "tapGMV": 174.29,
+    "tapYTD": 42685.72,
     "manager": "LETICIA",
     "joined": "Aug 2025",
     "tier": "Select",
@@ -4704,12 +4674,12 @@ const allShopData = [
     "tapMLabel": "",
     "tapLLabel": "",
     "livesLabel": "",
-    "agg_sv": 26,
+    "agg_sv": 33,
     "agg_tap": 0,
     "agg_ls": 0,
     "agg_views": 0,
-    "agg_sold": 15210,
-    "gmvPace": 772117.4,
+    "agg_sold": 18445,
+    "gmvPace": 792758.85,
     "historyMonths": [
       "Jun 2026",
       "Jul 2026",
@@ -4717,7 +4687,7 @@ const allShopData = [
       "Sep 2026",
       "Oct 2026",
       "Nov 2026",
-      "Dec 17"
+      "Dec 20"
     ],
     "commHistory": [
       145891.45,
@@ -4726,7 +4696,7 @@ const allShopData = [
       163212.68000000002,
       161555.5,
       167280.09999999998,
-      70186.63
+      84649.79000000001
     ],
     "bonusHistory": [
       5300,
@@ -4747,21 +4717,21 @@ const allShopData = [
       {
         "handle": "katrinagmoore",
         "tiktokLink": "https://www.tiktok.com/@katrinagmoore",
-        "sv": 110,
-        "tap": 2,
-        "tapGMV": 14534.96,
+        "sv": 120,
+        "tap": 3,
+        "tapGMV": 15995.35,
         "ls": 0,
         "liveHours": 0,
         "liveMinutes": 0,
-        "ctr": "8.02%",
+        "ctr": "7.94%",
         "views": 0,
-        "sold": 6436,
-        "gmv": 203662.7,
-        "commDollars": 23131.19,
+        "sold": 7422,
+        "gmv": 232927.76,
+        "commDollars": 26351.32,
         "bonus": 0,
         "gmvLM": 425491.12,
-        "gmvPace": 371384.92,
-        "commPct": "11.36%",
+        "gmvPace": 361038.03,
+        "commPct": "11.31%",
         "tier": "Talent",
         "acctRank": 1
       }
@@ -4776,7 +4746,7 @@ const allShopData = [
           416156.23,
           494419.83,
           425491.12,
-          203662.7
+          232927.76
         ],
         "tap": [
           6655.17,
@@ -4785,7 +4755,7 @@ const allShopData = [
           34090.63,
           78488.44,
           40344.75,
-          14534.96
+          15995.35
         ],
         "comm": [
           38572,
@@ -4794,7 +4764,7 @@ const allShopData = [
           45740.79,
           59221.87,
           51145.19,
-          23131.19
+          26351.32
         ]
       }
     ],
@@ -4805,12 +4775,12 @@ const allShopData = [
       34090.63,
       78488.44,
       40344.75,
-      14534.96
+      15995.35
     ],
-    "points": 44,
-    "totalGMV": 203662.7,
-    "totalComm": 23131.19,
-    "avgComm": 11.36,
+    "points": 48,
+    "totalGMV": 232927.76,
+    "totalComm": 26351.32,
+    "avgComm": 11.31,
     "levelLabel": "L6",
     "productRank": "31",
     "cashBonus": 0,
@@ -4820,15 +4790,15 @@ const allShopData = [
     "tapGoalM": 50000,
     "tapLQ": 0,
     "tapGoalQ": 0,
-    "tapTotalTQ": 133368.15,
-    "totalSV": 110,
-    "totalTaP": 2,
+    "tapTotalTQ": 134828.54,
+    "totalSV": 120,
+    "totalTaP": 3,
     "totalLS": 0,
-    "totalCTR": 8.02,
-    "totalViews": 1553127,
-    "totalSold": 6436,
-    "tapGMV": 14534.96,
-    "tapYTD": 275887.43,
+    "totalCTR": 7.94,
+    "totalViews": 1817904,
+    "totalSold": 7422,
+    "tapGMV": 15995.35,
+    "tapYTD": 277347.82,
     "manager": "EMILEE",
     "joined": "May 2025",
     "tier": "Talent",
@@ -4838,12 +4808,12 @@ const allShopData = [
     "tapMLabel": "",
     "tapLLabel": "",
     "livesLabel": "",
-    "agg_sv": 110,
-    "agg_tap": 2,
+    "agg_sv": 120,
+    "agg_tap": 3,
     "agg_ls": 0,
     "agg_views": 0,
-    "agg_sold": 6436,
-    "gmvPace": 371384.92,
+    "agg_sold": 7422,
+    "gmvPace": 361038.03,
     "historyMonths": [
       "Jun 2026",
       "Jul 2026",
@@ -4851,7 +4821,7 @@ const allShopData = [
       "Sep 2026",
       "Oct 2026",
       "Nov 2026",
-      "Dec 17"
+      "Dec 20"
     ],
     "commHistory": [
       38572,
@@ -4860,10 +4830,514 @@ const allShopData = [
       45740.79,
       59221.87,
       51145.19,
-      23131.19
+      26351.32
     ],
     "bonusHistory": [
       0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "username": "lauren@whatlololikes.com",
+    "email": "lauren@whatlololikes.com",
+    "name": "Lauren Bihun",
+    "topLevel": "L6",
+    "accounts": [
+      {
+        "handle": "whatlololikes",
+        "tiktokLink": "https://www.tiktok.com/@whatlololikes",
+        "sv": 142,
+        "tap": 0,
+        "tapGMV": 0,
+        "ls": 0,
+        "liveHours": 0,
+        "liveMinutes": 0,
+        "ctr": "3.83%",
+        "views": 0,
+        "sold": 12717,
+        "gmv": 461028.68,
+        "commDollars": 51385.78,
+        "bonus": 0,
+        "gmvLM": 870507.36,
+        "gmvPace": 714594.45,
+        "commPct": "11.15%",
+        "tier": "Select",
+        "acctRank": 1
+      }
+    ],
+    "accountsHistory": [
+      {
+        "handle": "whatlololikes",
+        "gmv": [
+          0,
+          0,
+          572204.19,
+          657639.29,
+          703797.88,
+          870507.36,
+          461028.68
+        ],
+        "tap": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "comm": [
+          0,
+          0,
+          59744.65,
+          69407.74,
+          75086.17,
+          97738.23,
+          51385.78
+        ]
+      }
+    ],
+    "tapHistory": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "points": 47,
+    "totalGMV": 461028.68,
+    "totalComm": 51385.78,
+    "avgComm": 11.15,
+    "levelLabel": "L6",
+    "productRank": "32",
+    "cashBonus": 0,
+    "bonusMTD": 0,
+    "bonusYTD": 0,
+    "tapLM": 0,
+    "tapGoalM": 10000,
+    "tapLQ": 0,
+    "tapGoalQ": 0,
+    "tapTotalTQ": 0,
+    "totalSV": 142,
+    "totalTaP": 0,
+    "totalLS": 0,
+    "totalCTR": 3.83,
+    "totalViews": 6159853,
+    "totalSold": 12717,
+    "tapGMV": 0,
+    "tapYTD": 0,
+    "manager": "LETICIA",
+    "joined": "Aug 2026",
+    "tier": "Select",
+    "accts": "1",
+    "score": 0,
+    "detailsLabel": "",
+    "tapMLabel": "",
+    "tapLLabel": "",
+    "livesLabel": "",
+    "agg_sv": 142,
+    "agg_tap": 0,
+    "agg_ls": 0,
+    "agg_views": 0,
+    "agg_sold": 12717,
+    "gmvPace": 714594.45,
+    "historyMonths": [
+      "Jun 2026",
+      "Jul 2026",
+      "Aug 2026",
+      "Sep 2026",
+      "Oct 2026",
+      "Nov 2026",
+      "Dec 20"
+    ],
+    "commHistory": [
+      0,
+      0,
+      59744.65,
+      69407.74,
+      75086.17,
+      97738.23,
+      51385.78
+    ],
+    "bonusHistory": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "username": "thecarocollection@gmail.com",
+    "email": "thecarocollection@gmail.com",
+    "name": "Caroline Manning",
+    "topLevel": "L3",
+    "accounts": [
+      {
+        "handle": "caro_manning",
+        "tiktokLink": "https://www.tiktok.com/@caro_manning",
+        "sv": 115,
+        "tap": 25,
+        "tapGMV": 2275.18,
+        "ls": 0,
+        "liveHours": 0,
+        "liveMinutes": 0,
+        "ctr": "2.38%",
+        "views": 0,
+        "sold": 241,
+        "gmv": 11059.03,
+        "commDollars": 1734.32,
+        "bonus": 0,
+        "gmvLM": 40970.11,
+        "gmvPace": 17141.5,
+        "commPct": "15.68%",
+        "tier": "VIP",
+        "acctRank": 1
+      },
+      {
+        "handle": "caromcreative",
+        "tiktokLink": "https://www.tiktok.com/@caromcreative",
+        "sv": 0,
+        "tap": 0,
+        "tapGMV": 0,
+        "ls": 0,
+        "liveHours": 0,
+        "liveMinutes": 0,
+        "ctr": "0.00%",
+        "views": 0,
+        "sold": 0,
+        "gmv": 0,
+        "commDollars": 0,
+        "bonus": 0,
+        "gmvLM": 152.59,
+        "gmvPace": 0,
+        "commPct": "0%",
+        "tier": "VIP",
+        "acctRank": 1
+      }
+    ],
+    "accountsHistory": [
+      {
+        "handle": "caro_manning",
+        "gmv": [
+          37085.24,
+          39552.53,
+          49390.53,
+          30349.19,
+          28763.03,
+          40970.11,
+          11059.03
+        ],
+        "tap": [
+          7073.23,
+          15308.32,
+          13835.47,
+          8105.28,
+          9690.1,
+          7097.35,
+          2275.18
+        ],
+        "comm": [
+          4904.63,
+          5809.34,
+          6934.12,
+          4434.97,
+          4408.91,
+          5890.91,
+          1734.32
+        ]
+      },
+      {
+        "handle": "caromcreative",
+        "gmv": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          152.59,
+          0
+        ],
+        "tap": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "comm": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          23.02,
+          0
+        ]
+      }
+    ],
+    "tapHistory": [
+      7073.23,
+      15308.32,
+      13835.47,
+      8105.28,
+      9690.1,
+      7097.35,
+      2275.18
+    ],
+    "points": 46,
+    "totalGMV": 11059.03,
+    "totalComm": 1734.32,
+    "avgComm": 15.68,
+    "levelLabel": "L3",
+    "productRank": "33",
+    "cashBonus": 0,
+    "bonusMTD": 0,
+    "bonusYTD": 2700,
+    "tapLM": 7097.35,
+    "tapGoalM": 10000,
+    "tapLQ": 0,
+    "tapGoalQ": 0,
+    "tapTotalTQ": 19062.63,
+    "totalSV": 115,
+    "totalTaP": 25,
+    "totalLS": 0,
+    "totalCTR": 1.19,
+    "totalViews": 396836,
+    "totalSold": 241,
+    "tapGMV": 2275.18,
+    "tapYTD": 276645.78,
+    "manager": "EMILEE",
+    "joined": "Aug 2024",
+    "tier": "VIP",
+    "accts": "2",
+    "score": 0,
+    "detailsLabel": "",
+    "tapMLabel": "",
+    "tapLLabel": "",
+    "livesLabel": "",
+    "agg_sv": 115,
+    "agg_tap": 25,
+    "agg_ls": 0,
+    "agg_views": 0,
+    "agg_sold": 241,
+    "gmvPace": 17141.5,
+    "historyMonths": [
+      "Jun 2026",
+      "Jul 2026",
+      "Aug 2026",
+      "Sep 2026",
+      "Oct 2026",
+      "Nov 2026",
+      "Dec 20"
+    ],
+    "commHistory": [
+      4904.63,
+      5809.34,
+      6934.12,
+      4434.97,
+      4408.91,
+      5913.93,
+      1734.32
+    ],
+    "bonusHistory": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      800,
+      0
+    ]
+  },
+  {
+    "username": "christysocials17@gmail.com",
+    "email": "christysocials17@gmail.com",
+    "name": "Christy Long",
+    "topLevel": "L4",
+    "accounts": [
+      {
+        "handle": "christylong40",
+        "tiktokLink": "https://www.tiktok.com/@christylong40",
+        "sv": 167,
+        "tap": 10,
+        "tapGMV": 2397.31,
+        "ls": 1,
+        "liveHours": 0,
+        "liveMinutes": 0,
+        "ctr": "4.92%",
+        "views": 0,
+        "sold": 493,
+        "gmv": 25019.41,
+        "commDollars": 3708.61,
+        "bonus": 0,
+        "gmvLM": 65269.98,
+        "gmvPace": 38780.09,
+        "commPct": "14.82%",
+        "tier": "Core",
+        "acctRank": 1
+      },
+      {
+        "handle": "aricandchristy",
+        "tiktokLink": "https://www.tiktok.com/@aricandchristy",
+        "sv": 63,
+        "tap": 0,
+        "tapGMV": 0,
+        "ls": 0,
+        "liveHours": 0,
+        "liveMinutes": 0,
+        "ctr": "3.08%",
+        "views": 0,
+        "sold": 150,
+        "gmv": 11272.5,
+        "commDollars": 1331.44,
+        "bonus": 0,
+        "gmvLM": 17396.16,
+        "gmvPace": 17472.38,
+        "commPct": "11.81%",
+        "tier": "Core",
+        "acctRank": 1
+      }
+    ],
+    "accountsHistory": [
+      {
+        "handle": "christylong40",
+        "gmv": [
+          57027.19,
+          52251.18,
+          39364.85,
+          35755.43,
+          28331.83,
+          65269.98,
+          25019.41
+        ],
+        "tap": [
+          0,
+          0,
+          0,
+          239.04,
+          217.18,
+          534.64,
+          2397.31
+        ],
+        "comm": [
+          10074.06,
+          8567.37,
+          6775.8,
+          5404.07,
+          4415.78,
+          9752.37,
+          3708.61
+        ]
+      },
+      {
+        "handle": "aricandchristy",
+        "gmv": [
+          2570.04,
+          3631.85,
+          6005.67,
+          4586.2,
+          8490.55,
+          17396.16,
+          11272.5
+        ],
+        "tap": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "comm": [
+          160.7,
+          211.9,
+          532.48,
+          658.48,
+          1032.39,
+          2051.29,
+          1331.44
+        ]
+      }
+    ],
+    "tapHistory": [
+      0,
+      0,
+      0,
+      239.04,
+      217.18,
+      534.64,
+      2397.31
+    ],
+    "points": 43,
+    "totalGMV": 36291.91,
+    "totalComm": 5040.05,
+    "avgComm": 13.89,
+    "levelLabel": "L4",
+    "productRank": "34",
+    "cashBonus": 0,
+    "bonusMTD": 0,
+    "bonusYTD": 1075,
+    "tapLM": 534.64,
+    "tapGoalM": 10000,
+    "tapLQ": 0,
+    "tapGoalQ": 0,
+    "tapTotalTQ": 3149.13,
+    "totalSV": 230,
+    "totalTaP": 10,
+    "totalLS": 1,
+    "totalCTR": 4,
+    "totalViews": 492089,
+    "totalSold": 643,
+    "tapGMV": 2397.31,
+    "tapYTD": 4581.63,
+    "manager": "Genie",
+    "joined": "Mar 2025",
+    "tier": "Core",
+    "accts": "2",
+    "score": 0,
+    "detailsLabel": "",
+    "tapMLabel": "",
+    "tapLLabel": "",
+    "livesLabel": "",
+    "agg_sv": 230,
+    "agg_tap": 10,
+    "agg_ls": 1,
+    "agg_views": 0,
+    "agg_sold": 643,
+    "gmvPace": 38780.09,
+    "historyMonths": [
+      "Jun 2026",
+      "Jul 2026",
+      "Aug 2026",
+      "Sep 2026",
+      "Oct 2026",
+      "Nov 2026",
+      "Dec 20"
+    ],
+    "commHistory": [
+      10234.76,
+      8779.27,
+      7308.280000000001,
+      6062.549999999999,
+      5448.17,
+      11803.66,
+      5040.05
+    ],
+    "bonusHistory": [
+      375,
       0,
       0,
       0,
@@ -4894,7 +5368,7 @@ const allShopData = [
         "commDollars": 152,
         "bonus": 0,
         "gmvLM": 11386.84,
-        "gmvPace": 2443.82,
+        "gmvPace": 2077.25,
         "commPct": "11.34%",
         "tier": "Core",
         "acctRank": 1
@@ -4946,7 +5420,7 @@ const allShopData = [
     "totalComm": 152,
     "avgComm": 11.34,
     "levelLabel": "L2",
-    "productRank": "32",
+    "productRank": "35",
     "cashBonus": 0,
     "bonusMTD": 0,
     "bonusYTD": 0,
@@ -4977,7 +5451,7 @@ const allShopData = [
     "agg_ls": 4,
     "agg_views": 0,
     "agg_sold": 24,
-    "gmvPace": 2443.82,
+    "gmvPace": 2077.25,
     "historyMonths": [
       "Jun 2026",
       "Jul 2026",
@@ -4985,7 +5459,7 @@ const allShopData = [
       "Sep 2026",
       "Oct 2026",
       "Nov 2026",
-      "Dec 17"
+      "Dec 20"
     ],
     "commHistory": [
       0,
@@ -5007,510 +5481,6 @@ const allShopData = [
     ]
   },
   {
-    "username": "christysocials17@gmail.com",
-    "email": "christysocials17@gmail.com",
-    "name": "Christy Long",
-    "topLevel": "L4",
-    "accounts": [
-      {
-        "handle": "christylong40",
-        "tiktokLink": "https://www.tiktok.com/@christylong40",
-        "sv": 144,
-        "tap": 8,
-        "tapGMV": 2115.73,
-        "ls": 1,
-        "liveHours": 0,
-        "liveMinutes": 0,
-        "ctr": "5.14%",
-        "views": 0,
-        "sold": 435,
-        "gmv": 22682.25,
-        "commDollars": 3373.51,
-        "bonus": 0,
-        "gmvLM": 65269.98,
-        "gmvPace": 41361.75,
-        "commPct": "14.87%",
-        "tier": "Core",
-        "acctRank": 1
-      },
-      {
-        "handle": "aricandchristy",
-        "tiktokLink": "https://www.tiktok.com/@aricandchristy",
-        "sv": 55,
-        "tap": 0,
-        "tapGMV": 0,
-        "ls": 0,
-        "liveHours": 0,
-        "liveMinutes": 0,
-        "ctr": "3.05%",
-        "views": 0,
-        "sold": 129,
-        "gmv": 8901.06,
-        "commDollars": 1041.33,
-        "bonus": 0,
-        "gmvLM": 17396.16,
-        "gmvPace": 16231.34,
-        "commPct": "11.70%",
-        "tier": "Core",
-        "acctRank": 1
-      }
-    ],
-    "accountsHistory": [
-      {
-        "handle": "christylong40",
-        "gmv": [
-          57027.19,
-          52251.18,
-          39364.85,
-          35755.43,
-          28331.83,
-          65269.98,
-          22682.25
-        ],
-        "tap": [
-          0,
-          0,
-          0,
-          239.04,
-          217.18,
-          534.64,
-          2115.73
-        ],
-        "comm": [
-          10074.06,
-          8567.37,
-          6775.8,
-          5404.07,
-          4415.78,
-          9752.37,
-          3373.51
-        ]
-      },
-      {
-        "handle": "aricandchristy",
-        "gmv": [
-          2570.04,
-          3631.85,
-          6005.67,
-          4586.2,
-          8490.55,
-          17396.16,
-          8901.06
-        ],
-        "tap": [
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0
-        ],
-        "comm": [
-          160.7,
-          211.9,
-          532.48,
-          658.48,
-          1032.39,
-          2051.29,
-          1041.33
-        ]
-      }
-    ],
-    "tapHistory": [
-      0,
-      0,
-      0,
-      239.04,
-      217.18,
-      534.64,
-      2115.73
-    ],
-    "points": 39,
-    "totalGMV": 31583.31,
-    "totalComm": 4414.84,
-    "avgComm": 13.98,
-    "levelLabel": "L4",
-    "productRank": "33",
-    "cashBonus": 0,
-    "bonusMTD": 0,
-    "bonusYTD": 1075,
-    "tapLM": 534.64,
-    "tapGoalM": 10000,
-    "tapLQ": 0,
-    "tapGoalQ": 0,
-    "tapTotalTQ": 2867.55,
-    "totalSV": 199,
-    "totalTaP": 8,
-    "totalLS": 1,
-    "totalCTR": 4.1,
-    "totalViews": 415989,
-    "totalSold": 564,
-    "tapGMV": 2115.73,
-    "tapYTD": 4300.05,
-    "manager": "Genie",
-    "joined": "Mar 2025",
-    "tier": "Core",
-    "accts": "2",
-    "score": 0,
-    "detailsLabel": "",
-    "tapMLabel": "",
-    "tapLLabel": "",
-    "livesLabel": "",
-    "agg_sv": 199,
-    "agg_tap": 8,
-    "agg_ls": 1,
-    "agg_views": 0,
-    "agg_sold": 564,
-    "gmvPace": 41361.75,
-    "historyMonths": [
-      "Jun 2026",
-      "Jul 2026",
-      "Aug 2026",
-      "Sep 2026",
-      "Oct 2026",
-      "Nov 2026",
-      "Dec 17"
-    ],
-    "commHistory": [
-      10234.76,
-      8779.27,
-      7308.280000000001,
-      6062.549999999999,
-      5448.17,
-      11803.66,
-      4414.84
-    ],
-    "bonusHistory": [
-      375,
-      0,
-      0,
-      0,
-      0,
-      0,
-      0
-    ]
-  },
-  {
-    "username": "lauren@whatlololikes.com",
-    "email": "lauren@whatlololikes.com",
-    "name": "Lauren Bihun",
-    "topLevel": "L6",
-    "accounts": [
-      {
-        "handle": "whatlololikes",
-        "tiktokLink": "https://www.tiktok.com/@whatlololikes",
-        "sv": 121,
-        "tap": 0,
-        "tapGMV": 0,
-        "ls": 0,
-        "liveHours": 0,
-        "liveMinutes": 0,
-        "ctr": "3.94%",
-        "views": 0,
-        "sold": 10887,
-        "gmv": 388179.83,
-        "commDollars": 43525.11,
-        "bonus": 0,
-        "gmvLM": 870507.36,
-        "gmvPace": 707857.34,
-        "commPct": "11.21%",
-        "tier": "Select",
-        "acctRank": 1
-      }
-    ],
-    "accountsHistory": [
-      {
-        "handle": "whatlololikes",
-        "gmv": [
-          0,
-          0,
-          572204.19,
-          657639.29,
-          703797.88,
-          870507.36,
-          388179.83
-        ],
-        "tap": [
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0
-        ],
-        "comm": [
-          0,
-          0,
-          59744.65,
-          69407.74,
-          75086.17,
-          97738.23,
-          43525.11
-        ]
-      }
-    ],
-    "tapHistory": [
-      0,
-      0,
-      0,
-      0,
-      0,
-      0,
-      0
-    ],
-    "points": 39,
-    "totalGMV": 388179.83,
-    "totalComm": 43525.11,
-    "avgComm": 11.21,
-    "levelLabel": "L6",
-    "productRank": "34",
-    "cashBonus": 0,
-    "bonusMTD": 0,
-    "bonusYTD": 0,
-    "tapLM": 0,
-    "tapGoalM": 10000,
-    "tapLQ": 0,
-    "tapGoalQ": 0,
-    "tapTotalTQ": 0,
-    "totalSV": 121,
-    "totalTaP": 0,
-    "totalLS": 0,
-    "totalCTR": 3.94,
-    "totalViews": 5047460,
-    "totalSold": 10887,
-    "tapGMV": 0,
-    "tapYTD": 0,
-    "manager": "LETICIA",
-    "joined": "Aug 2026",
-    "tier": "Select",
-    "accts": "1",
-    "score": 0,
-    "detailsLabel": "",
-    "tapMLabel": "",
-    "tapLLabel": "",
-    "livesLabel": "",
-    "agg_sv": 121,
-    "agg_tap": 0,
-    "agg_ls": 0,
-    "agg_views": 0,
-    "agg_sold": 10887,
-    "gmvPace": 707857.34,
-    "historyMonths": [
-      "Jun 2026",
-      "Jul 2026",
-      "Aug 2026",
-      "Sep 2026",
-      "Oct 2026",
-      "Nov 2026",
-      "Dec 17"
-    ],
-    "commHistory": [
-      0,
-      0,
-      59744.65,
-      69407.74,
-      75086.17,
-      97738.23,
-      43525.11
-    ],
-    "bonusHistory": [
-      0,
-      0,
-      0,
-      0,
-      0,
-      0,
-      0
-    ]
-  },
-  {
-    "username": "thecarocollection@gmail.com",
-    "email": "thecarocollection@gmail.com",
-    "name": "Caroline Manning",
-    "topLevel": "L3",
-    "accounts": [
-      {
-        "handle": "caro_manning",
-        "tiktokLink": "https://www.tiktok.com/@caro_manning",
-        "sv": 103,
-        "tap": 22,
-        "tapGMV": 1899.23,
-        "ls": 0,
-        "liveHours": 0,
-        "liveMinutes": 0,
-        "ctr": "2.39%",
-        "views": 0,
-        "sold": 200,
-        "gmv": 9595.44,
-        "commDollars": 1516.97,
-        "bonus": 0,
-        "gmvLM": 40970.11,
-        "gmvPace": 17497.57,
-        "commPct": "15.81%",
-        "tier": "VIP",
-        "acctRank": 1
-      },
-      {
-        "handle": "caromcreative",
-        "tiktokLink": "https://www.tiktok.com/@caromcreative",
-        "sv": 0,
-        "tap": 0,
-        "tapGMV": 0,
-        "ls": 0,
-        "liveHours": 0,
-        "liveMinutes": 0,
-        "ctr": "0.00%",
-        "views": 0,
-        "sold": 0,
-        "gmv": 0,
-        "commDollars": 0,
-        "bonus": 0,
-        "gmvLM": 152.59,
-        "gmvPace": 0,
-        "commPct": "0%",
-        "tier": "VIP",
-        "acctRank": 1
-      }
-    ],
-    "accountsHistory": [
-      {
-        "handle": "caro_manning",
-        "gmv": [
-          37085.24,
-          39552.53,
-          49390.53,
-          30349.19,
-          28763.03,
-          40970.11,
-          9595.44
-        ],
-        "tap": [
-          7073.23,
-          15308.32,
-          13835.47,
-          8105.28,
-          9690.1,
-          7097.35,
-          1899.23
-        ],
-        "comm": [
-          4904.63,
-          5809.34,
-          6934.12,
-          4434.97,
-          4408.91,
-          5890.91,
-          1516.97
-        ]
-      },
-      {
-        "handle": "caromcreative",
-        "gmv": [
-          0,
-          0,
-          0,
-          0,
-          0,
-          152.59,
-          0
-        ],
-        "tap": [
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0
-        ],
-        "comm": [
-          0,
-          0,
-          0,
-          0,
-          0,
-          23.02,
-          0
-        ]
-      }
-    ],
-    "tapHistory": [
-      7073.23,
-      15308.32,
-      13835.47,
-      8105.28,
-      9690.1,
-      7097.35,
-      1899.23
-    ],
-    "points": 38,
-    "totalGMV": 9595.44,
-    "totalComm": 1516.97,
-    "avgComm": 15.81,
-    "levelLabel": "L3",
-    "productRank": "35",
-    "cashBonus": 0,
-    "bonusMTD": 0,
-    "bonusYTD": 2700,
-    "tapLM": 7097.35,
-    "tapGoalM": 10000,
-    "tapLQ": 0,
-    "tapGoalQ": 0,
-    "tapTotalTQ": 18686.68,
-    "totalSV": 103,
-    "totalTaP": 22,
-    "totalLS": 0,
-    "totalCTR": 1.2,
-    "totalViews": 336993,
-    "totalSold": 200,
-    "tapGMV": 1899.23,
-    "tapYTD": 276269.83,
-    "manager": "EMILEE",
-    "joined": "Aug 2024",
-    "tier": "VIP",
-    "accts": "2",
-    "score": 0,
-    "detailsLabel": "",
-    "tapMLabel": "",
-    "tapLLabel": "",
-    "livesLabel": "",
-    "agg_sv": 103,
-    "agg_tap": 22,
-    "agg_ls": 0,
-    "agg_views": 0,
-    "agg_sold": 200,
-    "gmvPace": 17497.57,
-    "historyMonths": [
-      "Jun 2026",
-      "Jul 2026",
-      "Aug 2026",
-      "Sep 2026",
-      "Oct 2026",
-      "Nov 2026",
-      "Dec 17"
-    ],
-    "commHistory": [
-      4904.63,
-      5809.34,
-      6934.12,
-      4434.97,
-      4408.91,
-      5913.93,
-      1516.97
-    ],
-    "bonusHistory": [
-      0,
-      0,
-      0,
-      0,
-      0,
-      800,
-      0
-    ]
-  },
-  {
     "username": "chelsleebcontact@gmail.com",
     "email": "chelsleebcontact@gmail.com",
     "name": "Chelsea Becker",
@@ -5519,21 +5489,21 @@ const allShopData = [
       {
         "handle": "chelsleebmoney",
         "tiktokLink": "https://www.tiktok.com/@chelsleebmoney",
-        "sv": 91,
+        "sv": 93,
         "tap": 0,
-        "tapGMV": 1585.34,
+        "tapGMV": 1834.48,
         "ls": 0,
         "liveHours": 0,
         "liveMinutes": 0,
-        "ctr": "3.59%",
+        "ctr": "3.57%",
         "views": 0,
-        "sold": 815,
-        "gmv": 38087.17,
-        "commDollars": 5853.49,
+        "sold": 890,
+        "gmv": 41668.91,
+        "commDollars": 6452.89,
         "bonus": 0,
         "gmvLM": 64220.19,
-        "gmvPace": 69453.07,
-        "commPct": "15.37%",
+        "gmvPace": 64586.81,
+        "commPct": "15.49%",
         "tier": "Select",
         "acctRank": 1
       }
@@ -5548,7 +5518,7 @@ const allShopData = [
           55139.83,
           46174.41,
           64220.19,
-          38087.17
+          41668.91
         ],
         "tap": [
           6798.15,
@@ -5557,7 +5527,7 @@ const allShopData = [
           9086.43,
           7366.35,
           4798.56,
-          1585.34
+          1834.48
         ],
         "comm": [
           9543.81,
@@ -5566,7 +5536,7 @@ const allShopData = [
           7028.76,
           6069.28,
           9246.16,
-          5853.49
+          6452.89
         ]
       }
     ],
@@ -5577,12 +5547,12 @@ const allShopData = [
       9086.43,
       7366.35,
       4798.56,
-      1585.34
+      1834.48
     ],
-    "points": 33,
-    "totalGMV": 38087.17,
-    "totalComm": 5853.49,
-    "avgComm": 15.37,
+    "points": 37,
+    "totalGMV": 41668.91,
+    "totalComm": 6452.89,
+    "avgComm": 15.49,
     "levelLabel": "L4",
     "productRank": "36",
     "cashBonus": 0,
@@ -5592,15 +5562,15 @@ const allShopData = [
     "tapGoalM": 10000,
     "tapLQ": 0,
     "tapGoalQ": 0,
-    "tapTotalTQ": 13750.25,
-    "totalSV": 91,
+    "tapTotalTQ": 13999.39,
+    "totalSV": 93,
     "totalTaP": 0,
     "totalLS": 0,
-    "totalCTR": 3.59,
-    "totalViews": 780073,
-    "totalSold": 815,
-    "tapGMV": 1585.34,
-    "tapYTD": 138051.58,
+    "totalCTR": 3.57,
+    "totalViews": 845488,
+    "totalSold": 890,
+    "tapGMV": 1834.48,
+    "tapYTD": 138300.72,
     "manager": "EMILEE",
     "joined": "Sep 2025",
     "tier": "Select",
@@ -5610,12 +5580,12 @@ const allShopData = [
     "tapMLabel": "",
     "tapLLabel": "",
     "livesLabel": "",
-    "agg_sv": 91,
+    "agg_sv": 93,
     "agg_tap": 0,
     "agg_ls": 0,
     "agg_views": 0,
-    "agg_sold": 815,
-    "gmvPace": 69453.07,
+    "agg_sold": 890,
+    "gmvPace": 64586.81,
     "historyMonths": [
       "Jun 2026",
       "Jul 2026",
@@ -5623,7 +5593,7 @@ const allShopData = [
       "Sep 2026",
       "Oct 2026",
       "Nov 2026",
-      "Dec 17"
+      "Dec 20"
     ],
     "commHistory": [
       9543.81,
@@ -5632,7 +5602,7 @@ const allShopData = [
       7028.76,
       6069.28,
       9246.16,
-      5853.49
+      6452.89
     ],
     "bonusHistory": [
       500,
@@ -5653,21 +5623,21 @@ const allShopData = [
       {
         "handle": "kelsi.campbell",
         "tiktokLink": "https://www.tiktok.com/@kelsi.campbell",
-        "sv": 51,
+        "sv": 77,
         "tap": 0,
-        "tapGMV": 612.31,
+        "tapGMV": 700.16,
         "ls": 0,
         "liveHours": 0,
         "liveMinutes": 0,
-        "ctr": "3.71%",
+        "ctr": "3.76%",
         "views": 0,
-        "sold": 503,
-        "gmv": 13246,
-        "commDollars": 3063.97,
+        "sold": 634,
+        "gmv": 16402.86,
+        "commDollars": 3881.89,
         "bonus": 0,
         "gmvLM": 12194.12,
-        "gmvPace": 24154.47,
-        "commPct": "23.13%",
+        "gmvPace": 25424.43,
+        "commPct": "23.67%",
         "tier": "Core",
         "acctRank": 1
       }
@@ -5682,7 +5652,7 @@ const allShopData = [
           17484.07,
           6208.22,
           12194.12,
-          13246
+          16402.86
         ],
         "tap": [
           2952.26,
@@ -5691,7 +5661,7 @@ const allShopData = [
           4578.68,
           1185.44,
           1094.37,
-          612.31
+          700.16
         ],
         "comm": [
           6351.97,
@@ -5700,7 +5670,7 @@ const allShopData = [
           3784.19,
           1359.07,
           2664.86,
-          3063.97
+          3881.89
         ]
       }
     ],
@@ -5711,12 +5681,12 @@ const allShopData = [
       4578.68,
       1185.44,
       1094.37,
-      612.31
+      700.16
     ],
-    "points": 31,
-    "totalGMV": 13246,
-    "totalComm": 3063.97,
-    "avgComm": 23.13,
+    "points": 35,
+    "totalGMV": 16402.86,
+    "totalComm": 3881.89,
+    "avgComm": 23.67,
     "levelLabel": "L2",
     "productRank": "37",
     "cashBonus": 0,
@@ -5726,15 +5696,15 @@ const allShopData = [
     "tapGoalM": 10000,
     "tapLQ": 0,
     "tapGoalQ": 0,
-    "tapTotalTQ": 2892.12,
-    "totalSV": 51,
+    "tapTotalTQ": 2979.97,
+    "totalSV": 77,
     "totalTaP": 0,
     "totalLS": 0,
-    "totalCTR": 3.71,
-    "totalViews": 672171,
-    "totalSold": 503,
-    "tapGMV": 612.31,
-    "tapYTD": 41889.66,
+    "totalCTR": 3.76,
+    "totalViews": 873703,
+    "totalSold": 634,
+    "tapGMV": 700.16,
+    "tapYTD": 41977.51,
     "manager": "Genie",
     "joined": "Dec 2024",
     "tier": "Core",
@@ -5744,12 +5714,12 @@ const allShopData = [
     "tapMLabel": "",
     "tapLLabel": "",
     "livesLabel": "",
-    "agg_sv": 51,
+    "agg_sv": 77,
     "agg_tap": 0,
     "agg_ls": 0,
     "agg_views": 0,
-    "agg_sold": 503,
-    "gmvPace": 24154.47,
+    "agg_sold": 634,
+    "gmvPace": 25424.43,
     "historyMonths": [
       "Jun 2026",
       "Jul 2026",
@@ -5757,7 +5727,7 @@ const allShopData = [
       "Sep 2026",
       "Oct 2026",
       "Nov 2026",
-      "Dec 17"
+      "Dec 20"
     ],
     "commHistory": [
       6351.97,
@@ -5766,7 +5736,7 @@ const allShopData = [
       3784.19,
       1359.07,
       2664.86,
-      3063.97
+      3881.89
     ],
     "bonusHistory": [
       0,
@@ -5779,111 +5749,111 @@ const allShopData = [
     ]
   },
   {
-    "username": "theseasonaldiariess@gmail.com",
-    "email": "theseasonaldiariess@gmail.com",
-    "name": "Alyssa Sarzyniak",
-    "topLevel": "L4",
+    "username": "cassyedwards@ymail.com",
+    "email": "cassyedwards@ymail.com",
+    "name": "Cassy Edwards",
+    "topLevel": "L3",
     "accounts": [
       {
-        "handle": "seasonaldiariess",
-        "tiktokLink": "https://www.tiktok.com/@seasonaldiariess",
-        "sv": 106,
-        "tap": 0,
-        "tapGMV": 1238.58,
+        "handle": "cassymedwards_",
+        "tiktokLink": "https://www.tiktok.com/@cassymedwards_",
+        "sv": 108,
+        "tap": 2,
+        "tapGMV": 1509.84,
         "ls": 0,
         "liveHours": 0,
         "liveMinutes": 0,
-        "ctr": "1.41%",
+        "ctr": "2.49%",
         "views": 0,
-        "sold": 2988,
-        "gmv": 103475.64,
-        "commDollars": 14053.53,
+        "sold": 530,
+        "gmv": 16211.34,
+        "commDollars": 2706.43,
         "bonus": 0,
-        "gmvLM": 79210.66,
-        "gmvPace": 188690.87,
-        "commPct": "13.58%",
-        "tier": "Core",
+        "gmvLM": 35718.77,
+        "gmvPace": 25127.58,
+        "commPct": "16.69%",
+        "tier": "VIP",
         "acctRank": 1
       }
     ],
     "accountsHistory": [
       {
-        "handle": "seasonaldiariess",
+        "handle": "cassymedwards_",
         "gmv": [
-          68527.85,
-          63338.19,
-          70037.12,
-          46374.02,
-          62821.15,
-          79210.66,
-          103475.64
+          38341.98,
+          19108.01,
+          20121.8,
+          34910.46,
+          30597.46,
+          35718.77,
+          16211.34
         ],
         "tap": [
-          1547,
-          1390.93,
-          836.28,
-          1182.53,
-          909.04,
-          914.18,
-          1238.58
+          4631.7,
+          4453.18,
+          7965.89,
+          6861.06,
+          3728.25,
+          7974.17,
+          1509.84
         ],
         "comm": [
-          7402.93,
-          7492.68,
-          9100.52,
-          6057.43,
-          8854.86,
-          11702.41,
-          14053.53
+          5542.41,
+          3199.57,
+          3369.8,
+          5930.68,
+          5396.52,
+          6293.93,
+          2706.43
         ]
       }
     ],
     "tapHistory": [
-      1547,
-      1390.93,
-      836.28,
-      1182.53,
-      909.04,
-      914.18,
-      1238.58
+      4631.7,
+      4453.18,
+      7965.89,
+      6861.06,
+      3728.25,
+      7974.17,
+      1509.84
     ],
-    "points": 30,
-    "totalGMV": 103475.64,
-    "totalComm": 14053.53,
-    "avgComm": 13.58,
-    "levelLabel": "L4",
+    "points": 33,
+    "totalGMV": 16211.34,
+    "totalComm": 2706.43,
+    "avgComm": 16.69,
+    "levelLabel": "L3",
     "productRank": "38",
     "cashBonus": 0,
     "bonusMTD": 0,
-    "bonusYTD": 1050,
-    "tapLM": 914.18,
+    "bonusYTD": 5200,
+    "tapLM": 7974.17,
     "tapGoalM": 10000,
     "tapLQ": 0,
     "tapGoalQ": 0,
-    "tapTotalTQ": 3061.8,
-    "totalSV": 106,
-    "totalTaP": 0,
+    "tapTotalTQ": 13212.26,
+    "totalSV": 108,
+    "totalTaP": 2,
     "totalLS": 0,
-    "totalCTR": 1.41,
-    "totalViews": 4824747,
-    "totalSold": 2988,
-    "tapGMV": 1238.58,
-    "tapYTD": 24076.91,
-    "manager": "Genie",
-    "joined": "May 2025",
-    "tier": "Core",
+    "totalCTR": 2.49,
+    "totalViews": 308538,
+    "totalSold": 530,
+    "tapGMV": 1509.84,
+    "tapYTD": 80987.16,
+    "manager": "EMILEE",
+    "joined": "Jul 2024",
+    "tier": "VIP",
     "accts": "1",
     "score": 0,
     "detailsLabel": "",
     "tapMLabel": "",
     "tapLLabel": "",
     "livesLabel": "",
-    "agg_sv": 106,
-    "agg_tap": 0,
+    "agg_sv": 108,
+    "agg_tap": 2,
     "agg_ls": 0,
     "agg_views": 0,
-    "agg_sold": 2988,
-    "gmvPace": 188690.87,
+    "agg_sold": 530,
+    "gmvPace": 25127.58,
     "historyMonths": [
       "Jun 2026",
       "Jul 2026",
@@ -5891,19 +5861,19 @@ const allShopData = [
       "Sep 2026",
       "Oct 2026",
       "Nov 2026",
-      "Dec 17"
+      "Dec 20"
     ],
     "commHistory": [
-      7402.93,
-      7492.68,
-      9100.52,
-      6057.43,
-      8854.86,
-      11702.41,
-      14053.53
+      5542.41,
+      3199.57,
+      3369.8,
+      5930.68,
+      5396.52,
+      6293.93,
+      2706.43
     ],
     "bonusHistory": [
-      0,
+      1950,
       0,
       0,
       0,
@@ -5921,21 +5891,21 @@ const allShopData = [
       {
         "handle": "anastasiya_ray",
         "tiktokLink": "https://www.tiktok.com/@anastasiya_ray",
-        "sv": 493,
-        "tap": 11,
-        "tapGMV": 872,
+        "sv": 536,
+        "tap": 13,
+        "tapGMV": 916.98,
         "ls": 0,
         "liveHours": 0,
         "liveMinutes": 0,
-        "ctr": "2.87%",
+        "ctr": "2.83%",
         "views": 0,
-        "sold": 5908,
-        "gmv": 228621.99,
-        "commDollars": 26107.24,
+        "sold": 6370,
+        "gmv": 248964.66,
+        "commDollars": 28163.97,
         "bonus": 0,
         "gmvLM": 585345.56,
-        "gmvPace": 416898.92,
-        "commPct": "11.42%",
+        "gmvPace": 385895.22,
+        "commPct": "11.31%",
         "tier": "Select+",
         "acctRank": 1
       },
@@ -5948,15 +5918,15 @@ const allShopData = [
         "ls": 0,
         "liveHours": 0,
         "liveMinutes": 0,
-        "ctr": "4.24%",
+        "ctr": "4.11%",
         "views": 0,
-        "sold": 37,
-        "gmv": 1936.69,
-        "commDollars": 159.3,
+        "sold": 41,
+        "gmv": 2142.96,
+        "commDollars": 182.32,
         "bonus": 0,
         "gmvLM": 9598.78,
-        "gmvPace": 3531.61,
-        "commPct": "8.23%",
+        "gmvPace": 3321.59,
+        "commPct": "8.51%",
         "tier": "Select+",
         "acctRank": 1
       },
@@ -5965,19 +5935,19 @@ const allShopData = [
         "tiktokLink": "https://www.tiktok.com/@theraysfinds",
         "sv": 5,
         "tap": 0,
-        "tapGMV": 0,
+        "tapGMV": 40.08,
         "ls": 0,
         "liveHours": 0,
         "liveMinutes": 0,
-        "ctr": "1.94%",
+        "ctr": "1.87%",
         "views": 0,
-        "sold": 29,
-        "gmv": 1037.76,
-        "commDollars": 155.28,
+        "sold": 38,
+        "gmv": 1240.95,
+        "commDollars": 195.36,
         "bonus": 0,
         "gmvLM": 1615.79,
-        "gmvPace": 1892.39,
-        "commPct": "14.96%",
+        "gmvPace": 1923.47,
+        "commPct": "15.74%",
         "tier": "Select+",
         "acctRank": 1
       }
@@ -5992,7 +5962,7 @@ const allShopData = [
           202976.81,
           309306.35,
           585345.56,
-          228621.99
+          248964.66
         ],
         "tap": [
           3351.58,
@@ -6001,7 +5971,7 @@ const allShopData = [
           1510.81,
           1767.8,
           2477.56,
-          872
+          916.98
         ],
         "comm": [
           6048.64,
@@ -6010,7 +5980,7 @@ const allShopData = [
           24364.69,
           36403.81,
           72507.35,
-          26107.24
+          28163.97
         ]
       },
       {
@@ -6022,7 +5992,7 @@ const allShopData = [
           2861.7,
           2490.92,
           1615.79,
-          1037.76
+          1240.95
         ],
         "tap": [
           578.54,
@@ -6031,7 +6001,7 @@ const allShopData = [
           0,
           131.42,
           94,
-          0
+          40.08
         ],
         "comm": [
           1273.11,
@@ -6040,7 +6010,7 @@ const allShopData = [
           511.41,
           422.84,
           268.73,
-          155.28
+          195.36
         ]
       },
       {
@@ -6052,7 +6022,7 @@ const allShopData = [
           10106.82,
           8404.07,
           9598.78,
-          1936.69
+          2142.96
         ],
         "tap": [
           0,
@@ -6070,7 +6040,7 @@ const allShopData = [
           860.27,
           717.04,
           890.68,
-          159.3
+          182.32
         ]
       }
     ],
@@ -6081,12 +6051,12 @@ const allShopData = [
       1510.81,
       1899.22,
       2571.56,
-      872
+      957.0600000000001
     ],
-    "points": 30,
-    "totalGMV": 231596.44,
-    "totalComm": 26421.82,
-    "avgComm": 11.41,
+    "points": 33,
+    "totalGMV": 252348.57,
+    "totalComm": 28541.65,
+    "avgComm": 11.31,
     "levelLabel": "L6",
     "productRank": "39",
     "cashBonus": 0,
@@ -6096,15 +6066,15 @@ const allShopData = [
     "tapGoalM": 10000,
     "tapLQ": 0,
     "tapGoalQ": 0,
-    "tapTotalTQ": 5342.78,
-    "totalSV": 498,
-    "totalTaP": 11,
+    "tapTotalTQ": 5427.84,
+    "totalSV": 541,
+    "totalTaP": 13,
     "totalLS": 0,
-    "totalCTR": 3.02,
-    "totalViews": 5784192,
-    "totalSold": 5974,
-    "tapGMV": 872,
-    "tapYTD": 40565.85,
+    "totalCTR": 2.94,
+    "totalViews": 6254302,
+    "totalSold": 6449,
+    "tapGMV": 957.06,
+    "tapYTD": 40650.91,
     "manager": "LETICIA",
     "joined": "Oct 2024",
     "tier": "Select+",
@@ -6114,12 +6084,12 @@ const allShopData = [
     "tapMLabel": "",
     "tapLLabel": "",
     "livesLabel": "",
-    "agg_sv": 498,
-    "agg_tap": 11,
+    "agg_sv": 541,
+    "agg_tap": 13,
     "agg_ls": 0,
     "agg_views": 0,
-    "agg_sold": 5974,
-    "gmvPace": 416898.92,
+    "agg_sold": 6449,
+    "gmvPace": 385895.22,
     "historyMonths": [
       "Jun 2026",
       "Jul 2026",
@@ -6127,7 +6097,7 @@ const allShopData = [
       "Sep 2026",
       "Oct 2026",
       "Nov 2026",
-      "Dec 17"
+      "Dec 20"
     ],
     "commHistory": [
       8359.25,
@@ -6136,7 +6106,7 @@ const allShopData = [
       25736.37,
       37543.689999999995,
       73666.76,
-      26421.82
+      28541.65
     ],
     "bonusHistory": [
       0,
@@ -6149,111 +6119,111 @@ const allShopData = [
     ]
   },
   {
-    "username": "cassyedwards@ymail.com",
-    "email": "cassyedwards@ymail.com",
-    "name": "Cassy Edwards",
-    "topLevel": "L3",
+    "username": "theseasonaldiariess@gmail.com",
+    "email": "theseasonaldiariess@gmail.com",
+    "name": "Alyssa Sarzyniak",
+    "topLevel": "L4",
     "accounts": [
       {
-        "handle": "cassymedwards_",
-        "tiktokLink": "https://www.tiktok.com/@cassymedwards_",
-        "sv": 93,
-        "tap": 2,
-        "tapGMV": 1303.61,
+        "handle": "seasonaldiariess",
+        "tiktokLink": "https://www.tiktok.com/@seasonaldiariess",
+        "sv": 112,
+        "tap": 0,
+        "tapGMV": 1283.57,
         "ls": 0,
         "liveHours": 0,
         "liveMinutes": 0,
-        "ctr": "2.68%",
+        "ctr": "1.40%",
         "views": 0,
-        "sold": 457,
-        "gmv": 14101.67,
-        "commDollars": 2326.35,
+        "sold": 3181,
+        "gmv": 111272.41,
+        "commDollars": 15170.65,
         "bonus": 0,
-        "gmvLM": 35718.77,
-        "gmvPace": 25714.81,
-        "commPct": "16.50%",
-        "tier": "VIP",
+        "gmvLM": 79210.66,
+        "gmvPace": 172472.24,
+        "commPct": "13.63%",
+        "tier": "Core",
         "acctRank": 1
       }
     ],
     "accountsHistory": [
       {
-        "handle": "cassymedwards_",
+        "handle": "seasonaldiariess",
         "gmv": [
-          38341.98,
-          19108.01,
-          20121.8,
-          34910.46,
-          30597.46,
-          35718.77,
-          14101.67
+          68527.85,
+          63338.19,
+          70037.12,
+          46374.02,
+          62821.15,
+          79210.66,
+          111272.41
         ],
         "tap": [
-          4631.7,
-          4453.18,
-          7965.89,
-          6861.06,
-          3728.25,
-          7974.17,
-          1303.61
+          1547,
+          1390.93,
+          836.28,
+          1182.53,
+          909.04,
+          914.18,
+          1283.57
         ],
         "comm": [
-          5542.41,
-          3199.57,
-          3369.8,
-          5930.68,
-          5396.52,
-          6293.93,
-          2326.35
+          7402.93,
+          7492.68,
+          9100.52,
+          6057.43,
+          8854.86,
+          11702.41,
+          15170.65
         ]
       }
     ],
     "tapHistory": [
-      4631.7,
-      4453.18,
-      7965.89,
-      6861.06,
-      3728.25,
-      7974.17,
-      1303.61
+      1547,
+      1390.93,
+      836.28,
+      1182.53,
+      909.04,
+      914.18,
+      1283.57
     ],
-    "points": 29,
-    "totalGMV": 14101.67,
-    "totalComm": 2326.35,
-    "avgComm": 16.5,
-    "levelLabel": "L3",
+    "points": 31,
+    "totalGMV": 111272.41,
+    "totalComm": 15170.65,
+    "avgComm": 13.63,
+    "levelLabel": "L4",
     "productRank": "40",
     "cashBonus": 0,
     "bonusMTD": 0,
-    "bonusYTD": 5200,
-    "tapLM": 7974.17,
+    "bonusYTD": 1050,
+    "tapLM": 914.18,
     "tapGoalM": 10000,
     "tapLQ": 0,
     "tapGoalQ": 0,
-    "tapTotalTQ": 13006.03,
-    "totalSV": 93,
-    "totalTaP": 2,
+    "tapTotalTQ": 3106.79,
+    "totalSV": 112,
+    "totalTaP": 0,
     "totalLS": 0,
-    "totalCTR": 2.68,
-    "totalViews": 247927,
-    "totalSold": 457,
-    "tapGMV": 1303.61,
-    "tapYTD": 80780.93,
-    "manager": "EMILEE",
-    "joined": "Jul 2024",
-    "tier": "VIP",
+    "totalCTR": 1.4,
+    "totalViews": 5234302,
+    "totalSold": 3181,
+    "tapGMV": 1283.57,
+    "tapYTD": 24121.9,
+    "manager": "Genie",
+    "joined": "May 2025",
+    "tier": "Core",
     "accts": "1",
     "score": 0,
     "detailsLabel": "",
     "tapMLabel": "",
     "tapLLabel": "",
     "livesLabel": "",
-    "agg_sv": 93,
-    "agg_tap": 2,
+    "agg_sv": 112,
+    "agg_tap": 0,
     "agg_ls": 0,
     "agg_views": 0,
-    "agg_sold": 457,
-    "gmvPace": 25714.81,
+    "agg_sold": 3181,
+    "gmvPace": 172472.24,
     "historyMonths": [
       "Jun 2026",
       "Jul 2026",
@@ -6261,19 +6231,19 @@ const allShopData = [
       "Sep 2026",
       "Oct 2026",
       "Nov 2026",
-      "Dec 17"
+      "Dec 20"
     ],
     "commHistory": [
-      5542.41,
-      3199.57,
-      3369.8,
-      5930.68,
-      5396.52,
-      6293.93,
-      2326.35
+      7402.93,
+      7492.68,
+      9100.52,
+      6057.43,
+      8854.86,
+      11702.41,
+      15170.65
     ],
     "bonusHistory": [
-      1950,
+      0,
       0,
       0,
       0,
@@ -6291,21 +6261,21 @@ const allShopData = [
       {
         "handle": "southernlakemom",
         "tiktokLink": "https://www.tiktok.com/@southernlakemom",
-        "sv": 192,
+        "sv": 224,
         "tap": 1,
         "tapGMV": 742.07,
         "ls": 0,
         "liveHours": 0,
         "liveMinutes": 0,
-        "ctr": "3.29%",
+        "ctr": "3.33%",
         "views": 0,
-        "sold": 3880,
-        "gmv": 141662.73,
-        "commDollars": 15211.94,
+        "sold": 4250,
+        "gmv": 155080.06,
+        "commDollars": 16772.66,
         "bonus": 0,
         "gmvLM": 245417.87,
-        "gmvPace": 258326.15,
-        "commPct": "10.74%",
+        "gmvPace": 240374.09,
+        "commPct": "10.82%",
         "tier": "Core",
         "acctRank": 1
       }
@@ -6320,7 +6290,7 @@ const allShopData = [
           171242.47,
           181398.78,
           245417.87,
-          141662.73
+          155080.06
         ],
         "tap": [
           0,
@@ -6338,7 +6308,7 @@ const allShopData = [
           20274.88,
           21976.47,
           26825.99,
-          15211.94
+          16772.66
         ]
       }
     ],
@@ -6351,10 +6321,10 @@ const allShopData = [
       1290.4,
       742.07
     ],
-    "points": 28,
-    "totalGMV": 141662.73,
-    "totalComm": 15211.94,
-    "avgComm": 10.74,
+    "points": 29,
+    "totalGMV": 155080.06,
+    "totalComm": 16772.66,
+    "avgComm": 10.82,
     "levelLabel": "L5",
     "productRank": "41",
     "cashBonus": 0,
@@ -6365,12 +6335,12 @@ const allShopData = [
     "tapLQ": 0,
     "tapGoalQ": 0,
     "tapTotalTQ": 2796.9,
-    "totalSV": 192,
+    "totalSV": 224,
     "totalTaP": 1,
     "totalLS": 0,
-    "totalCTR": 3.29,
-    "totalViews": 2046039,
-    "totalSold": 3880,
+    "totalCTR": 3.33,
+    "totalViews": 2308414,
+    "totalSold": 4250,
     "tapGMV": 742.07,
     "tapYTD": 4684.61,
     "manager": "Genie",
@@ -6382,12 +6352,12 @@ const allShopData = [
     "tapMLabel": "",
     "tapLLabel": "",
     "livesLabel": "",
-    "agg_sv": 192,
+    "agg_sv": 224,
     "agg_tap": 1,
     "agg_ls": 0,
     "agg_views": 0,
-    "agg_sold": 3880,
-    "gmvPace": 258326.15,
+    "agg_sold": 4250,
+    "gmvPace": 240374.09,
     "historyMonths": [
       "Jun 2026",
       "Jul 2026",
@@ -6395,7 +6365,7 @@ const allShopData = [
       "Sep 2026",
       "Oct 2026",
       "Nov 2026",
-      "Dec 17"
+      "Dec 20"
     ],
     "commHistory": [
       19836.3,
@@ -6404,7 +6374,7 @@ const allShopData = [
       20274.88,
       21976.47,
       26825.99,
-      15211.94
+      16772.66
     ],
     "bonusHistory": [
       0,
@@ -6425,21 +6395,21 @@ const allShopData = [
       {
         "handle": "jaxandbrynco",
         "tiktokLink": "https://www.tiktok.com/@jaxandbrynco",
-        "sv": 59,
+        "sv": 74,
         "tap": 0,
-        "tapGMV": 597.7,
+        "tapGMV": 671.4,
         "ls": 0,
         "liveHours": 0,
         "liveMinutes": 0,
-        "ctr": "1.78%",
+        "ctr": "1.71%",
         "views": 0,
-        "sold": 4087,
-        "gmv": 98677.94,
-        "commDollars": 17624.22,
+        "sold": 4881,
+        "gmv": 117541.86,
+        "commDollars": 21280.16,
         "bonus": 0,
         "gmvLM": 176777.22,
-        "gmvPace": 179942.13,
-        "commPct": "17.86%",
+        "gmvPace": 182189.88,
+        "commPct": "18.10%",
         "tier": "Core",
         "acctRank": 1
       }
@@ -6454,7 +6424,7 @@ const allShopData = [
           133025.75,
           119051.67,
           176777.22,
-          98677.94
+          117541.86
         ],
         "tap": [
           4372.45,
@@ -6463,7 +6433,7 @@ const allShopData = [
           4758.28,
           3321.57,
           2508.66,
-          597.7
+          671.4
         ],
         "comm": [
           13027.69,
@@ -6472,7 +6442,7 @@ const allShopData = [
           24686.08,
           23002.27,
           33684.97,
-          17624.22
+          21280.16
         ]
       }
     ],
@@ -6483,12 +6453,12 @@ const allShopData = [
       4758.28,
       3321.57,
       2508.66,
-      597.7
+      671.4
     ],
-    "points": 24,
-    "totalGMV": 98677.94,
-    "totalComm": 17624.22,
-    "avgComm": 17.86,
+    "points": 27,
+    "totalGMV": 117541.86,
+    "totalComm": 21280.16,
+    "avgComm": 18.1,
     "levelLabel": "L5",
     "productRank": "42",
     "cashBonus": 0,
@@ -6498,15 +6468,15 @@ const allShopData = [
     "tapGoalM": 10000,
     "tapLQ": 0,
     "tapGoalQ": 0,
-    "tapTotalTQ": 6427.93,
-    "totalSV": 59,
+    "tapTotalTQ": 6501.63,
+    "totalSV": 74,
     "totalTaP": 0,
     "totalLS": 0,
-    "totalCTR": 1.78,
-    "totalViews": 4744253,
-    "totalSold": 4087,
-    "tapGMV": 597.7,
-    "tapYTD": 39045.43,
+    "totalCTR": 1.71,
+    "totalViews": 5944105,
+    "totalSold": 4881,
+    "tapGMV": 671.4,
+    "tapYTD": 39119.13,
     "manager": "Genie",
     "joined": "Jun 2025",
     "tier": "Core",
@@ -6516,12 +6486,12 @@ const allShopData = [
     "tapMLabel": "",
     "tapLLabel": "",
     "livesLabel": "",
-    "agg_sv": 59,
+    "agg_sv": 74,
     "agg_tap": 0,
     "agg_ls": 0,
     "agg_views": 0,
-    "agg_sold": 4087,
-    "gmvPace": 179942.13,
+    "agg_sold": 4881,
+    "gmvPace": 182189.88,
     "historyMonths": [
       "Jun 2026",
       "Jul 2026",
@@ -6529,7 +6499,7 @@ const allShopData = [
       "Sep 2026",
       "Oct 2026",
       "Nov 2026",
-      "Dec 17"
+      "Dec 20"
     ],
     "commHistory": [
       13027.69,
@@ -6538,7 +6508,7 @@ const allShopData = [
       24686.08,
       23002.27,
       33684.97,
-      17624.22
+      21280.16
     ],
     "bonusHistory": [
       4550,
@@ -6551,111 +6521,111 @@ const allShopData = [
     ]
   },
   {
-    "username": "baileysoliver0307@gmail.com",
-    "email": "baileysoliver0307@gmail.com",
-    "name": "Bailey Oliver",
-    "topLevel": "L5",
+    "username": "colleen@elementalsocials.com",
+    "email": "colleen@elementalsocials.com",
+    "name": "Colleen Fusco",
+    "topLevel": "L2",
     "accounts": [
       {
-        "handle": "baileyyoliverr",
-        "tiktokLink": "https://www.tiktok.com/@baileyyoliverr",
-        "sv": 135,
-        "tap": 6,
-        "tapGMV": 1104.03,
+        "handle": "colleen_fusco",
+        "tiktokLink": "https://www.tiktok.com/@colleen_fusco",
+        "sv": 110,
+        "tap": 13,
+        "tapGMV": 1086.55,
         "ls": 0,
         "liveHours": 0,
         "liveMinutes": 0,
-        "ctr": "3.35%",
+        "ctr": "3.19%",
         "views": 0,
-        "sold": 1705,
-        "gmv": 56492.34,
-        "commDollars": 6843.07,
+        "sold": 562,
+        "gmv": 11824.39,
+        "commDollars": 2289.36,
         "bonus": 0,
-        "gmvLM": 161340.01,
-        "gmvPace": 103015.44,
-        "commPct": "12.11%",
-        "tier": "VIP",
+        "gmvLM": 24749.43,
+        "gmvPace": 18327.8,
+        "commPct": "19.36%",
+        "tier": "Talent",
         "acctRank": 1
       }
     ],
     "accountsHistory": [
       {
-        "handle": "baileyyoliverr",
+        "handle": "colleen_fusco",
         "gmv": [
-          74772.77,
-          62594.96,
-          88650.47,
-          99174.69,
-          126937.53,
-          161340.01,
-          56492.34
+          69999.12,
+          40589.11,
+          20337.9,
+          11551.74,
+          14700.93,
+          24749.43,
+          11824.39
         ],
         "tap": [
-          4877.72,
-          5314.35,
-          6130.02,
-          3479.57,
-          3554.12,
-          6071.01,
-          1104.03
+          40955.74,
+          5016.92,
+          4193.58,
+          2501.03,
+          2541.21,
+          2973.25,
+          1086.55
         ],
         "comm": [
-          10153.18,
-          8270.35,
-          10734.52,
-          11918.18,
-          15986.39,
-          21444.69,
-          6843.07
+          16350.16,
+          7545.56,
+          3254.27,
+          2033.55,
+          2893.75,
+          4728.22,
+          2289.36
         ]
       }
     ],
     "tapHistory": [
-      4877.72,
-      5314.35,
-      6130.02,
-      3479.57,
-      3554.12,
-      6071.01,
-      1104.03
+      40955.74,
+      5016.92,
+      4193.58,
+      2501.03,
+      2541.21,
+      2973.25,
+      1086.55
     ],
-    "points": 22,
-    "totalGMV": 56492.34,
-    "totalComm": 6843.07,
-    "avgComm": 12.11,
-    "levelLabel": "L5",
+    "points": 25,
+    "totalGMV": 11824.39,
+    "totalComm": 2289.36,
+    "avgComm": 19.36,
+    "levelLabel": "L2",
     "productRank": "43",
     "cashBonus": 0,
     "bonusMTD": 0,
     "bonusYTD": 500,
-    "tapLM": 6071.01,
+    "tapLM": 2973.25,
     "tapGoalM": 10000,
     "tapLQ": 0,
     "tapGoalQ": 0,
-    "tapTotalTQ": 10729.16,
-    "totalSV": 135,
-    "totalTaP": 6,
+    "tapTotalTQ": 6601.01,
+    "totalSV": 110,
+    "totalTaP": 13,
     "totalLS": 0,
-    "totalCTR": 3.35,
-    "totalViews": 1095237,
-    "totalSold": 1705,
-    "tapGMV": 1104.03,
-    "tapYTD": 37066.81,
+    "totalCTR": 3.19,
+    "totalViews": 368095,
+    "totalSold": 562,
+    "tapGMV": 1086.55,
+    "tapYTD": 137707.32,
     "manager": "EMILEE",
-    "joined": "Oct 2025",
-    "tier": "VIP",
+    "joined": "Jan 2024",
+    "tier": "Talent",
     "accts": "1",
     "score": 0,
     "detailsLabel": "",
     "tapMLabel": "",
     "tapLLabel": "",
     "livesLabel": "",
-    "agg_sv": 135,
-    "agg_tap": 6,
+    "agg_sv": 110,
+    "agg_tap": 13,
     "agg_ls": 0,
     "agg_views": 0,
-    "agg_sold": 1705,
-    "gmvPace": 103015.44,
+    "agg_sold": 562,
+    "gmvPace": 18327.8,
     "historyMonths": [
       "Jun 2026",
       "Jul 2026",
@@ -6663,19 +6633,19 @@ const allShopData = [
       "Sep 2026",
       "Oct 2026",
       "Nov 2026",
-      "Dec 17"
+      "Dec 20"
     ],
     "commHistory": [
-      10153.18,
-      8270.35,
-      10734.52,
-      11918.18,
-      15986.39,
-      21444.69,
-      6843.07
+      16350.16,
+      7545.56,
+      3254.27,
+      2033.55,
+      2893.75,
+      4728.22,
+      2289.36
     ],
     "bonusHistory": [
-      0,
+      500,
       0,
       0,
       0,
@@ -6693,21 +6663,21 @@ const allShopData = [
       {
         "handle": "livingwith.lindsay",
         "tiktokLink": "https://www.tiktok.com/@livingwith.lindsay",
-        "sv": 81,
+        "sv": 97,
         "tap": 0,
         "tapGMV": 0,
         "ls": 0,
         "liveHours": 0,
         "liveMinutes": 0,
-        "ctr": "3.50%",
+        "ctr": "3.46%",
         "views": 0,
-        "sold": 4654,
-        "gmv": 187725.66,
-        "commDollars": 19662.26,
+        "sold": 5315,
+        "gmv": 209378.37,
+        "commDollars": 21879.7,
         "bonus": 0,
         "gmvLM": 358115.22,
-        "gmvPace": 342323.26,
-        "commPct": "10.47%",
+        "gmvPace": 324536.47,
+        "commPct": "10.45%",
         "tier": "Talent",
         "acctRank": 1
       },
@@ -6720,15 +6690,15 @@ const allShopData = [
         "ls": 0,
         "liveHours": 0,
         "liveMinutes": 0,
-        "ctr": "3.21%",
+        "ctr": "3.20%",
         "views": 0,
-        "sold": 940,
-        "gmv": 19588.02,
-        "commDollars": 2419.37,
+        "sold": 990,
+        "gmv": 20972.73,
+        "commDollars": 2573.01,
         "bonus": 0,
         "gmvLM": 22324.67,
-        "gmvPace": 35719.33,
-        "commPct": "12.35%",
+        "gmvPace": 32507.73,
+        "commPct": "12.27%",
         "tier": "Talent",
         "acctRank": 1
       },
@@ -6741,15 +6711,15 @@ const allShopData = [
         "ls": 0,
         "liveHours": 0,
         "liveMinutes": 0,
-        "ctr": "2.26%",
+        "ctr": "2.17%",
         "views": 0,
-        "sold": 23,
-        "gmv": 1014.09,
-        "commDollars": 81.28,
+        "sold": 28,
+        "gmv": 1217.79,
+        "commDollars": 95.54,
         "bonus": 0,
         "gmvLM": 1313.76,
-        "gmvPace": 1849.22,
-        "commPct": "8.02%",
+        "gmvPace": 1887.57,
+        "commPct": "7.85%",
         "tier": "Talent",
         "acctRank": 1
       }
@@ -6764,7 +6734,7 @@ const allShopData = [
           220960.06,
           258052.84,
           358115.22,
-          187725.66
+          209378.37
         ],
         "tap": [
           0,
@@ -6782,7 +6752,7 @@ const allShopData = [
           23487.28,
           26826.61,
           38194.57,
-          19662.26
+          21879.7
         ]
       },
       {
@@ -6794,7 +6764,7 @@ const allShopData = [
           17325.89,
           37262.46,
           22324.67,
-          19588.02
+          20972.73
         ],
         "tap": [
           0,
@@ -6812,7 +6782,7 @@ const allShopData = [
           2030.75,
           4292.64,
           2778.34,
-          2419.37
+          2573.01
         ]
       },
       {
@@ -6824,7 +6794,7 @@ const allShopData = [
           2523.52,
           1570.86,
           1313.76,
-          1014.09
+          1217.79
         ],
         "tap": [
           0,
@@ -6842,7 +6812,7 @@ const allShopData = [
           201.58,
           141,
           110.59,
-          81.28
+          95.54
         ]
       }
     ],
@@ -6855,10 +6825,10 @@ const allShopData = [
       0,
       0
     ],
-    "points": 22,
-    "totalGMV": 208327.77,
-    "totalComm": 22162.91,
-    "avgComm": 10.64,
+    "points": 25,
+    "totalGMV": 231568.89,
+    "totalComm": 24548.25,
+    "avgComm": 10.6,
     "levelLabel": "L5",
     "productRank": "44",
     "cashBonus": 0,
@@ -6869,12 +6839,12 @@ const allShopData = [
     "tapLQ": 0,
     "tapGoalQ": 0,
     "tapTotalTQ": 0,
-    "totalSV": 84,
+    "totalSV": 100,
     "totalTaP": 0,
     "totalLS": 0,
-    "totalCTR": 2.99,
-    "totalViews": 3459802,
-    "totalSold": 5617,
+    "totalCTR": 2.94,
+    "totalViews": 3985425,
+    "totalSold": 6333,
     "tapGMV": 0,
     "tapYTD": 96.58,
     "manager": "EMILEE",
@@ -6886,12 +6856,12 @@ const allShopData = [
     "tapMLabel": "",
     "tapLLabel": "",
     "livesLabel": "",
-    "agg_sv": 84,
+    "agg_sv": 100,
     "agg_tap": 0,
     "agg_ls": 0,
     "agg_views": 0,
-    "agg_sold": 5617,
-    "gmvPace": 342323.26,
+    "agg_sold": 6333,
+    "gmvPace": 324536.47,
     "historyMonths": [
       "Jun 2026",
       "Jul 2026",
@@ -6899,7 +6869,7 @@ const allShopData = [
       "Sep 2026",
       "Oct 2026",
       "Nov 2026",
-      "Dec 17"
+      "Dec 20"
     ],
     "commHistory": [
       0,
@@ -6908,460 +6878,7 @@ const allShopData = [
       25719.61,
       31260.25,
       41083.5,
-      22162.909999999996
-    ],
-    "bonusHistory": [
-      0,
-      0,
-      0,
-      0,
-      0,
-      0,
-      0
-    ]
-  },
-  {
-    "username": "colleen@elementalsocials.com",
-    "email": "colleen@elementalsocials.com",
-    "name": "Colleen Fusco",
-    "topLevel": "L2",
-    "accounts": [
-      {
-        "handle": "colleen_fusco",
-        "tiktokLink": "https://www.tiktok.com/@colleen_fusco",
-        "sv": 106,
-        "tap": 13,
-        "tapGMV": 853.71,
-        "ls": 0,
-        "liveHours": 0,
-        "liveMinutes": 0,
-        "ctr": "3.23%",
-        "views": 0,
-        "sold": 490,
-        "gmv": 10474.11,
-        "commDollars": 1990.27,
-        "bonus": 0,
-        "gmvLM": 24749.43,
-        "gmvPace": 19099.85,
-        "commPct": "19.00%",
-        "tier": "Talent",
-        "acctRank": 1
-      }
-    ],
-    "accountsHistory": [
-      {
-        "handle": "colleen_fusco",
-        "gmv": [
-          69999.12,
-          40589.11,
-          20337.9,
-          11551.74,
-          14700.93,
-          24749.43,
-          10474.11
-        ],
-        "tap": [
-          40955.74,
-          5016.92,
-          4193.58,
-          2501.03,
-          2541.21,
-          2973.25,
-          853.71
-        ],
-        "comm": [
-          16350.16,
-          7545.56,
-          3254.27,
-          2033.55,
-          2893.75,
-          4728.22,
-          1990.27
-        ]
-      }
-    ],
-    "tapHistory": [
-      40955.74,
-      5016.92,
-      4193.58,
-      2501.03,
-      2541.21,
-      2973.25,
-      853.71
-    ],
-    "points": 21,
-    "totalGMV": 10474.11,
-    "totalComm": 1990.27,
-    "avgComm": 19,
-    "levelLabel": "L2",
-    "productRank": "45",
-    "cashBonus": 0,
-    "bonusMTD": 0,
-    "bonusYTD": 500,
-    "tapLM": 2973.25,
-    "tapGoalM": 10000,
-    "tapLQ": 0,
-    "tapGoalQ": 0,
-    "tapTotalTQ": 6368.17,
-    "totalSV": 106,
-    "totalTaP": 13,
-    "totalLS": 0,
-    "totalCTR": 3.23,
-    "totalViews": 319458,
-    "totalSold": 490,
-    "tapGMV": 853.71,
-    "tapYTD": 137474.48,
-    "manager": "EMILEE",
-    "joined": "Jan 2024",
-    "tier": "Talent",
-    "accts": "1",
-    "score": 0,
-    "detailsLabel": "",
-    "tapMLabel": "",
-    "tapLLabel": "",
-    "livesLabel": "",
-    "agg_sv": 106,
-    "agg_tap": 13,
-    "agg_ls": 0,
-    "agg_views": 0,
-    "agg_sold": 490,
-    "gmvPace": 19099.85,
-    "historyMonths": [
-      "Jun 2026",
-      "Jul 2026",
-      "Aug 2026",
-      "Sep 2026",
-      "Oct 2026",
-      "Nov 2026",
-      "Dec 17"
-    ],
-    "commHistory": [
-      16350.16,
-      7545.56,
-      3254.27,
-      2033.55,
-      2893.75,
-      4728.22,
-      1990.27
-    ],
-    "bonusHistory": [
-      500,
-      0,
-      0,
-      0,
-      0,
-      0,
-      0
-    ]
-  },
-  {
-    "username": "contact@jennamediaco.com",
-    "email": "contact@jennamediaco.com",
-    "name": "Jenna Libman",
-    "topLevel": "L3",
-    "accounts": [
-      {
-        "handle": "little__j",
-        "tiktokLink": "https://www.tiktok.com/@little__j",
-        "sv": 138,
-        "tap": 5,
-        "tapGMV": 934.38,
-        "ls": 0,
-        "liveHours": 0,
-        "liveMinutes": 0,
-        "ctr": "3.02%",
-        "views": 0,
-        "sold": 254,
-        "gmv": 14307.7,
-        "commDollars": 1770.1,
-        "bonus": 0,
-        "gmvLM": 41497.41,
-        "gmvPace": 26090.51,
-        "commPct": "12.37%",
-        "tier": "Core",
-        "acctRank": 1
-      }
-    ],
-    "accountsHistory": [
-      {
-        "handle": "little__j",
-        "gmv": [
-          26537.28,
-          37762.28,
-          60757.11,
-          46012.92,
-          37692.1,
-          41497.41,
-          14307.7
-        ],
-        "tap": [
-          96.76,
-          0,
-          31.9,
-          214.84,
-          855.78,
-          93.31,
-          934.38
-        ],
-        "comm": [
-          3821.23,
-          5289.9,
-          6759.44,
-          5102.36,
-          4128.7,
-          5462.05,
-          1770.1
-        ]
-      }
-    ],
-    "tapHistory": [
-      96.76,
-      0,
-      31.9,
-      214.84,
-      855.78,
-      93.31,
-      934.38
-    ],
-    "points": 21,
-    "totalGMV": 14307.7,
-    "totalComm": 1770.1,
-    "avgComm": 12.37,
-    "levelLabel": "L3",
-    "productRank": "46",
-    "cashBonus": 0,
-    "bonusMTD": 0,
-    "bonusYTD": 0,
-    "tapLM": 93.31,
-    "tapGoalM": 10000,
-    "tapLQ": 0,
-    "tapGoalQ": 0,
-    "tapTotalTQ": 1883.47,
-    "totalSV": 138,
-    "totalTaP": 5,
-    "totalLS": 0,
-    "totalCTR": 3.02,
-    "totalViews": 444916,
-    "totalSold": 254,
-    "tapGMV": 934.38,
-    "tapYTD": 3227.52,
-    "manager": "Genie",
-    "joined": "Oct 2024",
-    "tier": "Core",
-    "accts": "1",
-    "score": 0,
-    "detailsLabel": "",
-    "tapMLabel": "",
-    "tapLLabel": "",
-    "livesLabel": "",
-    "agg_sv": 138,
-    "agg_tap": 5,
-    "agg_ls": 0,
-    "agg_views": 0,
-    "agg_sold": 254,
-    "gmvPace": 26090.51,
-    "historyMonths": [
-      "Jun 2026",
-      "Jul 2026",
-      "Aug 2026",
-      "Sep 2026",
-      "Oct 2026",
-      "Nov 2026",
-      "Dec 17"
-    ],
-    "commHistory": [
-      3821.23,
-      5289.9,
-      6759.44,
-      5102.36,
-      4128.7,
-      5462.05,
-      1770.1
-    ],
-    "bonusHistory": [
-      0,
-      0,
-      0,
-      0,
-      0,
-      0,
-      0
-    ]
-  },
-  {
-    "username": "kristinadunn711@gmail.com",
-    "email": "kristinadunn711@gmail.com",
-    "name": "Kristina Dunn",
-    "topLevel": "L5",
-    "accounts": [
-      {
-        "handle": "kristinadunnn",
-        "tiktokLink": "https://www.tiktok.com/@kristinadunnn",
-        "sv": 122,
-        "tap": 1,
-        "tapGMV": 17.73,
-        "ls": 0,
-        "liveHours": 0,
-        "liveMinutes": 0,
-        "ctr": "2.10%",
-        "views": 0,
-        "sold": 1599,
-        "gmv": 52726.41,
-        "commDollars": 6736.53,
-        "bonus": 0,
-        "gmvLM": 114502.03,
-        "gmvPace": 96148.16,
-        "commPct": "12.78%",
-        "tier": "Select",
-        "acctRank": 1
-      },
-      {
-        "handle": "kristinanicoletall",
-        "tiktokLink": "https://www.tiktok.com/@kristinanicoletall",
-        "sv": 127,
-        "tap": 1,
-        "tapGMV": 390.76,
-        "ls": 0,
-        "liveHours": 0,
-        "liveMinutes": 0,
-        "ctr": "3.14%",
-        "views": 0,
-        "sold": 2019,
-        "gmv": 65287.56,
-        "commDollars": 8883.88,
-        "bonus": 0,
-        "gmvLM": 163104.27,
-        "gmvPace": 119053.79,
-        "commPct": "13.61%",
-        "tier": "Select",
-        "acctRank": 1
-      }
-    ],
-    "accountsHistory": [
-      {
-        "handle": "kristinadunnn",
-        "gmv": [
-          149069.75,
-          133398.34,
-          129247.42,
-          142757.23,
-          178197.47,
-          114502.03,
-          52726.41
-        ],
-        "tap": [
-          370.41,
-          384.67,
-          133.99,
-          0,
-          65.27,
-          0,
-          17.73
-        ],
-        "comm": [
-          23277.17,
-          20508.65,
-          17601.15,
-          19291.36,
-          26680.35,
-          15387.99,
-          6736.53
-        ]
-      },
-      {
-        "handle": "kristinanicoletall",
-        "gmv": [
-          313015.17,
-          178578.56,
-          163590.48,
-          163377.8,
-          173376.86,
-          163104.27,
-          65287.56
-        ],
-        "tap": [
-          0,
-          0,
-          0,
-          229.94,
-          503.06,
-          1078.31,
-          390.76
-        ],
-        "comm": [
-          48923.7,
-          27693.77,
-          24214.98,
-          23631.68,
-          27314.2,
-          25077.12,
-          8883.88
-        ]
-      }
-    ],
-    "tapHistory": [
-      370.41,
-      384.67,
-      133.99,
-      229.94,
-      568.33,
-      1078.31,
-      408.49
-    ],
-    "points": 21,
-    "totalGMV": 118013.97,
-    "totalComm": 15620.41,
-    "avgComm": 13.24,
-    "levelLabel": "L5",
-    "productRank": "47",
-    "cashBonus": 0,
-    "bonusMTD": 0,
-    "bonusYTD": 300,
-    "tapLM": 1078.31,
-    "tapGoalM": 10000,
-    "tapLQ": 0,
-    "tapGoalQ": 0,
-    "tapTotalTQ": 2055.13,
-    "totalSV": 249,
-    "totalTaP": 2,
-    "totalLS": 0,
-    "totalCTR": 2.62,
-    "totalViews": 4878537,
-    "totalSold": 3618,
-    "tapGMV": 408.49,
-    "tapYTD": 8810.91,
-    "manager": "LETICIA",
-    "joined": "May 2024",
-    "tier": "Select",
-    "accts": "2",
-    "score": 0,
-    "detailsLabel": "",
-    "tapMLabel": "",
-    "tapLLabel": "",
-    "livesLabel": "",
-    "agg_sv": 249,
-    "agg_tap": 2,
-    "agg_ls": 0,
-    "agg_views": 0,
-    "agg_sold": 3618,
-    "gmvPace": 96148.16,
-    "historyMonths": [
-      "Jun 2026",
-      "Jul 2026",
-      "Aug 2026",
-      "Sep 2026",
-      "Oct 2026",
-      "Nov 2026",
-      "Dec 17"
-    ],
-    "commHistory": [
-      72200.87,
-      48202.42,
-      41816.130000000005,
-      42923.04,
-      53994.55,
-      40465.11,
-      15620.41
+      24548.25
     ],
     "bonusHistory": [
       0,
@@ -7382,42 +6899,42 @@ const allShopData = [
       {
         "handle": "ashleyorganic",
         "tiktokLink": "https://www.tiktok.com/@ashleyorganic",
-        "sv": 105,
-        "tap": 0,
-        "tapGMV": 144.48,
+        "sv": 118,
+        "tap": 2,
+        "tapGMV": 195,
         "ls": 0,
         "liveHours": 0,
         "liveMinutes": 0,
-        "ctr": "2.34%",
+        "ctr": "2.35%",
         "views": 0,
-        "sold": 1603,
-        "gmv": 87022.5,
-        "commDollars": 10295.15,
+        "sold": 1813,
+        "gmv": 97659.13,
+        "commDollars": 11493.03,
         "bonus": 0,
         "gmvLM": 145935.86,
-        "gmvPace": 158688.09,
-        "commPct": "11.83%",
+        "gmvPace": 151371.65,
+        "commPct": "11.77%",
         "tier": "Select",
         "acctRank": 1
       },
       {
         "handle": "ashleyorganicedits",
         "tiktokLink": "https://www.tiktok.com/@ashleyorganicedits",
-        "sv": 65,
+        "sv": 76,
         "tap": 0,
         "tapGMV": 94.79,
         "ls": 0,
         "liveHours": 0,
         "liveMinutes": 0,
-        "ctr": "2.95%",
+        "ctr": "2.89%",
         "views": 0,
-        "sold": 2227,
-        "gmv": 46155.09,
-        "commDollars": 6205.85,
+        "sold": 2370,
+        "gmv": 52266.83,
+        "commDollars": 7146.06,
         "bonus": 0,
         "gmvLM": 74082.55,
-        "gmvPace": 84165.16,
-        "commPct": "13.45%",
+        "gmvPace": 81013.59,
+        "commPct": "13.67%",
         "tier": "Select",
         "acctRank": 1
       }
@@ -7432,7 +6949,7 @@ const allShopData = [
           104440.58,
           86535.43,
           145935.86,
-          87022.5
+          97659.13
         ],
         "tap": [
           1917.27,
@@ -7441,7 +6958,7 @@ const allShopData = [
           573.84,
           1375.42,
           723.2,
-          144.48
+          195
         ],
         "comm": [
           21836.96,
@@ -7450,7 +6967,7 @@ const allShopData = [
           11970.37,
           9662.93,
           17207.84,
-          10295.15
+          11493.03
         ]
       },
       {
@@ -7462,7 +6979,7 @@ const allShopData = [
           35160.25,
           39537.5,
           74082.55,
-          46155.09
+          52266.83
         ],
         "tap": [
           931.98,
@@ -7480,7 +6997,7 @@ const allShopData = [
           5194.92,
           6363.2,
           11108.05,
-          6205.85
+          7146.06
         ]
       }
     ],
@@ -7491,14 +7008,14 @@ const allShopData = [
       2088.26,
       3091.5,
       2221.3199999999997,
-      239.26999999999998
+      289.79
     ],
-    "points": 20,
-    "totalGMV": 133177.59,
-    "totalComm": 16501,
-    "avgComm": 12.39,
+    "points": 23,
+    "totalGMV": 149925.96,
+    "totalComm": 18639.09,
+    "avgComm": 12.43,
     "levelLabel": "L4",
-    "productRank": "48",
+    "productRank": "45",
     "cashBonus": 0,
     "bonusMTD": 0,
     "bonusYTD": 6550,
@@ -7506,15 +7023,15 @@ const allShopData = [
     "tapGoalM": 10000,
     "tapLQ": 0,
     "tapGoalQ": 0,
-    "tapTotalTQ": 5552.09,
-    "totalSV": 170,
-    "totalTaP": 0,
+    "tapTotalTQ": 5602.61,
+    "totalSV": 194,
+    "totalTaP": 2,
     "totalLS": 0,
-    "totalCTR": 2.65,
-    "totalViews": 3290633,
-    "totalSold": 3830,
-    "tapGMV": 239.27,
-    "tapYTD": 44381.49,
+    "totalCTR": 2.62,
+    "totalViews": 3719723,
+    "totalSold": 4183,
+    "tapGMV": 289.79,
+    "tapYTD": 44432.01,
     "manager": "EMILEE",
     "joined": "Mar 2024",
     "tier": "Select",
@@ -7524,12 +7041,12 @@ const allShopData = [
     "tapMLabel": "",
     "tapLLabel": "",
     "livesLabel": "",
-    "agg_sv": 170,
-    "agg_tap": 0,
+    "agg_sv": 194,
+    "agg_tap": 2,
     "agg_ls": 0,
     "agg_views": 0,
-    "agg_sold": 3830,
-    "gmvPace": 158688.09,
+    "agg_sold": 4183,
+    "gmvPace": 151371.65,
     "historyMonths": [
       "Jun 2026",
       "Jul 2026",
@@ -7537,7 +7054,7 @@ const allShopData = [
       "Sep 2026",
       "Oct 2026",
       "Nov 2026",
-      "Dec 17"
+      "Dec 20"
     ],
     "commHistory": [
       26768.379999999997,
@@ -7546,7 +7063,7 @@ const allShopData = [
       17165.29,
       16026.130000000001,
       28315.89,
-      16501
+      18639.09
     ],
     "bonusHistory": [
       1600,
@@ -7559,111 +7076,111 @@ const allShopData = [
     ]
   },
   {
-    "username": "deniece.bayan@gmail.com",
-    "email": "deniece.bayan@gmail.com",
-    "name": "Deniece Hawkins",
+    "username": "baileysoliver0307@gmail.com",
+    "email": "baileysoliver0307@gmail.com",
+    "name": "Bailey Oliver",
     "topLevel": "L5",
     "accounts": [
       {
-        "handle": "deniece0110",
-        "tiktokLink": "https://www.tiktok.com/@deniece0110",
-        "sv": 283,
-        "tap": 0,
-        "tapGMV": 0,
+        "handle": "baileyyoliverr",
+        "tiktokLink": "https://www.tiktok.com/@baileyyoliverr",
+        "sv": 156,
+        "tap": 6,
+        "tapGMV": 1139.12,
         "ls": 0,
         "liveHours": 0,
         "liveMinutes": 0,
-        "ctr": "3.23%",
+        "ctr": "3.21%",
         "views": 0,
-        "sold": 7129,
-        "gmv": 181154.95,
-        "commDollars": 20420.54,
+        "sold": 1995,
+        "gmv": 65003.71,
+        "commDollars": 7981.62,
         "bonus": 0,
-        "gmvLM": 272461.28,
-        "gmvPace": 330341.38,
-        "commPct": "11.27%",
-        "tier": "Core",
+        "gmvLM": 161340.01,
+        "gmvPace": 100755.75,
+        "commPct": "12.28%",
+        "tier": "VIP",
         "acctRank": 1
       }
     ],
     "accountsHistory": [
       {
-        "handle": "deniece0110",
+        "handle": "baileyyoliverr",
         "gmv": [
-          40060.38,
-          138303.81,
-          256103.55,
-          300337.13,
-          236923.93,
-          272461.28,
-          181154.95
+          74772.77,
+          62594.96,
+          88650.47,
+          99174.69,
+          126937.53,
+          161340.01,
+          65003.71
         ],
         "tap": [
-          534.98,
-          3657.16,
-          775.23,
-          174.09,
-          44.39,
-          0,
-          0
+          4877.72,
+          5314.35,
+          6130.02,
+          3479.57,
+          3554.12,
+          6071.01,
+          1139.12
         ],
         "comm": [
-          5070.68,
-          17011.65,
-          27815.94,
-          33119.37,
-          25219.97,
-          30869.85,
-          20420.54
+          10153.18,
+          8270.35,
+          10734.52,
+          11918.18,
+          15986.39,
+          21444.69,
+          7981.62
         ]
       }
     ],
     "tapHistory": [
-      534.98,
-      3657.16,
-      775.23,
-      174.09,
-      44.39,
-      0,
-      0
+      4877.72,
+      5314.35,
+      6130.02,
+      3479.57,
+      3554.12,
+      6071.01,
+      1139.12
     ],
-    "points": 19,
-    "totalGMV": 181154.95,
-    "totalComm": 20420.54,
-    "avgComm": 11.27,
+    "points": 23,
+    "totalGMV": 65003.71,
+    "totalComm": 7981.62,
+    "avgComm": 12.28,
     "levelLabel": "L5",
-    "productRank": "49",
+    "productRank": "46",
     "cashBonus": 0,
     "bonusMTD": 0,
-    "bonusYTD": 0,
-    "tapLM": 0,
+    "bonusYTD": 500,
+    "tapLM": 6071.01,
     "tapGoalM": 10000,
     "tapLQ": 0,
     "tapGoalQ": 0,
-    "tapTotalTQ": 44.39,
-    "totalSV": 283,
-    "totalTaP": 0,
+    "tapTotalTQ": 10764.25,
+    "totalSV": 156,
+    "totalTaP": 6,
     "totalLS": 0,
-    "totalCTR": 3.23,
-    "totalViews": 5721392,
-    "totalSold": 7129,
-    "tapGMV": 0,
-    "tapYTD": 5185.85,
-    "manager": "Genie",
-    "joined": "Jun 2026",
-    "tier": "Core",
+    "totalCTR": 3.21,
+    "totalViews": 1352731,
+    "totalSold": 1995,
+    "tapGMV": 1139.12,
+    "tapYTD": 37101.9,
+    "manager": "EMILEE",
+    "joined": "Oct 2025",
+    "tier": "VIP",
     "accts": "1",
     "score": 0,
     "detailsLabel": "",
     "tapMLabel": "",
     "tapLLabel": "",
     "livesLabel": "",
-    "agg_sv": 283,
-    "agg_tap": 0,
+    "agg_sv": 156,
+    "agg_tap": 6,
     "agg_ls": 0,
     "agg_views": 0,
-    "agg_sold": 7129,
-    "gmvPace": 330341.38,
+    "agg_sold": 1995,
+    "gmvPace": 100755.75,
     "historyMonths": [
       "Jun 2026",
       "Jul 2026",
@@ -7671,16 +7188,335 @@ const allShopData = [
       "Sep 2026",
       "Oct 2026",
       "Nov 2026",
-      "Dec 17"
+      "Dec 20"
     ],
     "commHistory": [
-      5070.68,
-      17011.65,
-      27815.94,
-      33119.37,
-      25219.97,
-      30869.85,
-      20420.54
+      10153.18,
+      8270.35,
+      10734.52,
+      11918.18,
+      15986.39,
+      21444.69,
+      7981.62
+    ],
+    "bonusHistory": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "username": "contact@jennamediaco.com",
+    "email": "contact@jennamediaco.com",
+    "name": "Jenna Libman",
+    "topLevel": "L3",
+    "accounts": [
+      {
+        "handle": "little__j",
+        "tiktokLink": "https://www.tiktok.com/@little__j",
+        "sv": 170,
+        "tap": 5,
+        "tapGMV": 1031.58,
+        "ls": 0,
+        "liveHours": 0,
+        "liveMinutes": 0,
+        "ctr": "2.98%",
+        "views": 0,
+        "sold": 312,
+        "gmv": 17109.66,
+        "commDollars": 2137.3,
+        "bonus": 0,
+        "gmvLM": 41497.41,
+        "gmvPace": 26519.97,
+        "commPct": "12.49%",
+        "tier": "Core",
+        "acctRank": 1
+      }
+    ],
+    "accountsHistory": [
+      {
+        "handle": "little__j",
+        "gmv": [
+          26537.28,
+          37762.28,
+          60757.11,
+          46012.92,
+          37692.1,
+          41497.41,
+          17109.66
+        ],
+        "tap": [
+          96.76,
+          0,
+          31.9,
+          214.84,
+          855.78,
+          93.31,
+          1031.58
+        ],
+        "comm": [
+          3821.23,
+          5289.9,
+          6759.44,
+          5102.36,
+          4128.7,
+          5462.05,
+          2137.3
+        ]
+      }
+    ],
+    "tapHistory": [
+      96.76,
+      0,
+      31.9,
+      214.84,
+      855.78,
+      93.31,
+      1031.58
+    ],
+    "points": 23,
+    "totalGMV": 17109.66,
+    "totalComm": 2137.3,
+    "avgComm": 12.49,
+    "levelLabel": "L3",
+    "productRank": "47",
+    "cashBonus": 0,
+    "bonusMTD": 0,
+    "bonusYTD": 0,
+    "tapLM": 93.31,
+    "tapGoalM": 10000,
+    "tapLQ": 0,
+    "tapGoalQ": 0,
+    "tapTotalTQ": 1980.67,
+    "totalSV": 170,
+    "totalTaP": 5,
+    "totalLS": 0,
+    "totalCTR": 2.98,
+    "totalViews": 526633,
+    "totalSold": 312,
+    "tapGMV": 1031.58,
+    "tapYTD": 3324.72,
+    "manager": "Genie",
+    "joined": "Oct 2024",
+    "tier": "Core",
+    "accts": "1",
+    "score": 0,
+    "detailsLabel": "",
+    "tapMLabel": "",
+    "tapLLabel": "",
+    "livesLabel": "",
+    "agg_sv": 170,
+    "agg_tap": 5,
+    "agg_ls": 0,
+    "agg_views": 0,
+    "agg_sold": 312,
+    "gmvPace": 26519.97,
+    "historyMonths": [
+      "Jun 2026",
+      "Jul 2026",
+      "Aug 2026",
+      "Sep 2026",
+      "Oct 2026",
+      "Nov 2026",
+      "Dec 20"
+    ],
+    "commHistory": [
+      3821.23,
+      5289.9,
+      6759.44,
+      5102.36,
+      4128.7,
+      5462.05,
+      2137.3
+    ],
+    "bonusHistory": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "username": "kristinadunn711@gmail.com",
+    "email": "kristinadunn711@gmail.com",
+    "name": "Kristina Dunn",
+    "topLevel": "L5",
+    "accounts": [
+      {
+        "handle": "kristinadunnn",
+        "tiktokLink": "https://www.tiktok.com/@kristinadunnn",
+        "sv": 147,
+        "tap": 1,
+        "tapGMV": 17.73,
+        "ls": 0,
+        "liveHours": 0,
+        "liveMinutes": 0,
+        "ctr": "2.03%",
+        "views": 0,
+        "sold": 1886,
+        "gmv": 61306.98,
+        "commDollars": 7846.22,
+        "bonus": 0,
+        "gmvLM": 114502.03,
+        "gmvPace": 95025.82,
+        "commPct": "12.80%",
+        "tier": "Select",
+        "acctRank": 1
+      },
+      {
+        "handle": "kristinanicoletall",
+        "tiktokLink": "https://www.tiktok.com/@kristinanicoletall",
+        "sv": 150,
+        "tap": 1,
+        "tapGMV": 418.89,
+        "ls": 0,
+        "liveHours": 0,
+        "liveMinutes": 0,
+        "ctr": "3.05%",
+        "views": 0,
+        "sold": 2277,
+        "gmv": 73385.24,
+        "commDollars": 9996.67,
+        "bonus": 0,
+        "gmvLM": 163104.27,
+        "gmvPace": 113747.12,
+        "commPct": "13.62%",
+        "tier": "Select",
+        "acctRank": 1
+      }
+    ],
+    "accountsHistory": [
+      {
+        "handle": "kristinadunnn",
+        "gmv": [
+          149069.75,
+          133398.34,
+          129247.42,
+          142757.23,
+          178197.47,
+          114502.03,
+          61306.98
+        ],
+        "tap": [
+          370.41,
+          384.67,
+          133.99,
+          0,
+          65.27,
+          0,
+          17.73
+        ],
+        "comm": [
+          23277.17,
+          20508.65,
+          17601.15,
+          19291.36,
+          26680.35,
+          15387.99,
+          7846.22
+        ]
+      },
+      {
+        "handle": "kristinanicoletall",
+        "gmv": [
+          313015.17,
+          178578.56,
+          163590.48,
+          163377.8,
+          173376.86,
+          163104.27,
+          73385.24
+        ],
+        "tap": [
+          0,
+          0,
+          0,
+          229.94,
+          503.06,
+          1078.31,
+          418.89
+        ],
+        "comm": [
+          48923.7,
+          27693.77,
+          24214.98,
+          23631.68,
+          27314.2,
+          25077.12,
+          9996.67
+        ]
+      }
+    ],
+    "tapHistory": [
+      370.41,
+      384.67,
+      133.99,
+      229.94,
+      568.33,
+      1078.31,
+      436.62
+    ],
+    "points": 23,
+    "totalGMV": 134692.22,
+    "totalComm": 17842.89,
+    "avgComm": 13.25,
+    "levelLabel": "L5",
+    "productRank": "48",
+    "cashBonus": 0,
+    "bonusMTD": 0,
+    "bonusYTD": 300,
+    "tapLM": 1078.31,
+    "tapGoalM": 10000,
+    "tapLQ": 0,
+    "tapGoalQ": 0,
+    "tapTotalTQ": 2083.26,
+    "totalSV": 297,
+    "totalTaP": 2,
+    "totalLS": 0,
+    "totalCTR": 2.54,
+    "totalViews": 5890917,
+    "totalSold": 4163,
+    "tapGMV": 436.62,
+    "tapYTD": 8839.04,
+    "manager": "LETICIA",
+    "joined": "May 2024",
+    "tier": "Select",
+    "accts": "2",
+    "score": 0,
+    "detailsLabel": "",
+    "tapMLabel": "",
+    "tapLLabel": "",
+    "livesLabel": "",
+    "agg_sv": 297,
+    "agg_tap": 2,
+    "agg_ls": 0,
+    "agg_views": 0,
+    "agg_sold": 4163,
+    "gmvPace": 95025.82,
+    "historyMonths": [
+      "Jun 2026",
+      "Jul 2026",
+      "Aug 2026",
+      "Sep 2026",
+      "Oct 2026",
+      "Nov 2026",
+      "Dec 20"
+    ],
+    "commHistory": [
+      72200.87,
+      48202.42,
+      41816.130000000005,
+      42923.04,
+      53994.55,
+      40465.11,
+      17842.89
     ],
     "bonusHistory": [
       0,
@@ -7701,21 +7537,21 @@ const allShopData = [
       {
         "handle": "stephanie_stimson",
         "tiktokLink": "https://www.tiktok.com/@stephanie_stimson",
-        "sv": 85,
+        "sv": 101,
         "tap": 3,
-        "tapGMV": 282.73,
+        "tapGMV": 402.77,
         "ls": 0,
         "liveHours": 0,
         "liveMinutes": 0,
-        "ctr": "4.15%",
+        "ctr": "4.19%",
         "views": 0,
-        "sold": 2406,
-        "gmv": 98120.33,
-        "commDollars": 15013.86,
+        "sold": 2795,
+        "gmv": 113221.79,
+        "commDollars": 17418,
         "bonus": 0,
         "gmvLM": 149226.12,
-        "gmvPace": 178925.31,
-        "commPct": "15.30%",
+        "gmvPace": 175493.77,
+        "commPct": "15.38%",
         "tier": "Talent",
         "acctRank": 1
       }
@@ -7730,7 +7566,7 @@ const allShopData = [
           133193.41,
           117837.19,
           149226.12,
-          98120.33
+          113221.79
         ],
         "tap": [
           935.09,
@@ -7739,7 +7575,7 @@ const allShopData = [
           528.69,
           507.42,
           438.74,
-          282.73
+          402.77
         ],
         "comm": [
           20642.4,
@@ -7748,7 +7584,7 @@ const allShopData = [
           20152.89,
           18425.84,
           24452.01,
-          15013.86
+          17418
         ]
       }
     ],
@@ -7759,14 +7595,14 @@ const allShopData = [
       528.69,
       507.42,
       438.74,
-      282.73
+      402.77
     ],
-    "points": 18,
-    "totalGMV": 98120.33,
-    "totalComm": 15013.86,
-    "avgComm": 15.3,
+    "points": 22,
+    "totalGMV": 113221.79,
+    "totalComm": 17418,
+    "avgComm": 15.38,
     "levelLabel": "L4",
-    "productRank": "50",
+    "productRank": "49",
     "cashBonus": 0,
     "bonusMTD": 0,
     "bonusYTD": 2550,
@@ -7774,15 +7610,15 @@ const allShopData = [
     "tapGoalM": 10000,
     "tapLQ": 0,
     "tapGoalQ": 0,
-    "tapTotalTQ": 1228.89,
-    "totalSV": 85,
+    "tapTotalTQ": 1348.93,
+    "totalSV": 101,
     "totalTaP": 3,
     "totalLS": 0,
-    "totalCTR": 4.15,
-    "totalViews": 1442286,
-    "totalSold": 2406,
-    "tapGMV": 282.73,
-    "tapYTD": 14218.26,
+    "totalCTR": 4.19,
+    "totalViews": 1670359,
+    "totalSold": 2795,
+    "tapGMV": 402.77,
+    "tapYTD": 14338.3,
     "manager": "EMILEE",
     "joined": "Jan 2025",
     "tier": "Talent",
@@ -7792,12 +7628,12 @@ const allShopData = [
     "tapMLabel": "",
     "tapLLabel": "",
     "livesLabel": "",
-    "agg_sv": 85,
+    "agg_sv": 101,
     "agg_tap": 3,
     "agg_ls": 0,
     "agg_views": 0,
-    "agg_sold": 2406,
-    "gmvPace": 178925.31,
+    "agg_sold": 2795,
+    "gmvPace": 175493.77,
     "historyMonths": [
       "Jun 2026",
       "Jul 2026",
@@ -7805,7 +7641,7 @@ const allShopData = [
       "Sep 2026",
       "Oct 2026",
       "Nov 2026",
-      "Dec 17"
+      "Dec 20"
     ],
     "commHistory": [
       20642.4,
@@ -7814,7 +7650,7 @@ const allShopData = [
       20152.89,
       18425.84,
       24452.01,
-      15013.86
+      17418
     ],
     "bonusHistory": [
       0,
@@ -7827,162 +7663,111 @@ const allShopData = [
     ]
   },
   {
-    "username": "jaimelynnhill@gmail.com",
-    "email": "jaimelynnhill@gmail.com",
-    "name": "Jaime Hill",
+    "username": "deniece.bayan@gmail.com",
+    "email": "deniece.bayan@gmail.com",
+    "name": "Deniece Hawkins",
     "topLevel": "L5",
     "accounts": [
       {
-        "handle": "jaimehillathome",
-        "tiktokLink": "https://www.tiktok.com/@jaimehillathome",
-        "sv": 135,
+        "handle": "deniece0110",
+        "tiktokLink": "https://www.tiktok.com/@deniece0110",
+        "sv": 301,
         "tap": 0,
         "tapGMV": 0,
         "ls": 0,
         "liveHours": 0,
         "liveMinutes": 0,
-        "ctr": "2.78%",
+        "ctr": "3.26%",
         "views": 0,
-        "sold": 1680,
-        "gmv": 121238.8,
-        "commDollars": 12354.72,
+        "sold": 7682,
+        "gmv": 199598.88,
+        "commDollars": 22510.63,
         "bonus": 0,
-        "gmvLM": 217829.05,
-        "gmvPace": 221082.52,
-        "commPct": "10.19%",
-        "tier": "Core",
-        "acctRank": 1
-      },
-      {
-        "handle": "jdubshopfaves",
-        "tiktokLink": "https://www.tiktok.com/@jdubshopfaves",
-        "sv": 16,
-        "tap": 0,
-        "tapGMV": 0,
-        "ls": 0,
-        "liveHours": 0,
-        "liveMinutes": 0,
-        "ctr": "4.50%",
-        "views": 0,
-        "sold": 263,
-        "gmv": 11566.97,
-        "commDollars": 1179.17,
-        "bonus": 0,
-        "gmvLM": 28294.04,
-        "gmvPace": 21092.71,
-        "commPct": "10.19%",
+        "gmvLM": 272461.28,
+        "gmvPace": 309378.26,
+        "commPct": "11.28%",
         "tier": "Core",
         "acctRank": 1
       }
     ],
     "accountsHistory": [
       {
-        "handle": "jaimehillathome",
+        "handle": "deniece0110",
         "gmv": [
-          56761.54,
-          53124.75,
-          50536.38,
-          63475.98,
-          55444.62,
-          217829.05,
-          121238.8
+          40060.38,
+          138303.81,
+          256103.55,
+          300337.13,
+          236923.93,
+          272461.28,
+          199598.88
         ],
         "tap": [
-          0,
-          0,
-          0,
-          0,
-          0,
+          534.98,
+          3657.16,
+          775.23,
+          174.09,
+          44.39,
           0,
           0
         ],
         "comm": [
-          6474.9,
-          5974.2,
-          4862.75,
-          6949.66,
-          5834.56,
-          21287.58,
-          12354.72
-        ]
-      },
-      {
-        "handle": "jdubshopfaves",
-        "gmv": [
-          5653.15,
-          72171.15,
-          46973.99,
-          34297.9,
-          28391.45,
-          28294.04,
-          11566.97
-        ],
-        "tap": [
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0
-        ],
-        "comm": [
-          603.79,
-          7959.76,
-          5370.86,
-          3573.7,
-          2691.19,
-          2634.48,
-          1179.17
+          5070.68,
+          17011.65,
+          27815.94,
+          33119.37,
+          25219.97,
+          30869.85,
+          22510.63
         ]
       }
     ],
     "tapHistory": [
-      0,
-      0,
-      0,
-      0,
-      0,
+      534.98,
+      3657.16,
+      775.23,
+      174.09,
+      44.39,
       0,
       0
     ],
-    "points": 15,
-    "totalGMV": 132805.77,
-    "totalComm": 13533.89,
-    "avgComm": 10.19,
+    "points": 20,
+    "totalGMV": 199598.88,
+    "totalComm": 22510.63,
+    "avgComm": 11.28,
     "levelLabel": "L5",
-    "productRank": "51",
+    "productRank": "50",
     "cashBonus": 0,
     "bonusMTD": 0,
-    "bonusYTD": 200,
+    "bonusYTD": 0,
     "tapLM": 0,
     "tapGoalM": 10000,
     "tapLQ": 0,
     "tapGoalQ": 0,
-    "tapTotalTQ": 0,
-    "totalSV": 151,
+    "tapTotalTQ": 44.39,
+    "totalSV": 301,
     "totalTaP": 0,
     "totalLS": 0,
-    "totalCTR": 3.64,
-    "totalViews": 3504350,
-    "totalSold": 1943,
+    "totalCTR": 3.26,
+    "totalViews": 6331190,
+    "totalSold": 7682,
     "tapGMV": 0,
-    "tapYTD": 269.99,
+    "tapYTD": 5185.85,
     "manager": "Genie",
-    "joined": "Nov 2025",
+    "joined": "Jun 2026",
     "tier": "Core",
-    "accts": "2",
+    "accts": "1",
     "score": 0,
     "detailsLabel": "",
     "tapMLabel": "",
     "tapLLabel": "",
     "livesLabel": "",
-    "agg_sv": 151,
+    "agg_sv": 301,
     "agg_tap": 0,
     "agg_ls": 0,
     "agg_views": 0,
-    "agg_sold": 1943,
-    "gmvPace": 221082.52,
+    "agg_sold": 7682,
+    "gmvPace": 309378.26,
     "historyMonths": [
       "Jun 2026",
       "Jul 2026",
@@ -7990,19 +7775,255 @@ const allShopData = [
       "Sep 2026",
       "Oct 2026",
       "Nov 2026",
-      "Dec 17"
+      "Dec 20"
     ],
     "commHistory": [
-      7078.69,
-      13933.96,
-      10233.61,
-      10523.36,
-      8525.75,
-      23922.06,
-      13533.89
+      5070.68,
+      17011.65,
+      27815.94,
+      33119.37,
+      25219.97,
+      30869.85,
+      22510.63
     ],
     "bonusHistory": [
-      200,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "username": "kaseystraub920@gmail.com",
+    "email": "kaseystraub920@gmail.com",
+    "name": "Kasey Ann Straub",
+    "topLevel": "L3",
+    "accounts": [
+      {
+        "handle": "kaseys0920",
+        "tiktokLink": "https://www.tiktok.com/@kaseys0920",
+        "sv": 120,
+        "tap": 4,
+        "tapGMV": 0,
+        "ls": 0,
+        "liveHours": 0,
+        "liveMinutes": 0,
+        "ctr": "3.04%",
+        "views": 0,
+        "sold": 373,
+        "gmv": 10849.4,
+        "commDollars": 1046.01,
+        "bonus": 0,
+        "gmvLM": 16213.67,
+        "gmvPace": 16816.57,
+        "commPct": "9.64%",
+        "tier": "Core",
+        "acctRank": 1
+      },
+      {
+        "handle": "kaseyas0920",
+        "tiktokLink": "https://www.tiktok.com/@kaseyas0920",
+        "sv": 116,
+        "tap": 0,
+        "tapGMV": 0,
+        "ls": 0,
+        "liveHours": 0,
+        "liveMinutes": 0,
+        "ctr": "1.17%",
+        "views": 0,
+        "sold": 1465,
+        "gmv": 25864.04,
+        "commDollars": 2278.26,
+        "bonus": 0,
+        "gmvLM": 12763.68,
+        "gmvPace": 40089.26,
+        "commPct": "8.81%",
+        "tier": "Core",
+        "acctRank": 1
+      },
+      {
+        "handle": "kcs0920",
+        "tiktokLink": "https://www.tiktok.com/@kcs0920",
+        "sv": 11,
+        "tap": 9,
+        "tapGMV": 372.23,
+        "ls": 0,
+        "liveHours": 0,
+        "liveMinutes": 0,
+        "ctr": "5.70%",
+        "views": 0,
+        "sold": 13,
+        "gmv": 411.61,
+        "commDollars": 61.01,
+        "bonus": 0,
+        "gmvLM": 242.76,
+        "gmvPace": 638,
+        "commPct": "14.82%",
+        "tier": "Core",
+        "acctRank": 1
+      }
+    ],
+    "accountsHistory": [
+      {
+        "handle": "kaseys0920",
+        "gmv": [
+          8384.24,
+          5344.44,
+          6175.06,
+          8283.23,
+          16732.61,
+          16213.67,
+          10849.4
+        ],
+        "tap": [
+          0,
+          0,
+          0,
+          89.76,
+          28.35,
+          0,
+          0
+        ],
+        "comm": [
+          1012.01,
+          625.22,
+          628.83,
+          957.54,
+          1709.03,
+          1620.23,
+          1046.01
+        ]
+      },
+      {
+        "handle": "kaseyas0920",
+        "gmv": [
+          11745.91,
+          8903.55,
+          5698.75,
+          5222.46,
+          8847.03,
+          12763.68,
+          25864.04
+        ],
+        "tap": [
+          0,
+          0,
+          24.46,
+          0,
+          19.36,
+          0,
+          0
+        ],
+        "comm": [
+          1041.45,
+          764.58,
+          615.35,
+          441.35,
+          763.5,
+          1167.8,
+          2278.26
+        ]
+      },
+      {
+        "handle": "kcs0920",
+        "gmv": [
+          0,
+          0,
+          0,
+          31.2,
+          125.51,
+          242.76,
+          411.61
+        ],
+        "tap": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          95.88,
+          372.23
+        ],
+        "comm": [
+          0,
+          0,
+          0,
+          4.68,
+          18.69,
+          34.37,
+          61.01
+        ]
+      }
+    ],
+    "tapHistory": [
+      0,
+      0,
+      24.46,
+      89.76,
+      47.71,
+      95.88,
+      372.23
+    ],
+    "points": 17,
+    "totalGMV": 37125.05,
+    "totalComm": 3385.28,
+    "avgComm": 9.12,
+    "levelLabel": "L3",
+    "productRank": "51",
+    "cashBonus": 0,
+    "bonusMTD": 0,
+    "bonusYTD": 0,
+    "tapLM": 95.88,
+    "tapGoalM": 10000,
+    "tapLQ": 0,
+    "tapGoalQ": 0,
+    "tapTotalTQ": 515.82,
+    "totalSV": 247,
+    "totalTaP": 13,
+    "totalLS": 0,
+    "totalCTR": 3.3,
+    "totalViews": 3473912,
+    "totalSold": 1851,
+    "tapGMV": 372.23,
+    "tapYTD": 1237.68,
+    "manager": "Genie",
+    "joined": "Oct 2024",
+    "tier": "Core",
+    "accts": "3",
+    "score": 0,
+    "detailsLabel": "",
+    "tapMLabel": "",
+    "tapLLabel": "",
+    "livesLabel": "",
+    "agg_sv": 247,
+    "agg_tap": 13,
+    "agg_ls": 0,
+    "agg_views": 0,
+    "agg_sold": 1851,
+    "gmvPace": 16816.57,
+    "historyMonths": [
+      "Jun 2026",
+      "Jul 2026",
+      "Aug 2026",
+      "Sep 2026",
+      "Oct 2026",
+      "Nov 2026",
+      "Dec 20"
+    ],
+    "commHistory": [
+      2053.46,
+      1389.8000000000002,
+      1244.18,
+      1403.57,
+      2491.22,
+      2822.3999999999996,
+      3385.2800000000007
+    ],
+    "bonusHistory": [
+      0,
       0,
       0,
       0,
@@ -8020,21 +8041,21 @@ const allShopData = [
       {
         "handle": "riannapepe",
         "tiktokLink": "https://www.tiktok.com/@riannapepe",
-        "sv": 108,
+        "sv": 115,
         "tap": 0,
-        "tapGMV": 406.79,
+        "tapGMV": 516.07,
         "ls": 0,
         "liveHours": 0,
         "liveMinutes": 0,
-        "ctr": "3.28%",
+        "ctr": "3.30%",
         "views": 0,
-        "sold": 2850,
-        "gmv": 68976.69,
-        "commDollars": 9442.14,
+        "sold": 3146,
+        "gmv": 77813.11,
+        "commDollars": 10823.87,
         "bonus": 0,
         "gmvLM": 56681.82,
-        "gmvPace": 125781.02,
-        "commPct": "13.69%",
+        "gmvPace": 120610.32,
+        "commPct": "13.91%",
         "tier": "Core",
         "acctRank": 1
       }
@@ -8049,7 +8070,7 @@ const allShopData = [
           34198.19,
           70287.44,
           56681.82,
-          68976.69
+          77813.11
         ],
         "tap": [
           630.12,
@@ -8058,7 +8079,7 @@ const allShopData = [
           652.71,
           1058.36,
           641.5,
-          406.79
+          516.07
         ],
         "comm": [
           6278.24,
@@ -8067,7 +8088,7 @@ const allShopData = [
           6017.73,
           11489.69,
           10399.58,
-          9442.14
+          10823.87
         ]
       }
     ],
@@ -8078,12 +8099,12 @@ const allShopData = [
       652.71,
       1058.36,
       641.5,
-      406.79
+      516.07
     ],
-    "points": 15,
-    "totalGMV": 68976.69,
-    "totalComm": 9442.14,
-    "avgComm": 13.69,
+    "points": 17,
+    "totalGMV": 77813.11,
+    "totalComm": 10823.87,
+    "avgComm": 13.91,
     "levelLabel": "L4",
     "productRank": "52",
     "cashBonus": 0,
@@ -8093,15 +8114,15 @@ const allShopData = [
     "tapGoalM": 10000,
     "tapLQ": 0,
     "tapGoalQ": 0,
-    "tapTotalTQ": 2106.65,
-    "totalSV": 108,
+    "tapTotalTQ": 2215.93,
+    "totalSV": 115,
     "totalTaP": 0,
     "totalLS": 0,
-    "totalCTR": 3.28,
-    "totalViews": 1680393,
-    "totalSold": 2850,
-    "tapGMV": 406.79,
-    "tapYTD": 10142.14,
+    "totalCTR": 3.3,
+    "totalViews": 1898586,
+    "totalSold": 3146,
+    "tapGMV": 516.07,
+    "tapYTD": 10251.42,
     "manager": "Genie",
     "joined": "May 2025",
     "tier": "Core",
@@ -8111,12 +8132,12 @@ const allShopData = [
     "tapMLabel": "",
     "tapLLabel": "",
     "livesLabel": "",
-    "agg_sv": 108,
+    "agg_sv": 115,
     "agg_tap": 0,
     "agg_ls": 0,
     "agg_views": 0,
-    "agg_sold": 2850,
-    "gmvPace": 125781.02,
+    "agg_sold": 3146,
+    "gmvPace": 120610.32,
     "historyMonths": [
       "Jun 2026",
       "Jul 2026",
@@ -8124,7 +8145,7 @@ const allShopData = [
       "Sep 2026",
       "Oct 2026",
       "Nov 2026",
-      "Dec 17"
+      "Dec 20"
     ],
     "commHistory": [
       6278.24,
@@ -8133,7 +8154,7 @@ const allShopData = [
       6017.73,
       11489.69,
       10399.58,
-      9442.14
+      10823.87
     ],
     "bonusHistory": [
       900,
@@ -8167,7 +8188,7 @@ const allShopData = [
         "commDollars": 5698.18,
         "bonus": 0,
         "gmvLM": 142575.1,
-        "gmvPace": 98631.79,
+        "gmvPace": 83837.02,
         "commPct": "10.53%",
         "tier": "VIP",
         "acctRank": 1
@@ -8175,21 +8196,21 @@ const allShopData = [
       {
         "handle": "yourpassportpal",
         "tiktokLink": "https://www.tiktok.com/@yourpassportpal",
-        "sv": 129,
+        "sv": 150,
         "tap": 0,
-        "tapGMV": 176.06,
+        "tapGMV": 209.96,
         "ls": 0,
         "liveHours": 0,
         "liveMinutes": 0,
-        "ctr": "5.86%",
+        "ctr": "5.60%",
         "views": 0,
-        "sold": 1396,
-        "gmv": 51425.85,
-        "commDollars": 6511.75,
+        "sold": 1705,
+        "gmv": 63354.73,
+        "commDollars": 8007.85,
         "bonus": 0,
         "gmvLM": 109603.33,
-        "gmvPace": 93776.55,
-        "commPct": "12.66%",
+        "gmvPace": 98199.83,
+        "commPct": "12.64%",
         "tier": "VIP",
         "acctRank": 1
       }
@@ -8204,7 +8225,7 @@ const allShopData = [
           107046.03,
           89708.66,
           109603.33,
-          51425.85
+          63354.73
         ],
         "tap": [
           759.66,
@@ -8213,7 +8234,7 @@ const allShopData = [
           286.81,
           325.19,
           341.51,
-          176.06
+          209.96
         ],
         "comm": [
           10018.45,
@@ -8222,7 +8243,7 @@ const allShopData = [
           13607.09,
           11258.7,
           14291.87,
-          6511.75
+          8007.85
         ]
       },
       {
@@ -8263,12 +8284,12 @@ const allShopData = [
       286.81,
       325.19,
       341.51,
-      176.06
+      209.96
     ],
-    "points": 15,
-    "totalGMV": 105514.25,
-    "totalComm": 12209.93,
-    "avgComm": 11.57,
+    "points": 17,
+    "totalGMV": 117443.13,
+    "totalComm": 13706.03,
+    "avgComm": 11.67,
     "levelLabel": "L4",
     "productRank": "53",
     "cashBonus": 0,
@@ -8278,15 +8299,15 @@ const allShopData = [
     "tapGoalM": 10000,
     "tapLQ": 0,
     "tapGoalQ": 0,
-    "tapTotalTQ": 842.76,
-    "totalSV": 213,
+    "tapTotalTQ": 876.66,
+    "totalSV": 234,
     "totalTaP": 0,
     "totalLS": 0,
-    "totalCTR": 5.19,
-    "totalViews": 1994081,
-    "totalSold": 2512,
-    "tapGMV": 176.06,
-    "tapYTD": 17034.21,
+    "totalCTR": 5.06,
+    "totalViews": 2234863,
+    "totalSold": 2821,
+    "tapGMV": 209.96,
+    "tapYTD": 17068.11,
     "manager": "EMILEE",
     "joined": "Feb 2025",
     "tier": "VIP",
@@ -8296,12 +8317,12 @@ const allShopData = [
     "tapMLabel": "",
     "tapLLabel": "",
     "livesLabel": "",
-    "agg_sv": 213,
+    "agg_sv": 234,
     "agg_tap": 0,
     "agg_ls": 0,
     "agg_views": 0,
-    "agg_sold": 2512,
-    "gmvPace": 98631.79,
+    "agg_sold": 2821,
+    "gmvPace": 83837.02,
     "historyMonths": [
       "Jun 2026",
       "Jul 2026",
@@ -8309,7 +8330,7 @@ const allShopData = [
       "Sep 2026",
       "Oct 2026",
       "Nov 2026",
-      "Dec 17"
+      "Dec 20"
     ],
     "commHistory": [
       13599.380000000001,
@@ -8318,10 +8339,195 @@ const allShopData = [
       27365.53,
       23511.61,
       31905.440000000002,
-      12209.93
+      13706.03
     ],
     "bonusHistory": [
       150,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "username": "jaimelynnhill@gmail.com",
+    "email": "jaimelynnhill@gmail.com",
+    "name": "Jaime Hill",
+    "topLevel": "L5",
+    "accounts": [
+      {
+        "handle": "jaimehillathome",
+        "tiktokLink": "https://www.tiktok.com/@jaimehillathome",
+        "sv": 143,
+        "tap": 0,
+        "tapGMV": 0,
+        "ls": 0,
+        "liveHours": 0,
+        "liveMinutes": 0,
+        "ctr": "2.78%",
+        "views": 0,
+        "sold": 1801,
+        "gmv": 133544.04,
+        "commDollars": 13576.55,
+        "bonus": 0,
+        "gmvLM": 217829.05,
+        "gmvPace": 206993.26,
+        "commPct": "10.17%",
+        "tier": "Core",
+        "acctRank": 1
+      },
+      {
+        "handle": "jdubshopfaves",
+        "tiktokLink": "https://www.tiktok.com/@jdubshopfaves",
+        "sv": 16,
+        "tap": 0,
+        "tapGMV": 0,
+        "ls": 0,
+        "liveHours": 0,
+        "liveMinutes": 0,
+        "ctr": "4.47%",
+        "views": 0,
+        "sold": 307,
+        "gmv": 12870.54,
+        "commDollars": 1326.52,
+        "bonus": 0,
+        "gmvLM": 28294.04,
+        "gmvPace": 19949.34,
+        "commPct": "10.31%",
+        "tier": "Core",
+        "acctRank": 1
+      }
+    ],
+    "accountsHistory": [
+      {
+        "handle": "jaimehillathome",
+        "gmv": [
+          56761.54,
+          53124.75,
+          50536.38,
+          63475.98,
+          55444.62,
+          217829.05,
+          133544.04
+        ],
+        "tap": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "comm": [
+          6474.9,
+          5974.2,
+          4862.75,
+          6949.66,
+          5834.56,
+          21287.58,
+          13576.55
+        ]
+      },
+      {
+        "handle": "jdubshopfaves",
+        "gmv": [
+          5653.15,
+          72171.15,
+          46973.99,
+          34297.9,
+          28391.45,
+          28294.04,
+          12870.54
+        ],
+        "tap": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "comm": [
+          603.79,
+          7959.76,
+          5370.86,
+          3573.7,
+          2691.19,
+          2634.48,
+          1326.52
+        ]
+      }
+    ],
+    "tapHistory": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "points": 16,
+    "totalGMV": 146414.58,
+    "totalComm": 14903.07,
+    "avgComm": 10.18,
+    "levelLabel": "L5",
+    "productRank": "54",
+    "cashBonus": 0,
+    "bonusMTD": 0,
+    "bonusYTD": 200,
+    "tapLM": 0,
+    "tapGoalM": 10000,
+    "tapLQ": 0,
+    "tapGoalQ": 0,
+    "tapTotalTQ": 0,
+    "totalSV": 159,
+    "totalTaP": 0,
+    "totalLS": 0,
+    "totalCTR": 3.63,
+    "totalViews": 3781968,
+    "totalSold": 2108,
+    "tapGMV": 0,
+    "tapYTD": 269.99,
+    "manager": "Genie",
+    "joined": "Nov 2025",
+    "tier": "Core",
+    "accts": "2",
+    "score": 0,
+    "detailsLabel": "",
+    "tapMLabel": "",
+    "tapLLabel": "",
+    "livesLabel": "",
+    "agg_sv": 159,
+    "agg_tap": 0,
+    "agg_ls": 0,
+    "agg_views": 0,
+    "agg_sold": 2108,
+    "gmvPace": 206993.26,
+    "historyMonths": [
+      "Jun 2026",
+      "Jul 2026",
+      "Aug 2026",
+      "Sep 2026",
+      "Oct 2026",
+      "Nov 2026",
+      "Dec 20"
+    ],
+    "commHistory": [
+      7078.69,
+      13933.96,
+      10233.61,
+      10523.36,
+      8525.75,
+      23922.06,
+      14903.07
+    ],
+    "bonusHistory": [
+      200,
       0,
       0,
       0,
@@ -8339,20 +8545,20 @@ const allShopData = [
       {
         "handle": "kathryn_scoco",
         "tiktokLink": "https://www.tiktok.com/@kathryn_scoco",
-        "sv": 46,
+        "sv": 56,
         "tap": 0,
         "tapGMV": 0,
         "ls": 0,
         "liveHours": 0,
         "liveMinutes": 0,
-        "ctr": "2.96%",
+        "ctr": "2.97%",
         "views": 0,
-        "sold": 3414,
-        "gmv": 134138.64,
-        "commDollars": 14070.98,
+        "sold": 3868,
+        "gmv": 152240.54,
+        "commDollars": 15969.27,
         "bonus": 0,
         "gmvLM": 326856.04,
-        "gmvPace": 244605.76,
+        "gmvPace": 235972.84,
         "commPct": "10.49%",
         "tier": "Core",
         "acctRank": 1
@@ -8368,7 +8574,7 @@ const allShopData = [
           124047.35,
           97221.88,
           326856.04,
-          134138.64
+          152240.54
         ],
         "tap": [
           0,
@@ -8386,7 +8592,7 @@ const allShopData = [
           12791.15,
           10345.21,
           38012.75,
-          14070.98
+          15969.27
         ]
       }
     ],
@@ -8399,12 +8605,12 @@ const allShopData = [
       0,
       0
     ],
-    "points": 14,
-    "totalGMV": 134138.64,
-    "totalComm": 14070.98,
+    "points": 16,
+    "totalGMV": 152240.54,
+    "totalComm": 15969.27,
     "avgComm": 10.49,
     "levelLabel": "L5",
-    "productRank": "54",
+    "productRank": "55",
     "cashBonus": 0,
     "bonusMTD": 0,
     "bonusYTD": 0,
@@ -8413,12 +8619,12 @@ const allShopData = [
     "tapLQ": 0,
     "tapGoalQ": 0,
     "tapTotalTQ": 0,
-    "totalSV": 46,
+    "totalSV": 56,
     "totalTaP": 0,
     "totalLS": 0,
-    "totalCTR": 2.96,
-    "totalViews": 2866678,
-    "totalSold": 3414,
+    "totalCTR": 2.97,
+    "totalViews": 3217404,
+    "totalSold": 3868,
     "tapGMV": 0,
     "tapYTD": 2643.86,
     "manager": "Genie",
@@ -8430,12 +8636,12 @@ const allShopData = [
     "tapMLabel": "",
     "tapLLabel": "",
     "livesLabel": "",
-    "agg_sv": 46,
+    "agg_sv": 56,
     "agg_tap": 0,
     "agg_ls": 0,
     "agg_views": 0,
-    "agg_sold": 3414,
-    "gmvPace": 244605.76,
+    "agg_sold": 3868,
+    "gmvPace": 235972.84,
     "historyMonths": [
       "Jun 2026",
       "Jul 2026",
@@ -8443,7 +8649,7 @@ const allShopData = [
       "Sep 2026",
       "Oct 2026",
       "Nov 2026",
-      "Dec 17"
+      "Dec 20"
     ],
     "commHistory": [
       16500.5,
@@ -8452,398 +8658,7 @@ const allShopData = [
       12791.15,
       10345.21,
       38012.75,
-      14070.98
-    ],
-    "bonusHistory": [
-      0,
-      0,
-      0,
-      0,
-      0,
-      0,
-      0
-    ]
-  },
-  {
-    "username": "kaseystraub920@gmail.com",
-    "email": "kaseystraub920@gmail.com",
-    "name": "Kasey Ann Straub",
-    "topLevel": "L2",
-    "accounts": [
-      {
-        "handle": "kaseys0920",
-        "tiktokLink": "https://www.tiktok.com/@kaseys0920",
-        "sv": 97,
-        "tap": 2,
-        "tapGMV": 0,
-        "ls": 0,
-        "liveHours": 0,
-        "liveMinutes": 0,
-        "ctr": "3.11%",
-        "views": 0,
-        "sold": 321,
-        "gmv": 9444.25,
-        "commDollars": 925.53,
-        "bonus": 0,
-        "gmvLM": 16213.67,
-        "gmvPace": 17221.87,
-        "commPct": "9.80%",
-        "tier": "Core",
-        "acctRank": 1
-      },
-      {
-        "handle": "kaseyas0920",
-        "tiktokLink": "https://www.tiktok.com/@kaseyas0920",
-        "sv": 89,
-        "tap": 0,
-        "tapGMV": 0,
-        "ls": 0,
-        "liveHours": 0,
-        "liveMinutes": 0,
-        "ctr": "1.19%",
-        "views": 0,
-        "sold": 1290,
-        "gmv": 22866.47,
-        "commDollars": 1988.15,
-        "bonus": 0,
-        "gmvLM": 12763.68,
-        "gmvPace": 41697.68,
-        "commPct": "8.69%",
-        "tier": "Core",
-        "acctRank": 1
-      },
-      {
-        "handle": "kcs0920",
-        "tiktokLink": "https://www.tiktok.com/@kcs0920",
-        "sv": 7,
-        "tap": 6,
-        "tapGMV": 255.67,
-        "ls": 0,
-        "liveHours": 0,
-        "liveMinutes": 0,
-        "ctr": "5.63%",
-        "views": 0,
-        "sold": 12,
-        "gmv": 295.05,
-        "commDollars": 44.61,
-        "bonus": 0,
-        "gmvLM": 242.76,
-        "gmvPace": 538.03,
-        "commPct": "15.12%",
-        "tier": "Core",
-        "acctRank": 1
-      }
-    ],
-    "accountsHistory": [
-      {
-        "handle": "kaseys0920",
-        "gmv": [
-          8384.24,
-          5344.44,
-          6175.06,
-          8283.23,
-          16732.61,
-          16213.67,
-          9444.25
-        ],
-        "tap": [
-          0,
-          0,
-          0,
-          89.76,
-          28.35,
-          0,
-          0
-        ],
-        "comm": [
-          1012.01,
-          625.22,
-          628.83,
-          957.54,
-          1709.03,
-          1620.23,
-          925.53
-        ]
-      },
-      {
-        "handle": "kaseyas0920",
-        "gmv": [
-          11745.91,
-          8903.55,
-          5698.75,
-          5222.46,
-          8847.03,
-          12763.68,
-          22866.47
-        ],
-        "tap": [
-          0,
-          0,
-          24.46,
-          0,
-          19.36,
-          0,
-          0
-        ],
-        "comm": [
-          1041.45,
-          764.58,
-          615.35,
-          441.35,
-          763.5,
-          1167.8,
-          1988.15
-        ]
-      },
-      {
-        "handle": "kcs0920",
-        "gmv": [
-          0,
-          0,
-          0,
-          31.2,
-          125.51,
-          242.76,
-          295.05
-        ],
-        "tap": [
-          0,
-          0,
-          0,
-          0,
-          0,
-          95.88,
-          255.67
-        ],
-        "comm": [
-          0,
-          0,
-          0,
-          4.68,
-          18.69,
-          34.37,
-          44.61
-        ]
-      }
-    ],
-    "tapHistory": [
-      0,
-      0,
-      24.46,
-      89.76,
-      47.71,
-      95.88,
-      255.67
-    ],
-    "points": 12,
-    "totalGMV": 32605.77,
-    "totalComm": 2958.29,
-    "avgComm": 9.07,
-    "levelLabel": "L2",
-    "productRank": "55",
-    "cashBonus": 0,
-    "bonusMTD": 0,
-    "bonusYTD": 0,
-    "tapLM": 95.88,
-    "tapGoalM": 10000,
-    "tapLQ": 0,
-    "tapGoalQ": 0,
-    "tapTotalTQ": 399.26,
-    "totalSV": 193,
-    "totalTaP": 8,
-    "totalLS": 0,
-    "totalCTR": 3.31,
-    "totalViews": 3048062,
-    "totalSold": 1623,
-    "tapGMV": 255.67,
-    "tapYTD": 1121.12,
-    "manager": "Genie",
-    "joined": "Oct 2024",
-    "tier": "Core",
-    "accts": "3",
-    "score": 0,
-    "detailsLabel": "",
-    "tapMLabel": "",
-    "tapLLabel": "",
-    "livesLabel": "",
-    "agg_sv": 193,
-    "agg_tap": 8,
-    "agg_ls": 0,
-    "agg_views": 0,
-    "agg_sold": 1623,
-    "gmvPace": 17221.87,
-    "historyMonths": [
-      "Jun 2026",
-      "Jul 2026",
-      "Aug 2026",
-      "Sep 2026",
-      "Oct 2026",
-      "Nov 2026",
-      "Dec 17"
-    ],
-    "commHistory": [
-      2053.46,
-      1389.8000000000002,
-      1244.18,
-      1403.57,
-      2491.22,
-      2822.3999999999996,
-      2958.2900000000004
-    ],
-    "bonusHistory": [
-      0,
-      0,
-      0,
-      0,
-      0,
-      0,
-      0
-    ]
-  },
-  {
-    "username": "sahmnataliecollab@gmail.com",
-    "email": "sahmnataliecollab@gmail.com",
-    "name": "Natalie Tucker",
-    "topLevel": "L5",
-    "accounts": [
-      {
-        "handle": "natalietucc",
-        "tiktokLink": "https://www.tiktok.com/@natalietucc",
-        "sv": 108,
-        "tap": 0,
-        "tapGMV": 106.49,
-        "ls": 0,
-        "liveHours": 0,
-        "liveMinutes": 0,
-        "ctr": "3.91%",
-        "views": 0,
-        "sold": 3192,
-        "gmv": 88689.48,
-        "commDollars": 10307.06,
-        "bonus": 0,
-        "gmvLM": 199986.72,
-        "gmvPace": 161727.88,
-        "commPct": "11.62%",
-        "tier": "Select",
-        "acctRank": 1
-      },
-      {
-        "handle": "beautybestiefaves",
-        "tiktokLink": "https://www.tiktok.com/@beautybestiefaves",
-        "sv": 0,
-        "tap": 0,
-        "tapGMV": 0,
-        "ls": 0,
-        "liveHours": 0,
-        "liveMinutes": 0,
-        "ctr": "0.00%",
-        "views": 0,
-        "sold": 0,
-        "gmv": 0,
-        "commDollars": 0,
-        "bonus": 0,
-        "gmvLM": 808.94,
-        "gmvPace": 0,
-        "commPct": "0%",
-        "tier": "Select",
-        "acctRank": 1
-      }
-    ],
-    "accountsHistory": [
-      {
-        "handle": "natalietucc",
-        "gmv": [
-          0,
-          85098.52,
-          56489.14,
-          117829.06,
-          121350,
-          199986.72,
-          88689.48
-        ],
-        "tap": [
-          0,
-          249.38,
-          168.78,
-          172.97,
-          175.9,
-          472.71,
-          106.49
-        ],
-        "comm": [
-          0,
-          8813.6,
-          7743.72,
-          18828.88,
-          17903.48,
-          29320.47,
-          10307.06
-        ]
-      }
-    ],
-    "tapHistory": [
-      0,
-      249.38,
-      168.78,
-      172.97,
-      175.9,
-      472.71,
-      106.49
-    ],
-    "points": 12,
-    "totalGMV": 88689.48,
-    "totalComm": 10307.06,
-    "avgComm": 11.62,
-    "levelLabel": "L5",
-    "productRank": "56",
-    "cashBonus": 0,
-    "bonusMTD": 0,
-    "bonusYTD": 0,
-    "tapLM": 472.71,
-    "tapGoalM": 10000,
-    "tapLQ": 0,
-    "tapGoalQ": 0,
-    "tapTotalTQ": 755.1,
-    "totalSV": 108,
-    "totalTaP": 0,
-    "totalLS": 0,
-    "totalCTR": 1.96,
-    "totalViews": 2379806,
-    "totalSold": 3192,
-    "tapGMV": 106.49,
-    "tapYTD": 1346.23,
-    "manager": "LETICIA",
-    "joined": "Jul 2026",
-    "tier": "Select",
-    "accts": "2",
-    "score": 0,
-    "detailsLabel": "",
-    "tapMLabel": "",
-    "tapLLabel": "",
-    "livesLabel": "",
-    "agg_sv": 108,
-    "agg_tap": 0,
-    "agg_ls": 0,
-    "agg_views": 0,
-    "agg_sold": 3192,
-    "gmvPace": 161727.88,
-    "historyMonths": [
-      "Jun 2026",
-      "Jul 2026",
-      "Aug 2026",
-      "Sep 2026",
-      "Oct 2026",
-      "Nov 2026",
-      "Dec 17"
-    ],
-    "commHistory": [
-      0,
-      8813.6,
-      7743.72,
-      18828.88,
-      17903.48,
-      29320.47,
-      10307.06
+      15969.27
     ],
     "bonusHistory": [
       0,
@@ -8864,21 +8679,21 @@ const allShopData = [
       {
         "handle": "dinakxoxo",
         "tiktokLink": "https://www.tiktok.com/@dinakxoxo",
-        "sv": 271,
+        "sv": 297,
         "tap": 0,
-        "tapGMV": 0,
+        "tapGMV": 40.79,
         "ls": 0,
         "liveHours": 0,
         "liveMinutes": 0,
-        "ctr": "2.21%",
+        "ctr": "2.18%",
         "views": 0,
-        "sold": 1481,
-        "gmv": 107196.69,
-        "commDollars": 15655.17,
+        "sold": 1700,
+        "gmv": 124883.41,
+        "commDollars": 18185.95,
         "bonus": 0,
         "gmvLM": 48675.29,
-        "gmvPace": 195476.32,
-        "commPct": "14.60%",
+        "gmvPace": 193569.29,
+        "commPct": "14.56%",
         "tier": "Core",
         "acctRank": 1
       }
@@ -8893,7 +8708,7 @@ const allShopData = [
           70077.34,
           69848.92,
           48675.29,
-          107196.69
+          124883.41
         ],
         "tap": [
           53.67,
@@ -8902,7 +8717,7 @@ const allShopData = [
           59.84,
           0,
           17.19,
-          0
+          40.79
         ],
         "comm": [
           2032.66,
@@ -8911,7 +8726,7 @@ const allShopData = [
           8144.53,
           8344.37,
           5958.79,
-          15655.17
+          18185.95
         ]
       }
     ],
@@ -8922,14 +8737,14 @@ const allShopData = [
       59.84,
       0,
       17.19,
-      0
+      40.79
     ],
-    "points": 11,
-    "totalGMV": 107196.69,
-    "totalComm": 15655.17,
-    "avgComm": 14.6,
+    "points": 14,
+    "totalGMV": 124883.41,
+    "totalComm": 18185.95,
+    "avgComm": 14.56,
     "levelLabel": "L4",
-    "productRank": "57",
+    "productRank": "56",
     "cashBonus": 0,
     "bonusMTD": 0,
     "bonusYTD": 1050,
@@ -8937,15 +8752,15 @@ const allShopData = [
     "tapGoalM": 10000,
     "tapLQ": 0,
     "tapGoalQ": 0,
-    "tapTotalTQ": 17.19,
-    "totalSV": 271,
+    "tapTotalTQ": 57.98,
+    "totalSV": 297,
     "totalTaP": 0,
     "totalLS": 0,
-    "totalCTR": 2.21,
-    "totalViews": 3992478,
-    "totalSold": 1481,
-    "tapGMV": 0,
-    "tapYTD": 202.59,
+    "totalCTR": 2.18,
+    "totalViews": 4602542,
+    "totalSold": 1700,
+    "tapGMV": 40.79,
+    "tapYTD": 243.38,
     "manager": "Genie",
     "joined": "Oct 2025",
     "tier": "Core",
@@ -8955,12 +8770,12 @@ const allShopData = [
     "tapMLabel": "",
     "tapLLabel": "",
     "livesLabel": "",
-    "agg_sv": 271,
+    "agg_sv": 297,
     "agg_tap": 0,
     "agg_ls": 0,
     "agg_views": 0,
-    "agg_sold": 1481,
-    "gmvPace": 195476.32,
+    "agg_sold": 1700,
+    "gmvPace": 193569.29,
     "historyMonths": [
       "Jun 2026",
       "Jul 2026",
@@ -8968,7 +8783,7 @@ const allShopData = [
       "Sep 2026",
       "Oct 2026",
       "Nov 2026",
-      "Dec 17"
+      "Dec 20"
     ],
     "commHistory": [
       2032.66,
@@ -8977,144 +8792,10 @@ const allShopData = [
       8144.53,
       8344.37,
       5958.79,
-      15655.17
+      18185.95
     ],
     "bonusHistory": [
       825,
-      0,
-      0,
-      0,
-      0,
-      0,
-      0
-    ]
-  },
-  {
-    "username": "graysonfinks@gmail.com",
-    "email": "graysonfinks@gmail.com",
-    "name": "Grayson Finks",
-    "topLevel": "L5",
-    "accounts": [
-      {
-        "handle": "grayson.finks",
-        "tiktokLink": "https://www.tiktok.com/@grayson.finks",
-        "sv": 79,
-        "tap": 0,
-        "tapGMV": 0,
-        "ls": 0,
-        "liveHours": 0,
-        "liveMinutes": 0,
-        "ctr": "2.44%",
-        "views": 0,
-        "sold": 5783,
-        "gmv": 107039.96,
-        "commDollars": 8186.04,
-        "bonus": 0,
-        "gmvLM": 195248.9,
-        "gmvPace": 195190.52,
-        "commPct": "7.65%",
-        "tier": "Select+",
-        "acctRank": 1
-      }
-    ],
-    "accountsHistory": [
-      {
-        "handle": "grayson.finks",
-        "gmv": [
-          23574.09,
-          142886.85,
-          85557.19,
-          78652.3,
-          124344.17,
-          195248.9,
-          107039.96
-        ],
-        "tap": [
-          0,
-          0,
-          225.59,
-          121.5,
-          98.55,
-          110.31,
-          0
-        ],
-        "comm": [
-          2757.89,
-          21195.98,
-          8554.65,
-          6705.74,
-          10478.36,
-          16635.14,
-          8186.04
-        ]
-      }
-    ],
-    "tapHistory": [
-      0,
-      0,
-      225.59,
-      121.5,
-      98.55,
-      110.31,
-      0
-    ],
-    "points": 11,
-    "totalGMV": 107039.96,
-    "totalComm": 8186.04,
-    "avgComm": 7.65,
-    "levelLabel": "L5",
-    "productRank": "58",
-    "cashBonus": 0,
-    "bonusMTD": 0,
-    "bonusYTD": 0,
-    "tapLM": 110.31,
-    "tapGoalM": 10000,
-    "tapLQ": 0,
-    "tapGoalQ": 0,
-    "tapTotalTQ": 208.86,
-    "totalSV": 79,
-    "totalTaP": 0,
-    "totalLS": 0,
-    "totalCTR": 2.44,
-    "totalViews": 3998453,
-    "totalSold": 5783,
-    "tapGMV": 0,
-    "tapYTD": 1352.56,
-    "manager": "LETICIA",
-    "joined": "Jan 2025",
-    "tier": "Select+",
-    "accts": "1",
-    "score": 0,
-    "detailsLabel": "",
-    "tapMLabel": "",
-    "tapLLabel": "",
-    "livesLabel": "",
-    "agg_sv": 79,
-    "agg_tap": 0,
-    "agg_ls": 0,
-    "agg_views": 0,
-    "agg_sold": 5783,
-    "gmvPace": 195190.52,
-    "historyMonths": [
-      "Jun 2026",
-      "Jul 2026",
-      "Aug 2026",
-      "Sep 2026",
-      "Oct 2026",
-      "Nov 2026",
-      "Dec 17"
-    ],
-    "commHistory": [
-      2757.89,
-      21195.98,
-      8554.65,
-      6705.74,
-      10478.36,
-      16635.14,
-      8186.04
-    ],
-    "bonusHistory": [
-      0,
       0,
       0,
       0,
@@ -9132,21 +8813,21 @@ const allShopData = [
       {
         "handle": "hanaisfinechina",
         "tiktokLink": "https://www.tiktok.com/@hanaisfinechina",
-        "sv": 15,
+        "sv": 17,
         "tap": 0,
-        "tapGMV": 453.09,
+        "tapGMV": 604.24,
         "ls": 0,
         "liveHours": 0,
         "liveMinutes": 0,
-        "ctr": "3.02%",
+        "ctr": "2.99%",
         "views": 0,
-        "sold": 556,
-        "gmv": 15763.03,
-        "commDollars": 1975.66,
+        "sold": 637,
+        "gmv": 17933.69,
+        "commDollars": 2243.21,
         "bonus": 0,
         "gmvLM": 36727.04,
-        "gmvPace": 28744.35,
-        "commPct": "12.53%",
+        "gmvPace": 27797.22,
+        "commPct": "12.51%",
         "tier": "Talent",
         "acctRank": 1
       },
@@ -9182,7 +8863,7 @@ const allShopData = [
           61876.05,
           57808.23,
           36727.04,
-          15763.03
+          17933.69
         ],
         "tap": [
           8056.89,
@@ -9191,7 +8872,7 @@ const allShopData = [
           1802.17,
           3642.77,
           1548.18,
-          453.09
+          604.24
         ],
         "comm": [
           7981.36,
@@ -9200,7 +8881,7 @@ const allShopData = [
           7871.91,
           7596.17,
           4726.49,
-          1975.66
+          2243.21
         ]
       },
       {
@@ -9241,14 +8922,14 @@ const allShopData = [
       1802.17,
       3642.77,
       1548.18,
-      453.09
+      604.24
     ],
-    "points": 11,
-    "totalGMV": 15763.03,
-    "totalComm": 1975.66,
-    "avgComm": 12.53,
+    "points": 14,
+    "totalGMV": 17933.69,
+    "totalComm": 2243.21,
+    "avgComm": 12.51,
     "levelLabel": "L3",
-    "productRank": "59",
+    "productRank": "57",
     "cashBonus": 0,
     "bonusMTD": 0,
     "bonusYTD": 825,
@@ -9256,15 +8937,15 @@ const allShopData = [
     "tapGoalM": 10000,
     "tapLQ": 0,
     "tapGoalQ": 0,
-    "tapTotalTQ": 5644.04,
-    "totalSV": 15,
+    "tapTotalTQ": 5795.19,
+    "totalSV": 17,
     "totalTaP": 0,
     "totalLS": 0,
-    "totalCTR": 1.51,
-    "totalViews": 403042,
-    "totalSold": 556,
-    "tapGMV": 453.09,
-    "tapYTD": 87152.25,
+    "totalCTR": 1.5,
+    "totalViews": 452429,
+    "totalSold": 637,
+    "tapGMV": 604.24,
+    "tapYTD": 87303.4,
     "manager": "EMILEE",
     "joined": "Nov 2024",
     "tier": "Talent",
@@ -9274,12 +8955,12 @@ const allShopData = [
     "tapMLabel": "",
     "tapLLabel": "",
     "livesLabel": "",
-    "agg_sv": 15,
+    "agg_sv": 17,
     "agg_tap": 0,
     "agg_ls": 0,
     "agg_views": 0,
-    "agg_sold": 556,
-    "gmvPace": 28744.35,
+    "agg_sold": 637,
+    "gmvPace": 27797.22,
     "historyMonths": [
       "Jun 2026",
       "Jul 2026",
@@ -9287,7 +8968,7 @@ const allShopData = [
       "Sep 2026",
       "Oct 2026",
       "Nov 2026",
-      "Dec 17"
+      "Dec 20"
     ],
     "commHistory": [
       7981.36,
@@ -9296,7 +8977,564 @@ const allShopData = [
       7871.91,
       7596.17,
       4726.49,
-      1975.66
+      2243.21
+    ],
+    "bonusHistory": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "username": "wesleybarkerbookings@gmail.com",
+    "email": "wesleybarkerbookings@gmail.com",
+    "name": "Wesley Barker",
+    "topLevel": "L3",
+    "accounts": [
+      {
+        "handle": "wesleyrbarker",
+        "tiktokLink": "https://www.tiktok.com/@wesleyrbarker",
+        "sv": 10,
+        "tap": 0,
+        "tapGMV": 446.73,
+        "ls": 0,
+        "liveHours": 0,
+        "liveMinutes": 0,
+        "ctr": "3.36%",
+        "views": 0,
+        "sold": 1705,
+        "gmv": 32163.84,
+        "commDollars": 5614.34,
+        "bonus": 0,
+        "gmvLM": 41874.37,
+        "gmvPace": 49853.95,
+        "commPct": "17.46%",
+        "tier": "Talent",
+        "acctRank": 1
+      }
+    ],
+    "accountsHistory": [
+      {
+        "handle": "wesleyrbarker",
+        "gmv": [
+          71496.92,
+          58063.9,
+          49487.24,
+          50972.97,
+          77680.41,
+          41874.37,
+          32163.84
+        ],
+        "tap": [
+          1364.48,
+          912.49,
+          498.6,
+          362.84,
+          520.04,
+          648.01,
+          446.73
+        ],
+        "comm": [
+          9303.92,
+          7351.92,
+          6451.06,
+          6641.02,
+          9967.01,
+          5963.29,
+          5614.34
+        ]
+      }
+    ],
+    "tapHistory": [
+      1364.48,
+      912.49,
+      498.6,
+      362.84,
+      520.04,
+      648.01,
+      446.73
+    ],
+    "points": 14,
+    "totalGMV": 32163.84,
+    "totalComm": 5614.34,
+    "avgComm": 17.46,
+    "levelLabel": "L3",
+    "productRank": "58",
+    "cashBonus": 0,
+    "bonusMTD": 0,
+    "bonusYTD": 1180,
+    "tapLM": 648.01,
+    "tapGoalM": 10000,
+    "tapLQ": 0,
+    "tapGoalQ": 0,
+    "tapTotalTQ": 1614.78,
+    "totalSV": 10,
+    "totalTaP": 0,
+    "totalLS": 0,
+    "totalCTR": 3.36,
+    "totalViews": 1183828,
+    "totalSold": 1705,
+    "tapGMV": 446.73,
+    "tapYTD": 16222.37,
+    "manager": "EMILEE",
+    "joined": "Jul 2024",
+    "tier": "Talent",
+    "accts": "1",
+    "score": 0,
+    "detailsLabel": "",
+    "tapMLabel": "",
+    "tapLLabel": "",
+    "livesLabel": "",
+    "agg_sv": 10,
+    "agg_tap": 0,
+    "agg_ls": 0,
+    "agg_views": 0,
+    "agg_sold": 1705,
+    "gmvPace": 49853.95,
+    "historyMonths": [
+      "Jun 2026",
+      "Jul 2026",
+      "Aug 2026",
+      "Sep 2026",
+      "Oct 2026",
+      "Nov 2026",
+      "Dec 20"
+    ],
+    "commHistory": [
+      9303.92,
+      7351.92,
+      6451.06,
+      6641.02,
+      9967.01,
+      5963.29,
+      5614.34
+    ],
+    "bonusHistory": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "username": "miller.kylika@gmail.com",
+    "email": "miller.kylika@gmail.com",
+    "name": "Kylika Miller",
+    "topLevel": "L4",
+    "accounts": [
+      {
+        "handle": "kylikamiller44",
+        "tiktokLink": "https://www.tiktok.com/@kylikamiller44",
+        "sv": 70,
+        "tap": 0,
+        "tapGMV": 740.12,
+        "ls": 0,
+        "liveHours": 0,
+        "liveMinutes": 0,
+        "ctr": "5.16%",
+        "views": 0,
+        "sold": 679,
+        "gmv": 27975.2,
+        "commDollars": 3569.07,
+        "bonus": 0,
+        "gmvLM": 94644.14,
+        "gmvPace": 43361.56,
+        "commPct": "12.76%",
+        "tier": "Select+",
+        "acctRank": 1
+      }
+    ],
+    "accountsHistory": [
+      {
+        "handle": "kylikamiller44",
+        "gmv": [
+          77652.38,
+          96805.53,
+          62968.49,
+          81855.91,
+          77014.23,
+          94644.14,
+          27975.2
+        ],
+        "tap": [
+          24754.76,
+          13366.69,
+          5010.44,
+          2214.65,
+          1777.7,
+          1738.55,
+          740.12
+        ],
+        "comm": [
+          9291.77,
+          9477.28,
+          5909,
+          8020.11,
+          7732.7,
+          14214.75,
+          3569.07
+        ]
+      }
+    ],
+    "tapHistory": [
+      24754.76,
+      13366.69,
+      5010.44,
+      2214.65,
+      1777.7,
+      1738.55,
+      740.12
+    ],
+    "points": 13,
+    "totalGMV": 27975.2,
+    "totalComm": 3569.07,
+    "avgComm": 12.76,
+    "levelLabel": "L4",
+    "productRank": "59",
+    "cashBonus": 0,
+    "bonusMTD": 0,
+    "bonusYTD": 575,
+    "tapLM": 1738.55,
+    "tapGoalM": 10000,
+    "tapLQ": 0,
+    "tapGoalQ": 0,
+    "tapTotalTQ": 4256.37,
+    "totalSV": 70,
+    "totalTaP": 0,
+    "totalLS": 0,
+    "totalCTR": 5.16,
+    "totalViews": 675596,
+    "totalSold": 679,
+    "tapGMV": 740.12,
+    "tapYTD": 232290.63,
+    "manager": "EMILEE",
+    "joined": "Aug 2024",
+    "tier": "Select+",
+    "accts": "1",
+    "score": 0,
+    "detailsLabel": "",
+    "tapMLabel": "",
+    "tapLLabel": "",
+    "livesLabel": "",
+    "agg_sv": 70,
+    "agg_tap": 0,
+    "agg_ls": 0,
+    "agg_views": 0,
+    "agg_sold": 679,
+    "gmvPace": 43361.56,
+    "historyMonths": [
+      "Jun 2026",
+      "Jul 2026",
+      "Aug 2026",
+      "Sep 2026",
+      "Oct 2026",
+      "Nov 2026",
+      "Dec 20"
+    ],
+    "commHistory": [
+      9291.77,
+      9477.28,
+      5909,
+      8020.11,
+      7732.7,
+      14214.75,
+      3569.07
+    ],
+    "bonusHistory": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "username": "sahmnataliecollab@gmail.com",
+    "email": "sahmnataliecollab@gmail.com",
+    "name": "Natalie Tucker",
+    "topLevel": "L5",
+    "accounts": [
+      {
+        "handle": "natalietucc",
+        "tiktokLink": "https://www.tiktok.com/@natalietucc",
+        "sv": 112,
+        "tap": 0,
+        "tapGMV": 148.17,
+        "ls": 0,
+        "liveHours": 0,
+        "liveMinutes": 0,
+        "ctr": "3.85%",
+        "views": 0,
+        "sold": 3365,
+        "gmv": 96028.17,
+        "commDollars": 11114.01,
+        "bonus": 0,
+        "gmvLM": 199986.72,
+        "gmvPace": 148843.66,
+        "commPct": "11.57%",
+        "tier": "Select",
+        "acctRank": 1
+      },
+      {
+        "handle": "beautybestiefaves",
+        "tiktokLink": "https://www.tiktok.com/@beautybestiefaves",
+        "sv": 0,
+        "tap": 0,
+        "tapGMV": 0,
+        "ls": 0,
+        "liveHours": 0,
+        "liveMinutes": 0,
+        "ctr": "0.00%",
+        "views": 0,
+        "sold": 0,
+        "gmv": 0,
+        "commDollars": 0,
+        "bonus": 0,
+        "gmvLM": 808.94,
+        "gmvPace": 0,
+        "commPct": "0%",
+        "tier": "Select",
+        "acctRank": 1
+      }
+    ],
+    "accountsHistory": [
+      {
+        "handle": "natalietucc",
+        "gmv": [
+          0,
+          85098.52,
+          56489.14,
+          117829.06,
+          121350,
+          199986.72,
+          96028.17
+        ],
+        "tap": [
+          0,
+          249.38,
+          168.78,
+          172.97,
+          175.9,
+          472.71,
+          148.17
+        ],
+        "comm": [
+          0,
+          8813.6,
+          7743.72,
+          18828.88,
+          17903.48,
+          29320.47,
+          11114.01
+        ]
+      }
+    ],
+    "tapHistory": [
+      0,
+      249.38,
+      168.78,
+      172.97,
+      175.9,
+      472.71,
+      148.17
+    ],
+    "points": 13,
+    "totalGMV": 96028.17,
+    "totalComm": 11114.01,
+    "avgComm": 11.57,
+    "levelLabel": "L5",
+    "productRank": "60",
+    "cashBonus": 0,
+    "bonusMTD": 0,
+    "bonusYTD": 0,
+    "tapLM": 472.71,
+    "tapGoalM": 10000,
+    "tapLQ": 0,
+    "tapGoalQ": 0,
+    "tapTotalTQ": 796.78,
+    "totalSV": 112,
+    "totalTaP": 0,
+    "totalLS": 0,
+    "totalCTR": 1.93,
+    "totalViews": 2575201,
+    "totalSold": 3365,
+    "tapGMV": 148.17,
+    "tapYTD": 1387.91,
+    "manager": "LETICIA",
+    "joined": "Jul 2026",
+    "tier": "Select",
+    "accts": "2",
+    "score": 0,
+    "detailsLabel": "",
+    "tapMLabel": "",
+    "tapLLabel": "",
+    "livesLabel": "",
+    "agg_sv": 112,
+    "agg_tap": 0,
+    "agg_ls": 0,
+    "agg_views": 0,
+    "agg_sold": 3365,
+    "gmvPace": 148843.66,
+    "historyMonths": [
+      "Jun 2026",
+      "Jul 2026",
+      "Aug 2026",
+      "Sep 2026",
+      "Oct 2026",
+      "Nov 2026",
+      "Dec 20"
+    ],
+    "commHistory": [
+      0,
+      8813.6,
+      7743.72,
+      18828.88,
+      17903.48,
+      29320.47,
+      11114.01
+    ],
+    "bonusHistory": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "username": "graysonfinks@gmail.com",
+    "email": "graysonfinks@gmail.com",
+    "name": "Grayson Finks",
+    "topLevel": "L5",
+    "accounts": [
+      {
+        "handle": "grayson.finks",
+        "tiktokLink": "https://www.tiktok.com/@grayson.finks",
+        "sv": 92,
+        "tap": 0,
+        "tapGMV": 0,
+        "ls": 0,
+        "liveHours": 0,
+        "liveMinutes": 0,
+        "ctr": "2.39%",
+        "views": 0,
+        "sold": 6081,
+        "gmv": 114573.77,
+        "commDollars": 8746.33,
+        "bonus": 0,
+        "gmvLM": 195248.9,
+        "gmvPace": 177589.34,
+        "commPct": "7.63%",
+        "tier": "Select+",
+        "acctRank": 1
+      }
+    ],
+    "accountsHistory": [
+      {
+        "handle": "grayson.finks",
+        "gmv": [
+          23574.09,
+          142886.85,
+          85557.19,
+          78652.3,
+          124344.17,
+          195248.9,
+          114573.77
+        ],
+        "tap": [
+          0,
+          0,
+          225.59,
+          121.5,
+          98.55,
+          110.31,
+          0
+        ],
+        "comm": [
+          2757.89,
+          21195.98,
+          8554.65,
+          6705.74,
+          10478.36,
+          16635.14,
+          8746.33
+        ]
+      }
+    ],
+    "tapHistory": [
+      0,
+      0,
+      225.59,
+      121.5,
+      98.55,
+      110.31,
+      0
+    ],
+    "points": 12,
+    "totalGMV": 114573.77,
+    "totalComm": 8746.33,
+    "avgComm": 7.63,
+    "levelLabel": "L5",
+    "productRank": "61",
+    "cashBonus": 0,
+    "bonusMTD": 0,
+    "bonusYTD": 0,
+    "tapLM": 110.31,
+    "tapGoalM": 10000,
+    "tapLQ": 0,
+    "tapGoalQ": 0,
+    "tapTotalTQ": 208.86,
+    "totalSV": 92,
+    "totalTaP": 0,
+    "totalLS": 0,
+    "totalCTR": 2.39,
+    "totalViews": 4478094,
+    "totalSold": 6081,
+    "tapGMV": 0,
+    "tapYTD": 1352.56,
+    "manager": "LETICIA",
+    "joined": "Jan 2025",
+    "tier": "Select+",
+    "accts": "1",
+    "score": 0,
+    "detailsLabel": "",
+    "tapMLabel": "",
+    "tapLLabel": "",
+    "livesLabel": "",
+    "agg_sv": 92,
+    "agg_tap": 0,
+    "agg_ls": 0,
+    "agg_views": 0,
+    "agg_sold": 6081,
+    "gmvPace": 177589.34,
+    "historyMonths": [
+      "Jun 2026",
+      "Jul 2026",
+      "Aug 2026",
+      "Sep 2026",
+      "Oct 2026",
+      "Nov 2026",
+      "Dec 20"
+    ],
+    "commHistory": [
+      2757.89,
+      21195.98,
+      8554.65,
+      6705.74,
+      10478.36,
+      16635.14,
+      8746.33
     ],
     "bonusHistory": [
       0,
@@ -9317,21 +9555,21 @@ const allShopData = [
       {
         "handle": "ohsoitsjocelyn",
         "tiktokLink": "https://www.tiktok.com/@ohsoitsjocelyn",
-        "sv": 42,
+        "sv": 50,
         "tap": 0,
         "tapGMV": 0,
         "ls": 0,
         "liveHours": 0,
         "liveMinutes": 0,
-        "ctr": "5.18%",
+        "ctr": "5.17%",
         "views": 0,
-        "sold": 2804,
-        "gmv": 101919.41,
-        "commDollars": 10390.5,
+        "sold": 3228,
+        "gmv": 116257.39,
+        "commDollars": 11834.46,
         "bonus": 0,
         "gmvLM": 194131.05,
-        "gmvPace": 185853.04,
-        "commPct": "10.19%",
+        "gmvPace": 180198.95,
+        "commPct": "10.18%",
         "tier": "Talent",
         "acctRank": 1
       },
@@ -9367,7 +9605,7 @@ const allShopData = [
           147244.78,
           173719.99,
           194131.05,
-          101919.41
+          116257.39
         ],
         "tap": [
           0,
@@ -9385,7 +9623,7 @@ const allShopData = [
           14932.96,
           18138.43,
           20951.29,
-          10390.5
+          11834.46
         ]
       },
       {
@@ -9428,12 +9666,12 @@ const allShopData = [
       0,
       0
     ],
-    "points": 11,
-    "totalGMV": 101919.41,
-    "totalComm": 10390.5,
-    "avgComm": 10.19,
+    "points": 12,
+    "totalGMV": 116257.39,
+    "totalComm": 11834.46,
+    "avgComm": 10.18,
     "levelLabel": "L5",
-    "productRank": "60",
+    "productRank": "62",
     "cashBonus": 0,
     "bonusMTD": 0,
     "bonusYTD": 0,
@@ -9442,12 +9680,12 @@ const allShopData = [
     "tapLQ": 0,
     "tapGoalQ": 0,
     "tapTotalTQ": 0,
-    "totalSV": 42,
+    "totalSV": 50,
     "totalTaP": 0,
     "totalLS": 0,
     "totalCTR": 2.59,
-    "totalViews": 2461863,
-    "totalSold": 2804,
+    "totalViews": 2762625,
+    "totalSold": 3228,
     "tapGMV": 0,
     "tapYTD": 0,
     "manager": "EMILEE",
@@ -9459,12 +9697,12 @@ const allShopData = [
     "tapMLabel": "",
     "tapLLabel": "",
     "livesLabel": "",
-    "agg_sv": 42,
+    "agg_sv": 50,
     "agg_tap": 0,
     "agg_ls": 0,
     "agg_views": 0,
-    "agg_sold": 2804,
-    "gmvPace": 185853.04,
+    "agg_sold": 3228,
+    "gmvPace": 180198.95,
     "historyMonths": [
       "Jun 2026",
       "Jul 2026",
@@ -9472,7 +9710,7 @@ const allShopData = [
       "Sep 2026",
       "Oct 2026",
       "Nov 2026",
-      "Dec 17"
+      "Dec 20"
     ],
     "commHistory": [
       10971.6,
@@ -9481,141 +9719,7 @@ const allShopData = [
       14932.96,
       18138.43,
       20951.29,
-      10390.5
-    ],
-    "bonusHistory": [
-      0,
-      0,
-      0,
-      0,
-      0,
-      0,
-      0
-    ]
-  },
-  {
-    "username": "miller.kylika@gmail.com",
-    "email": "miller.kylika@gmail.com",
-    "name": "Kylika Miller",
-    "topLevel": "L4",
-    "accounts": [
-      {
-        "handle": "kylikamiller44",
-        "tiktokLink": "https://www.tiktok.com/@kylikamiller44",
-        "sv": 62,
-        "tap": 0,
-        "tapGMV": 616.39,
-        "ls": 0,
-        "liveHours": 0,
-        "liveMinutes": 0,
-        "ctr": "5.07%",
-        "views": 0,
-        "sold": 526,
-        "gmv": 23079.8,
-        "commDollars": 3012.67,
-        "bonus": 0,
-        "gmvLM": 94644.14,
-        "gmvPace": 42086.69,
-        "commPct": "13.05%",
-        "tier": "Select+",
-        "acctRank": 1
-      }
-    ],
-    "accountsHistory": [
-      {
-        "handle": "kylikamiller44",
-        "gmv": [
-          77652.38,
-          96805.53,
-          62968.49,
-          81855.91,
-          77014.23,
-          94644.14,
-          23079.8
-        ],
-        "tap": [
-          24754.76,
-          13366.69,
-          5010.44,
-          2214.65,
-          1777.7,
-          1738.55,
-          616.39
-        ],
-        "comm": [
-          9291.77,
-          9477.28,
-          5909,
-          8020.11,
-          7732.7,
-          14214.75,
-          3012.67
-        ]
-      }
-    ],
-    "tapHistory": [
-      24754.76,
-      13366.69,
-      5010.44,
-      2214.65,
-      1777.7,
-      1738.55,
-      616.39
-    ],
-    "points": 11,
-    "totalGMV": 23079.8,
-    "totalComm": 3012.67,
-    "avgComm": 13.05,
-    "levelLabel": "L4",
-    "productRank": "61",
-    "cashBonus": 0,
-    "bonusMTD": 0,
-    "bonusYTD": 575,
-    "tapLM": 1738.55,
-    "tapGoalM": 10000,
-    "tapLQ": 0,
-    "tapGoalQ": 0,
-    "tapTotalTQ": 4132.64,
-    "totalSV": 62,
-    "totalTaP": 0,
-    "totalLS": 0,
-    "totalCTR": 5.07,
-    "totalViews": 550863,
-    "totalSold": 526,
-    "tapGMV": 616.39,
-    "tapYTD": 232166.9,
-    "manager": "EMILEE",
-    "joined": "Aug 2024",
-    "tier": "Select+",
-    "accts": "1",
-    "score": 0,
-    "detailsLabel": "",
-    "tapMLabel": "",
-    "tapLLabel": "",
-    "livesLabel": "",
-    "agg_sv": 62,
-    "agg_tap": 0,
-    "agg_ls": 0,
-    "agg_views": 0,
-    "agg_sold": 526,
-    "gmvPace": 42086.69,
-    "historyMonths": [
-      "Jun 2026",
-      "Jul 2026",
-      "Aug 2026",
-      "Sep 2026",
-      "Oct 2026",
-      "Nov 2026",
-      "Dec 17"
-    ],
-    "commHistory": [
-      9291.77,
-      9477.28,
-      5909,
-      8020.11,
-      7732.7,
-      14214.75,
-      3012.67
+      11834.46
     ],
     "bonusHistory": [
       0,
@@ -9636,21 +9740,21 @@ const allShopData = [
       {
         "handle": "stephsharesitall",
         "tiktokLink": "https://www.tiktok.com/@stephsharesitall",
-        "sv": 86,
+        "sv": 98,
         "tap": 0,
         "tapGMV": 38,
         "ls": 0,
         "liveHours": 0,
         "liveMinutes": 0,
-        "ctr": "2.69%",
+        "ctr": "2.65%",
         "views": 0,
-        "sold": 7413,
-        "gmv": 97405.41,
-        "commDollars": 15874.16,
+        "sold": 7789,
+        "gmv": 104200.87,
+        "commDollars": 16856.91,
         "bonus": 0,
         "gmvLM": 156123.46,
-        "gmvPace": 177621.63,
-        "commPct": "16.30%",
+        "gmvPace": 161511.35,
+        "commPct": "16.18%",
         "tier": "Core",
         "acctRank": 1
       },
@@ -9663,7 +9767,7 @@ const allShopData = [
         "ls": 0,
         "liveHours": 0,
         "liveMinutes": 0,
-        "ctr": "1.47%",
+        "ctr": "1.30%",
         "views": 0,
         "sold": 0,
         "gmv": 0,
@@ -9686,7 +9790,7 @@ const allShopData = [
           63406.19,
           78358.3,
           156123.46,
-          97405.41
+          104200.87
         ],
         "tap": [
           46.77,
@@ -9704,7 +9808,7 @@ const allShopData = [
           9112.26,
           12070.09,
           26392.64,
-          15874.16
+          16856.91
         ]
       },
       {
@@ -9747,12 +9851,12 @@ const allShopData = [
       0,
       38
     ],
-    "points": 11,
-    "totalGMV": 97405.41,
-    "totalComm": 15874.16,
-    "avgComm": 16.3,
+    "points": 12,
+    "totalGMV": 104200.87,
+    "totalComm": 16856.91,
+    "avgComm": 16.18,
     "levelLabel": "L5",
-    "productRank": "62",
+    "productRank": "63",
     "cashBonus": 0,
     "bonusMTD": 0,
     "bonusYTD": 0,
@@ -9761,12 +9865,12 @@ const allShopData = [
     "tapLQ": 0,
     "tapGoalQ": 0,
     "tapTotalTQ": 38,
-    "totalSV": 86,
+    "totalSV": 98,
     "totalTaP": 0,
     "totalLS": 0,
-    "totalCTR": 2.08,
-    "totalViews": 3232314,
-    "totalSold": 7413,
+    "totalCTR": 1.98,
+    "totalViews": 3513501,
+    "totalSold": 7789,
     "tapGMV": 38,
     "tapYTD": 3391.03,
     "manager": "Genie",
@@ -9778,12 +9882,12 @@ const allShopData = [
     "tapMLabel": "",
     "tapLLabel": "",
     "livesLabel": "",
-    "agg_sv": 86,
+    "agg_sv": 98,
     "agg_tap": 0,
     "agg_ls": 0,
     "agg_views": 0,
-    "agg_sold": 7413,
-    "gmvPace": 177621.63,
+    "agg_sold": 7789,
+    "gmvPace": 161511.35,
     "historyMonths": [
       "Jun 2026",
       "Jul 2026",
@@ -9791,7 +9895,7 @@ const allShopData = [
       "Sep 2026",
       "Oct 2026",
       "Nov 2026",
-      "Dec 17"
+      "Dec 20"
     ],
     "commHistory": [
       4617.17,
@@ -9800,141 +9904,7 @@ const allShopData = [
       9112.26,
       12070.09,
       26392.64,
-      15874.16
-    ],
-    "bonusHistory": [
-      0,
-      0,
-      0,
-      0,
-      0,
-      0,
-      0
-    ]
-  },
-  {
-    "username": "wesleybarkerbookings@gmail.com",
-    "email": "wesleybarkerbookings@gmail.com",
-    "name": "Wesley Barker",
-    "topLevel": "L3",
-    "accounts": [
-      {
-        "handle": "wesleyrbarker",
-        "tiktokLink": "https://www.tiktok.com/@wesleyrbarker",
-        "sv": 9,
-        "tap": 0,
-        "tapGMV": 364.39,
-        "ls": 0,
-        "liveHours": 0,
-        "liveMinutes": 0,
-        "ctr": "3.24%",
-        "views": 0,
-        "sold": 1498,
-        "gmv": 27083.73,
-        "commDollars": 4708.75,
-        "bonus": 0,
-        "gmvLM": 41874.37,
-        "gmvPace": 49387.98,
-        "commPct": "17.39%",
-        "tier": "Talent",
-        "acctRank": 1
-      }
-    ],
-    "accountsHistory": [
-      {
-        "handle": "wesleyrbarker",
-        "gmv": [
-          71496.92,
-          58063.9,
-          49487.24,
-          50972.97,
-          77680.41,
-          41874.37,
-          27083.73
-        ],
-        "tap": [
-          1364.48,
-          912.49,
-          498.6,
-          362.84,
-          520.04,
-          648.01,
-          364.39
-        ],
-        "comm": [
-          9303.92,
-          7351.92,
-          6451.06,
-          6641.02,
-          9967.01,
-          5963.29,
-          4708.75
-        ]
-      }
-    ],
-    "tapHistory": [
-      1364.48,
-      912.49,
-      498.6,
-      362.84,
-      520.04,
-      648.01,
-      364.39
-    ],
-    "points": 11,
-    "totalGMV": 27083.73,
-    "totalComm": 4708.75,
-    "avgComm": 17.39,
-    "levelLabel": "L3",
-    "productRank": "63",
-    "cashBonus": 0,
-    "bonusMTD": 0,
-    "bonusYTD": 1180,
-    "tapLM": 648.01,
-    "tapGoalM": 10000,
-    "tapLQ": 0,
-    "tapGoalQ": 0,
-    "tapTotalTQ": 1532.44,
-    "totalSV": 9,
-    "totalTaP": 0,
-    "totalLS": 0,
-    "totalCTR": 3.24,
-    "totalViews": 1023292,
-    "totalSold": 1498,
-    "tapGMV": 364.39,
-    "tapYTD": 16140.03,
-    "manager": "EMILEE",
-    "joined": "Jul 2024",
-    "tier": "Talent",
-    "accts": "1",
-    "score": 0,
-    "detailsLabel": "",
-    "tapMLabel": "",
-    "tapLLabel": "",
-    "livesLabel": "",
-    "agg_sv": 9,
-    "agg_tap": 0,
-    "agg_ls": 0,
-    "agg_views": 0,
-    "agg_sold": 1498,
-    "gmvPace": 49387.98,
-    "historyMonths": [
-      "Jun 2026",
-      "Jul 2026",
-      "Aug 2026",
-      "Sep 2026",
-      "Oct 2026",
-      "Nov 2026",
-      "Dec 17"
-    ],
-    "commHistory": [
-      9303.92,
-      7351.92,
-      6451.06,
-      6641.02,
-      9967.01,
-      5963.29,
-      4708.75
+      16856.91
     ],
     "bonusHistory": [
       0,
@@ -9955,21 +9925,21 @@ const allShopData = [
       {
         "handle": "amandaburbank131",
         "tiktokLink": "https://www.tiktok.com/@amandaburbank131",
-        "sv": 84,
-        "tap": 5,
-        "tapGMV": 273.16,
+        "sv": 93,
+        "tap": 6,
+        "tapGMV": 312.66,
         "ls": 0,
         "liveHours": 0,
         "liveMinutes": 0,
-        "ctr": "2.73%",
+        "ctr": "2.99%",
         "views": 0,
-        "sold": 147,
-        "gmv": 4835.8,
-        "commDollars": 608.99,
+        "sold": 171,
+        "gmv": 6243.09,
+        "commDollars": 794.24,
         "bonus": 0,
         "gmvLM": 5118.37,
-        "gmvPace": 8818.22,
-        "commPct": "12.59%",
+        "gmvPace": 9676.79,
+        "commPct": "12.72%",
         "tier": "Core",
         "acctRank": 1
       }
@@ -9984,7 +9954,7 @@ const allShopData = [
           1686.68,
           3553.34,
           5118.37,
-          4835.8
+          6243.09
         ],
         "tap": [
           0,
@@ -9993,7 +9963,7 @@ const allShopData = [
           82.31,
           87.9,
           346.34,
-          273.16
+          312.66
         ],
         "comm": [
           2.64,
@@ -10002,7 +9972,7 @@ const allShopData = [
           238.55,
           441.93,
           704.61,
-          608.99
+          794.24
         ]
       }
     ],
@@ -10013,12 +9983,12 @@ const allShopData = [
       82.31,
       87.9,
       346.34,
-      273.16
+      312.66
     ],
-    "points": 10,
-    "totalGMV": 4835.8,
-    "totalComm": 608.99,
-    "avgComm": 12.59,
+    "points": 11,
+    "totalGMV": 6243.09,
+    "totalComm": 794.24,
+    "avgComm": 12.72,
     "levelLabel": "L2",
     "productRank": "64",
     "cashBonus": 0,
@@ -10028,15 +9998,15 @@ const allShopData = [
     "tapGoalM": 10000,
     "tapLQ": 0,
     "tapGoalQ": 0,
-    "tapTotalTQ": 707.4,
-    "totalSV": 84,
-    "totalTaP": 5,
+    "tapTotalTQ": 746.9,
+    "totalSV": 93,
+    "totalTaP": 6,
     "totalLS": 0,
-    "totalCTR": 2.73,
-    "totalViews": 190102,
-    "totalSold": 147,
-    "tapGMV": 273.16,
-    "tapYTD": 789.71,
+    "totalCTR": 2.99,
+    "totalViews": 218308,
+    "totalSold": 171,
+    "tapGMV": 312.66,
+    "tapYTD": 829.21,
     "manager": "Genie",
     "joined": "Jun 2026",
     "tier": "Core",
@@ -10046,12 +10016,12 @@ const allShopData = [
     "tapMLabel": "",
     "tapLLabel": "",
     "livesLabel": "",
-    "agg_sv": 84,
-    "agg_tap": 5,
+    "agg_sv": 93,
+    "agg_tap": 6,
     "agg_ls": 0,
     "agg_views": 0,
-    "agg_sold": 147,
-    "gmvPace": 8818.22,
+    "agg_sold": 171,
+    "gmvPace": 9676.79,
     "historyMonths": [
       "Jun 2026",
       "Jul 2026",
@@ -10059,7 +10029,7 @@ const allShopData = [
       "Sep 2026",
       "Oct 2026",
       "Nov 2026",
-      "Dec 17"
+      "Dec 20"
     ],
     "commHistory": [
       2.64,
@@ -10068,7 +10038,7 @@ const allShopData = [
       238.55,
       441.93,
       704.61,
-      608.99
+      794.24
     ],
     "bonusHistory": [
       0,
@@ -10089,21 +10059,21 @@ const allShopData = [
       {
         "handle": "amanda_hadzimichalis",
         "tiktokLink": "https://www.tiktok.com/@amanda_hadzimichalis",
-        "sv": 23,
+        "sv": 27,
         "tap": 0,
-        "tapGMV": 402.49,
+        "tapGMV": 430.36,
         "ls": 0,
         "liveHours": 0,
         "liveMinutes": 0,
-        "ctr": "4.42%",
+        "ctr": "4.43%",
         "views": 0,
-        "sold": 467,
-        "gmv": 12300.76,
-        "commDollars": 1481.88,
+        "sold": 548,
+        "gmv": 14417.68,
+        "commDollars": 1751.48,
         "bonus": 0,
         "gmvLM": 26427.9,
-        "gmvPace": 22430.8,
-        "commPct": "12.05%",
+        "gmvPace": 22347.4,
+        "commPct": "12.15%",
         "tier": "Core",
         "acctRank": 1
       }
@@ -10118,7 +10088,7 @@ const allShopData = [
           19927.31,
           26084.34,
           26427.9,
-          12300.76
+          14417.68
         ],
         "tap": [
           0,
@@ -10127,7 +10097,7 @@ const allShopData = [
           1053.05,
           1472.53,
           893.31,
-          402.49
+          430.36
         ],
         "comm": [
           4593.74,
@@ -10136,7 +10106,7 @@ const allShopData = [
           2392.02,
           3402.24,
           3354.8,
-          1481.88
+          1751.48
         ]
       }
     ],
@@ -10147,12 +10117,12 @@ const allShopData = [
       1053.05,
       1472.53,
       893.31,
-      402.49
+      430.36
     ],
-    "points": 10,
-    "totalGMV": 12300.76,
-    "totalComm": 1481.88,
-    "avgComm": 12.05,
+    "points": 11,
+    "totalGMV": 14417.68,
+    "totalComm": 1751.48,
+    "avgComm": 12.15,
     "levelLabel": "L3",
     "productRank": "65",
     "cashBonus": 0,
@@ -10162,15 +10132,15 @@ const allShopData = [
     "tapGoalM": 10000,
     "tapLQ": 0,
     "tapGoalQ": 0,
-    "tapTotalTQ": 2768.33,
-    "totalSV": 23,
+    "tapTotalTQ": 2796.2,
+    "totalSV": 27,
     "totalTaP": 0,
     "totalLS": 0,
-    "totalCTR": 4.42,
-    "totalViews": 292117,
-    "totalSold": 467,
-    "tapGMV": 402.49,
-    "tapYTD": 3969.34,
+    "totalCTR": 4.43,
+    "totalViews": 330924,
+    "totalSold": 548,
+    "tapGMV": 430.36,
+    "tapYTD": 3997.21,
     "manager": "Genie",
     "joined": "Jul 2024",
     "tier": "Core",
@@ -10180,12 +10150,12 @@ const allShopData = [
     "tapMLabel": "",
     "tapLLabel": "",
     "livesLabel": "",
-    "agg_sv": 23,
+    "agg_sv": 27,
     "agg_tap": 0,
     "agg_ls": 0,
     "agg_views": 0,
-    "agg_sold": 467,
-    "gmvPace": 22430.8,
+    "agg_sold": 548,
+    "gmvPace": 22347.4,
     "historyMonths": [
       "Jun 2026",
       "Jul 2026",
@@ -10193,7 +10163,7 @@ const allShopData = [
       "Sep 2026",
       "Oct 2026",
       "Nov 2026",
-      "Dec 17"
+      "Dec 20"
     ],
     "commHistory": [
       4593.74,
@@ -10202,7 +10172,7 @@ const allShopData = [
       2392.02,
       3402.24,
       3354.8,
-      1481.88
+      1751.48
     ],
     "bonusHistory": [
       0,
@@ -10223,21 +10193,21 @@ const allShopData = [
       {
         "handle": "errrcat",
         "tiktokLink": "https://www.tiktok.com/@errrcat",
-        "sv": 75,
+        "sv": 78,
         "tap": 2,
         "tapGMV": 0,
         "ls": 0,
         "liveHours": 0,
         "liveMinutes": 0,
-        "ctr": "2.38%",
+        "ctr": "2.44%",
         "views": 0,
-        "sold": 3404,
-        "gmv": 84777.76,
-        "commDollars": 9915.05,
+        "sold": 3953,
+        "gmv": 98819.69,
+        "commDollars": 11538.38,
         "bonus": 0,
         "gmvLM": 178093.99,
-        "gmvPace": 154594.74,
-        "commPct": "11.70%",
+        "gmvPace": 153170.52,
+        "commPct": "11.68%",
         "tier": "Core",
         "acctRank": 1
       }
@@ -10252,7 +10222,7 @@ const allShopData = [
           109713.32,
           122610.51,
           178093.99,
-          84777.76
+          98819.69
         ],
         "tap": [
           0,
@@ -10270,7 +10240,7 @@ const allShopData = [
           13269.19,
           13133.65,
           20227.1,
-          9915.05
+          11538.38
         ]
       }
     ],
@@ -10283,10 +10253,10 @@ const allShopData = [
       0,
       0
     ],
-    "points": 9,
-    "totalGMV": 84777.76,
-    "totalComm": 9915.05,
-    "avgComm": 11.7,
+    "points": 10,
+    "totalGMV": 98819.69,
+    "totalComm": 11538.38,
+    "avgComm": 11.68,
     "levelLabel": "L5",
     "productRank": "66",
     "cashBonus": 0,
@@ -10297,12 +10267,12 @@ const allShopData = [
     "tapLQ": 0,
     "tapGoalQ": 0,
     "tapTotalTQ": 0,
-    "totalSV": 75,
+    "totalSV": 78,
     "totalTaP": 2,
     "totalLS": 0,
-    "totalCTR": 2.38,
-    "totalViews": 3147993,
-    "totalSold": 3404,
+    "totalCTR": 2.44,
+    "totalViews": 3563922,
+    "totalSold": 3953,
     "tapGMV": 0,
     "tapYTD": 3531.47,
     "manager": "Genie",
@@ -10314,12 +10284,12 @@ const allShopData = [
     "tapMLabel": "",
     "tapLLabel": "",
     "livesLabel": "",
-    "agg_sv": 75,
+    "agg_sv": 78,
     "agg_tap": 2,
     "agg_ls": 0,
     "agg_views": 0,
-    "agg_sold": 3404,
-    "gmvPace": 154594.74,
+    "agg_sold": 3953,
+    "gmvPace": 153170.52,
     "historyMonths": [
       "Jun 2026",
       "Jul 2026",
@@ -10327,7 +10297,7 @@ const allShopData = [
       "Sep 2026",
       "Oct 2026",
       "Nov 2026",
-      "Dec 17"
+      "Dec 20"
     ],
     "commHistory": [
       11480.44,
@@ -10336,7 +10306,7 @@ const allShopData = [
       13269.19,
       13133.65,
       20227.1,
-      9915.05
+      11538.38
     ],
     "bonusHistory": [
       0,
@@ -10357,21 +10327,21 @@ const allShopData = [
       {
         "handle": "honestamandafinds",
         "tiktokLink": "https://www.tiktok.com/@honestamandafinds",
-        "sv": 119,
+        "sv": 131,
         "tap": 0,
         "tapGMV": 54.99,
         "ls": 0,
         "liveHours": 0,
         "liveMinutes": 0,
-        "ctr": "2.65%",
+        "ctr": "2.61%",
         "views": 0,
-        "sold": 920,
-        "gmv": 72121.36,
-        "commDollars": 7294.23,
+        "sold": 1076,
+        "gmv": 82126.7,
+        "commDollars": 8177.6,
         "bonus": 0,
         "gmvLM": 110299.42,
-        "gmvPace": 131515.42,
-        "commPct": "10.11%",
+        "gmvPace": 127296.39,
+        "commPct": "9.96%",
         "tier": "Core",
         "acctRank": 1
       }
@@ -10386,7 +10356,7 @@ const allShopData = [
           94321.39,
           86877.02,
           110299.42,
-          72121.36
+          82126.7
         ],
         "tap": [
           0,
@@ -10404,7 +10374,7 @@ const allShopData = [
           9570.68,
           8650.55,
           11205.88,
-          7294.23
+          8177.6
         ]
       }
     ],
@@ -10417,10 +10387,10 @@ const allShopData = [
       39.53,
       54.99
     ],
-    "points": 8,
-    "totalGMV": 72121.36,
-    "totalComm": 7294.23,
-    "avgComm": 10.11,
+    "points": 9,
+    "totalGMV": 82126.7,
+    "totalComm": 8177.6,
+    "avgComm": 9.96,
     "levelLabel": "L4",
     "productRank": "67",
     "cashBonus": 0,
@@ -10431,12 +10401,12 @@ const allShopData = [
     "tapLQ": 0,
     "tapGoalQ": 0,
     "tapTotalTQ": 94.52,
-    "totalSV": 119,
+    "totalSV": 131,
     "totalTaP": 0,
     "totalLS": 0,
-    "totalCTR": 2.65,
-    "totalViews": 1418027,
-    "totalSold": 920,
+    "totalCTR": 2.61,
+    "totalViews": 1644248,
+    "totalSold": 1076,
     "tapGMV": 54.99,
     "tapYTD": 94.52,
     "manager": "Genie",
@@ -10448,12 +10418,12 @@ const allShopData = [
     "tapMLabel": "",
     "tapLLabel": "",
     "livesLabel": "",
-    "agg_sv": 119,
+    "agg_sv": 131,
     "agg_tap": 0,
     "agg_ls": 0,
     "agg_views": 0,
-    "agg_sold": 920,
-    "gmvPace": 131515.42,
+    "agg_sold": 1076,
+    "gmvPace": 127296.39,
     "historyMonths": [
       "Jun 2026",
       "Jul 2026",
@@ -10461,7 +10431,7 @@ const allShopData = [
       "Sep 2026",
       "Oct 2026",
       "Nov 2026",
-      "Dec 17"
+      "Dec 20"
     ],
     "commHistory": [
       4952.59,
@@ -10470,141 +10440,7 @@ const allShopData = [
       9570.68,
       8650.55,
       11205.88,
-      7294.23
-    ],
-    "bonusHistory": [
-      0,
-      0,
-      0,
-      0,
-      0,
-      0,
-      0
-    ]
-  },
-  {
-    "username": "natalieporretta@gmail.com",
-    "email": "natalieporretta@gmail.com",
-    "name": "Natalie Porretta",
-    "topLevel": "L4",
-    "accounts": [
-      {
-        "handle": "natalieporretta",
-        "tiktokLink": "https://www.tiktok.com/@natalieporretta",
-        "sv": 3,
-        "tap": 0,
-        "tapGMV": 0,
-        "ls": 0,
-        "liveHours": 0,
-        "liveMinutes": 0,
-        "ctr": "3.59%",
-        "views": 0,
-        "sold": 1480,
-        "gmv": 72915.81,
-        "commDollars": 7867.6,
-        "bonus": 0,
-        "gmvLM": 75806.36,
-        "gmvPace": 132964.12,
-        "commPct": "10.79%",
-        "tier": "Core",
-        "acctRank": 1
-      }
-    ],
-    "accountsHistory": [
-      {
-        "handle": "natalieporretta",
-        "gmv": [
-          893.98,
-          3080.76,
-          4939.15,
-          4964.81,
-          6628.46,
-          75806.36,
-          72915.81
-        ],
-        "tap": [
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0
-        ],
-        "comm": [
-          100.58,
-          356.11,
-          600.21,
-          534.85,
-          707.23,
-          8771.97,
-          7867.6
-        ]
-      }
-    ],
-    "tapHistory": [
-      0,
-      0,
-      0,
-      0,
-      0,
-      0,
-      0
-    ],
-    "points": 8,
-    "totalGMV": 72915.81,
-    "totalComm": 7867.6,
-    "avgComm": 10.79,
-    "levelLabel": "L4",
-    "productRank": "68",
-    "cashBonus": 0,
-    "bonusMTD": 0,
-    "bonusYTD": 0,
-    "tapLM": 0,
-    "tapGoalM": 10000,
-    "tapLQ": 0,
-    "tapGoalQ": 0,
-    "tapTotalTQ": 0,
-    "totalSV": 3,
-    "totalTaP": 0,
-    "totalLS": 0,
-    "totalCTR": 3.59,
-    "totalViews": 781216,
-    "totalSold": 1480,
-    "tapGMV": 0,
-    "tapYTD": 0,
-    "manager": "Genie",
-    "joined": "Jan 2024",
-    "tier": "Core",
-    "accts": "1",
-    "score": 0,
-    "detailsLabel": "",
-    "tapMLabel": "",
-    "tapLLabel": "",
-    "livesLabel": "",
-    "agg_sv": 3,
-    "agg_tap": 0,
-    "agg_ls": 0,
-    "agg_views": 0,
-    "agg_sold": 1480,
-    "gmvPace": 132964.12,
-    "historyMonths": [
-      "Jun 2026",
-      "Jul 2026",
-      "Aug 2026",
-      "Sep 2026",
-      "Oct 2026",
-      "Nov 2026",
-      "Dec 17"
-    ],
-    "commHistory": [
-      100.58,
-      356.11,
-      600.21,
-      534.85,
-      707.23,
-      8771.97,
-      7867.6
+      8177.6
     ],
     "bonusHistory": [
       0,
@@ -10625,21 +10461,21 @@ const allShopData = [
       {
         "handle": "ragdollmanor",
         "tiktokLink": "https://www.tiktok.com/@ragdollmanor",
-        "sv": 148,
-        "tap": 8,
+        "sv": 172,
+        "tap": 9,
         "tapGMV": 47,
         "ls": 0,
         "liveHours": 0,
         "liveMinutes": 0,
-        "ctr": "3.80%",
+        "ctr": "3.89%",
         "views": 0,
-        "sold": 2211,
-        "gmv": 63684.03,
-        "commDollars": 7713.94,
+        "sold": 2748,
+        "gmv": 75647.53,
+        "commDollars": 9519.55,
         "bonus": 0,
         "gmvLM": 75801.54,
-        "gmvPace": 116129.7,
-        "commPct": "12.11%",
+        "gmvPace": 117253.67,
+        "commPct": "12.58%",
         "tier": "Select",
         "acctRank": 1
       },
@@ -10675,7 +10511,7 @@ const allShopData = [
           109205.23,
           87062.37,
           75801.54,
-          63684.03
+          75647.53
         ],
         "tap": [
           9657.56,
@@ -10693,7 +10529,7 @@ const allShopData = [
           15902.94,
           13162.14,
           11071.24,
-          7713.94
+          9519.55
         ]
       },
       {
@@ -10736,12 +10572,12 @@ const allShopData = [
       680.9,
       47
     ],
-    "points": 8,
-    "totalGMV": 63684.03,
-    "totalComm": 7713.94,
-    "avgComm": 12.11,
+    "points": 9,
+    "totalGMV": 75647.53,
+    "totalComm": 9519.55,
+    "avgComm": 12.58,
     "levelLabel": "L4",
-    "productRank": "69",
+    "productRank": "68",
     "cashBonus": 0,
     "bonusMTD": 0,
     "bonusYTD": 0,
@@ -10750,12 +10586,12 @@ const allShopData = [
     "tapLQ": 0,
     "tapGoalQ": 0,
     "tapTotalTQ": 1923.51,
-    "totalSV": 148,
-    "totalTaP": 8,
+    "totalSV": 172,
+    "totalTaP": 9,
     "totalLS": 0,
-    "totalCTR": 1.9,
-    "totalViews": 1127250,
-    "totalSold": 2211,
+    "totalCTR": 1.95,
+    "totalViews": 1418960,
+    "totalSold": 2748,
     "tapGMV": 47,
     "tapYTD": 25970.67,
     "manager": "LETICIA",
@@ -10767,12 +10603,12 @@ const allShopData = [
     "tapMLabel": "",
     "tapLLabel": "",
     "livesLabel": "",
-    "agg_sv": 148,
-    "agg_tap": 8,
+    "agg_sv": 172,
+    "agg_tap": 9,
     "agg_ls": 0,
     "agg_views": 0,
-    "agg_sold": 2211,
-    "gmvPace": 116129.7,
+    "agg_sold": 2748,
+    "gmvPace": 117253.67,
     "historyMonths": [
       "Jun 2026",
       "Jul 2026",
@@ -10780,7 +10616,7 @@ const allShopData = [
       "Sep 2026",
       "Oct 2026",
       "Nov 2026",
-      "Dec 17"
+      "Dec 20"
     ],
     "commHistory": [
       30443.88,
@@ -10789,7 +10625,7 @@ const allShopData = [
       15902.94,
       13162.14,
       11071.24,
-      7713.94
+      9519.55
     ],
     "bonusHistory": [
       0,
@@ -10810,21 +10646,21 @@ const allShopData = [
       {
         "handle": "ugcwithbrii",
         "tiktokLink": "https://www.tiktok.com/@ugcwithbrii",
-        "sv": 137,
+        "sv": 146,
         "tap": 1,
         "tapGMV": 134.81,
         "ls": 0,
         "liveHours": 0,
         "liveMinutes": 0,
-        "ctr": "2.34%",
+        "ctr": "2.32%",
         "views": 0,
-        "sold": 1444,
-        "gmv": 77445.57,
-        "commDollars": 10892.34,
+        "sold": 1715,
+        "gmv": 88463.59,
+        "commDollars": 12424.75,
         "bonus": 0,
         "gmvLM": 131124.08,
-        "gmvPace": 141224.27,
-        "commPct": "14.06%",
+        "gmvPace": 137118.56,
+        "commPct": "14.05%",
         "tier": "VIP",
         "acctRank": 1
       }
@@ -10839,7 +10675,7 @@ const allShopData = [
           132377.85,
           92167.96,
           131124.08,
-          77445.57
+          88463.59
         ],
         "tap": [
           97.29,
@@ -10857,7 +10693,7 @@ const allShopData = [
           18562.75,
           13193.7,
           18245.97,
-          10892.34
+          12424.75
         ]
       }
     ],
@@ -10870,12 +10706,12 @@ const allShopData = [
       498.05,
       134.81
     ],
-    "points": 8,
-    "totalGMV": 77445.57,
-    "totalComm": 10892.34,
-    "avgComm": 14.06,
+    "points": 9,
+    "totalGMV": 88463.59,
+    "totalComm": 12424.75,
+    "avgComm": 14.05,
     "levelLabel": "L4",
-    "productRank": "70",
+    "productRank": "69",
     "cashBonus": 0,
     "bonusMTD": 0,
     "bonusYTD": 0,
@@ -10884,12 +10720,12 @@ const allShopData = [
     "tapLQ": 0,
     "tapGoalQ": 0,
     "tapTotalTQ": 843.46,
-    "totalSV": 137,
+    "totalSV": 146,
     "totalTaP": 1,
     "totalLS": 0,
-    "totalCTR": 2.34,
-    "totalViews": 2028739,
-    "totalSold": 1444,
+    "totalCTR": 2.32,
+    "totalViews": 2356089,
+    "totalSold": 1715,
     "tapGMV": 134.81,
     "tapYTD": 2194.26,
     "manager": "EMILEE",
@@ -10901,12 +10737,12 @@ const allShopData = [
     "tapMLabel": "",
     "tapLLabel": "",
     "livesLabel": "",
-    "agg_sv": 137,
+    "agg_sv": 146,
     "agg_tap": 1,
     "agg_ls": 0,
     "agg_views": 0,
-    "agg_sold": 1444,
-    "gmvPace": 141224.27,
+    "agg_sold": 1715,
+    "gmvPace": 137118.56,
     "historyMonths": [
       "Jun 2026",
       "Jul 2026",
@@ -10914,7 +10750,7 @@ const allShopData = [
       "Sep 2026",
       "Oct 2026",
       "Nov 2026",
-      "Dec 17"
+      "Dec 20"
     ],
     "commHistory": [
       27264.38,
@@ -10923,7 +10759,7 @@ const allShopData = [
       18562.75,
       13193.7,
       18245.97,
-      10892.34
+      12424.75
     ],
     "bonusHistory": [
       0,
@@ -10944,21 +10780,21 @@ const allShopData = [
       {
         "handle": "andthatsthelipton",
         "tiktokLink": "https://www.tiktok.com/@andthatsthelipton",
-        "sv": 141,
+        "sv": 169,
         "tap": 0,
         "tapGMV": 0,
         "ls": 0,
         "liveHours": 0,
         "liveMinutes": 0,
-        "ctr": "3.27%",
+        "ctr": "3.30%",
         "views": 0,
-        "sold": 1965,
-        "gmv": 66445.75,
-        "commDollars": 6661.6,
+        "sold": 2239,
+        "gmv": 75118.27,
+        "commDollars": 7589.73,
         "bonus": 0,
         "gmvLM": 130226.21,
-        "gmvPace": 121165.78,
-        "commPct": "10.03%",
+        "gmvPace": 116433.32,
+        "commPct": "10.10%",
         "tier": "Core",
         "acctRank": 1
       }
@@ -10973,7 +10809,7 @@ const allShopData = [
           68018.03,
           108897.24,
           130226.21,
-          66445.75
+          75118.27
         ],
         "tap": [
           40.01,
@@ -10991,7 +10827,7 @@ const allShopData = [
           7276.5,
           10781.8,
           12912.07,
-          6661.6
+          7589.73
         ]
       }
     ],
@@ -11004,12 +10840,12 @@ const allShopData = [
       0,
       0
     ],
-    "points": 7,
-    "totalGMV": 66445.75,
-    "totalComm": 6661.6,
-    "avgComm": 10.03,
+    "points": 8,
+    "totalGMV": 75118.27,
+    "totalComm": 7589.73,
+    "avgComm": 10.1,
     "levelLabel": "L4",
-    "productRank": "71",
+    "productRank": "70",
     "cashBonus": 0,
     "bonusMTD": 0,
     "bonusYTD": 0,
@@ -11018,12 +10854,12 @@ const allShopData = [
     "tapLQ": 0,
     "tapGoalQ": 0,
     "tapTotalTQ": 0,
-    "totalSV": 141,
+    "totalSV": 169,
     "totalTaP": 0,
     "totalLS": 0,
-    "totalCTR": 3.27,
-    "totalViews": 3072701,
-    "totalSold": 1965,
+    "totalCTR": 3.3,
+    "totalViews": 3599448,
+    "totalSold": 2239,
     "tapGMV": 0,
     "tapYTD": 40.01,
     "manager": "Genie",
@@ -11035,12 +10871,12 @@ const allShopData = [
     "tapMLabel": "",
     "tapLLabel": "",
     "livesLabel": "",
-    "agg_sv": 141,
+    "agg_sv": 169,
     "agg_tap": 0,
     "agg_ls": 0,
     "agg_views": 0,
-    "agg_sold": 1965,
-    "gmvPace": 121165.78,
+    "agg_sold": 2239,
+    "gmvPace": 116433.32,
     "historyMonths": [
       "Jun 2026",
       "Jul 2026",
@@ -11048,7 +10884,7 @@ const allShopData = [
       "Sep 2026",
       "Oct 2026",
       "Nov 2026",
-      "Dec 17"
+      "Dec 20"
     ],
     "commHistory": [
       6755.41,
@@ -11057,7 +10893,141 @@ const allShopData = [
       7276.5,
       10781.8,
       12912.07,
-      6661.6
+      7589.73
+    ],
+    "bonusHistory": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "username": "natalieporretta@gmail.com",
+    "email": "natalieporretta@gmail.com",
+    "name": "Natalie Porretta",
+    "topLevel": "L4",
+    "accounts": [
+      {
+        "handle": "natalieporretta",
+        "tiktokLink": "https://www.tiktok.com/@natalieporretta",
+        "sv": 3,
+        "tap": 0,
+        "tapGMV": 0,
+        "ls": 0,
+        "liveHours": 0,
+        "liveMinutes": 0,
+        "ctr": "3.50%",
+        "views": 0,
+        "sold": 1560,
+        "gmv": 76572.31,
+        "commDollars": 8260.99,
+        "bonus": 0,
+        "gmvLM": 75806.36,
+        "gmvPace": 118687.08,
+        "commPct": "10.79%",
+        "tier": "Core",
+        "acctRank": 1
+      }
+    ],
+    "accountsHistory": [
+      {
+        "handle": "natalieporretta",
+        "gmv": [
+          893.98,
+          3080.76,
+          4939.15,
+          4964.81,
+          6628.46,
+          75806.36,
+          76572.31
+        ],
+        "tap": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "comm": [
+          100.58,
+          356.11,
+          600.21,
+          534.85,
+          707.23,
+          8771.97,
+          8260.99
+        ]
+      }
+    ],
+    "tapHistory": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "points": 8,
+    "totalGMV": 76572.31,
+    "totalComm": 8260.99,
+    "avgComm": 10.79,
+    "levelLabel": "L4",
+    "productRank": "71",
+    "cashBonus": 0,
+    "bonusMTD": 0,
+    "bonusYTD": 0,
+    "tapLM": 0,
+    "tapGoalM": 10000,
+    "tapLQ": 0,
+    "tapGoalQ": 0,
+    "tapTotalTQ": 0,
+    "totalSV": 3,
+    "totalTaP": 0,
+    "totalLS": 0,
+    "totalCTR": 3.5,
+    "totalViews": 848084,
+    "totalSold": 1560,
+    "tapGMV": 0,
+    "tapYTD": 0,
+    "manager": "Genie",
+    "joined": "Jan 2024",
+    "tier": "Core",
+    "accts": "1",
+    "score": 0,
+    "detailsLabel": "",
+    "tapMLabel": "",
+    "tapLLabel": "",
+    "livesLabel": "",
+    "agg_sv": 3,
+    "agg_tap": 0,
+    "agg_ls": 0,
+    "agg_views": 0,
+    "agg_sold": 1560,
+    "gmvPace": 118687.08,
+    "historyMonths": [
+      "Jun 2026",
+      "Jul 2026",
+      "Aug 2026",
+      "Sep 2026",
+      "Oct 2026",
+      "Nov 2026",
+      "Dec 20"
+    ],
+    "commHistory": [
+      100.58,
+      356.11,
+      600.21,
+      534.85,
+      707.23,
+      8771.97,
+      8260.99
     ],
     "bonusHistory": [
       0,
@@ -11078,21 +11048,21 @@ const allShopData = [
       {
         "handle": "kristiscustomcreations",
         "tiktokLink": "https://www.tiktok.com/@kristiscustomcreations",
-        "sv": 72,
+        "sv": 84,
         "tap": 0,
         "tapGMV": 0,
         "ls": 0,
         "liveHours": 0,
         "liveMinutes": 0,
-        "ctr": "2.74%",
+        "ctr": "2.79%",
         "views": 0,
-        "sold": 2418,
-        "gmv": 64268.76,
-        "commDollars": 6668.86,
+        "sold": 2633,
+        "gmv": 69425.76,
+        "commDollars": 7223.98,
         "bonus": 0,
         "gmvLM": 82419.45,
-        "gmvPace": 117195.97,
-        "commPct": "10.38%",
+        "gmvPace": 107609.93,
+        "commPct": "10.41%",
         "tier": "Core",
         "acctRank": 1
       }
@@ -11107,7 +11077,7 @@ const allShopData = [
           50961.48,
           46378.05,
           82419.45,
-          64268.76
+          69425.76
         ],
         "tap": [
           39.47,
@@ -11125,7 +11095,7 @@ const allShopData = [
           5373.09,
           4960.06,
           9224.01,
-          6668.86
+          7223.98
         ]
       }
     ],
@@ -11139,9 +11109,9 @@ const allShopData = [
       0
     ],
     "points": 7,
-    "totalGMV": 64268.76,
-    "totalComm": 6668.86,
-    "avgComm": 10.38,
+    "totalGMV": 69425.76,
+    "totalComm": 7223.98,
+    "avgComm": 10.41,
     "levelLabel": "L4",
     "productRank": "72",
     "cashBonus": 0,
@@ -11152,12 +11122,12 @@ const allShopData = [
     "tapLQ": 0,
     "tapGoalQ": 0,
     "tapTotalTQ": 363.04,
-    "totalSV": 72,
+    "totalSV": 84,
     "totalTaP": 0,
     "totalLS": 0,
-    "totalCTR": 2.74,
-    "totalViews": 1468805,
-    "totalSold": 2418,
+    "totalCTR": 2.79,
+    "totalViews": 1663903,
+    "totalSold": 2633,
     "tapGMV": 0,
     "tapYTD": 703.12,
     "manager": "Genie",
@@ -11169,12 +11139,12 @@ const allShopData = [
     "tapMLabel": "",
     "tapLLabel": "",
     "livesLabel": "",
-    "agg_sv": 72,
+    "agg_sv": 84,
     "agg_tap": 0,
     "agg_ls": 0,
     "agg_views": 0,
-    "agg_sold": 2418,
-    "gmvPace": 117195.97,
+    "agg_sold": 2633,
+    "gmvPace": 107609.93,
     "historyMonths": [
       "Jun 2026",
       "Jul 2026",
@@ -11182,7 +11152,7 @@ const allShopData = [
       "Sep 2026",
       "Oct 2026",
       "Nov 2026",
-      "Dec 17"
+      "Dec 20"
     ],
     "commHistory": [
       6003.54,
@@ -11191,326 +11161,7 @@ const allShopData = [
       5373.09,
       4960.06,
       9224.01,
-      6668.86
-    ],
-    "bonusHistory": [
-      0,
-      0,
-      0,
-      0,
-      0,
-      0,
-      0
-    ]
-  },
-  {
-    "username": "keehnsasha@gmail.com",
-    "email": "keehnsasha@gmail.com",
-    "name": "Sasha Keehn",
-    "topLevel": "L4",
-    "accounts": [
-      {
-        "handle": "sashashopsalot",
-        "tiktokLink": "https://www.tiktok.com/@sashashopsalot",
-        "sv": 345,
-        "tap": 1,
-        "tapGMV": 0,
-        "ls": 0,
-        "liveHours": 0,
-        "liveMinutes": 0,
-        "ctr": "3.80%",
-        "views": 0,
-        "sold": 798,
-        "gmv": 30435.38,
-        "commDollars": 3768.26,
-        "bonus": 0,
-        "gmvLM": 67857.58,
-        "gmvPace": 55499.81,
-        "commPct": "12.38%",
-        "tier": "Select+",
-        "acctRank": 1
-      },
-      {
-        "handle": "sashamarielovesshopping",
-        "tiktokLink": "https://www.tiktok.com/@sashamarielovesshopping",
-        "sv": 8,
-        "tap": 0,
-        "tapGMV": 49.14,
-        "ls": 0,
-        "liveHours": 0,
-        "liveMinutes": 0,
-        "ctr": "2.65%",
-        "views": 0,
-        "sold": 183,
-        "gmv": 10027.75,
-        "commDollars": 1153.41,
-        "bonus": 0,
-        "gmvLM": 11426.88,
-        "gmvPace": 18285.9,
-        "commPct": "11.50%",
-        "tier": "Select+",
-        "acctRank": 1
-      }
-    ],
-    "accountsHistory": [
-      {
-        "handle": "sashamarielovesshopping",
-        "gmv": [
-          14737.14,
-          14314.37,
-          11873.97,
-          10918.45,
-          17948.83,
-          11426.88,
-          10027.75
-        ],
-        "tap": [
-          119.44,
-          47.07,
-          0,
-          0,
-          69.18,
-          228.55,
-          49.14
-        ],
-        "comm": [
-          1747.6,
-          1728.2,
-          1400.47,
-          1329.42,
-          2067.62,
-          1373.99,
-          1153.41
-        ]
-      },
-      {
-        "handle": "sashashopsalot",
-        "gmv": [
-          0,
-          0,
-          0,
-          63690.35,
-          64016.69,
-          67857.58,
-          30435.38
-        ],
-        "tap": [
-          0,
-          0,
-          0,
-          11.76,
-          11.84,
-          19.29,
-          0
-        ],
-        "comm": [
-          0,
-          0,
-          0,
-          7724.89,
-          7080.15,
-          8370.45,
-          3768.26
-        ]
-      }
-    ],
-    "tapHistory": [
-      119.44,
-      47.07,
-      0,
-      11.76,
-      81.02000000000001,
-      247.84,
-      49.14
-    ],
-    "points": 6,
-    "totalGMV": 40463.13,
-    "totalComm": 4921.67,
-    "avgComm": 12.16,
-    "levelLabel": "L4",
-    "productRank": "73",
-    "cashBonus": 0,
-    "bonusMTD": 0,
-    "bonusYTD": 1650,
-    "tapLM": 247.84,
-    "tapGoalM": 10000,
-    "tapLQ": 0,
-    "tapGoalQ": 0,
-    "tapTotalTQ": 378,
-    "totalSV": 353,
-    "totalTaP": 1,
-    "totalLS": 0,
-    "totalCTR": 3.23,
-    "totalViews": 1924884,
-    "totalSold": 981,
-    "tapGMV": 49.14,
-    "tapYTD": 2857.46,
-    "manager": "EMILEE",
-    "joined": "Aug 2024",
-    "tier": "Select+",
-    "accts": "2",
-    "score": 0,
-    "detailsLabel": "",
-    "tapMLabel": "",
-    "tapLLabel": "",
-    "livesLabel": "",
-    "agg_sv": 353,
-    "agg_tap": 1,
-    "agg_ls": 0,
-    "agg_views": 0,
-    "agg_sold": 981,
-    "gmvPace": 55499.81,
-    "historyMonths": [
-      "Jun 2026",
-      "Jul 2026",
-      "Aug 2026",
-      "Sep 2026",
-      "Oct 2026",
-      "Nov 2026",
-      "Dec 17"
-    ],
-    "commHistory": [
-      1747.6,
-      1728.2,
-      1400.47,
-      9054.310000000001,
-      9147.77,
-      9744.44,
-      4921.67
-    ],
-    "bonusHistory": [
-      150,
-      160,
-      0,
-      0,
-      0,
-      0,
-      0
-    ]
-  },
-  {
-    "username": "thatgirlkaty2024@gmail.com",
-    "email": "thatgirlkaty2024@gmail.com",
-    "name": "Katy Marshall",
-    "topLevel": "L4",
-    "accounts": [
-      {
-        "handle": "thatgirlkaty2",
-        "tiktokLink": "https://www.tiktok.com/@thatgirlkaty2",
-        "sv": 119,
-        "tap": 0,
-        "tapGMV": 51.22,
-        "ls": 0,
-        "liveHours": 0,
-        "liveMinutes": 0,
-        "ctr": "4.02%",
-        "views": 0,
-        "sold": 1569,
-        "gmv": 41181.97,
-        "commDollars": 4962.49,
-        "bonus": 0,
-        "gmvLM": 74125.4,
-        "gmvPace": 75096.53,
-        "commPct": "12.05%",
-        "tier": "Core",
-        "acctRank": 1
-      }
-    ],
-    "accountsHistory": [
-      {
-        "handle": "thatgirlkaty2",
-        "gmv": [
-          51202.51,
-          30008.25,
-          39934.85,
-          31421.94,
-          39835.93,
-          74125.4,
-          41181.97
-        ],
-        "tap": [
-          77.78,
-          65.4,
-          0,
-          8.24,
-          98.48,
-          10,
-          51.22
-        ],
-        "comm": [
-          8566,
-          4386.14,
-          5482.53,
-          4698.19,
-          5212.57,
-          9776.49,
-          4962.49
-        ]
-      }
-    ],
-    "tapHistory": [
-      77.78,
-      65.4,
-      0,
-      8.24,
-      98.48,
-      10,
-      51.22
-    ],
-    "points": 6,
-    "totalGMV": 41181.97,
-    "totalComm": 4962.49,
-    "avgComm": 12.05,
-    "levelLabel": "L4",
-    "productRank": "74",
-    "cashBonus": 0,
-    "bonusMTD": 0,
-    "bonusYTD": 0,
-    "tapLM": 10,
-    "tapGoalM": 10000,
-    "tapLQ": 0,
-    "tapGoalQ": 0,
-    "tapTotalTQ": 159.7,
-    "totalSV": 119,
-    "totalTaP": 0,
-    "totalLS": 0,
-    "totalCTR": 4.02,
-    "totalViews": 712079,
-    "totalSold": 1569,
-    "tapGMV": 51.22,
-    "tapYTD": 1506.57,
-    "manager": "Genie",
-    "joined": "Feb 2025",
-    "tier": "Core",
-    "accts": "1",
-    "score": 0,
-    "detailsLabel": "",
-    "tapMLabel": "",
-    "tapLLabel": "",
-    "livesLabel": "",
-    "agg_sv": 119,
-    "agg_tap": 0,
-    "agg_ls": 0,
-    "agg_views": 0,
-    "agg_sold": 1569,
-    "gmvPace": 75096.53,
-    "historyMonths": [
-      "Jun 2026",
-      "Jul 2026",
-      "Aug 2026",
-      "Sep 2026",
-      "Oct 2026",
-      "Nov 2026",
-      "Dec 17"
-    ],
-    "commHistory": [
-      8566,
-      4386.14,
-      5482.53,
-      4698.19,
-      5212.57,
-      9776.49,
-      4962.49
+      7223.98
     ],
     "bonusHistory": [
       0,
@@ -11531,21 +11182,21 @@ const allShopData = [
       {
         "handle": "lifewithangiemae",
         "tiktokLink": "https://www.tiktok.com/@lifewithangiemae",
-        "sv": 158,
+        "sv": 188,
         "tap": 0,
-        "tapGMV": 444.77,
+        "tapGMV": 558.72,
         "ls": 0,
         "liveHours": 0,
         "liveMinutes": 0,
-        "ctr": "3.29%",
+        "ctr": "3.28%",
         "views": 0,
-        "sold": 543,
-        "gmv": 25985.9,
-        "commDollars": 3556.96,
+        "sold": 625,
+        "gmv": 29999.11,
+        "commDollars": 4060.61,
         "bonus": 0,
         "gmvLM": 44240.18,
-        "gmvPace": 47386.05,
-        "commPct": "13.69%",
+        "gmvPace": 46498.62,
+        "commPct": "13.54%",
         "tier": "Core",
         "acctRank": 1
       }
@@ -11560,7 +11211,7 @@ const allShopData = [
           29724.91,
           33904.25,
           44240.18,
-          25985.9
+          29999.11
         ],
         "tap": [
           3565.51,
@@ -11569,7 +11220,7 @@ const allShopData = [
           1597.35,
           1130.04,
           558.39,
-          444.77
+          558.72
         ],
         "comm": [
           4176.52,
@@ -11578,7 +11229,7 @@ const allShopData = [
           3252.48,
           3810.51,
           5559.5,
-          3556.96
+          4060.61
         ]
       }
     ],
@@ -11589,14 +11240,14 @@ const allShopData = [
       1597.35,
       1130.04,
       558.39,
-      444.77
+      558.72
     ],
-    "points": 5,
-    "totalGMV": 25985.9,
-    "totalComm": 3556.96,
-    "avgComm": 13.69,
+    "points": 7,
+    "totalGMV": 29999.11,
+    "totalComm": 4060.61,
+    "avgComm": 13.54,
     "levelLabel": "L3",
-    "productRank": "75",
+    "productRank": "73",
     "cashBonus": 0,
     "bonusMTD": 0,
     "bonusYTD": 950,
@@ -11604,15 +11255,15 @@ const allShopData = [
     "tapGoalM": 10000,
     "tapLQ": 0,
     "tapGoalQ": 0,
-    "tapTotalTQ": 2133.2,
-    "totalSV": 158,
+    "tapTotalTQ": 2247.15,
+    "totalSV": 188,
     "totalTaP": 0,
     "totalLS": 0,
-    "totalCTR": 3.29,
-    "totalViews": 533696,
-    "totalSold": 543,
-    "tapGMV": 444.77,
-    "tapYTD": 33073.31,
+    "totalCTR": 3.28,
+    "totalViews": 614225,
+    "totalSold": 625,
+    "tapGMV": 558.72,
+    "tapYTD": 33187.26,
     "manager": "Genie",
     "joined": "Aug 2025",
     "tier": "Core",
@@ -11622,12 +11273,12 @@ const allShopData = [
     "tapMLabel": "",
     "tapLLabel": "",
     "livesLabel": "",
-    "agg_sv": 158,
+    "agg_sv": 188,
     "agg_tap": 0,
     "agg_ls": 0,
     "agg_views": 0,
-    "agg_sold": 543,
-    "gmvPace": 47386.05,
+    "agg_sold": 625,
+    "gmvPace": 46498.62,
     "historyMonths": [
       "Jun 2026",
       "Jul 2026",
@@ -11635,7 +11286,7 @@ const allShopData = [
       "Sep 2026",
       "Oct 2026",
       "Nov 2026",
-      "Dec 17"
+      "Dec 20"
     ],
     "commHistory": [
       4176.52,
@@ -11644,7 +11295,7 @@ const allShopData = [
       3252.48,
       3810.51,
       5559.5,
-      3556.96
+      4060.61
     ],
     "bonusHistory": [
       750,
@@ -11657,111 +11308,162 @@ const allShopData = [
     ]
   },
   {
-    "username": "mlondon8@yahoo.com",
-    "email": "mlondon8@yahoo.com",
-    "name": "April Mitchell",
-    "topLevel": "L3",
+    "username": "keehnsasha@gmail.com",
+    "email": "keehnsasha@gmail.com",
+    "name": "Sasha Keehn",
+    "topLevel": "L4",
     "accounts": [
       {
-        "handle": "london_bridges_the_gap",
-        "tiktokLink": "https://www.tiktok.com/@london_bridges_the_gap",
-        "sv": 46,
-        "tap": 6,
-        "tapGMV": 153.32,
+        "handle": "sashashopsalot",
+        "tiktokLink": "https://www.tiktok.com/@sashashopsalot",
+        "sv": 395,
+        "tap": 1,
+        "tapGMV": 0,
         "ls": 0,
         "liveHours": 0,
         "liveMinutes": 0,
-        "ctr": "2.44%",
+        "ctr": "3.82%",
         "views": 0,
-        "sold": 691,
-        "gmv": 19463.77,
-        "commDollars": 2399.76,
+        "sold": 923,
+        "gmv": 35400.64,
+        "commDollars": 4466.01,
         "bonus": 0,
-        "gmvLM": 31473.48,
-        "gmvPace": 35492.76,
-        "commPct": "12.33%",
-        "tier": "Core",
+        "gmvLM": 67857.58,
+        "gmvPace": 54870.99,
+        "commPct": "12.62%",
+        "tier": "Select+",
+        "acctRank": 1
+      },
+      {
+        "handle": "sashamarielovesshopping",
+        "tiktokLink": "https://www.tiktok.com/@sashamarielovesshopping",
+        "sv": 9,
+        "tap": 0,
+        "tapGMV": 84.32,
+        "ls": 0,
+        "liveHours": 0,
+        "liveMinutes": 0,
+        "ctr": "2.63%",
+        "views": 0,
+        "sold": 227,
+        "gmv": 11795.41,
+        "commDollars": 1330.76,
+        "bonus": 0,
+        "gmvLM": 11426.88,
+        "gmvPace": 18282.89,
+        "commPct": "11.28%",
+        "tier": "Select+",
         "acctRank": 1
       }
     ],
     "accountsHistory": [
       {
-        "handle": "london_bridges_the_gap",
+        "handle": "sashamarielovesshopping",
         "gmv": [
-          20574.44,
-          17230.7,
-          54962.06,
-          26092.7,
-          18966.88,
-          31473.48,
-          19463.77
+          14737.14,
+          14314.37,
+          11873.97,
+          10918.45,
+          17948.83,
+          11426.88,
+          11795.41
+        ],
+        "tap": [
+          119.44,
+          47.07,
+          0,
+          0,
+          69.18,
+          228.55,
+          84.32
+        ],
+        "comm": [
+          1747.6,
+          1728.2,
+          1400.47,
+          1329.42,
+          2067.62,
+          1373.99,
+          1330.76
+        ]
+      },
+      {
+        "handle": "sashashopsalot",
+        "gmv": [
+          0,
+          0,
+          0,
+          63690.35,
+          64016.69,
+          67857.58,
+          35400.64
         ],
         "tap": [
           0,
-          52.19,
           0,
-          417.4,
-          273.44,
-          376.64,
-          153.32
+          0,
+          11.76,
+          11.84,
+          19.29,
+          0
         ],
         "comm": [
-          2103.02,
-          2196.13,
-          5981.15,
-          3159.46,
-          2200.13,
-          3757.57,
-          2399.76
+          0,
+          0,
+          0,
+          7724.89,
+          7080.15,
+          8370.45,
+          4466.01
         ]
       }
     ],
     "tapHistory": [
+      119.44,
+      47.07,
       0,
-      52.19,
-      0,
-      417.4,
-      273.44,
-      376.64,
-      153.32
+      11.76,
+      81.02000000000001,
+      247.84,
+      84.32
     ],
-    "points": 5,
-    "totalGMV": 19463.77,
-    "totalComm": 2399.76,
-    "avgComm": 12.33,
-    "levelLabel": "L3",
-    "productRank": "76",
+    "points": 6,
+    "totalGMV": 47196.05,
+    "totalComm": 5796.77,
+    "avgComm": 12.28,
+    "levelLabel": "L4",
+    "productRank": "74",
     "cashBonus": 0,
     "bonusMTD": 0,
-    "bonusYTD": 0,
-    "tapLM": 376.64,
+    "bonusYTD": 1650,
+    "tapLM": 247.84,
     "tapGoalM": 10000,
     "tapLQ": 0,
     "tapGoalQ": 0,
-    "tapTotalTQ": 803.4,
-    "totalSV": 46,
-    "totalTaP": 6,
+    "tapTotalTQ": 413.18,
+    "totalSV": 404,
+    "totalTaP": 1,
     "totalLS": 0,
-    "totalCTR": 2.44,
-    "totalViews": 629867,
-    "totalSold": 691,
-    "tapGMV": 153.32,
-    "tapYTD": 1597.73,
-    "manager": "Genie",
-    "joined": "Nov 2025",
-    "tier": "Core",
-    "accts": "1",
+    "totalCTR": 3.23,
+    "totalViews": 2297331,
+    "totalSold": 1150,
+    "tapGMV": 84.32,
+    "tapYTD": 2892.64,
+    "manager": "EMILEE",
+    "joined": "Aug 2024",
+    "tier": "Select+",
+    "accts": "2",
     "score": 0,
     "detailsLabel": "",
     "tapMLabel": "",
     "tapLLabel": "",
     "livesLabel": "",
-    "agg_sv": 46,
-    "agg_tap": 6,
+    "agg_sv": 404,
+    "agg_tap": 1,
     "agg_ls": 0,
     "agg_views": 0,
-    "agg_sold": 691,
-    "gmvPace": 35492.76,
+    "agg_sold": 1150,
+    "gmvPace": 54870.99,
     "historyMonths": [
       "Jun 2026",
       "Jul 2026",
@@ -11769,16 +11471,150 @@ const allShopData = [
       "Sep 2026",
       "Oct 2026",
       "Nov 2026",
-      "Dec 17"
+      "Dec 20"
     ],
     "commHistory": [
-      2103.02,
-      2196.13,
-      5981.15,
-      3159.46,
-      2200.13,
-      3757.57,
-      2399.76
+      1747.6,
+      1728.2,
+      1400.47,
+      9054.310000000001,
+      9147.77,
+      9744.44,
+      5796.77
+    ],
+    "bonusHistory": [
+      150,
+      160,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "username": "thatgirlkaty2024@gmail.com",
+    "email": "thatgirlkaty2024@gmail.com",
+    "name": "Katy Marshall",
+    "topLevel": "L4",
+    "accounts": [
+      {
+        "handle": "thatgirlkaty2",
+        "tiktokLink": "https://www.tiktok.com/@thatgirlkaty2",
+        "sv": 138,
+        "tap": 0,
+        "tapGMV": 51.22,
+        "ls": 0,
+        "liveHours": 0,
+        "liveMinutes": 0,
+        "ctr": "3.99%",
+        "views": 0,
+        "sold": 1670,
+        "gmv": 43666.64,
+        "commDollars": 5323.45,
+        "bonus": 0,
+        "gmvLM": 74125.4,
+        "gmvPace": 67683.29,
+        "commPct": "12.19%",
+        "tier": "Core",
+        "acctRank": 1
+      }
+    ],
+    "accountsHistory": [
+      {
+        "handle": "thatgirlkaty2",
+        "gmv": [
+          51202.51,
+          30008.25,
+          39934.85,
+          31421.94,
+          39835.93,
+          74125.4,
+          43666.64
+        ],
+        "tap": [
+          77.78,
+          65.4,
+          0,
+          8.24,
+          98.48,
+          10,
+          51.22
+        ],
+        "comm": [
+          8566,
+          4386.14,
+          5482.53,
+          4698.19,
+          5212.57,
+          9776.49,
+          5323.45
+        ]
+      }
+    ],
+    "tapHistory": [
+      77.78,
+      65.4,
+      0,
+      8.24,
+      98.48,
+      10,
+      51.22
+    ],
+    "points": 6,
+    "totalGMV": 43666.64,
+    "totalComm": 5323.45,
+    "avgComm": 12.19,
+    "levelLabel": "L4",
+    "productRank": "75",
+    "cashBonus": 0,
+    "bonusMTD": 0,
+    "bonusYTD": 0,
+    "tapLM": 10,
+    "tapGoalM": 10000,
+    "tapLQ": 0,
+    "tapGoalQ": 0,
+    "tapTotalTQ": 159.7,
+    "totalSV": 138,
+    "totalTaP": 0,
+    "totalLS": 0,
+    "totalCTR": 3.99,
+    "totalViews": 765793,
+    "totalSold": 1670,
+    "tapGMV": 51.22,
+    "tapYTD": 1506.57,
+    "manager": "Genie",
+    "joined": "Feb 2025",
+    "tier": "Core",
+    "accts": "1",
+    "score": 0,
+    "detailsLabel": "",
+    "tapMLabel": "",
+    "tapLLabel": "",
+    "livesLabel": "",
+    "agg_sv": 138,
+    "agg_tap": 0,
+    "agg_ls": 0,
+    "agg_views": 0,
+    "agg_sold": 1670,
+    "gmvPace": 67683.29,
+    "historyMonths": [
+      "Jun 2026",
+      "Jul 2026",
+      "Aug 2026",
+      "Sep 2026",
+      "Oct 2026",
+      "Nov 2026",
+      "Dec 20"
+    ],
+    "commHistory": [
+      8566,
+      4386.14,
+      5482.53,
+      4698.19,
+      5212.57,
+      9776.49,
+      5323.45
     ],
     "bonusHistory": [
       0,
@@ -11799,42 +11635,42 @@ const allShopData = [
       {
         "handle": "therestadfam",
         "tiktokLink": "https://www.tiktok.com/@therestadfam",
-        "sv": 65,
+        "sv": 74,
         "tap": 0,
         "tapGMV": 0,
         "ls": 0,
         "liveHours": 0,
         "liveMinutes": 0,
-        "ctr": "3.68%",
+        "ctr": "3.75%",
         "views": 0,
-        "sold": 1065,
-        "gmv": 31214.05,
-        "commDollars": 3764.43,
+        "sold": 1162,
+        "gmv": 33760.03,
+        "commDollars": 4063.44,
         "bonus": 0,
         "gmvLM": 38054.89,
-        "gmvPace": 56919.74,
-        "commPct": "12.06%",
+        "gmvPace": 52328.05,
+        "commPct": "12.04%",
         "tier": "VIP",
         "acctRank": 1
       },
       {
         "handle": "mobilemerchant",
         "tiktokLink": "https://www.tiktok.com/@mobilemerchant",
-        "sv": 72,
+        "sv": 80,
         "tap": 0,
         "tapGMV": 0,
         "ls": 0,
         "liveHours": 0,
         "liveMinutes": 0,
-        "ctr": "2.29%",
+        "ctr": "2.24%",
         "views": 0,
-        "sold": 352,
-        "gmv": 9943.45,
-        "commDollars": 1801.87,
+        "sold": 395,
+        "gmv": 11129.19,
+        "commDollars": 2031.91,
         "bonus": 0,
         "gmvLM": 33861.71,
-        "gmvPace": 18132.17,
-        "commPct": "18.12%",
+        "gmvPace": 17250.24,
+        "commPct": "18.26%",
         "tier": "VIP",
         "acctRank": 1
       }
@@ -11849,7 +11685,7 @@ const allShopData = [
           23172.77,
           43000.26,
           38054.89,
-          31214.05
+          33760.03
         ],
         "tap": [
           0,
@@ -11867,7 +11703,7 @@ const allShopData = [
           3102.33,
           5689.54,
           5180.39,
-          3764.43
+          4063.44
         ]
       },
       {
@@ -11879,7 +11715,7 @@ const allShopData = [
           30009.96,
           26349.45,
           33861.71,
-          9943.45
+          11129.19
         ],
         "tap": [
           1295.85,
@@ -11897,7 +11733,7 @@ const allShopData = [
           4321.59,
           4584.12,
           6853.6,
-          1801.87
+          2031.91
         ]
       }
     ],
@@ -11910,12 +11746,12 @@ const allShopData = [
       239.31,
       0
     ],
-    "points": 5,
-    "totalGMV": 41157.5,
-    "totalComm": 5566.3,
-    "avgComm": 13.52,
+    "points": 6,
+    "totalGMV": 44889.22,
+    "totalComm": 6095.35,
+    "avgComm": 13.58,
     "levelLabel": "L3",
-    "productRank": "77",
+    "productRank": "76",
     "cashBonus": 0,
     "bonusMTD": 0,
     "bonusYTD": 2300,
@@ -11924,12 +11760,12 @@ const allShopData = [
     "tapLQ": 0,
     "tapGoalQ": 0,
     "tapTotalTQ": 441.07,
-    "totalSV": 137,
+    "totalSV": 154,
     "totalTaP": 0,
     "totalLS": 0,
-    "totalCTR": 2.99,
-    "totalViews": 1198232,
-    "totalSold": 1417,
+    "totalCTR": 3,
+    "totalViews": 1311483,
+    "totalSold": 1557,
     "tapGMV": 0,
     "tapYTD": 15948.8,
     "manager": "LETICIA",
@@ -11941,12 +11777,12 @@ const allShopData = [
     "tapMLabel": "",
     "tapLLabel": "",
     "livesLabel": "",
-    "agg_sv": 137,
+    "agg_sv": 154,
     "agg_tap": 0,
     "agg_ls": 0,
     "agg_views": 0,
-    "agg_sold": 1417,
-    "gmvPace": 56919.74,
+    "agg_sold": 1557,
+    "gmvPace": 52328.05,
     "historyMonths": [
       "Jun 2026",
       "Jul 2026",
@@ -11954,7 +11790,7 @@ const allShopData = [
       "Sep 2026",
       "Oct 2026",
       "Nov 2026",
-      "Dec 17"
+      "Dec 20"
     ],
     "commHistory": [
       11211.16,
@@ -11963,7 +11799,7 @@ const allShopData = [
       7423.92,
       10273.66,
       12033.990000000002,
-      5566.299999999999
+      6095.35
     ],
     "bonusHistory": [
       2100,
@@ -11984,21 +11820,21 @@ const allShopData = [
       {
         "handle": "thetonilacross",
         "tiktokLink": "https://www.tiktok.com/@thetonilacross",
-        "sv": 143,
+        "sv": 163,
         "tap": 0,
         "tapGMV": 0,
         "ls": 0,
         "liveHours": 0,
         "liveMinutes": 0,
-        "ctr": "3.94%",
+        "ctr": "3.98%",
         "views": 0,
-        "sold": 353,
-        "gmv": 45626.72,
-        "commDollars": 6689.44,
+        "sold": 402,
+        "gmv": 50816.64,
+        "commDollars": 7521.74,
         "bonus": 0,
         "gmvLM": 78682.22,
-        "gmvPace": 83201.67,
-        "commPct": "14.66%",
+        "gmvPace": 78765.79,
+        "commPct": "14.80%",
         "tier": "Core",
         "acctRank": 1
       }
@@ -12013,7 +11849,7 @@ const allShopData = [
           50600.11,
           39496.19,
           78682.22,
-          45626.72
+          50816.64
         ],
         "tap": [
           0,
@@ -12031,7 +11867,7 @@ const allShopData = [
           8026.59,
           6254.73,
           12320.9,
-          6689.44
+          7521.74
         ]
       }
     ],
@@ -12044,12 +11880,12 @@ const allShopData = [
       0,
       0
     ],
-    "points": 5,
-    "totalGMV": 45626.72,
-    "totalComm": 6689.44,
-    "avgComm": 14.66,
+    "points": 6,
+    "totalGMV": 50816.64,
+    "totalComm": 7521.74,
+    "avgComm": 14.8,
     "levelLabel": "L4",
-    "productRank": "78",
+    "productRank": "77",
     "cashBonus": 0,
     "bonusMTD": 0,
     "bonusYTD": 0,
@@ -12058,12 +11894,12 @@ const allShopData = [
     "tapLQ": 0,
     "tapGoalQ": 0,
     "tapTotalTQ": 0,
-    "totalSV": 143,
+    "totalSV": 163,
     "totalTaP": 0,
     "totalLS": 0,
-    "totalCTR": 3.94,
-    "totalViews": 299167,
-    "totalSold": 353,
+    "totalCTR": 3.98,
+    "totalViews": 336030,
+    "totalSold": 402,
     "tapGMV": 0,
     "tapYTD": 0,
     "manager": "Genie",
@@ -12075,12 +11911,12 @@ const allShopData = [
     "tapMLabel": "",
     "tapLLabel": "",
     "livesLabel": "",
-    "agg_sv": 143,
+    "agg_sv": 163,
     "agg_tap": 0,
     "agg_ls": 0,
     "agg_views": 0,
-    "agg_sold": 353,
-    "gmvPace": 83201.67,
+    "agg_sold": 402,
+    "gmvPace": 78765.79,
     "historyMonths": [
       "Jun 2026",
       "Jul 2026",
@@ -12088,7 +11924,7 @@ const allShopData = [
       "Sep 2026",
       "Oct 2026",
       "Nov 2026",
-      "Dec 17"
+      "Dec 20"
     ],
     "commHistory": [
       0,
@@ -12097,7 +11933,141 @@ const allShopData = [
       8026.59,
       6254.73,
       12320.9,
-      6689.44
+      7521.74
+    ],
+    "bonusHistory": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "username": "mlondon8@yahoo.com",
+    "email": "mlondon8@yahoo.com",
+    "name": "April Mitchell",
+    "topLevel": "L3",
+    "accounts": [
+      {
+        "handle": "london_bridges_the_gap",
+        "tiktokLink": "https://www.tiktok.com/@london_bridges_the_gap",
+        "sv": 47,
+        "tap": 6,
+        "tapGMV": 153.32,
+        "ls": 0,
+        "liveHours": 0,
+        "liveMinutes": 0,
+        "ctr": "2.49%",
+        "views": 0,
+        "sold": 867,
+        "gmv": 23200.7,
+        "commDollars": 2836.05,
+        "bonus": 0,
+        "gmvLM": 31473.48,
+        "gmvPace": 35961.09,
+        "commPct": "12.22%",
+        "tier": "Core",
+        "acctRank": 1
+      }
+    ],
+    "accountsHistory": [
+      {
+        "handle": "london_bridges_the_gap",
+        "gmv": [
+          20574.44,
+          17230.7,
+          54962.06,
+          26092.7,
+          18966.88,
+          31473.48,
+          23200.7
+        ],
+        "tap": [
+          0,
+          52.19,
+          0,
+          417.4,
+          273.44,
+          376.64,
+          153.32
+        ],
+        "comm": [
+          2103.02,
+          2196.13,
+          5981.15,
+          3159.46,
+          2200.13,
+          3757.57,
+          2836.05
+        ]
+      }
+    ],
+    "tapHistory": [
+      0,
+      52.19,
+      0,
+      417.4,
+      273.44,
+      376.64,
+      153.32
+    ],
+    "points": 5,
+    "totalGMV": 23200.7,
+    "totalComm": 2836.05,
+    "avgComm": 12.22,
+    "levelLabel": "L3",
+    "productRank": "78",
+    "cashBonus": 0,
+    "bonusMTD": 0,
+    "bonusYTD": 0,
+    "tapLM": 376.64,
+    "tapGoalM": 10000,
+    "tapLQ": 0,
+    "tapGoalQ": 0,
+    "tapTotalTQ": 803.4,
+    "totalSV": 47,
+    "totalTaP": 6,
+    "totalLS": 0,
+    "totalCTR": 2.49,
+    "totalViews": 732872,
+    "totalSold": 867,
+    "tapGMV": 153.32,
+    "tapYTD": 1597.73,
+    "manager": "Genie",
+    "joined": "Nov 2025",
+    "tier": "Core",
+    "accts": "1",
+    "score": 0,
+    "detailsLabel": "",
+    "tapMLabel": "",
+    "tapLLabel": "",
+    "livesLabel": "",
+    "agg_sv": 47,
+    "agg_tap": 6,
+    "agg_ls": 0,
+    "agg_views": 0,
+    "agg_sold": 867,
+    "gmvPace": 35961.09,
+    "historyMonths": [
+      "Jun 2026",
+      "Jul 2026",
+      "Aug 2026",
+      "Sep 2026",
+      "Oct 2026",
+      "Nov 2026",
+      "Dec 20"
+    ],
+    "commHistory": [
+      2103.02,
+      2196.13,
+      5981.15,
+      3159.46,
+      2200.13,
+      3757.57,
+      2836.05
     ],
     "bonusHistory": [
       0,
@@ -12124,15 +12094,15 @@ const allShopData = [
         "ls": 0,
         "liveHours": 0,
         "liveMinutes": 0,
-        "ctr": "9.72%",
+        "ctr": "9.75%",
         "views": 0,
-        "sold": 213,
-        "gmv": 5071.06,
-        "commDollars": 930.91,
+        "sold": 234,
+        "gmv": 5629.17,
+        "commDollars": 1054.04,
         "bonus": 0,
         "gmvLM": 8526.77,
-        "gmvPace": 9247.23,
-        "commPct": "18.36%",
+        "gmvPace": 8725.21,
+        "commPct": "18.72%",
         "tier": "VIP",
         "acctRank": 1
       },
@@ -12145,14 +12115,14 @@ const allShopData = [
         "ls": 0,
         "liveHours": 0,
         "liveMinutes": 0,
-        "ctr": "4.14%",
+        "ctr": "4.34%",
         "views": 0,
-        "sold": 26,
-        "gmv": 732.71,
-        "commDollars": 103.16,
+        "sold": 28,
+        "gmv": 809.13,
+        "commDollars": 113.96,
         "bonus": 0,
         "gmvLM": 698.48,
-        "gmvPace": 1336.12,
+        "gmvPace": 1254.15,
         "commPct": "14.08%",
         "tier": "VIP",
         "acctRank": 1
@@ -12166,14 +12136,14 @@ const allShopData = [
         "ls": 0,
         "liveHours": 0,
         "liveMinutes": 0,
-        "ctr": "5.21%",
+        "ctr": "5.16%",
         "views": 0,
         "sold": 4,
         "gmv": 120.2,
         "commDollars": 11.79,
         "bonus": 0,
         "gmvLM": 1437.31,
-        "gmvPace": 219.19,
+        "gmvPace": 186.31,
         "commPct": "9.81%",
         "tier": "VIP",
         "acctRank": 1
@@ -12187,15 +12157,15 @@ const allShopData = [
         "ls": 0,
         "liveHours": 0,
         "liveMinutes": 0,
-        "ctr": "3.93%",
+        "ctr": "3.98%",
         "views": 0,
-        "sold": 2,
-        "gmv": 50.5,
-        "commDollars": 3.38,
+        "sold": 7,
+        "gmv": 117.44,
+        "commDollars": 9.88,
         "bonus": 0,
         "gmvLM": 104.57,
-        "gmvPace": 92.09,
-        "commPct": "6.69%",
+        "gmvPace": 182.03,
+        "commPct": "8.41%",
         "tier": "VIP",
         "acctRank": 1
       }
@@ -12210,7 +12180,7 @@ const allShopData = [
           10557.57,
           9660.52,
           8526.77,
-          5071.06
+          5629.17
         ],
         "tap": [
           166.91,
@@ -12228,7 +12198,7 @@ const allShopData = [
           1885.74,
           1521.75,
           1522.01,
-          930.91
+          1054.04
         ]
       },
       {
@@ -12240,7 +12210,7 @@ const allShopData = [
           184.79,
           366.74,
           104.57,
-          50.5
+          117.44
         ],
         "tap": [
           0,
@@ -12258,7 +12228,7 @@ const allShopData = [
           15.52,
           33.35,
           17.04,
-          3.38
+          9.88
         ]
       },
       {
@@ -12270,7 +12240,7 @@ const allShopData = [
           857.34,
           438.1,
           698.48,
-          732.71
+          809.13
         ],
         "tap": [
           0,
@@ -12288,7 +12258,7 @@ const allShopData = [
           114.61,
           82.96,
           119.99,
-          103.16
+          113.96
         ]
       },
       {
@@ -12332,9 +12302,9 @@ const allShopData = [
       0
     ],
     "points": 4,
-    "totalGMV": 5974.47,
-    "totalComm": 1049.24,
-    "avgComm": 17.56,
+    "totalGMV": 6675.94,
+    "totalComm": 1189.67,
+    "avgComm": 17.82,
     "levelLabel": "L2",
     "productRank": "79",
     "cashBonus": 0,
@@ -12348,9 +12318,9 @@ const allShopData = [
     "totalSV": 17,
     "totalTaP": 0,
     "totalLS": 0,
-    "totalCTR": 5.75,
-    "totalViews": 90378,
-    "totalSold": 245,
+    "totalCTR": 5.81,
+    "totalViews": 99403,
+    "totalSold": 273,
     "tapGMV": 0,
     "tapYTD": 1748.26,
     "manager": "EMILEE",
@@ -12366,8 +12336,8 @@ const allShopData = [
     "agg_tap": 0,
     "agg_ls": 0,
     "agg_views": 0,
-    "agg_sold": 245,
-    "gmvPace": 9247.23,
+    "agg_sold": 273,
+    "gmvPace": 8725.21,
     "historyMonths": [
       "Jun 2026",
       "Jul 2026",
@@ -12375,7 +12345,7 @@ const allShopData = [
       "Sep 2026",
       "Oct 2026",
       "Nov 2026",
-      "Dec 17"
+      "Dec 20"
     ],
     "commHistory": [
       3510.09,
@@ -12384,7 +12354,141 @@ const allShopData = [
       2040.6699999999998,
       1734.61,
       1917.72,
-      1049.24
+      1189.67
+    ],
+    "bonusHistory": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "username": "hello@sarahhill.co",
+    "email": "hello@sarahhill.co",
+    "name": "Sarah Hill",
+    "topLevel": "L3",
+    "accounts": [
+      {
+        "handle": "sarahhill920",
+        "tiktokLink": "https://www.tiktok.com/@sarahhill920",
+        "sv": 6,
+        "tap": 0,
+        "tapGMV": 0,
+        "ls": 0,
+        "liveHours": 0,
+        "liveMinutes": 0,
+        "ctr": "3.21%",
+        "views": 0,
+        "sold": 591,
+        "gmv": 34250.52,
+        "commDollars": 4478.41,
+        "bonus": 0,
+        "gmvLM": 16680.41,
+        "gmvPace": 53088.31,
+        "commPct": "13.08%",
+        "tier": "Core",
+        "acctRank": 1
+      }
+    ],
+    "accountsHistory": [
+      {
+        "handle": "sarahhill920",
+        "gmv": [
+          19358.6,
+          13638.91,
+          16409.34,
+          15980.76,
+          17193.48,
+          16680.41,
+          34250.52
+        ],
+        "tap": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "comm": [
+          2613.93,
+          1829.13,
+          2099.83,
+          1758.32,
+          2067.06,
+          2116.2,
+          4478.41
+        ]
+      }
+    ],
+    "tapHistory": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "points": 4,
+    "totalGMV": 34250.52,
+    "totalComm": 4478.41,
+    "avgComm": 13.08,
+    "levelLabel": "L3",
+    "productRank": "80",
+    "cashBonus": 0,
+    "bonusMTD": 0,
+    "bonusYTD": 0,
+    "tapLM": 0,
+    "tapGoalM": 10000,
+    "tapLQ": 0,
+    "tapGoalQ": 0,
+    "tapTotalTQ": 0,
+    "totalSV": 6,
+    "totalTaP": 0,
+    "totalLS": 0,
+    "totalCTR": 3.21,
+    "totalViews": 400164,
+    "totalSold": 591,
+    "tapGMV": 0,
+    "tapYTD": 0,
+    "manager": "Genie",
+    "joined": "Jun 2026",
+    "tier": "Core",
+    "accts": "1",
+    "score": 0,
+    "detailsLabel": "",
+    "tapMLabel": "",
+    "tapLLabel": "",
+    "livesLabel": "",
+    "agg_sv": 6,
+    "agg_tap": 0,
+    "agg_ls": 0,
+    "agg_views": 0,
+    "agg_sold": 591,
+    "gmvPace": 53088.31,
+    "historyMonths": [
+      "Jun 2026",
+      "Jul 2026",
+      "Aug 2026",
+      "Sep 2026",
+      "Oct 2026",
+      "Nov 2026",
+      "Dec 20"
+    ],
+    "commHistory": [
+      2613.93,
+      1829.13,
+      2099.83,
+      1758.32,
+      2067.06,
+      2116.2,
+      4478.41
     ],
     "bonusHistory": [
       0,
@@ -12405,7 +12509,7 @@ const allShopData = [
       {
         "handle": "kay_caputo",
         "tiktokLink": "https://www.tiktok.com/@kay_caputo",
-        "sv": 6,
+        "sv": 8,
         "tap": 0,
         "tapGMV": 0,
         "ls": 0,
@@ -12413,13 +12517,13 @@ const allShopData = [
         "liveMinutes": 0,
         "ctr": "0.39%",
         "views": 0,
-        "sold": 490,
-        "gmv": 23535.45,
-        "commDollars": 2734.33,
+        "sold": 578,
+        "gmv": 27664.67,
+        "commDollars": 3180.89,
         "bonus": 0,
         "gmvLM": 26594.8,
-        "gmvPace": 42917.59,
-        "commPct": "11.62%",
+        "gmvPace": 42880.24,
+        "commPct": "11.50%",
         "tier": "VIP",
         "acctRank": 1
       },
@@ -12432,15 +12536,15 @@ const allShopData = [
         "ls": 0,
         "liveHours": 0,
         "liveMinutes": 0,
-        "ctr": "4.37%",
+        "ctr": "4.19%",
         "views": 0,
-        "sold": 103,
-        "gmv": 2557.97,
-        "commDollars": 385.82,
+        "sold": 116,
+        "gmv": 2945.82,
+        "commDollars": 431.66,
         "bonus": 0,
         "gmvLM": 5403.95,
-        "gmvPace": 4664.53,
-        "commPct": "15.08%",
+        "gmvPace": 4566.02,
+        "commPct": "14.65%",
         "tier": "VIP",
         "acctRank": 1
       }
@@ -12455,7 +12559,7 @@ const allShopData = [
           14879.06,
           14616.23,
           26594.8,
-          23535.45
+          27664.67
         ],
         "tap": [
           640.65,
@@ -12473,7 +12577,7 @@ const allShopData = [
           2154.29,
           1901.24,
           3468.78,
-          2734.33
+          3180.89
         ]
       },
       {
@@ -12485,7 +12589,7 @@ const allShopData = [
           6459.47,
           3164.87,
           5403.95,
-          2557.97
+          2945.82
         ],
         "tap": [
           0,
@@ -12503,7 +12607,7 @@ const allShopData = [
           778.46,
           391.08,
           741.74,
-          385.82
+          431.66
         ]
       }
     ],
@@ -12517,11 +12621,11 @@ const allShopData = [
       0
     ],
     "points": 4,
-    "totalGMV": 26093.42,
-    "totalComm": 3120.15,
-    "avgComm": 11.96,
+    "totalGMV": 30610.49,
+    "totalComm": 3612.55,
+    "avgComm": 11.8,
     "levelLabel": "L3",
-    "productRank": "80",
+    "productRank": "81",
     "cashBonus": 0,
     "bonusMTD": 0,
     "bonusYTD": 0,
@@ -12530,12 +12634,12 @@ const allShopData = [
     "tapLQ": 0,
     "tapGoalQ": 0,
     "tapTotalTQ": 180.73,
-    "totalSV": 9,
+    "totalSV": 11,
     "totalTaP": 0,
     "totalLS": 0,
-    "totalCTR": 2.38,
-    "totalViews": 4361340,
-    "totalSold": 593,
+    "totalCTR": 2.29,
+    "totalViews": 5298654,
+    "totalSold": 694,
     "tapGMV": 0,
     "tapYTD": 12724.62,
     "manager": "EMILEE",
@@ -12547,12 +12651,12 @@ const allShopData = [
     "tapMLabel": "",
     "tapLLabel": "",
     "livesLabel": "",
-    "agg_sv": 9,
+    "agg_sv": 11,
     "agg_tap": 0,
     "agg_ls": 0,
     "agg_views": 0,
-    "agg_sold": 593,
-    "gmvPace": 42917.59,
+    "agg_sold": 694,
+    "gmvPace": 42880.24,
     "historyMonths": [
       "Jun 2026",
       "Jul 2026",
@@ -12560,7 +12664,7 @@ const allShopData = [
       "Sep 2026",
       "Oct 2026",
       "Nov 2026",
-      "Dec 17"
+      "Dec 20"
     ],
     "commHistory": [
       2801.38,
@@ -12569,7 +12673,7 @@ const allShopData = [
       2932.75,
       2292.32,
       4210.52,
-      3120.15
+      3612.5499999999997
     ],
     "bonusHistory": [
       0,
@@ -12590,21 +12694,21 @@ const allShopData = [
       {
         "handle": "laurenluto",
         "tiktokLink": "https://www.tiktok.com/@laurenluto",
-        "sv": 56,
+        "sv": 59,
         "tap": 0,
         "tapGMV": 34.2,
         "ls": 0,
         "liveHours": 0,
         "liveMinutes": 0,
-        "ctr": "3.24%",
+        "ctr": "3.25%",
         "views": 0,
-        "sold": 182,
-        "gmv": 10274.49,
-        "commDollars": 1009.09,
+        "sold": 196,
+        "gmv": 11074.24,
+        "commDollars": 1083.03,
         "bonus": 0,
         "gmvLM": 6979.45,
-        "gmvPace": 18735.83,
-        "commPct": "9.82%",
+        "gmvPace": 17165.07,
+        "commPct": "9.78%",
         "tier": "Core",
         "acctRank": 1
       }
@@ -12619,7 +12723,7 @@ const allShopData = [
           5477.4,
           5979.19,
           6979.45,
-          10274.49
+          11074.24
         ],
         "tap": [
           0,
@@ -12637,7 +12741,7 @@ const allShopData = [
           554.17,
           571.51,
           744.81,
-          1009.09
+          1083.03
         ]
       }
     ],
@@ -12651,11 +12755,11 @@ const allShopData = [
       34.2
     ],
     "points": 4,
-    "totalGMV": 10274.49,
-    "totalComm": 1009.09,
-    "avgComm": 9.82,
+    "totalGMV": 11074.24,
+    "totalComm": 1083.03,
+    "avgComm": 9.78,
     "levelLabel": "L2",
-    "productRank": "81",
+    "productRank": "82",
     "cashBonus": 0,
     "bonusMTD": 0,
     "bonusYTD": 0,
@@ -12664,12 +12768,12 @@ const allShopData = [
     "tapLQ": 0,
     "tapGoalQ": 0,
     "tapTotalTQ": 34.2,
-    "totalSV": 56,
+    "totalSV": 59,
     "totalTaP": 0,
     "totalLS": 0,
-    "totalCTR": 3.24,
-    "totalViews": 412475,
-    "totalSold": 182,
+    "totalCTR": 3.25,
+    "totalViews": 448515,
+    "totalSold": 196,
     "tapGMV": 34.2,
     "tapYTD": 34.2,
     "manager": "Genie",
@@ -12681,12 +12785,12 @@ const allShopData = [
     "tapMLabel": "",
     "tapLLabel": "",
     "livesLabel": "",
-    "agg_sv": 56,
+    "agg_sv": 59,
     "agg_tap": 0,
     "agg_ls": 0,
     "agg_views": 0,
-    "agg_sold": 182,
-    "gmvPace": 18735.83,
+    "agg_sold": 196,
+    "gmvPace": 17165.07,
     "historyMonths": [
       "Jun 2026",
       "Jul 2026",
@@ -12694,7 +12798,7 @@ const allShopData = [
       "Sep 2026",
       "Oct 2026",
       "Nov 2026",
-      "Dec 17"
+      "Dec 20"
     ],
     "commHistory": [
       168.19,
@@ -12703,7 +12807,141 @@ const allShopData = [
       554.17,
       571.51,
       744.81,
-      1009.09
+      1083.03
+    ],
+    "bonusHistory": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "username": "torineu04@gmail.com",
+    "email": "torineu04@gmail.com",
+    "name": "Tori Neu",
+    "topLevel": "L2",
+    "accounts": [
+      {
+        "handle": "torineu04",
+        "tiktokLink": "https://www.tiktok.com/@torineu04",
+        "sv": 25,
+        "tap": 7,
+        "tapGMV": 179.2,
+        "ls": 0,
+        "liveHours": 0,
+        "liveMinutes": 0,
+        "ctr": "5.07%",
+        "views": 0,
+        "sold": 223,
+        "gmv": 7690.5,
+        "commDollars": 1139.05,
+        "bonus": 0,
+        "gmvLM": 9660.03,
+        "gmvPace": 11920.28,
+        "commPct": "14.81%",
+        "tier": "Core",
+        "acctRank": 1
+      }
+    ],
+    "accountsHistory": [
+      {
+        "handle": "torineu04",
+        "gmv": [
+          14936.3,
+          9242.42,
+          9253.83,
+          8799.91,
+          6837.43,
+          9660.03,
+          7690.5
+        ],
+        "tap": [
+          4347.08,
+          519.76,
+          356.01,
+          530.45,
+          497,
+          282.49,
+          179.2
+        ],
+        "comm": [
+          2027.21,
+          978.72,
+          1047.26,
+          1152.64,
+          852.37,
+          1545.64,
+          1139.05
+        ]
+      }
+    ],
+    "tapHistory": [
+      4347.08,
+      519.76,
+      356.01,
+      530.45,
+      497,
+      282.49,
+      179.2
+    ],
+    "points": 4,
+    "totalGMV": 7690.5,
+    "totalComm": 1139.05,
+    "avgComm": 14.81,
+    "levelLabel": "L2",
+    "productRank": "83",
+    "cashBonus": 0,
+    "bonusMTD": 0,
+    "bonusYTD": 450,
+    "tapLM": 282.49,
+    "tapGoalM": 10000,
+    "tapLQ": 0,
+    "tapGoalQ": 0,
+    "tapTotalTQ": 958.69,
+    "totalSV": 25,
+    "totalTaP": 7,
+    "totalLS": 0,
+    "totalCTR": 5.07,
+    "totalViews": 219991,
+    "totalSold": 223,
+    "tapGMV": 179.2,
+    "tapYTD": 21893.02,
+    "manager": "Genie",
+    "joined": "Jul 2025",
+    "tier": "Core",
+    "accts": "1",
+    "score": 0,
+    "detailsLabel": "",
+    "tapMLabel": "",
+    "tapLLabel": "",
+    "livesLabel": "",
+    "agg_sv": 25,
+    "agg_tap": 7,
+    "agg_ls": 0,
+    "agg_views": 0,
+    "agg_sold": 223,
+    "gmvPace": 11920.28,
+    "historyMonths": [
+      "Jun 2026",
+      "Jul 2026",
+      "Aug 2026",
+      "Sep 2026",
+      "Oct 2026",
+      "Nov 2026",
+      "Dec 20"
+    ],
+    "commHistory": [
+      2027.21,
+      978.72,
+      1047.26,
+      1152.64,
+      852.37,
+      1545.64,
+      1139.05
     ],
     "bonusHistory": [
       0,
@@ -12730,15 +12968,15 @@ const allShopData = [
         "ls": 0,
         "liveHours": 0,
         "liveMinutes": 0,
-        "ctr": "4.47%",
+        "ctr": "4.44%",
         "views": 0,
-        "sold": 87,
-        "gmv": 2697.27,
-        "commDollars": 349.02,
+        "sold": 103,
+        "gmv": 3197.24,
+        "commDollars": 405.81,
         "bonus": 0,
         "gmvLM": 10029.21,
-        "gmvPace": 4918.55,
-        "commPct": "12.94%",
+        "gmvPace": 4955.72,
+        "commPct": "12.69%",
         "tier": "Talent",
         "acctRank": 1
       }
@@ -12753,7 +12991,7 @@ const allShopData = [
           8883.38,
           5756.18,
           10029.21,
-          2697.27
+          3197.24
         ],
         "tap": [
           19.38,
@@ -12771,7 +13009,7 @@ const allShopData = [
           1205.56,
           751.87,
           1282.21,
-          349.02
+          405.81
         ]
       }
     ],
@@ -12785,11 +13023,11 @@ const allShopData = [
       54.05
     ],
     "points": 4,
-    "totalGMV": 2697.27,
-    "totalComm": 349.02,
-    "avgComm": 12.94,
+    "totalGMV": 3197.24,
+    "totalComm": 405.81,
+    "avgComm": 12.69,
     "levelLabel": "L2",
-    "productRank": "82",
+    "productRank": "84",
     "cashBonus": 0,
     "bonusMTD": 0,
     "bonusYTD": 0,
@@ -12801,9 +13039,9 @@ const allShopData = [
     "totalSV": 0,
     "totalTaP": 0,
     "totalLS": 0,
-    "totalCTR": 4.47,
-    "totalViews": 423691,
-    "totalSold": 87,
+    "totalCTR": 4.44,
+    "totalViews": 522910,
+    "totalSold": 103,
     "tapGMV": 54.05,
     "tapYTD": 1489.01,
     "manager": "EMILEE",
@@ -12819,8 +13057,8 @@ const allShopData = [
     "agg_tap": 0,
     "agg_ls": 0,
     "agg_views": 0,
-    "agg_sold": 87,
-    "gmvPace": 4918.55,
+    "agg_sold": 103,
+    "gmvPace": 4955.72,
     "historyMonths": [
       "Jun 2026",
       "Jul 2026",
@@ -12828,7 +13066,7 @@ const allShopData = [
       "Sep 2026",
       "Oct 2026",
       "Nov 2026",
-      "Dec 17"
+      "Dec 20"
     ],
     "commHistory": [
       997.71,
@@ -12837,7 +13075,7 @@ const allShopData = [
       1205.56,
       751.87,
       1282.21,
-      349.02
+      405.81
     ],
     "bonusHistory": [
       0,
@@ -12858,21 +13096,21 @@ const allShopData = [
       {
         "handle": "itsgenise",
         "tiktokLink": "https://www.tiktok.com/@itsgenise",
-        "sv": 101,
+        "sv": 109,
         "tap": 2,
         "tapGMV": 28.84,
         "ls": 0,
         "liveHours": 0,
         "liveMinutes": 0,
-        "ctr": "4.51%",
+        "ctr": "4.40%",
         "views": 0,
-        "sold": 678,
-        "gmv": 14565.69,
-        "commDollars": 1655.92,
+        "sold": 787,
+        "gmv": 16883.87,
+        "commDollars": 1956.82,
         "bonus": 0,
         "gmvLM": 47794.26,
-        "gmvPace": 26560.96,
-        "commPct": "11.37%",
+        "gmvPace": 26170,
+        "commPct": "11.59%",
         "tier": "Core",
         "acctRank": 1
       }
@@ -12887,7 +13125,7 @@ const allShopData = [
           39953.19,
           38613.06,
           47794.26,
-          14565.69
+          16883.87
         ],
         "tap": [
           282.36,
@@ -12905,7 +13143,7 @@ const allShopData = [
           3466.29,
           4319.01,
           4079.15,
-          1655.92
+          1956.82
         ]
       }
     ],
@@ -12919,11 +13157,11 @@ const allShopData = [
       28.84
     ],
     "points": 3,
-    "totalGMV": 14565.69,
-    "totalComm": 1655.92,
-    "avgComm": 11.37,
+    "totalGMV": 16883.87,
+    "totalComm": 1956.82,
+    "avgComm": 11.59,
     "levelLabel": "L3",
-    "productRank": "83",
+    "productRank": "85",
     "cashBonus": 0,
     "bonusMTD": 0,
     "bonusYTD": 600,
@@ -12932,12 +13170,12 @@ const allShopData = [
     "tapLQ": 0,
     "tapGoalQ": 0,
     "tapTotalTQ": 350.73,
-    "totalSV": 101,
+    "totalSV": 109,
     "totalTaP": 2,
     "totalLS": 0,
-    "totalCTR": 4.51,
-    "totalViews": 535894,
-    "totalSold": 678,
+    "totalCTR": 4.4,
+    "totalViews": 638988,
+    "totalSold": 787,
     "tapGMV": 28.84,
     "tapYTD": 2298.02,
     "manager": "Genie",
@@ -12949,12 +13187,12 @@ const allShopData = [
     "tapMLabel": "",
     "tapLLabel": "",
     "livesLabel": "",
-    "agg_sv": 101,
+    "agg_sv": 109,
     "agg_tap": 2,
     "agg_ls": 0,
     "agg_views": 0,
-    "agg_sold": 678,
-    "gmvPace": 26560.96,
+    "agg_sold": 787,
+    "gmvPace": 26170,
     "historyMonths": [
       "Jun 2026",
       "Jul 2026",
@@ -12962,7 +13200,7 @@ const allShopData = [
       "Sep 2026",
       "Oct 2026",
       "Nov 2026",
-      "Dec 17"
+      "Dec 20"
     ],
     "commHistory": [
       5752.13,
@@ -12971,7 +13209,7 @@ const allShopData = [
       3466.29,
       4319.01,
       4079.15,
-      1655.92
+      1956.82
     ],
     "bonusHistory": [
       0,
@@ -12992,21 +13230,21 @@ const allShopData = [
       {
         "handle": "mama.of.boys7",
         "tiktokLink": "https://www.tiktok.com/@mama.of.boys7",
-        "sv": 104,
+        "sv": 130,
         "tap": 2,
         "tapGMV": 0,
         "ls": 0,
         "liveHours": 0,
         "liveMinutes": 0,
-        "ctr": "4.44%",
+        "ctr": "4.37%",
         "views": 0,
-        "sold": 625,
-        "gmv": 18483.11,
-        "commDollars": 1796.12,
+        "sold": 664,
+        "gmv": 19779.42,
+        "commDollars": 1932.45,
         "bonus": 0,
         "gmvLM": 14632.77,
-        "gmvPace": 33704.49,
-        "commPct": "9.72%",
+        "gmvPace": 30658.1,
+        "commPct": "9.77%",
         "tier": "Core",
         "acctRank": 1
       },
@@ -13019,14 +13257,14 @@ const allShopData = [
         "ls": 0,
         "liveHours": 0,
         "liveMinutes": 0,
-        "ctr": "3.32%",
+        "ctr": "3.27%",
         "views": 0,
         "sold": 10,
         "gmv": 453.3,
         "commDollars": 63.01,
         "bonus": 0,
         "gmvLM": 543.66,
-        "gmvPace": 826.61,
+        "gmvPace": 702.62,
         "commPct": "13.90%",
         "tier": "Core",
         "acctRank": 1
@@ -13042,7 +13280,7 @@ const allShopData = [
           14090.07,
           13403.29,
           14632.77,
-          18483.11
+          19779.42
         ],
         "tap": [
           48.01,
@@ -13060,7 +13298,7 @@ const allShopData = [
           1852.47,
           1708.37,
           1776.34,
-          1796.12
+          1932.45
         ]
       },
       {
@@ -13104,11 +13342,11 @@ const allShopData = [
       0
     ],
     "points": 3,
-    "totalGMV": 18936.41,
-    "totalComm": 1859.13,
-    "avgComm": 9.82,
+    "totalGMV": 20232.72,
+    "totalComm": 1995.46,
+    "avgComm": 9.86,
     "levelLabel": "L2",
-    "productRank": "84",
+    "productRank": "86",
     "cashBonus": 0,
     "bonusMTD": 0,
     "bonusYTD": 0,
@@ -13117,12 +13355,12 @@ const allShopData = [
     "tapLQ": 0,
     "tapGoalQ": 0,
     "tapTotalTQ": 0,
-    "totalSV": 114,
+    "totalSV": 140,
     "totalTaP": 2,
     "totalLS": 0,
-    "totalCTR": 3.88,
-    "totalViews": 285837,
-    "totalSold": 635,
+    "totalCTR": 3.82,
+    "totalViews": 321435,
+    "totalSold": 674,
     "tapGMV": 0,
     "tapYTD": 137.99,
     "manager": "Genie",
@@ -13134,12 +13372,12 @@ const allShopData = [
     "tapMLabel": "",
     "tapLLabel": "",
     "livesLabel": "",
-    "agg_sv": 114,
+    "agg_sv": 140,
     "agg_tap": 2,
     "agg_ls": 0,
     "agg_views": 0,
-    "agg_sold": 635,
-    "gmvPace": 33704.49,
+    "agg_sold": 674,
+    "gmvPace": 30658.1,
     "historyMonths": [
       "Jun 2026",
       "Jul 2026",
@@ -13147,7 +13385,7 @@ const allShopData = [
       "Sep 2026",
       "Oct 2026",
       "Nov 2026",
-      "Dec 17"
+      "Dec 20"
     ],
     "commHistory": [
       2054.66,
@@ -13156,7 +13394,141 @@ const allShopData = [
       1945.1100000000001,
       1756.4299999999998,
       1845.61,
-      1859.1299999999999
+      1995.46
+    ],
+    "bonusHistory": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "username": "cherrypickedre@gmail.com",
+    "email": "cherrypickedre@gmail.com",
+    "name": "Rachel Ellen Cherry",
+    "topLevel": "L3",
+    "accounts": [
+      {
+        "handle": "ellencherry_",
+        "tiktokLink": "https://www.tiktok.com/@ellencherry_",
+        "sv": 93,
+        "tap": 0,
+        "tapGMV": 19.79,
+        "ls": 0,
+        "liveHours": 0,
+        "liveMinutes": 0,
+        "ctr": "4.56%",
+        "views": 0,
+        "sold": 496,
+        "gmv": 14567.4,
+        "commDollars": 1607.25,
+        "bonus": 0,
+        "gmvLM": 27206.16,
+        "gmvPace": 22579.47,
+        "commPct": "11.03%",
+        "tier": "Core",
+        "acctRank": 1
+      }
+    ],
+    "accountsHistory": [
+      {
+        "handle": "ellencherry_",
+        "gmv": [
+          0,
+          8662.76,
+          10849.51,
+          31839.74,
+          16928.79,
+          27206.16,
+          14567.4
+        ],
+        "tap": [
+          0,
+          44.76,
+          29.99,
+          0,
+          0,
+          0,
+          19.79
+        ],
+        "comm": [
+          0,
+          757.28,
+          1059.95,
+          3432.17,
+          1863.13,
+          3056.24,
+          1607.25
+        ]
+      }
+    ],
+    "tapHistory": [
+      0,
+      44.76,
+      29.99,
+      0,
+      0,
+      0,
+      19.79
+    ],
+    "points": 3,
+    "totalGMV": 14567.4,
+    "totalComm": 1607.25,
+    "avgComm": 11.03,
+    "levelLabel": "L3",
+    "productRank": "87",
+    "cashBonus": 0,
+    "bonusMTD": 0,
+    "bonusYTD": 0,
+    "tapLM": 0,
+    "tapGoalM": 10000,
+    "tapLQ": 0,
+    "tapGoalQ": 0,
+    "tapTotalTQ": 19.79,
+    "totalSV": 93,
+    "totalTaP": 0,
+    "totalLS": 0,
+    "totalCTR": 4.56,
+    "totalViews": 316985,
+    "totalSold": 496,
+    "tapGMV": 19.79,
+    "tapYTD": 94.54,
+    "manager": "Genie",
+    "joined": "Jul 2026",
+    "tier": "Core",
+    "accts": "1",
+    "score": 0,
+    "detailsLabel": "",
+    "tapMLabel": "",
+    "tapLLabel": "",
+    "livesLabel": "",
+    "agg_sv": 93,
+    "agg_tap": 0,
+    "agg_ls": 0,
+    "agg_views": 0,
+    "agg_sold": 496,
+    "gmvPace": 22579.47,
+    "historyMonths": [
+      "Jun 2026",
+      "Jul 2026",
+      "Aug 2026",
+      "Sep 2026",
+      "Oct 2026",
+      "Nov 2026",
+      "Dec 20"
+    ],
+    "commHistory": [
+      0,
+      757.28,
+      1059.95,
+      3432.17,
+      1863.13,
+      3056.24,
+      1607.25
     ],
     "bonusHistory": [
       0,
@@ -13177,7 +13549,7 @@ const allShopData = [
       {
         "handle": "keyajames",
         "tiktokLink": "https://www.tiktok.com/@keyajames",
-        "sv": 31,
+        "sv": 33,
         "tap": 0,
         "tapGMV": 0,
         "ls": 0,
@@ -13185,13 +13557,13 @@ const allShopData = [
         "liveMinutes": 0,
         "ctr": "4.82%",
         "views": 0,
-        "sold": 567,
-        "gmv": 22788.68,
-        "commDollars": 2858.82,
+        "sold": 661,
+        "gmv": 25503.29,
+        "commDollars": 3165.78,
         "bonus": 0,
         "gmvLM": 51091.57,
-        "gmvPace": 41555.83,
-        "commPct": "12.54%",
+        "gmvPace": 39530.1,
+        "commPct": "12.41%",
         "tier": "Core",
         "acctRank": 1
       }
@@ -13206,7 +13578,7 @@ const allShopData = [
           35300.33,
           31893.15,
           51091.57,
-          22788.68
+          25503.29
         ],
         "tap": [
           188.37,
@@ -13224,7 +13596,7 @@ const allShopData = [
           4339.76,
           4026.81,
           6771.65,
-          2858.82
+          3165.78
         ]
       }
     ],
@@ -13238,11 +13610,11 @@ const allShopData = [
       0
     ],
     "points": 3,
-    "totalGMV": 22788.68,
-    "totalComm": 2858.82,
-    "avgComm": 12.54,
+    "totalGMV": 25503.29,
+    "totalComm": 3165.78,
+    "avgComm": 12.41,
     "levelLabel": "L3",
-    "productRank": "85",
+    "productRank": "88",
     "cashBonus": 0,
     "bonusMTD": 0,
     "bonusYTD": 0,
@@ -13251,12 +13623,12 @@ const allShopData = [
     "tapLQ": 0,
     "tapGoalQ": 0,
     "tapTotalTQ": 17.14,
-    "totalSV": 31,
+    "totalSV": 33,
     "totalTaP": 0,
     "totalLS": 0,
     "totalCTR": 4.82,
-    "totalViews": 514119,
-    "totalSold": 567,
+    "totalViews": 582176,
+    "totalSold": 661,
     "tapGMV": 0,
     "tapYTD": 1310.26,
     "manager": "Genie",
@@ -13268,12 +13640,12 @@ const allShopData = [
     "tapMLabel": "",
     "tapLLabel": "",
     "livesLabel": "",
-    "agg_sv": 31,
+    "agg_sv": 33,
     "agg_tap": 0,
     "agg_ls": 0,
     "agg_views": 0,
-    "agg_sold": 567,
-    "gmvPace": 41555.83,
+    "agg_sold": 661,
+    "gmvPace": 39530.1,
     "historyMonths": [
       "Jun 2026",
       "Jul 2026",
@@ -13281,7 +13653,7 @@ const allShopData = [
       "Sep 2026",
       "Oct 2026",
       "Nov 2026",
-      "Dec 17"
+      "Dec 20"
     ],
     "commHistory": [
       7966.58,
@@ -13290,7 +13662,7 @@ const allShopData = [
       4339.76,
       4026.81,
       6771.65,
-      2858.82
+      3165.78
     ],
     "bonusHistory": [
       0,
@@ -13303,111 +13675,111 @@ const allShopData = [
     ]
   },
   {
-    "username": "hello@sarahhill.co",
-    "email": "hello@sarahhill.co",
-    "name": "Sarah Hill",
-    "topLevel": "L3",
+    "username": "itskseniainfo@gmail.com",
+    "email": "itskseniainfo@gmail.com",
+    "name": "Ksenia Senn",
+    "topLevel": "L2",
     "accounts": [
       {
-        "handle": "sarahhill920",
-        "tiktokLink": "https://www.tiktok.com/@sarahhill920",
-        "sv": 6,
+        "handle": "kseniasenn",
+        "tiktokLink": "https://www.tiktok.com/@kseniasenn",
+        "sv": 119,
         "tap": 0,
-        "tapGMV": 0,
+        "tapGMV": 52.45,
         "ls": 0,
         "liveHours": 0,
         "liveMinutes": 0,
-        "ctr": "3.37%",
+        "ctr": "1.93%",
         "views": 0,
-        "sold": 480,
-        "gmv": 26645.04,
-        "commDollars": 3372.5,
+        "sold": 170,
+        "gmv": 5536.7,
+        "commDollars": 861.22,
         "bonus": 0,
-        "gmvLM": 16680.41,
-        "gmvPace": 48588.01,
-        "commPct": "12.66%",
-        "tier": "Core",
+        "gmvLM": 11885.96,
+        "gmvPace": 8581.89,
+        "commPct": "15.55%",
+        "tier": "Select",
         "acctRank": 1
       }
     ],
     "accountsHistory": [
       {
-        "handle": "sarahhill920",
+        "handle": "kseniasenn",
         "gmv": [
-          19358.6,
-          13638.91,
-          16409.34,
-          15980.76,
-          17193.48,
-          16680.41,
-          26645.04
+          12980.49,
+          10253.01,
+          11095.17,
+          6529.06,
+          8110.32,
+          11885.96,
+          5536.7
         ],
         "tap": [
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0
+          1118.22,
+          744.92,
+          1118.24,
+          565.94,
+          506.02,
+          435.03,
+          52.45
         ],
         "comm": [
-          2613.93,
-          1829.13,
-          2099.83,
-          1758.32,
-          2067.06,
-          2116.2,
-          3372.5
+          2285.38,
+          1738.78,
+          1773.67,
+          1046.17,
+          1331.81,
+          2028.43,
+          861.22
         ]
       }
     ],
     "tapHistory": [
-      0,
-      0,
-      0,
-      0,
-      0,
-      0,
-      0
+      1118.22,
+      744.92,
+      1118.24,
+      565.94,
+      506.02,
+      435.03,
+      52.45
     ],
     "points": 3,
-    "totalGMV": 26645.04,
-    "totalComm": 3372.5,
-    "avgComm": 12.66,
-    "levelLabel": "L3",
-    "productRank": "86",
+    "totalGMV": 5536.7,
+    "totalComm": 861.22,
+    "avgComm": 15.55,
+    "levelLabel": "L2",
+    "productRank": "89",
     "cashBonus": 0,
     "bonusMTD": 0,
-    "bonusYTD": 0,
-    "tapLM": 0,
+    "bonusYTD": 3740,
+    "tapLM": 435.03,
     "tapGoalM": 10000,
     "tapLQ": 0,
     "tapGoalQ": 0,
-    "tapTotalTQ": 0,
-    "totalSV": 6,
+    "tapTotalTQ": 993.5,
+    "totalSV": 119,
     "totalTaP": 0,
     "totalLS": 0,
-    "totalCTR": 3.37,
-    "totalViews": 323809,
-    "totalSold": 480,
-    "tapGMV": 0,
-    "tapYTD": 0,
-    "manager": "Genie",
-    "joined": "Jun 2026",
-    "tier": "Core",
+    "totalCTR": 1.93,
+    "totalViews": 372267,
+    "totalSold": 170,
+    "tapGMV": 52.45,
+    "tapYTD": 9164.06,
+    "manager": "LETICIA",
+    "joined": "Aug 2024",
+    "tier": "Select",
     "accts": "1",
     "score": 0,
     "detailsLabel": "",
     "tapMLabel": "",
     "tapLLabel": "",
     "livesLabel": "",
-    "agg_sv": 6,
+    "agg_sv": 119,
     "agg_tap": 0,
     "agg_ls": 0,
     "agg_views": 0,
-    "agg_sold": 480,
-    "gmvPace": 48588.01,
+    "agg_sold": 170,
+    "gmvPace": 8581.89,
     "historyMonths": [
       "Jun 2026",
       "Jul 2026",
@@ -13415,19 +13787,19 @@ const allShopData = [
       "Sep 2026",
       "Oct 2026",
       "Nov 2026",
-      "Dec 17"
+      "Dec 20"
     ],
     "commHistory": [
-      2613.93,
-      1829.13,
-      2099.83,
-      1758.32,
-      2067.06,
-      2116.2,
-      3372.5
+      2285.38,
+      1738.78,
+      1773.67,
+      1046.17,
+      1331.81,
+      2028.43,
+      861.22
     ],
     "bonusHistory": [
-      0,
+      500,
       0,
       0,
       0,
@@ -13451,15 +13823,15 @@ const allShopData = [
         "ls": 0,
         "liveHours": 0,
         "liveMinutes": 0,
-        "ctr": "1.70%",
+        "ctr": "1.71%",
         "views": 0,
-        "sold": 762,
-        "gmv": 26448.4,
-        "commDollars": 2794.37,
+        "sold": 849,
+        "gmv": 29497.7,
+        "commDollars": 3128.13,
         "bonus": 0,
         "gmvLM": 76761.94,
-        "gmvPace": 48229.44,
-        "commPct": "10.57%",
+        "gmvPace": 45721.44,
+        "commPct": "10.60%",
         "tier": "Core",
         "acctRank": 1
       },
@@ -13472,7 +13844,7 @@ const allShopData = [
         "ls": 0,
         "liveHours": 0,
         "liveMinutes": 0,
-        "ctr": "6.38%",
+        "ctr": "6.61%",
         "views": 0,
         "sold": 0,
         "gmv": 0,
@@ -13495,7 +13867,7 @@ const allShopData = [
           20530.06,
           19430.36,
           76761.94,
-          26448.4
+          29497.7
         ],
         "tap": [
           578.19,
@@ -13513,7 +13885,7 @@ const allShopData = [
           3401.82,
           3282.39,
           12139.55,
-          2794.37
+          3128.13
         ]
       }
     ],
@@ -13527,11 +13899,11 @@ const allShopData = [
       0
     ],
     "points": 3,
-    "totalGMV": 26448.4,
-    "totalComm": 2794.37,
-    "avgComm": 10.57,
+    "totalGMV": 29497.7,
+    "totalComm": 3128.13,
+    "avgComm": 10.6,
     "levelLabel": "L4",
-    "productRank": "87",
+    "productRank": "90",
     "cashBonus": 0,
     "bonusMTD": 0,
     "bonusYTD": 800,
@@ -13543,9 +13915,9 @@ const allShopData = [
     "totalSV": 12,
     "totalTaP": 0,
     "totalLS": 0,
-    "totalCTR": 4.04,
-    "totalViews": 1002711,
-    "totalSold": 762,
+    "totalCTR": 4.16,
+    "totalViews": 1112677,
+    "totalSold": 849,
     "tapGMV": 0,
     "tapYTD": 16827.15,
     "manager": "Genie",
@@ -13561,8 +13933,8 @@ const allShopData = [
     "agg_tap": 0,
     "agg_ls": 0,
     "agg_views": 0,
-    "agg_sold": 762,
-    "gmvPace": 48229.44,
+    "agg_sold": 849,
+    "gmvPace": 45721.44,
     "historyMonths": [
       "Jun 2026",
       "Jul 2026",
@@ -13570,7 +13942,7 @@ const allShopData = [
       "Sep 2026",
       "Oct 2026",
       "Nov 2026",
-      "Dec 17"
+      "Dec 20"
     ],
     "commHistory": [
       40562.56,
@@ -13579,945 +13951,7 @@ const allShopData = [
       3401.82,
       3282.39,
       12139.55,
-      2794.37
-    ],
-    "bonusHistory": [
-      0,
-      0,
-      0,
-      0,
-      0,
-      0,
-      0
-    ]
-  },
-  {
-    "username": "brooketaylorbeautyy@gmail.com",
-    "email": "brooketaylorbeautyy@gmail.com",
-    "name": "Brooke Astarita",
-    "topLevel": "L2",
-    "accounts": [
-      {
-        "handle": "btbeautyx",
-        "tiktokLink": "https://www.tiktok.com/@btbeautyx",
-        "sv": 31,
-        "tap": 1,
-        "tapGMV": 0,
-        "ls": 0,
-        "liveHours": 0,
-        "liveMinutes": 0,
-        "ctr": "6.52%",
-        "views": 0,
-        "sold": 125,
-        "gmv": 10428.59,
-        "commDollars": 1080.62,
-        "bonus": 0,
-        "gmvLM": 9609.02,
-        "gmvPace": 19016.84,
-        "commPct": "10.36%",
-        "tier": "Core",
-        "acctRank": 1
-      }
-    ],
-    "accountsHistory": [
-      {
-        "handle": "btbeautyx",
-        "gmv": [
-          3057.11,
-          4568.64,
-          5449.98,
-          5476.76,
-          4120.46,
-          9609.02,
-          10428.59
-        ],
-        "tap": [
-          0,
-          0,
-          0,
-          0,
-          104.22,
-          0,
-          0
-        ],
-        "comm": [
-          323.11,
-          450.13,
-          504.7,
-          536.76,
-          438.34,
-          1127.4,
-          1080.62
-        ]
-      }
-    ],
-    "tapHistory": [
-      0,
-      0,
-      0,
-      0,
-      104.22,
-      0,
-      0
-    ],
-    "points": 2,
-    "totalGMV": 10428.59,
-    "totalComm": 1080.62,
-    "avgComm": 10.36,
-    "levelLabel": "L2",
-    "productRank": "88",
-    "cashBonus": 0,
-    "bonusMTD": 0,
-    "bonusYTD": 0,
-    "tapLM": 0,
-    "tapGoalM": 10000,
-    "tapLQ": 0,
-    "tapGoalQ": 0,
-    "tapTotalTQ": 104.22,
-    "totalSV": 31,
-    "totalTaP": 1,
-    "totalLS": 0,
-    "totalCTR": 6.52,
-    "totalViews": 133337,
-    "totalSold": 125,
-    "tapGMV": 0,
-    "tapYTD": 214.29,
-    "manager": "Genie",
-    "joined": "Jan 2024",
-    "tier": "Core",
-    "accts": "1",
-    "score": 0,
-    "detailsLabel": "",
-    "tapMLabel": "",
-    "tapLLabel": "",
-    "livesLabel": "",
-    "agg_sv": 31,
-    "agg_tap": 1,
-    "agg_ls": 0,
-    "agg_views": 0,
-    "agg_sold": 125,
-    "gmvPace": 19016.84,
-    "historyMonths": [
-      "Jun 2026",
-      "Jul 2026",
-      "Aug 2026",
-      "Sep 2026",
-      "Oct 2026",
-      "Nov 2026",
-      "Dec 17"
-    ],
-    "commHistory": [
-      323.11,
-      450.13,
-      504.7,
-      536.76,
-      438.34,
-      1127.4,
-      1080.62
-    ],
-    "bonusHistory": [
-      0,
-      0,
-      0,
-      0,
-      0,
-      0,
-      0
-    ]
-  },
-  {
-    "username": "cherrypickedre@gmail.com",
-    "email": "cherrypickedre@gmail.com",
-    "name": "Rachel Ellen Cherry",
-    "topLevel": "L3",
-    "accounts": [
-      {
-        "handle": "ellencherry_",
-        "tiktokLink": "https://www.tiktok.com/@ellencherry_",
-        "sv": 73,
-        "tap": 0,
-        "tapGMV": 19.79,
-        "ls": 0,
-        "liveHours": 0,
-        "liveMinutes": 0,
-        "ctr": "4.59%",
-        "views": 0,
-        "sold": 421,
-        "gmv": 12227.05,
-        "commDollars": 1350.76,
-        "bonus": 0,
-        "gmvLM": 27206.16,
-        "gmvPace": 22296.39,
-        "commPct": "11.05%",
-        "tier": "Core",
-        "acctRank": 1
-      }
-    ],
-    "accountsHistory": [
-      {
-        "handle": "ellencherry_",
-        "gmv": [
-          0,
-          8662.76,
-          10849.51,
-          31839.74,
-          16928.79,
-          27206.16,
-          12227.05
-        ],
-        "tap": [
-          0,
-          44.76,
-          29.99,
-          0,
-          0,
-          0,
-          19.79
-        ],
-        "comm": [
-          0,
-          757.28,
-          1059.95,
-          3432.17,
-          1863.13,
-          3056.24,
-          1350.76
-        ]
-      }
-    ],
-    "tapHistory": [
-      0,
-      44.76,
-      29.99,
-      0,
-      0,
-      0,
-      19.79
-    ],
-    "points": 2,
-    "totalGMV": 12227.05,
-    "totalComm": 1350.76,
-    "avgComm": 11.05,
-    "levelLabel": "L3",
-    "productRank": "89",
-    "cashBonus": 0,
-    "bonusMTD": 0,
-    "bonusYTD": 0,
-    "tapLM": 0,
-    "tapGoalM": 10000,
-    "tapLQ": 0,
-    "tapGoalQ": 0,
-    "tapTotalTQ": 19.79,
-    "totalSV": 73,
-    "totalTaP": 0,
-    "totalLS": 0,
-    "totalCTR": 4.59,
-    "totalViews": 256960,
-    "totalSold": 421,
-    "tapGMV": 19.79,
-    "tapYTD": 94.54,
-    "manager": "Genie",
-    "joined": "Jul 2026",
-    "tier": "Core",
-    "accts": "1",
-    "score": 0,
-    "detailsLabel": "",
-    "tapMLabel": "",
-    "tapLLabel": "",
-    "livesLabel": "",
-    "agg_sv": 73,
-    "agg_tap": 0,
-    "agg_ls": 0,
-    "agg_views": 0,
-    "agg_sold": 421,
-    "gmvPace": 22296.39,
-    "historyMonths": [
-      "Jun 2026",
-      "Jul 2026",
-      "Aug 2026",
-      "Sep 2026",
-      "Oct 2026",
-      "Nov 2026",
-      "Dec 17"
-    ],
-    "commHistory": [
-      0,
-      757.28,
-      1059.95,
-      3432.17,
-      1863.13,
-      3056.24,
-      1350.76
-    ],
-    "bonusHistory": [
-      0,
-      0,
-      0,
-      0,
-      0,
-      0,
-      0
-    ]
-  },
-  {
-    "username": "christina.liddo@gmail.com",
-    "email": "christina.liddo@gmail.com",
-    "name": "Christina Di Liddo",
-    "topLevel": "L2",
-    "accounts": [
-      {
-        "handle": "christinaliddo",
-        "tiktokLink": "https://www.tiktok.com/@christinaliddo",
-        "sv": 53,
-        "tap": 0,
-        "tapGMV": 17.48,
-        "ls": 0,
-        "liveHours": 0,
-        "liveMinutes": 0,
-        "ctr": "3.12%",
-        "views": 0,
-        "sold": 73,
-        "gmv": 3042.71,
-        "commDollars": 430.39,
-        "bonus": 0,
-        "gmvLM": 12894.04,
-        "gmvPace": 5548.47,
-        "commPct": "14.14%",
-        "tier": "Core",
-        "acctRank": 1
-      }
-    ],
-    "accountsHistory": [
-      {
-        "handle": "christinaliddo",
-        "gmv": [
-          1155.4,
-          411.13,
-          1351.66,
-          2280.81,
-          6931.56,
-          12894.04,
-          3042.71
-        ],
-        "tap": [
-          0,
-          0,
-          0,
-          105.89,
-          0,
-          0,
-          17.48
-        ],
-        "comm": [
-          124.17,
-          49.92,
-          150.45,
-          230.32,
-          801.01,
-          1680.61,
-          430.39
-        ]
-      }
-    ],
-    "tapHistory": [
-      0,
-      0,
-      0,
-      105.89,
-      0,
-      0,
-      17.48
-    ],
-    "points": 2,
-    "totalGMV": 3042.71,
-    "totalComm": 430.39,
-    "avgComm": 14.14,
-    "levelLabel": "L2",
-    "productRank": "90",
-    "cashBonus": 0,
-    "bonusMTD": 0,
-    "bonusYTD": 0,
-    "tapLM": 0,
-    "tapGoalM": 10000,
-    "tapLQ": 0,
-    "tapGoalQ": 0,
-    "tapTotalTQ": 17.48,
-    "totalSV": 53,
-    "totalTaP": 0,
-    "totalLS": 0,
-    "totalCTR": 3.12,
-    "totalViews": 87126,
-    "totalSold": 73,
-    "tapGMV": 17.48,
-    "tapYTD": 156.32,
-    "manager": "Genie",
-    "joined": "May 2026",
-    "tier": "Core",
-    "accts": "1",
-    "score": 0,
-    "detailsLabel": "",
-    "tapMLabel": "",
-    "tapLLabel": "",
-    "livesLabel": "",
-    "agg_sv": 53,
-    "agg_tap": 0,
-    "agg_ls": 0,
-    "agg_views": 0,
-    "agg_sold": 73,
-    "gmvPace": 5548.47,
-    "historyMonths": [
-      "Jun 2026",
-      "Jul 2026",
-      "Aug 2026",
-      "Sep 2026",
-      "Oct 2026",
-      "Nov 2026",
-      "Dec 17"
-    ],
-    "commHistory": [
-      124.17,
-      49.92,
-      150.45,
-      230.32,
-      801.01,
-      1680.61,
-      430.39
-    ],
-    "bonusHistory": [
-      0,
-      0,
-      0,
-      0,
-      0,
-      0,
-      0
-    ]
-  },
-  {
-    "username": "classymmarie@protonmail.com",
-    "email": "classymmarie@protonmail.com",
-    "name": "Brianna Sanchez",
-    "topLevel": "L3",
-    "accounts": [
-      {
-        "handle": "mariefloree",
-        "tiktokLink": "https://www.tiktok.com/@mariefloree",
-        "sv": 36,
-        "tap": 0,
-        "tapGMV": 0,
-        "ls": 0,
-        "liveHours": 0,
-        "liveMinutes": 0,
-        "ctr": "14.21%",
-        "views": 0,
-        "sold": 494,
-        "gmv": 17553.04,
-        "commDollars": 1749.6,
-        "bonus": 0,
-        "gmvLM": 55699.43,
-        "gmvPace": 32008.48,
-        "commPct": "9.97%",
-        "tier": "Core",
-        "acctRank": 1
-      }
-    ],
-    "accountsHistory": [
-      {
-        "handle": "mariefloree",
-        "gmv": [
-          33165.55,
-          27140.9,
-          35579.55,
-          28058.85,
-          60482.02,
-          55699.43,
-          17553.04
-        ],
-        "tap": [
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0
-        ],
-        "comm": [
-          4099.58,
-          3393.13,
-          4516.34,
-          3447.59,
-          6168.42,
-          6154.1,
-          1749.6
-        ]
-      }
-    ],
-    "tapHistory": [
-      0,
-      0,
-      0,
-      0,
-      0,
-      0,
-      0
-    ],
-    "points": 2,
-    "totalGMV": 17553.04,
-    "totalComm": 1749.6,
-    "avgComm": 9.97,
-    "levelLabel": "L3",
-    "productRank": "91",
-    "cashBonus": 0,
-    "bonusMTD": 0,
-    "bonusYTD": 280,
-    "tapLM": 0,
-    "tapGoalM": 10000,
-    "tapLQ": 0,
-    "tapGoalQ": 0,
-    "tapTotalTQ": 0,
-    "totalSV": 36,
-    "totalTaP": 0,
-    "totalLS": 0,
-    "totalCTR": 14.21,
-    "totalViews": 875706,
-    "totalSold": 494,
-    "tapGMV": 0,
-    "tapYTD": 0,
-    "manager": "Genie",
-    "joined": "Sep 2024",
-    "tier": "Core",
-    "accts": "1",
-    "score": 0,
-    "detailsLabel": "",
-    "tapMLabel": "",
-    "tapLLabel": "",
-    "livesLabel": "",
-    "agg_sv": 36,
-    "agg_tap": 0,
-    "agg_ls": 0,
-    "agg_views": 0,
-    "agg_sold": 494,
-    "gmvPace": 32008.48,
-    "historyMonths": [
-      "Jun 2026",
-      "Jul 2026",
-      "Aug 2026",
-      "Sep 2026",
-      "Oct 2026",
-      "Nov 2026",
-      "Dec 17"
-    ],
-    "commHistory": [
-      4099.58,
-      3393.13,
-      4516.34,
-      3447.59,
-      6168.42,
-      6154.1,
-      1749.6
-    ],
-    "bonusHistory": [
-      0,
-      0,
-      0,
-      0,
-      0,
-      0,
-      0
-    ]
-  },
-  {
-    "username": "contactmahogany@gmail.com",
-    "email": "contactmahogany@gmail.com",
-    "name": "Mahogany Lox",
-    "topLevel": "L2",
-    "accounts": [
-      {
-        "handle": "mahoganylox",
-        "tiktokLink": "https://www.tiktok.com/@mahoganylox",
-        "sv": 30,
-        "tap": 1,
-        "tapGMV": 62.01,
-        "ls": 0,
-        "liveHours": 0,
-        "liveMinutes": 0,
-        "ctr": "4.11%",
-        "views": 0,
-        "sold": 62,
-        "gmv": 2749.13,
-        "commDollars": 319.03,
-        "bonus": 0,
-        "gmvLM": 5621.98,
-        "gmvPace": 5013.12,
-        "commPct": "11.60%",
-        "tier": "Select+",
-        "acctRank": 1
-      }
-    ],
-    "accountsHistory": [
-      {
-        "handle": "mahoganylox",
-        "gmv": [
-          4846.5,
-          9268.2,
-          2474.91,
-          5757.35,
-          2463.72,
-          5621.98,
-          2749.13
-        ],
-        "tap": [
-          209.14,
-          164.01,
-          30.4,
-          166.09,
-          173.53,
-          316.09,
-          62.01
-        ],
-        "comm": [
-          672.78,
-          910.94,
-          319.75,
-          618.99,
-          281.4,
-          803.75,
-          319.03
-        ]
-      }
-    ],
-    "tapHistory": [
-      209.14,
-      164.01,
-      30.4,
-      166.09,
-      173.53,
-      316.09,
-      62.01
-    ],
-    "points": 2,
-    "totalGMV": 2749.13,
-    "totalComm": 319.03,
-    "avgComm": 11.6,
-    "levelLabel": "L2",
-    "productRank": "92",
-    "cashBonus": 0,
-    "bonusMTD": 0,
-    "bonusYTD": 0,
-    "tapLM": 316.09,
-    "tapGoalM": 10000,
-    "tapLQ": 0,
-    "tapGoalQ": 0,
-    "tapTotalTQ": 551.63,
-    "totalSV": 30,
-    "totalTaP": 1,
-    "totalLS": 0,
-    "totalCTR": 4.11,
-    "totalViews": 162738,
-    "totalSold": 62,
-    "tapGMV": 62.01,
-    "tapYTD": 6807.8,
-    "manager": "EMILEE",
-    "joined": "Mar 2024",
-    "tier": "Select+",
-    "accts": "1",
-    "score": 0,
-    "detailsLabel": "",
-    "tapMLabel": "",
-    "tapLLabel": "",
-    "livesLabel": "",
-    "agg_sv": 30,
-    "agg_tap": 1,
-    "agg_ls": 0,
-    "agg_views": 0,
-    "agg_sold": 62,
-    "gmvPace": 5013.12,
-    "historyMonths": [
-      "Jun 2026",
-      "Jul 2026",
-      "Aug 2026",
-      "Sep 2026",
-      "Oct 2026",
-      "Nov 2026",
-      "Dec 17"
-    ],
-    "commHistory": [
-      672.78,
-      910.94,
-      319.75,
-      618.99,
-      281.4,
-      803.75,
-      319.03
-    ],
-    "bonusHistory": [
-      0,
-      0,
-      0,
-      0,
-      0,
-      0,
-      0
-    ]
-  },
-  {
-    "username": "itskseniainfo@gmail.com",
-    "email": "itskseniainfo@gmail.com",
-    "name": "Ksenia Senn",
-    "topLevel": "L2",
-    "accounts": [
-      {
-        "handle": "kseniasenn",
-        "tiktokLink": "https://www.tiktok.com/@kseniasenn",
-        "sv": 102,
-        "tap": 0,
-        "tapGMV": 17.47,
-        "ls": 0,
-        "liveHours": 0,
-        "liveMinutes": 0,
-        "ctr": "1.89%",
-        "views": 0,
-        "sold": 150,
-        "gmv": 4809.34,
-        "commDollars": 747.62,
-        "bonus": 0,
-        "gmvLM": 11885.96,
-        "gmvPace": 8769.97,
-        "commPct": "15.55%",
-        "tier": "Select",
-        "acctRank": 1
-      }
-    ],
-    "accountsHistory": [
-      {
-        "handle": "kseniasenn",
-        "gmv": [
-          12980.49,
-          10253.01,
-          11095.17,
-          6529.06,
-          8110.32,
-          11885.96,
-          4809.34
-        ],
-        "tap": [
-          1118.22,
-          744.92,
-          1118.24,
-          565.94,
-          506.02,
-          435.03,
-          17.47
-        ],
-        "comm": [
-          2285.38,
-          1738.78,
-          1773.67,
-          1046.17,
-          1331.81,
-          2028.43,
-          747.62
-        ]
-      }
-    ],
-    "tapHistory": [
-      1118.22,
-      744.92,
-      1118.24,
-      565.94,
-      506.02,
-      435.03,
-      17.47
-    ],
-    "points": 2,
-    "totalGMV": 4809.34,
-    "totalComm": 747.62,
-    "avgComm": 15.55,
-    "levelLabel": "L2",
-    "productRank": "93",
-    "cashBonus": 0,
-    "bonusMTD": 0,
-    "bonusYTD": 3740,
-    "tapLM": 435.03,
-    "tapGoalM": 10000,
-    "tapLQ": 0,
-    "tapGoalQ": 0,
-    "tapTotalTQ": 958.52,
-    "totalSV": 102,
-    "totalTaP": 0,
-    "totalLS": 0,
-    "totalCTR": 1.89,
-    "totalViews": 332551,
-    "totalSold": 150,
-    "tapGMV": 17.47,
-    "tapYTD": 9129.08,
-    "manager": "LETICIA",
-    "joined": "Aug 2024",
-    "tier": "Select",
-    "accts": "1",
-    "score": 0,
-    "detailsLabel": "",
-    "tapMLabel": "",
-    "tapLLabel": "",
-    "livesLabel": "",
-    "agg_sv": 102,
-    "agg_tap": 0,
-    "agg_ls": 0,
-    "agg_views": 0,
-    "agg_sold": 150,
-    "gmvPace": 8769.97,
-    "historyMonths": [
-      "Jun 2026",
-      "Jul 2026",
-      "Aug 2026",
-      "Sep 2026",
-      "Oct 2026",
-      "Nov 2026",
-      "Dec 17"
-    ],
-    "commHistory": [
-      2285.38,
-      1738.78,
-      1773.67,
-      1046.17,
-      1331.81,
-      2028.43,
-      747.62
-    ],
-    "bonusHistory": [
-      500,
-      0,
-      0,
-      0,
-      0,
-      0,
-      0
-    ]
-  },
-  {
-    "username": "jadesavaii@outlook.com",
-    "email": "jadesavaii@outlook.com",
-    "name": "Jade Savaiigaea",
-    "topLevel": "L3",
-    "accounts": [
-      {
-        "handle": "savaii.j",
-        "tiktokLink": "https://www.tiktok.com/@savaii.j",
-        "sv": 168,
-        "tap": 1,
-        "tapGMV": 0,
-        "ls": 0,
-        "liveHours": 0,
-        "liveMinutes": 0,
-        "ctr": "3.16%",
-        "views": 0,
-        "sold": 338,
-        "gmv": 15439.86,
-        "commDollars": 1574.31,
-        "bonus": 0,
-        "gmvLM": 45307.5,
-        "gmvPace": 28155.04,
-        "commPct": "10.20%",
-        "tier": "Core",
-        "acctRank": 1
-      }
-    ],
-    "accountsHistory": [
-      {
-        "handle": "savaii.j",
-        "gmv": [
-          0,
-          0,
-          0,
-          4538.63,
-          5736.34,
-          45307.5,
-          15439.86
-        ],
-        "tap": [
-          0,
-          0,
-          0,
-          93.69,
-          70.34,
-          0,
-          0
-        ],
-        "comm": [
-          0,
-          0,
-          0,
-          531.64,
-          671.12,
-          4983.78,
-          1574.31
-        ]
-      }
-    ],
-    "tapHistory": [
-      0,
-      0,
-      0,
-      93.69,
-      70.34,
-      0,
-      0
-    ],
-    "points": 2,
-    "totalGMV": 15439.86,
-    "totalComm": 1574.31,
-    "avgComm": 10.2,
-    "levelLabel": "L3",
-    "productRank": "94",
-    "cashBonus": 0,
-    "bonusMTD": 0,
-    "bonusYTD": 0,
-    "tapLM": 0,
-    "tapGoalM": 10000,
-    "tapLQ": 0,
-    "tapGoalQ": 0,
-    "tapTotalTQ": 70.34,
-    "totalSV": 168,
-    "totalTaP": 1,
-    "totalLS": 0,
-    "totalCTR": 3.16,
-    "totalViews": 657845,
-    "totalSold": 338,
-    "tapGMV": 0,
-    "tapYTD": 164.03,
-    "manager": "Genie",
-    "joined": "Sep 2026",
-    "tier": "Core",
-    "accts": "1",
-    "score": 0,
-    "detailsLabel": "",
-    "tapMLabel": "",
-    "tapLLabel": "",
-    "livesLabel": "",
-    "agg_sv": 168,
-    "agg_tap": 1,
-    "agg_ls": 0,
-    "agg_views": 0,
-    "agg_sold": 338,
-    "gmvPace": 28155.04,
-    "historyMonths": [
-      "Jun 2026",
-      "Jul 2026",
-      "Aug 2026",
-      "Sep 2026",
-      "Oct 2026",
-      "Nov 2026",
-      "Dec 17"
-    ],
-    "commHistory": [
-      0,
-      0,
-      0,
-      531.64,
-      671.12,
-      4983.78,
-      1574.31
+      3128.13
     ],
     "bonusHistory": [
       0,
@@ -14544,15 +13978,15 @@ const allShopData = [
         "ls": 0,
         "liveHours": 0,
         "liveMinutes": 0,
-        "ctr": "3.50%",
+        "ctr": "3.42%",
         "views": 0,
-        "sold": 435,
-        "gmv": 18022.27,
-        "commDollars": 2213.2,
+        "sold": 482,
+        "gmv": 20746.4,
+        "commDollars": 2485.6,
         "bonus": 0,
         "gmvLM": 34359.34,
-        "gmvPace": 32864.14,
-        "commPct": "12.28%",
+        "gmvPace": 32156.92,
+        "commPct": "11.98%",
         "tier": "Core",
         "acctRank": 1
       }
@@ -14567,7 +14001,7 @@ const allShopData = [
           27875.51,
           30832.41,
           34359.34,
-          18022.27
+          20746.4
         ],
         "tap": [
           0,
@@ -14585,7 +14019,7 @@ const allShopData = [
           2692.58,
           3026.6,
           3413.82,
-          2213.2
+          2485.6
         ]
       }
     ],
@@ -14598,12 +14032,12 @@ const allShopData = [
       0,
       0
     ],
-    "points": 2,
-    "totalGMV": 18022.27,
-    "totalComm": 2213.2,
-    "avgComm": 12.28,
+    "points": 3,
+    "totalGMV": 20746.4,
+    "totalComm": 2485.6,
+    "avgComm": 11.98,
     "levelLabel": "L3",
-    "productRank": "95",
+    "productRank": "91",
     "cashBonus": 0,
     "bonusMTD": 0,
     "bonusYTD": 0,
@@ -14615,9 +14049,9 @@ const allShopData = [
     "totalSV": 15,
     "totalTaP": 0,
     "totalLS": 0,
-    "totalCTR": 3.5,
-    "totalViews": 491829,
-    "totalSold": 435,
+    "totalCTR": 3.42,
+    "totalViews": 547079,
+    "totalSold": 482,
     "tapGMV": 0,
     "tapYTD": 0,
     "manager": "Genie",
@@ -14633,8 +14067,8 @@ const allShopData = [
     "agg_tap": 0,
     "agg_ls": 0,
     "agg_views": 0,
-    "agg_sold": 435,
-    "gmvPace": 32864.14,
+    "agg_sold": 482,
+    "gmvPace": 32156.92,
     "historyMonths": [
       "Jun 2026",
       "Jul 2026",
@@ -14642,7 +14076,7 @@ const allShopData = [
       "Sep 2026",
       "Oct 2026",
       "Nov 2026",
-      "Dec 17"
+      "Dec 20"
     ],
     "commHistory": [
       6170.69,
@@ -14651,7 +14085,945 @@ const allShopData = [
       2692.58,
       3026.6,
       3413.82,
-      2213.2
+      2485.6
+    ],
+    "bonusHistory": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "username": "marladaye28@gmail.com",
+    "email": "marladaye28@gmail.com",
+    "name": "Marla Vinsant",
+    "topLevel": "L3",
+    "accounts": [
+      {
+        "handle": "marladaye",
+        "tiktokLink": "https://www.tiktok.com/@marladaye",
+        "sv": 111,
+        "tap": 0,
+        "tapGMV": 0,
+        "ls": 0,
+        "liveHours": 0,
+        "liveMinutes": 0,
+        "ctr": "18.83%",
+        "views": 0,
+        "sold": 799,
+        "gmv": 20991.51,
+        "commDollars": 3489.71,
+        "bonus": 0,
+        "gmvLM": 35600.65,
+        "gmvPace": 32536.84,
+        "commPct": "16.62%",
+        "tier": "Core",
+        "acctRank": 1
+      }
+    ],
+    "accountsHistory": [
+      {
+        "handle": "marladaye",
+        "gmv": [
+          0,
+          0,
+          0,
+          3678.18,
+          69873.5,
+          35600.65,
+          20991.51
+        ],
+        "tap": [
+          0,
+          0,
+          0,
+          0,
+          28.95,
+          0,
+          0
+        ],
+        "comm": [
+          0,
+          0,
+          0,
+          538.54,
+          9961.52,
+          5965.63,
+          3489.71
+        ]
+      }
+    ],
+    "tapHistory": [
+      0,
+      0,
+      0,
+      0,
+      28.95,
+      0,
+      0
+    ],
+    "points": 3,
+    "totalGMV": 20991.51,
+    "totalComm": 3489.71,
+    "avgComm": 16.62,
+    "levelLabel": "L3",
+    "productRank": "92",
+    "cashBonus": 0,
+    "bonusMTD": 0,
+    "bonusYTD": 0,
+    "tapLM": 0,
+    "tapGoalM": 10000,
+    "tapLQ": 0,
+    "tapGoalQ": 0,
+    "tapTotalTQ": 28.95,
+    "totalSV": 111,
+    "totalTaP": 0,
+    "totalLS": 0,
+    "totalCTR": 18.83,
+    "totalViews": 3320558,
+    "totalSold": 799,
+    "tapGMV": 0,
+    "tapYTD": 28.95,
+    "manager": "Genie",
+    "joined": "Sep 2026",
+    "tier": "Core",
+    "accts": "1",
+    "score": 0,
+    "detailsLabel": "",
+    "tapMLabel": "",
+    "tapLLabel": "",
+    "livesLabel": "",
+    "agg_sv": 111,
+    "agg_tap": 0,
+    "agg_ls": 0,
+    "agg_views": 0,
+    "agg_sold": 799,
+    "gmvPace": 32536.84,
+    "historyMonths": [
+      "Jun 2026",
+      "Jul 2026",
+      "Aug 2026",
+      "Sep 2026",
+      "Oct 2026",
+      "Nov 2026",
+      "Dec 20"
+    ],
+    "commHistory": [
+      0,
+      0,
+      0,
+      538.54,
+      9961.52,
+      5965.63,
+      3489.71
+    ],
+    "bonusHistory": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "username": "meganheneghan2392@gmail.com",
+    "email": "meganheneghan2392@gmail.com",
+    "name": "Megan Heneghan",
+    "topLevel": "L3",
+    "accounts": [
+      {
+        "handle": "themagicalmillennial_",
+        "tiktokLink": "https://www.tiktok.com/@themagicalmillennial_",
+        "sv": 15,
+        "tap": 0,
+        "tapGMV": 0,
+        "ls": 0,
+        "liveHours": 0,
+        "liveMinutes": 0,
+        "ctr": "3.08%",
+        "views": 0,
+        "sold": 630,
+        "gmv": 20524.72,
+        "commDollars": 2563.1,
+        "bonus": 0,
+        "gmvLM": 25388.58,
+        "gmvPace": 31813.32,
+        "commPct": "12.49%",
+        "tier": "Core",
+        "acctRank": 1
+      }
+    ],
+    "accountsHistory": [
+      {
+        "handle": "themagicalmillennial_",
+        "gmv": [
+          41243.96,
+          32306.52,
+          44353.25,
+          42230.25,
+          23859.45,
+          25388.58,
+          20524.72
+        ],
+        "tap": [
+          101.1,
+          17.84,
+          0,
+          0,
+          22.99,
+          0,
+          0
+        ],
+        "comm": [
+          4741.93,
+          3460.71,
+          5071.03,
+          5348.1,
+          3022.01,
+          3006.64,
+          2563.1
+        ]
+      }
+    ],
+    "tapHistory": [
+      101.1,
+      17.84,
+      0,
+      0,
+      22.99,
+      0,
+      0
+    ],
+    "points": 3,
+    "totalGMV": 20524.72,
+    "totalComm": 2563.1,
+    "avgComm": 12.49,
+    "levelLabel": "L3",
+    "productRank": "93",
+    "cashBonus": 0,
+    "bonusMTD": 0,
+    "bonusYTD": 0,
+    "tapLM": 0,
+    "tapGoalM": 10000,
+    "tapLQ": 0,
+    "tapGoalQ": 0,
+    "tapTotalTQ": 22.99,
+    "totalSV": 15,
+    "totalTaP": 0,
+    "totalLS": 0,
+    "totalCTR": 3.08,
+    "totalViews": 613700,
+    "totalSold": 630,
+    "tapGMV": 0,
+    "tapYTD": 236.4,
+    "manager": "Genie",
+    "joined": "Jan 2024",
+    "tier": "Core",
+    "accts": "1",
+    "score": 0,
+    "detailsLabel": "",
+    "tapMLabel": "",
+    "tapLLabel": "",
+    "livesLabel": "",
+    "agg_sv": 15,
+    "agg_tap": 0,
+    "agg_ls": 0,
+    "agg_views": 0,
+    "agg_sold": 630,
+    "gmvPace": 31813.32,
+    "historyMonths": [
+      "Jun 2026",
+      "Jul 2026",
+      "Aug 2026",
+      "Sep 2026",
+      "Oct 2026",
+      "Nov 2026",
+      "Dec 20"
+    ],
+    "commHistory": [
+      4741.93,
+      3460.71,
+      5071.03,
+      5348.1,
+      3022.01,
+      3006.64,
+      2563.1
+    ],
+    "bonusHistory": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "username": "brooketaylorbeautyy@gmail.com",
+    "email": "brooketaylorbeautyy@gmail.com",
+    "name": "Brooke Astarita",
+    "topLevel": "L2",
+    "accounts": [
+      {
+        "handle": "btbeautyx",
+        "tiktokLink": "https://www.tiktok.com/@btbeautyx",
+        "sv": 35,
+        "tap": 1,
+        "tapGMV": 0,
+        "ls": 0,
+        "liveHours": 0,
+        "liveMinutes": 0,
+        "ctr": "6.61%",
+        "views": 0,
+        "sold": 149,
+        "gmv": 12147.78,
+        "commDollars": 1266.35,
+        "bonus": 0,
+        "gmvLM": 9609.02,
+        "gmvPace": 18829.06,
+        "commPct": "10.42%",
+        "tier": "Core",
+        "acctRank": 1
+      }
+    ],
+    "accountsHistory": [
+      {
+        "handle": "btbeautyx",
+        "gmv": [
+          3057.11,
+          4568.64,
+          5449.98,
+          5476.76,
+          4120.46,
+          9609.02,
+          12147.78
+        ],
+        "tap": [
+          0,
+          0,
+          0,
+          0,
+          104.22,
+          0,
+          0
+        ],
+        "comm": [
+          323.11,
+          450.13,
+          504.7,
+          536.76,
+          438.34,
+          1127.4,
+          1266.35
+        ]
+      }
+    ],
+    "tapHistory": [
+      0,
+      0,
+      0,
+      0,
+      104.22,
+      0,
+      0
+    ],
+    "points": 2,
+    "totalGMV": 12147.78,
+    "totalComm": 1266.35,
+    "avgComm": 10.42,
+    "levelLabel": "L2",
+    "productRank": "94",
+    "cashBonus": 0,
+    "bonusMTD": 0,
+    "bonusYTD": 0,
+    "tapLM": 0,
+    "tapGoalM": 10000,
+    "tapLQ": 0,
+    "tapGoalQ": 0,
+    "tapTotalTQ": 104.22,
+    "totalSV": 35,
+    "totalTaP": 1,
+    "totalLS": 0,
+    "totalCTR": 6.61,
+    "totalViews": 156903,
+    "totalSold": 149,
+    "tapGMV": 0,
+    "tapYTD": 214.29,
+    "manager": "Genie",
+    "joined": "Jan 2024",
+    "tier": "Core",
+    "accts": "1",
+    "score": 0,
+    "detailsLabel": "",
+    "tapMLabel": "",
+    "tapLLabel": "",
+    "livesLabel": "",
+    "agg_sv": 35,
+    "agg_tap": 1,
+    "agg_ls": 0,
+    "agg_views": 0,
+    "agg_sold": 149,
+    "gmvPace": 18829.06,
+    "historyMonths": [
+      "Jun 2026",
+      "Jul 2026",
+      "Aug 2026",
+      "Sep 2026",
+      "Oct 2026",
+      "Nov 2026",
+      "Dec 20"
+    ],
+    "commHistory": [
+      323.11,
+      450.13,
+      504.7,
+      536.76,
+      438.34,
+      1127.4,
+      1266.35
+    ],
+    "bonusHistory": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "username": "christina.liddo@gmail.com",
+    "email": "christina.liddo@gmail.com",
+    "name": "Christina Di Liddo",
+    "topLevel": "L2",
+    "accounts": [
+      {
+        "handle": "christinaliddo",
+        "tiktokLink": "https://www.tiktok.com/@christinaliddo",
+        "sv": 61,
+        "tap": 0,
+        "tapGMV": 35.66,
+        "ls": 0,
+        "liveHours": 0,
+        "liveMinutes": 0,
+        "ctr": "3.03%",
+        "views": 0,
+        "sold": 86,
+        "gmv": 3804.53,
+        "commDollars": 546.56,
+        "bonus": 0,
+        "gmvLM": 12894.04,
+        "gmvPace": 5897.02,
+        "commPct": "14.37%",
+        "tier": "Core",
+        "acctRank": 1
+      }
+    ],
+    "accountsHistory": [
+      {
+        "handle": "christinaliddo",
+        "gmv": [
+          1155.4,
+          411.13,
+          1351.66,
+          2280.81,
+          6931.56,
+          12894.04,
+          3804.53
+        ],
+        "tap": [
+          0,
+          0,
+          0,
+          105.89,
+          0,
+          0,
+          35.66
+        ],
+        "comm": [
+          124.17,
+          49.92,
+          150.45,
+          230.32,
+          801.01,
+          1680.61,
+          546.56
+        ]
+      }
+    ],
+    "tapHistory": [
+      0,
+      0,
+      0,
+      105.89,
+      0,
+      0,
+      35.66
+    ],
+    "points": 2,
+    "totalGMV": 3804.53,
+    "totalComm": 546.56,
+    "avgComm": 14.37,
+    "levelLabel": "L2",
+    "productRank": "95",
+    "cashBonus": 0,
+    "bonusMTD": 0,
+    "bonusYTD": 0,
+    "tapLM": 0,
+    "tapGoalM": 10000,
+    "tapLQ": 0,
+    "tapGoalQ": 0,
+    "tapTotalTQ": 35.66,
+    "totalSV": 61,
+    "totalTaP": 0,
+    "totalLS": 0,
+    "totalCTR": 3.03,
+    "totalViews": 107196,
+    "totalSold": 86,
+    "tapGMV": 35.66,
+    "tapYTD": 174.5,
+    "manager": "Genie",
+    "joined": "May 2026",
+    "tier": "Core",
+    "accts": "1",
+    "score": 0,
+    "detailsLabel": "",
+    "tapMLabel": "",
+    "tapLLabel": "",
+    "livesLabel": "",
+    "agg_sv": 61,
+    "agg_tap": 0,
+    "agg_ls": 0,
+    "agg_views": 0,
+    "agg_sold": 86,
+    "gmvPace": 5897.02,
+    "historyMonths": [
+      "Jun 2026",
+      "Jul 2026",
+      "Aug 2026",
+      "Sep 2026",
+      "Oct 2026",
+      "Nov 2026",
+      "Dec 20"
+    ],
+    "commHistory": [
+      124.17,
+      49.92,
+      150.45,
+      230.32,
+      801.01,
+      1680.61,
+      546.56
+    ],
+    "bonusHistory": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "username": "classymmarie@protonmail.com",
+    "email": "classymmarie@protonmail.com",
+    "name": "Brianna Sanchez",
+    "topLevel": "L3",
+    "accounts": [
+      {
+        "handle": "mariefloree",
+        "tiktokLink": "https://www.tiktok.com/@mariefloree",
+        "sv": 40,
+        "tap": 0,
+        "tapGMV": 0,
+        "ls": 0,
+        "liveHours": 0,
+        "liveMinutes": 0,
+        "ctr": "15.31%",
+        "views": 0,
+        "sold": 565,
+        "gmv": 19576.83,
+        "commDollars": 1964.71,
+        "bonus": 0,
+        "gmvLM": 55699.43,
+        "gmvPace": 30344.09,
+        "commPct": "10.04%",
+        "tier": "Core",
+        "acctRank": 1
+      }
+    ],
+    "accountsHistory": [
+      {
+        "handle": "mariefloree",
+        "gmv": [
+          33165.55,
+          27140.9,
+          35579.55,
+          28058.85,
+          60482.02,
+          55699.43,
+          19576.83
+        ],
+        "tap": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "comm": [
+          4099.58,
+          3393.13,
+          4516.34,
+          3447.59,
+          6168.42,
+          6154.1,
+          1964.71
+        ]
+      }
+    ],
+    "tapHistory": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "points": 2,
+    "totalGMV": 19576.83,
+    "totalComm": 1964.71,
+    "avgComm": 10.04,
+    "levelLabel": "L3",
+    "productRank": "96",
+    "cashBonus": 0,
+    "bonusMTD": 0,
+    "bonusYTD": 280,
+    "tapLM": 0,
+    "tapGoalM": 10000,
+    "tapLQ": 0,
+    "tapGoalQ": 0,
+    "tapTotalTQ": 0,
+    "totalSV": 40,
+    "totalTaP": 0,
+    "totalLS": 0,
+    "totalCTR": 15.31,
+    "totalViews": 1115870,
+    "totalSold": 565,
+    "tapGMV": 0,
+    "tapYTD": 0,
+    "manager": "Genie",
+    "joined": "Sep 2024",
+    "tier": "Core",
+    "accts": "1",
+    "score": 0,
+    "detailsLabel": "",
+    "tapMLabel": "",
+    "tapLLabel": "",
+    "livesLabel": "",
+    "agg_sv": 40,
+    "agg_tap": 0,
+    "agg_ls": 0,
+    "agg_views": 0,
+    "agg_sold": 565,
+    "gmvPace": 30344.09,
+    "historyMonths": [
+      "Jun 2026",
+      "Jul 2026",
+      "Aug 2026",
+      "Sep 2026",
+      "Oct 2026",
+      "Nov 2026",
+      "Dec 20"
+    ],
+    "commHistory": [
+      4099.58,
+      3393.13,
+      4516.34,
+      3447.59,
+      6168.42,
+      6154.1,
+      1964.71
+    ],
+    "bonusHistory": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "username": "contactmahogany@gmail.com",
+    "email": "contactmahogany@gmail.com",
+    "name": "Mahogany Lox",
+    "topLevel": "L2",
+    "accounts": [
+      {
+        "handle": "mahoganylox",
+        "tiktokLink": "https://www.tiktok.com/@mahoganylox",
+        "sv": 31,
+        "tap": 1,
+        "tapGMV": 62.01,
+        "ls": 0,
+        "liveHours": 0,
+        "liveMinutes": 0,
+        "ctr": "4.12%",
+        "views": 0,
+        "sold": 66,
+        "gmv": 2805.22,
+        "commDollars": 325.13,
+        "bonus": 0,
+        "gmvLM": 5621.98,
+        "gmvPace": 4348.09,
+        "commPct": "11.59%",
+        "tier": "Select+",
+        "acctRank": 1
+      }
+    ],
+    "accountsHistory": [
+      {
+        "handle": "mahoganylox",
+        "gmv": [
+          4846.5,
+          9268.2,
+          2474.91,
+          5757.35,
+          2463.72,
+          5621.98,
+          2805.22
+        ],
+        "tap": [
+          209.14,
+          164.01,
+          30.4,
+          166.09,
+          173.53,
+          316.09,
+          62.01
+        ],
+        "comm": [
+          672.78,
+          910.94,
+          319.75,
+          618.99,
+          281.4,
+          803.75,
+          325.13
+        ]
+      }
+    ],
+    "tapHistory": [
+      209.14,
+      164.01,
+      30.4,
+      166.09,
+      173.53,
+      316.09,
+      62.01
+    ],
+    "points": 2,
+    "totalGMV": 2805.22,
+    "totalComm": 325.13,
+    "avgComm": 11.59,
+    "levelLabel": "L2",
+    "productRank": "97",
+    "cashBonus": 0,
+    "bonusMTD": 0,
+    "bonusYTD": 0,
+    "tapLM": 316.09,
+    "tapGoalM": 10000,
+    "tapLQ": 0,
+    "tapGoalQ": 0,
+    "tapTotalTQ": 551.63,
+    "totalSV": 31,
+    "totalTaP": 1,
+    "totalLS": 0,
+    "totalCTR": 4.12,
+    "totalViews": 190233,
+    "totalSold": 66,
+    "tapGMV": 62.01,
+    "tapYTD": 6807.8,
+    "manager": "EMILEE",
+    "joined": "Mar 2024",
+    "tier": "Select+",
+    "accts": "1",
+    "score": 0,
+    "detailsLabel": "",
+    "tapMLabel": "",
+    "tapLLabel": "",
+    "livesLabel": "",
+    "agg_sv": 31,
+    "agg_tap": 1,
+    "agg_ls": 0,
+    "agg_views": 0,
+    "agg_sold": 66,
+    "gmvPace": 4348.09,
+    "historyMonths": [
+      "Jun 2026",
+      "Jul 2026",
+      "Aug 2026",
+      "Sep 2026",
+      "Oct 2026",
+      "Nov 2026",
+      "Dec 20"
+    ],
+    "commHistory": [
+      672.78,
+      910.94,
+      319.75,
+      618.99,
+      281.4,
+      803.75,
+      325.13
+    ],
+    "bonusHistory": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "username": "jadesavaii@outlook.com",
+    "email": "jadesavaii@outlook.com",
+    "name": "Jade Savaiigaea",
+    "topLevel": "L3",
+    "accounts": [
+      {
+        "handle": "savaii.j",
+        "tiktokLink": "https://www.tiktok.com/@savaii.j",
+        "sv": 197,
+        "tap": 1,
+        "tapGMV": 0,
+        "ls": 0,
+        "liveHours": 0,
+        "liveMinutes": 0,
+        "ctr": "3.10%",
+        "views": 0,
+        "sold": 381,
+        "gmv": 17723.45,
+        "commDollars": 1813.48,
+        "bonus": 0,
+        "gmvLM": 45307.5,
+        "gmvPace": 27471.35,
+        "commPct": "10.23%",
+        "tier": "Core",
+        "acctRank": 1
+      }
+    ],
+    "accountsHistory": [
+      {
+        "handle": "savaii.j",
+        "gmv": [
+          0,
+          0,
+          0,
+          4538.63,
+          5736.34,
+          45307.5,
+          17723.45
+        ],
+        "tap": [
+          0,
+          0,
+          0,
+          93.69,
+          70.34,
+          0,
+          0
+        ],
+        "comm": [
+          0,
+          0,
+          0,
+          531.64,
+          671.12,
+          4983.78,
+          1813.48
+        ]
+      }
+    ],
+    "tapHistory": [
+      0,
+      0,
+      0,
+      93.69,
+      70.34,
+      0,
+      0
+    ],
+    "points": 2,
+    "totalGMV": 17723.45,
+    "totalComm": 1813.48,
+    "avgComm": 10.23,
+    "levelLabel": "L3",
+    "productRank": "98",
+    "cashBonus": 0,
+    "bonusMTD": 0,
+    "bonusYTD": 0,
+    "tapLM": 0,
+    "tapGoalM": 10000,
+    "tapLQ": 0,
+    "tapGoalQ": 0,
+    "tapTotalTQ": 70.34,
+    "totalSV": 197,
+    "totalTaP": 1,
+    "totalLS": 0,
+    "totalCTR": 3.1,
+    "totalViews": 719771,
+    "totalSold": 381,
+    "tapGMV": 0,
+    "tapYTD": 164.03,
+    "manager": "Genie",
+    "joined": "Sep 2026",
+    "tier": "Core",
+    "accts": "1",
+    "score": 0,
+    "detailsLabel": "",
+    "tapMLabel": "",
+    "tapLLabel": "",
+    "livesLabel": "",
+    "agg_sv": 197,
+    "agg_tap": 1,
+    "agg_ls": 0,
+    "agg_views": 0,
+    "agg_sold": 381,
+    "gmvPace": 27471.35,
+    "historyMonths": [
+      "Jun 2026",
+      "Jul 2026",
+      "Aug 2026",
+      "Sep 2026",
+      "Oct 2026",
+      "Nov 2026",
+      "Dec 20"
+    ],
+    "commHistory": [
+      0,
+      0,
+      0,
+      531.64,
+      671.12,
+      4983.78,
+      1813.48
     ],
     "bonusHistory": [
       0,
@@ -14678,15 +15050,15 @@ const allShopData = [
         "ls": 0,
         "liveHours": 0,
         "liveMinutes": 0,
-        "ctr": "1.97%",
+        "ctr": "2.02%",
         "views": 0,
-        "sold": 245,
-        "gmv": 14317.39,
-        "commDollars": 1980.8,
+        "sold": 281,
+        "gmv": 16333.58,
+        "commDollars": 2242.35,
         "bonus": 0,
         "gmvLM": 28770.82,
-        "gmvPace": 26108.18,
-        "commPct": "13.83%",
+        "gmvPace": 25317.05,
+        "commPct": "13.73%",
         "tier": "Core",
         "acctRank": 1
       }
@@ -14701,7 +15073,7 @@ const allShopData = [
           5943.67,
           10802.38,
           28770.82,
-          14317.39
+          16333.58
         ],
         "tap": [
           0,
@@ -14719,7 +15091,7 @@ const allShopData = [
           778.54,
           1295.33,
           4237.11,
-          1980.8
+          2242.35
         ]
       }
     ],
@@ -14733,11 +15105,11 @@ const allShopData = [
       0
     ],
     "points": 2,
-    "totalGMV": 14317.39,
-    "totalComm": 1980.8,
-    "avgComm": 13.83,
+    "totalGMV": 16333.58,
+    "totalComm": 2242.35,
+    "avgComm": 13.73,
     "levelLabel": "L3",
-    "productRank": "96",
+    "productRank": "99",
     "cashBonus": 0,
     "bonusMTD": 0,
     "bonusYTD": 0,
@@ -14749,9 +15121,9 @@ const allShopData = [
     "totalSV": 5,
     "totalTaP": 0,
     "totalLS": 0,
-    "totalCTR": 1.97,
-    "totalViews": 564765,
-    "totalSold": 245,
+    "totalCTR": 2.02,
+    "totalViews": 625859,
+    "totalSold": 281,
     "tapGMV": 0,
     "tapYTD": 0,
     "manager": "Genie",
@@ -14767,8 +15139,8 @@ const allShopData = [
     "agg_tap": 0,
     "agg_ls": 0,
     "agg_views": 0,
-    "agg_sold": 245,
-    "gmvPace": 26108.18,
+    "agg_sold": 281,
+    "gmvPace": 25317.05,
     "historyMonths": [
       "Jun 2026",
       "Jul 2026",
@@ -14776,7 +15148,7 @@ const allShopData = [
       "Sep 2026",
       "Oct 2026",
       "Nov 2026",
-      "Dec 17"
+      "Dec 20"
     ],
     "commHistory": [
       825.36,
@@ -14785,409 +15157,7 @@ const allShopData = [
       778.54,
       1295.33,
       4237.11,
-      1980.8
-    ],
-    "bonusHistory": [
-      0,
-      0,
-      0,
-      0,
-      0,
-      0,
-      0
-    ]
-  },
-  {
-    "username": "marladaye28@gmail.com",
-    "email": "marladaye28@gmail.com",
-    "name": "Marla Vinsant",
-    "topLevel": "L3",
-    "accounts": [
-      {
-        "handle": "marladaye",
-        "tiktokLink": "https://www.tiktok.com/@marladaye",
-        "sv": 95,
-        "tap": 0,
-        "tapGMV": 0,
-        "ls": 0,
-        "liveHours": 0,
-        "liveMinutes": 0,
-        "ctr": "1.80%",
-        "views": 0,
-        "sold": 677,
-        "gmv": 18040.73,
-        "commDollars": 2979.12,
-        "bonus": 0,
-        "gmvLM": 35600.65,
-        "gmvPace": 32897.8,
-        "commPct": "16.51%",
-        "tier": "Core",
-        "acctRank": 1
-      }
-    ],
-    "accountsHistory": [
-      {
-        "handle": "marladaye",
-        "gmv": [
-          0,
-          0,
-          0,
-          3678.18,
-          69873.5,
-          35600.65,
-          18040.73
-        ],
-        "tap": [
-          0,
-          0,
-          0,
-          0,
-          28.95,
-          0,
-          0
-        ],
-        "comm": [
-          0,
-          0,
-          0,
-          538.54,
-          9961.52,
-          5965.63,
-          2979.12
-        ]
-      }
-    ],
-    "tapHistory": [
-      0,
-      0,
-      0,
-      0,
-      28.95,
-      0,
-      0
-    ],
-    "points": 2,
-    "totalGMV": 18040.73,
-    "totalComm": 2979.12,
-    "avgComm": 16.51,
-    "levelLabel": "L3",
-    "productRank": "97",
-    "cashBonus": 0,
-    "bonusMTD": 0,
-    "bonusYTD": 0,
-    "tapLM": 0,
-    "tapGoalM": 10000,
-    "tapLQ": 0,
-    "tapGoalQ": 0,
-    "tapTotalTQ": 28.95,
-    "totalSV": 95,
-    "totalTaP": 0,
-    "totalLS": 0,
-    "totalCTR": 1.8,
-    "totalViews": 796151,
-    "totalSold": 677,
-    "tapGMV": 0,
-    "tapYTD": 28.95,
-    "manager": "Genie",
-    "joined": "Sep 2026",
-    "tier": "Core",
-    "accts": "1",
-    "score": 0,
-    "detailsLabel": "",
-    "tapMLabel": "",
-    "tapLLabel": "",
-    "livesLabel": "",
-    "agg_sv": 95,
-    "agg_tap": 0,
-    "agg_ls": 0,
-    "agg_views": 0,
-    "agg_sold": 677,
-    "gmvPace": 32897.8,
-    "historyMonths": [
-      "Jun 2026",
-      "Jul 2026",
-      "Aug 2026",
-      "Sep 2026",
-      "Oct 2026",
-      "Nov 2026",
-      "Dec 17"
-    ],
-    "commHistory": [
-      0,
-      0,
-      0,
-      538.54,
-      9961.52,
-      5965.63,
-      2979.12
-    ],
-    "bonusHistory": [
-      0,
-      0,
-      0,
-      0,
-      0,
-      0,
-      0
-    ]
-  },
-  {
-    "username": "meganheneghan2392@gmail.com",
-    "email": "meganheneghan2392@gmail.com",
-    "name": "Megan Heneghan",
-    "topLevel": "L3",
-    "accounts": [
-      {
-        "handle": "themagicalmillennial_",
-        "tiktokLink": "https://www.tiktok.com/@themagicalmillennial_",
-        "sv": 13,
-        "tap": 0,
-        "tapGMV": 0,
-        "ls": 0,
-        "liveHours": 0,
-        "liveMinutes": 0,
-        "ctr": "3.00%",
-        "views": 0,
-        "sold": 522,
-        "gmv": 16872.89,
-        "commDollars": 2043.15,
-        "bonus": 0,
-        "gmvLM": 25388.58,
-        "gmvPace": 30768.21,
-        "commPct": "12.11%",
-        "tier": "Core",
-        "acctRank": 1
-      }
-    ],
-    "accountsHistory": [
-      {
-        "handle": "themagicalmillennial_",
-        "gmv": [
-          41243.96,
-          32306.52,
-          44353.25,
-          42230.25,
-          23859.45,
-          25388.58,
-          16872.89
-        ],
-        "tap": [
-          101.1,
-          17.84,
-          0,
-          0,
-          22.99,
-          0,
-          0
-        ],
-        "comm": [
-          4741.93,
-          3460.71,
-          5071.03,
-          5348.1,
-          3022.01,
-          3006.64,
-          2043.15
-        ]
-      }
-    ],
-    "tapHistory": [
-      101.1,
-      17.84,
-      0,
-      0,
-      22.99,
-      0,
-      0
-    ],
-    "points": 2,
-    "totalGMV": 16872.89,
-    "totalComm": 2043.15,
-    "avgComm": 12.11,
-    "levelLabel": "L3",
-    "productRank": "98",
-    "cashBonus": 0,
-    "bonusMTD": 0,
-    "bonusYTD": 0,
-    "tapLM": 0,
-    "tapGoalM": 10000,
-    "tapLQ": 0,
-    "tapGoalQ": 0,
-    "tapTotalTQ": 22.99,
-    "totalSV": 13,
-    "totalTaP": 0,
-    "totalLS": 0,
-    "totalCTR": 3,
-    "totalViews": 510831,
-    "totalSold": 522,
-    "tapGMV": 0,
-    "tapYTD": 236.4,
-    "manager": "Genie",
-    "joined": "Jan 2024",
-    "tier": "Core",
-    "accts": "1",
-    "score": 0,
-    "detailsLabel": "",
-    "tapMLabel": "",
-    "tapLLabel": "",
-    "livesLabel": "",
-    "agg_sv": 13,
-    "agg_tap": 0,
-    "agg_ls": 0,
-    "agg_views": 0,
-    "agg_sold": 522,
-    "gmvPace": 30768.21,
-    "historyMonths": [
-      "Jun 2026",
-      "Jul 2026",
-      "Aug 2026",
-      "Sep 2026",
-      "Oct 2026",
-      "Nov 2026",
-      "Dec 17"
-    ],
-    "commHistory": [
-      4741.93,
-      3460.71,
-      5071.03,
-      5348.1,
-      3022.01,
-      3006.64,
-      2043.15
-    ],
-    "bonusHistory": [
-      0,
-      0,
-      0,
-      0,
-      0,
-      0,
-      0
-    ]
-  },
-  {
-    "username": "torineu04@gmail.com",
-    "email": "torineu04@gmail.com",
-    "name": "Tori Neu",
-    "topLevel": "L2",
-    "accounts": [
-      {
-        "handle": "torineu04",
-        "tiktokLink": "https://www.tiktok.com/@torineu04",
-        "sv": 24,
-        "tap": 7,
-        "tapGMV": 57.2,
-        "ls": 0,
-        "liveHours": 0,
-        "liveMinutes": 0,
-        "ctr": "4.89%",
-        "views": 0,
-        "sold": 201,
-        "gmv": 6595.81,
-        "commDollars": 952.71,
-        "bonus": 0,
-        "gmvLM": 9660.03,
-        "gmvPace": 12027.65,
-        "commPct": "14.44%",
-        "tier": "Core",
-        "acctRank": 1
-      }
-    ],
-    "accountsHistory": [
-      {
-        "handle": "torineu04",
-        "gmv": [
-          14936.3,
-          9242.42,
-          9253.83,
-          8799.91,
-          6837.43,
-          9660.03,
-          6595.81
-        ],
-        "tap": [
-          4347.08,
-          519.76,
-          356.01,
-          530.45,
-          497,
-          282.49,
-          57.2
-        ],
-        "comm": [
-          2027.21,
-          978.72,
-          1047.26,
-          1152.64,
-          852.37,
-          1545.64,
-          952.71
-        ]
-      }
-    ],
-    "tapHistory": [
-      4347.08,
-      519.76,
-      356.01,
-      530.45,
-      497,
-      282.49,
-      57.2
-    ],
-    "points": 2,
-    "totalGMV": 6595.81,
-    "totalComm": 952.71,
-    "avgComm": 14.44,
-    "levelLabel": "L2",
-    "productRank": "99",
-    "cashBonus": 0,
-    "bonusMTD": 0,
-    "bonusYTD": 450,
-    "tapLM": 282.49,
-    "tapGoalM": 10000,
-    "tapLQ": 0,
-    "tapGoalQ": 0,
-    "tapTotalTQ": 836.69,
-    "totalSV": 24,
-    "totalTaP": 7,
-    "totalLS": 0,
-    "totalCTR": 4.89,
-    "totalViews": 195841,
-    "totalSold": 201,
-    "tapGMV": 57.2,
-    "tapYTD": 21771.02,
-    "manager": "Genie",
-    "joined": "Jul 2025",
-    "tier": "Core",
-    "accts": "1",
-    "score": 0,
-    "detailsLabel": "",
-    "tapMLabel": "",
-    "tapLLabel": "",
-    "livesLabel": "",
-    "agg_sv": 24,
-    "agg_tap": 7,
-    "agg_ls": 0,
-    "agg_views": 0,
-    "agg_sold": 201,
-    "gmvPace": 12027.65,
-    "historyMonths": [
-      "Jun 2026",
-      "Jul 2026",
-      "Aug 2026",
-      "Sep 2026",
-      "Oct 2026",
-      "Nov 2026",
-      "Dec 17"
-    ],
-    "commHistory": [
-      2027.21,
-      978.72,
-      1047.26,
-      1152.64,
-      852.37,
-      1545.64,
-      952.71
+      2242.35
     ],
     "bonusHistory": [
       0,
@@ -15214,15 +15184,15 @@ const allShopData = [
         "ls": 0,
         "liveHours": 0,
         "liveMinutes": 0,
-        "ctr": "5.01%",
+        "ctr": "4.95%",
         "views": 0,
-        "sold": 44,
-        "gmv": 900.1,
-        "commDollars": 84.07,
+        "sold": 49,
+        "gmv": 973.26,
+        "commDollars": 89.92,
         "bonus": 0,
         "gmvLM": 1602.59,
-        "gmvPace": 1641.36,
-        "commPct": "9.34%",
+        "gmvPace": 1508.55,
+        "commPct": "9.24%",
         "tier": "Core",
         "acctRank": 1
       }
@@ -15237,7 +15207,7 @@ const allShopData = [
           2031.22,
           856.06,
           1602.59,
-          900.1
+          973.26
         ],
         "tap": [
           83.32,
@@ -15255,7 +15225,7 @@ const allShopData = [
           186.48,
           105.47,
           172.32,
-          84.07
+          89.92
         ]
       }
     ],
@@ -15269,9 +15239,9 @@ const allShopData = [
       0
     ],
     "points": 1,
-    "totalGMV": 900.1,
-    "totalComm": 84.07,
-    "avgComm": 9.34,
+    "totalGMV": 973.26,
+    "totalComm": 89.92,
+    "avgComm": 9.24,
     "levelLabel": "L1",
     "productRank": "100",
     "cashBonus": 0,
@@ -15285,9 +15255,9 @@ const allShopData = [
     "totalSV": 6,
     "totalTaP": 0,
     "totalLS": 0,
-    "totalCTR": 5.01,
-    "totalViews": 51732,
-    "totalSold": 44,
+    "totalCTR": 4.95,
+    "totalViews": 53866,
+    "totalSold": 49,
     "tapGMV": 0,
     "tapYTD": 881.64,
     "manager": "Genie",
@@ -15303,8 +15273,8 @@ const allShopData = [
     "agg_tap": 0,
     "agg_ls": 0,
     "agg_views": 0,
-    "agg_sold": 44,
-    "gmvPace": 1641.36,
+    "agg_sold": 49,
+    "gmvPace": 1508.55,
     "historyMonths": [
       "Jun 2026",
       "Jul 2026",
@@ -15312,7 +15282,7 @@ const allShopData = [
       "Sep 2026",
       "Oct 2026",
       "Nov 2026",
-      "Dec 17"
+      "Dec 20"
     ],
     "commHistory": [
       1136.79,
@@ -15321,7 +15291,7 @@ const allShopData = [
       186.48,
       105.47,
       172.32,
-      84.07
+      89.92
     ],
     "bonusHistory": [
       0,
@@ -15348,14 +15318,14 @@ const allShopData = [
         "ls": 0,
         "liveHours": 0,
         "liveMinutes": 0,
-        "ctr": "4.48%",
+        "ctr": "4.46%",
         "views": 0,
         "sold": 1,
         "gmv": 35.01,
         "commDollars": 7.02,
         "bonus": 0,
         "gmvLM": 3442.14,
-        "gmvPace": 63.84,
+        "gmvPace": 54.27,
         "commPct": "20.05%",
         "tier": "Core",
         "acctRank": 1
@@ -15419,8 +15389,8 @@ const allShopData = [
     "totalSV": 3,
     "totalTaP": 0,
     "totalLS": 0,
-    "totalCTR": 4.48,
-    "totalViews": 4486,
+    "totalCTR": 4.46,
+    "totalViews": 4710,
     "totalSold": 1,
     "tapGMV": 0,
     "tapYTD": 0,
@@ -15438,7 +15408,7 @@ const allShopData = [
     "agg_ls": 0,
     "agg_views": 0,
     "agg_sold": 1,
-    "gmvPace": 63.84,
+    "gmvPace": 54.27,
     "historyMonths": [
       "Jun 2026",
       "Jul 2026",
@@ -15446,7 +15416,7 @@ const allShopData = [
       "Sep 2026",
       "Oct 2026",
       "Nov 2026",
-      "Dec 17"
+      "Dec 20"
     ],
     "commHistory": [
       0,
@@ -15482,14 +15452,14 @@ const allShopData = [
         "ls": 0,
         "liveHours": 0,
         "liveMinutes": 0,
-        "ctr": "3.38%",
+        "ctr": "3.24%",
         "views": 0,
         "sold": 0,
         "gmv": 39,
         "commDollars": 3.4,
         "bonus": 0,
         "gmvLM": 84.1,
-        "gmvPace": 71.12,
+        "gmvPace": 60.45,
         "commPct": "8.72%",
         "tier": "STAFF",
         "acctRank": 1
@@ -15553,8 +15523,8 @@ const allShopData = [
     "totalSV": 0,
     "totalTaP": 0,
     "totalLS": 0,
-    "totalCTR": 3.38,
-    "totalViews": 2961,
+    "totalCTR": 3.24,
+    "totalViews": 3183,
     "totalSold": 0,
     "tapGMV": 0,
     "tapYTD": 0,
@@ -15572,7 +15542,7 @@ const allShopData = [
     "agg_ls": 0,
     "agg_views": 0,
     "agg_sold": 0,
-    "gmvPace": 71.12,
+    "gmvPace": 60.45,
     "historyMonths": [
       "Jun 2026",
       "Jul 2026",
@@ -15580,7 +15550,7 @@ const allShopData = [
       "Sep 2026",
       "Oct 2026",
       "Nov 2026",
-      "Dec 17"
+      "Dec 20"
     ],
     "commHistory": [
       0,
@@ -15610,21 +15580,21 @@ const allShopData = [
       {
         "handle": "calebrichhh",
         "tiktokLink": "https://www.tiktok.com/@calebrichhh",
-        "sv": 36,
+        "sv": 42,
         "tap": 0,
         "tapGMV": 0,
         "ls": 0,
         "liveHours": 0,
         "liveMinutes": 0,
-        "ctr": "4.17%",
+        "ctr": "3.83%",
         "views": 0,
-        "sold": 270,
-        "gmv": 7554.1,
-        "commDollars": 1489.74,
+        "sold": 362,
+        "gmv": 9924.54,
+        "commDollars": 1874.65,
         "bonus": 0,
         "gmvLM": 10421.52,
-        "gmvPace": 13775.12,
-        "commPct": "19.72%",
+        "gmvPace": 15383.04,
+        "commPct": "18.89%",
         "tier": "Core",
         "acctRank": 1
       }
@@ -15639,7 +15609,7 @@ const allShopData = [
           4790.71,
           7604.79,
           10421.52,
-          7554.1
+          9924.54
         ],
         "tap": [
           0,
@@ -15657,7 +15627,7 @@ const allShopData = [
           628.35,
           1179.28,
           1539.7,
-          1489.74
+          1874.65
         ]
       }
     ],
@@ -15671,9 +15641,9 @@ const allShopData = [
       0
     ],
     "points": 1,
-    "totalGMV": 7554.1,
-    "totalComm": 1489.74,
-    "avgComm": 19.72,
+    "totalGMV": 9924.54,
+    "totalComm": 1874.65,
+    "avgComm": 18.89,
     "levelLabel": "L2",
     "productRank": "103",
     "cashBonus": 0,
@@ -15684,12 +15654,12 @@ const allShopData = [
     "tapLQ": 0,
     "tapGoalQ": 0,
     "tapTotalTQ": 14.4,
-    "totalSV": 36,
+    "totalSV": 42,
     "totalTaP": 0,
     "totalLS": 0,
-    "totalCTR": 4.17,
-    "totalViews": 362118,
-    "totalSold": 270,
+    "totalCTR": 3.83,
+    "totalViews": 541552,
+    "totalSold": 362,
     "tapGMV": 0,
     "tapYTD": 146.12,
     "manager": "Genie",
@@ -15701,12 +15671,12 @@ const allShopData = [
     "tapMLabel": "",
     "tapLLabel": "",
     "livesLabel": "",
-    "agg_sv": 36,
+    "agg_sv": 42,
     "agg_tap": 0,
     "agg_ls": 0,
     "agg_views": 0,
-    "agg_sold": 270,
-    "gmvPace": 13775.12,
+    "agg_sold": 362,
+    "gmvPace": 15383.04,
     "historyMonths": [
       "Jun 2026",
       "Jul 2026",
@@ -15714,7 +15684,7 @@ const allShopData = [
       "Sep 2026",
       "Oct 2026",
       "Nov 2026",
-      "Dec 17"
+      "Dec 20"
     ],
     "commHistory": [
       810.82,
@@ -15723,7 +15693,7 @@ const allShopData = [
       628.35,
       1179.28,
       1539.7,
-      1489.74
+      1874.65
     ],
     "bonusHistory": [
       0,
@@ -15750,14 +15720,14 @@ const allShopData = [
         "ls": 0,
         "liveHours": 0,
         "liveMinutes": 0,
-        "ctr": "1.04%",
+        "ctr": "1.08%",
         "views": 0,
         "sold": 8,
         "gmv": 152.6,
         "commDollars": 25.99,
         "bonus": 0,
         "gmvLM": 16790.47,
-        "gmvPace": 278.27,
+        "gmvPace": 236.53,
         "commPct": "17.03%",
         "tier": "Core",
         "acctRank": 1
@@ -15821,8 +15791,8 @@ const allShopData = [
     "totalSV": 5,
     "totalTaP": 4,
     "totalLS": 0,
-    "totalCTR": 1.04,
-    "totalViews": 14129,
+    "totalCTR": 1.08,
+    "totalViews": 14379,
     "totalSold": 8,
     "tapGMV": 89.74,
     "tapYTD": 98040.52,
@@ -15840,7 +15810,7 @@ const allShopData = [
     "agg_ls": 0,
     "agg_views": 0,
     "agg_sold": 8,
-    "gmvPace": 278.27,
+    "gmvPace": 236.53,
     "historyMonths": [
       "Jun 2026",
       "Jul 2026",
@@ -15848,7 +15818,7 @@ const allShopData = [
       "Sep 2026",
       "Oct 2026",
       "Nov 2026",
-      "Dec 17"
+      "Dec 20"
     ],
     "commHistory": [
       535.5,
@@ -15884,15 +15854,15 @@ const allShopData = [
         "ls": 0,
         "liveHours": 0,
         "liveMinutes": 0,
-        "ctr": "3.12%",
+        "ctr": "3.25%",
         "views": 0,
-        "sold": 6,
-        "gmv": 374.14,
-        "commDollars": 69.72,
+        "sold": 7,
+        "gmv": 438.45,
+        "commDollars": 79.48,
         "bonus": 0,
         "gmvLM": 285.58,
-        "gmvPace": 682.26,
-        "commPct": "18.63%",
+        "gmvPace": 679.6,
+        "commPct": "18.13%",
         "tier": "STAFF",
         "acctRank": 1
       }
@@ -15907,7 +15877,7 @@ const allShopData = [
           138.19,
           281.4,
           285.58,
-          374.14
+          438.45
         ],
         "tap": [
           23.86,
@@ -15925,7 +15895,7 @@ const allShopData = [
           14.74,
           44.86,
           54.81,
-          69.72
+          79.48
         ]
       }
     ],
@@ -15939,9 +15909,9 @@ const allShopData = [
       0
     ],
     "points": 1,
-    "totalGMV": 374.14,
-    "totalComm": 69.72,
-    "avgComm": 18.63,
+    "totalGMV": 438.45,
+    "totalComm": 79.48,
+    "avgComm": 18.13,
     "levelLabel": "L1",
     "productRank": "105",
     "cashBonus": 0,
@@ -15955,9 +15925,9 @@ const allShopData = [
     "totalSV": 3,
     "totalTaP": 0,
     "totalLS": 0,
-    "totalCTR": 3.12,
-    "totalViews": 11096,
-    "totalSold": 6,
+    "totalCTR": 3.25,
+    "totalViews": 12942,
+    "totalSold": 7,
     "tapGMV": 0,
     "tapYTD": 610.53,
     "manager": "Genie",
@@ -15973,8 +15943,8 @@ const allShopData = [
     "agg_tap": 0,
     "agg_ls": 0,
     "agg_views": 0,
-    "agg_sold": 6,
-    "gmvPace": 682.26,
+    "agg_sold": 7,
+    "gmvPace": 679.6,
     "historyMonths": [
       "Jun 2026",
       "Jul 2026",
@@ -15982,7 +15952,7 @@ const allShopData = [
       "Sep 2026",
       "Oct 2026",
       "Nov 2026",
-      "Dec 17"
+      "Dec 20"
     ],
     "commHistory": [
       30.73,
@@ -15991,7 +15961,7 @@ const allShopData = [
       14.74,
       44.86,
       54.81,
-      69.72
+      79.48
     ],
     "bonusHistory": [
       0,
@@ -16018,15 +15988,15 @@ const allShopData = [
         "ls": 0,
         "liveHours": 0,
         "liveMinutes": 0,
-        "ctr": "4.92%",
+        "ctr": "4.94%",
         "views": 0,
-        "sold": 20,
-        "gmv": 566.16,
-        "commDollars": 84.84,
+        "sold": 24,
+        "gmv": 712.54,
+        "commDollars": 104.89,
         "bonus": 0,
         "gmvLM": 1018.35,
-        "gmvPace": 1032.41,
-        "commPct": "14.99%",
+        "gmvPace": 1104.44,
+        "commPct": "14.72%",
         "tier": "Core",
         "acctRank": 1
       }
@@ -16041,7 +16011,7 @@ const allShopData = [
           35.11,
           199.84,
           1018.35,
-          566.16
+          712.54
         ],
         "tap": [
           0,
@@ -16059,7 +16029,7 @@ const allShopData = [
           3.93,
           28.08,
           177.38,
-          84.84
+          104.89
         ]
       }
     ],
@@ -16073,9 +16043,9 @@ const allShopData = [
       0
     ],
     "points": 1,
-    "totalGMV": 566.16,
-    "totalComm": 84.84,
-    "avgComm": 14.99,
+    "totalGMV": 712.54,
+    "totalComm": 104.89,
+    "avgComm": 14.72,
     "levelLabel": "L1",
     "productRank": "106",
     "cashBonus": 0,
@@ -16089,9 +16059,9 @@ const allShopData = [
     "totalSV": 0,
     "totalTaP": 0,
     "totalLS": 0,
-    "totalCTR": 4.92,
-    "totalViews": 10155,
-    "totalSold": 20,
+    "totalCTR": 4.94,
+    "totalViews": 12303,
+    "totalSold": 24,
     "tapGMV": 0,
     "tapYTD": 45.99,
     "manager": "Genie",
@@ -16107,8 +16077,8 @@ const allShopData = [
     "agg_tap": 0,
     "agg_ls": 0,
     "agg_views": 0,
-    "agg_sold": 20,
-    "gmvPace": 1032.41,
+    "agg_sold": 24,
+    "gmvPace": 1104.44,
     "historyMonths": [
       "Jun 2026",
       "Jul 2026",
@@ -16116,7 +16086,7 @@ const allShopData = [
       "Sep 2026",
       "Oct 2026",
       "Nov 2026",
-      "Dec 17"
+      "Dec 20"
     ],
     "commHistory": [
       23.8,
@@ -16125,7 +16095,7 @@ const allShopData = [
       3.93,
       28.08,
       177.38,
-      84.84
+      104.89
     ],
     "bonusHistory": [
       0,
@@ -16141,26 +16111,26 @@ const allShopData = [
     "username": "gabbrieluh@gmail.com",
     "email": "gabbrieluh@gmail.com",
     "name": "Gabriela Castillo",
-    "topLevel": "L1",
+    "topLevel": "L2",
     "accounts": [
       {
         "handle": "gabbrieluh",
         "tiktokLink": "https://www.tiktok.com/@gabbrieluh",
-        "sv": 25,
+        "sv": 36,
         "tap": 0,
         "tapGMV": 0,
         "ls": 0,
         "liveHours": 0,
         "liveMinutes": 0,
-        "ctr": "3.18%",
+        "ctr": "3.15%",
         "views": 0,
-        "sold": 127,
-        "gmv": 4589.37,
-        "commDollars": 550.07,
+        "sold": 164,
+        "gmv": 5141.5,
+        "commDollars": 633.77,
         "bonus": 0,
         "gmvLM": 4676.69,
-        "gmvPace": 8368.85,
-        "commPct": "11.99%",
+        "gmvPace": 7969.33,
+        "commPct": "12.33%",
         "tier": "Core",
         "acctRank": 1
       }
@@ -16175,7 +16145,7 @@ const allShopData = [
           7195.09,
           4161.22,
           4676.69,
-          4589.37
+          5141.5
         ],
         "tap": [
           0,
@@ -16193,7 +16163,7 @@ const allShopData = [
           772.94,
           480.88,
           533.69,
-          550.07
+          633.77
         ]
       }
     ],
@@ -16207,10 +16177,10 @@ const allShopData = [
       0
     ],
     "points": 1,
-    "totalGMV": 4589.37,
-    "totalComm": 550.07,
-    "avgComm": 11.99,
-    "levelLabel": "L1",
+    "totalGMV": 5141.5,
+    "totalComm": 633.77,
+    "avgComm": 12.33,
+    "levelLabel": "L2",
     "productRank": "107",
     "cashBonus": 0,
     "bonusMTD": 0,
@@ -16220,12 +16190,12 @@ const allShopData = [
     "tapLQ": 0,
     "tapGoalQ": 0,
     "tapTotalTQ": 0,
-    "totalSV": 25,
+    "totalSV": 36,
     "totalTaP": 0,
     "totalLS": 0,
-    "totalCTR": 3.18,
-    "totalViews": 132666,
-    "totalSold": 127,
+    "totalCTR": 3.15,
+    "totalViews": 157052,
+    "totalSold": 164,
     "tapGMV": 0,
     "tapYTD": 0,
     "manager": "Genie",
@@ -16237,12 +16207,12 @@ const allShopData = [
     "tapMLabel": "",
     "tapLLabel": "",
     "livesLabel": "",
-    "agg_sv": 25,
+    "agg_sv": 36,
     "agg_tap": 0,
     "agg_ls": 0,
     "agg_views": 0,
-    "agg_sold": 127,
-    "gmvPace": 8368.85,
+    "agg_sold": 164,
+    "gmvPace": 7969.33,
     "historyMonths": [
       "Jun 2026",
       "Jul 2026",
@@ -16250,7 +16220,7 @@ const allShopData = [
       "Sep 2026",
       "Oct 2026",
       "Nov 2026",
-      "Dec 17"
+      "Dec 20"
     ],
     "commHistory": [
       517.09,
@@ -16259,7 +16229,7 @@ const allShopData = [
       772.94,
       480.88,
       533.69,
-      550.07
+      633.77
     ],
     "bonusHistory": [
       0,
@@ -16286,14 +16256,14 @@ const allShopData = [
         "ls": 0,
         "liveHours": 0,
         "liveMinutes": 0,
-        "ctr": "7.27%",
+        "ctr": "7.33%",
         "views": 0,
         "sold": 13,
         "gmv": 312.35,
         "commDollars": 28.11,
         "bonus": 0,
         "gmvLM": 650.82,
-        "gmvPace": 569.58,
+        "gmvPace": 484.14,
         "commPct": "9.00%",
         "tier": "Core",
         "acctRank": 1
@@ -16357,8 +16327,8 @@ const allShopData = [
     "totalSV": 8,
     "totalTaP": 0,
     "totalLS": 0,
-    "totalCTR": 7.27,
-    "totalViews": 14994,
+    "totalCTR": 7.33,
+    "totalViews": 15638,
     "totalSold": 13,
     "tapGMV": 0,
     "tapYTD": 0,
@@ -16376,7 +16346,7 @@ const allShopData = [
     "agg_ls": 0,
     "agg_views": 0,
     "agg_sold": 13,
-    "gmvPace": 569.58,
+    "gmvPace": 484.14,
     "historyMonths": [
       "Jun 2026",
       "Jul 2026",
@@ -16384,7 +16354,7 @@ const allShopData = [
       "Sep 2026",
       "Oct 2026",
       "Nov 2026",
-      "Dec 17"
+      "Dec 20"
     ],
     "commHistory": [
       0,
@@ -16414,20 +16384,20 @@ const allShopData = [
       {
         "handle": "jasmineashley22",
         "tiktokLink": "https://www.tiktok.com/@jasmineashley22",
-        "sv": 83,
+        "sv": 100,
         "tap": 1,
         "tapGMV": 0,
         "ls": 0,
         "liveHours": 0,
         "liveMinutes": 0,
-        "ctr": "9.34%",
+        "ctr": "9.20%",
         "views": 0,
-        "sold": 186,
-        "gmv": 6656.38,
-        "commDollars": 817.15,
+        "sold": 223,
+        "gmv": 8462.21,
+        "commDollars": 1038.75,
         "bonus": 0,
         "gmvLM": 26640.71,
-        "gmvPace": 12138.1,
+        "gmvPace": 13116.43,
         "commPct": "12.28%",
         "tier": "VIP",
         "acctRank": 1
@@ -16443,7 +16413,7 @@ const allShopData = [
           50727.13,
           30092.64,
           26640.71,
-          6656.38
+          8462.21
         ],
         "tap": [
           419.7,
@@ -16461,7 +16431,7 @@ const allShopData = [
           7702.95,
           4481.69,
           3825.56,
-          817.15
+          1038.75
         ]
       }
     ],
@@ -16475,8 +16445,8 @@ const allShopData = [
       0
     ],
     "points": 1,
-    "totalGMV": 6656.38,
-    "totalComm": 817.15,
+    "totalGMV": 8462.21,
+    "totalComm": 1038.75,
     "avgComm": 12.28,
     "levelLabel": "L3",
     "productRank": "109",
@@ -16488,12 +16458,12 @@ const allShopData = [
     "tapLQ": 0,
     "tapGoalQ": 0,
     "tapTotalTQ": 204.6,
-    "totalSV": 83,
+    "totalSV": 100,
     "totalTaP": 1,
     "totalLS": 0,
-    "totalCTR": 9.34,
-    "totalViews": 188527,
-    "totalSold": 186,
+    "totalCTR": 9.2,
+    "totalViews": 223501,
+    "totalSold": 223,
     "tapGMV": 0,
     "tapYTD": 4569.07,
     "manager": "EMILEE",
@@ -16505,12 +16475,12 @@ const allShopData = [
     "tapMLabel": "",
     "tapLLabel": "",
     "livesLabel": "",
-    "agg_sv": 83,
+    "agg_sv": 100,
     "agg_tap": 1,
     "agg_ls": 0,
     "agg_views": 0,
-    "agg_sold": 186,
-    "gmvPace": 12138.1,
+    "agg_sold": 223,
+    "gmvPace": 13116.43,
     "historyMonths": [
       "Jun 2026",
       "Jul 2026",
@@ -16518,7 +16488,7 @@ const allShopData = [
       "Sep 2026",
       "Oct 2026",
       "Nov 2026",
-      "Dec 17"
+      "Dec 20"
     ],
     "commHistory": [
       1964.11,
@@ -16527,7 +16497,141 @@ const allShopData = [
       7702.95,
       4481.69,
       3825.56,
-      817.15
+      1038.75
+    ],
+    "bonusHistory": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "username": "jaydongunnett@gmail.com",
+    "email": "jaydongunnett@gmail.com",
+    "name": "Jaydon Walker",
+    "topLevel": "L1",
+    "accounts": [
+      {
+        "handle": "thejaydonwalker",
+        "tiktokLink": "https://www.tiktok.com/@thejaydonwalker",
+        "sv": 15,
+        "tap": 0,
+        "tapGMV": 0,
+        "ls": 0,
+        "liveHours": 0,
+        "liveMinutes": 0,
+        "ctr": "1.79%",
+        "views": 0,
+        "sold": 2,
+        "gmv": 86.94,
+        "commDollars": 9.6,
+        "bonus": 0,
+        "gmvLM": 88.08,
+        "gmvPace": 134.76,
+        "commPct": "11.04%",
+        "tier": "Core",
+        "acctRank": 1
+      }
+    ],
+    "accountsHistory": [
+      {
+        "handle": "thejaydonwalker",
+        "gmv": [
+          3020.34,
+          674.28,
+          702.44,
+          377.6,
+          148.65,
+          88.08,
+          86.94
+        ],
+        "tap": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "comm": [
+          272.64,
+          75.25,
+          78.91,
+          33.84,
+          17.03,
+          10.35,
+          9.6
+        ]
+      }
+    ],
+    "tapHistory": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "points": 1,
+    "totalGMV": 86.94,
+    "totalComm": 9.6,
+    "avgComm": 11.04,
+    "levelLabel": "L1",
+    "productRank": "110",
+    "cashBonus": 0,
+    "bonusMTD": 0,
+    "bonusYTD": 0,
+    "tapLM": 0,
+    "tapGoalM": 10000,
+    "tapLQ": 0,
+    "tapGoalQ": 0,
+    "tapTotalTQ": 0,
+    "totalSV": 15,
+    "totalTaP": 0,
+    "totalLS": 0,
+    "totalCTR": 1.79,
+    "totalViews": 16095,
+    "totalSold": 2,
+    "tapGMV": 0,
+    "tapYTD": 0,
+    "manager": "Genie",
+    "joined": "May 2026",
+    "tier": "Core",
+    "accts": "1",
+    "score": 0,
+    "detailsLabel": "",
+    "tapMLabel": "",
+    "tapLLabel": "",
+    "livesLabel": "",
+    "agg_sv": 15,
+    "agg_tap": 0,
+    "agg_ls": 0,
+    "agg_views": 0,
+    "agg_sold": 2,
+    "gmvPace": 134.76,
+    "historyMonths": [
+      "Jun 2026",
+      "Jul 2026",
+      "Aug 2026",
+      "Sep 2026",
+      "Oct 2026",
+      "Nov 2026",
+      "Dec 20"
+    ],
+    "commHistory": [
+      272.64,
+      75.25,
+      78.91,
+      33.84,
+      17.03,
+      10.35,
+      9.6
     ],
     "bonusHistory": [
       0,
@@ -16554,14 +16658,14 @@ const allShopData = [
         "ls": 0,
         "liveHours": 0,
         "liveMinutes": 0,
-        "ctr": "2.00%",
+        "ctr": "1.90%",
         "views": 0,
         "sold": 0,
         "gmv": 90.7,
         "commDollars": 8.79,
         "bonus": 0,
         "gmvLM": 101.69,
-        "gmvPace": 165.39,
+        "gmvPace": 140.59,
         "commPct": "9.69%",
         "tier": "Core",
         "acctRank": 1
@@ -16613,7 +16717,7 @@ const allShopData = [
     "totalComm": 8.79,
     "avgComm": 9.69,
     "levelLabel": "L1",
-    "productRank": "110",
+    "productRank": "111",
     "cashBonus": 0,
     "bonusMTD": 0,
     "bonusYTD": 200,
@@ -16625,8 +16729,8 @@ const allShopData = [
     "totalSV": 0,
     "totalTaP": 0,
     "totalLS": 0,
-    "totalCTR": 2,
-    "totalViews": 2045,
+    "totalCTR": 1.9,
+    "totalViews": 2260,
     "totalSold": 0,
     "tapGMV": 0,
     "tapYTD": 138.49,
@@ -16644,7 +16748,7 @@ const allShopData = [
     "agg_ls": 0,
     "agg_views": 0,
     "agg_sold": 0,
-    "gmvPace": 165.39,
+    "gmvPace": 140.59,
     "historyMonths": [
       "Jun 2026",
       "Jul 2026",
@@ -16652,7 +16756,7 @@ const allShopData = [
       "Sep 2026",
       "Oct 2026",
       "Nov 2026",
-      "Dec 17"
+      "Dec 20"
     ],
     "commHistory": [
       41.22,
@@ -16682,21 +16786,21 @@ const allShopData = [
       {
         "handle": "thrivewithlolita",
         "tiktokLink": "https://www.tiktok.com/@thrivewithlolita",
-        "sv": 7,
+        "sv": 8,
         "tap": 0,
         "tapGMV": 0,
         "ls": 0,
         "liveHours": 0,
         "liveMinutes": 0,
-        "ctr": "1.44%",
+        "ctr": "1.46%",
         "views": 0,
-        "sold": 13,
-        "gmv": 487.01,
-        "commDollars": 70.39,
+        "sold": 15,
+        "gmv": 523.97,
+        "commDollars": 75.82,
         "bonus": 0,
         "gmvLM": 1581.84,
-        "gmvPace": 888.08,
-        "commPct": "14.45%",
+        "gmvPace": 812.15,
+        "commPct": "14.47%",
         "tier": "Core",
         "acctRank": 1
       }
@@ -16711,7 +16815,7 @@ const allShopData = [
           1661.73,
           1939.64,
           1581.84,
-          487.01
+          523.97
         ],
         "tap": [
           16,
@@ -16729,7 +16833,7 @@ const allShopData = [
           274.66,
           259.63,
           243.88,
-          70.39
+          75.82
         ]
       }
     ],
@@ -16743,11 +16847,11 @@ const allShopData = [
       0
     ],
     "points": 1,
-    "totalGMV": 487.01,
-    "totalComm": 70.39,
-    "avgComm": 14.45,
+    "totalGMV": 523.97,
+    "totalComm": 75.82,
+    "avgComm": 14.47,
     "levelLabel": "L1",
-    "productRank": "111",
+    "productRank": "112",
     "cashBonus": 0,
     "bonusMTD": 0,
     "bonusYTD": 0,
@@ -16756,12 +16860,12 @@ const allShopData = [
     "tapLQ": 0,
     "tapGoalQ": 0,
     "tapTotalTQ": 0,
-    "totalSV": 7,
+    "totalSV": 8,
     "totalTaP": 0,
     "totalLS": 0,
-    "totalCTR": 1.44,
-    "totalViews": 46821,
-    "totalSold": 13,
+    "totalCTR": 1.46,
+    "totalViews": 52646,
+    "totalSold": 15,
     "tapGMV": 0,
     "tapYTD": 16,
     "manager": "Genie",
@@ -16773,12 +16877,12 @@ const allShopData = [
     "tapMLabel": "",
     "tapLLabel": "",
     "livesLabel": "",
-    "agg_sv": 7,
+    "agg_sv": 8,
     "agg_tap": 0,
     "agg_ls": 0,
     "agg_views": 0,
-    "agg_sold": 13,
-    "gmvPace": 888.08,
+    "agg_sold": 15,
+    "gmvPace": 812.15,
     "historyMonths": [
       "Jun 2026",
       "Jul 2026",
@@ -16786,7 +16890,7 @@ const allShopData = [
       "Sep 2026",
       "Oct 2026",
       "Nov 2026",
-      "Dec 17"
+      "Dec 20"
     ],
     "commHistory": [
       269.3,
@@ -16795,7 +16899,7 @@ const allShopData = [
       274.66,
       259.63,
       243.88,
-      70.39
+      75.82
     ],
     "bonusHistory": [
       0,
@@ -16822,15 +16926,15 @@ const allShopData = [
         "ls": 0,
         "liveHours": 0,
         "liveMinutes": 0,
-        "ctr": "3.75%",
+        "ctr": "3.84%",
         "views": 0,
-        "sold": 171,
-        "gmv": 4716.67,
-        "commDollars": 481.27,
+        "sold": 190,
+        "gmv": 5294.08,
+        "commDollars": 538.08,
         "bonus": 0,
         "gmvLM": 13929.44,
-        "gmvPace": 8600.99,
-        "commPct": "10.20%",
+        "gmvPace": 8205.82,
+        "commPct": "10.16%",
         "tier": "Core",
         "acctRank": 1
       }
@@ -16845,7 +16949,7 @@ const allShopData = [
           5760.16,
           7065.79,
           13929.44,
-          4716.67
+          5294.08
         ],
         "tap": [
           0,
@@ -16863,7 +16967,7 @@ const allShopData = [
           583.38,
           762.35,
           1807.08,
-          481.27
+          538.08
         ]
       }
     ],
@@ -16877,11 +16981,11 @@ const allShopData = [
       0
     ],
     "points": 1,
-    "totalGMV": 4716.67,
-    "totalComm": 481.27,
-    "avgComm": 10.2,
+    "totalGMV": 5294.08,
+    "totalComm": 538.08,
+    "avgComm": 10.16,
     "levelLabel": "L2",
-    "productRank": "112",
+    "productRank": "113",
     "cashBonus": 0,
     "bonusMTD": 0,
     "bonusYTD": 0,
@@ -16893,9 +16997,9 @@ const allShopData = [
     "totalSV": 9,
     "totalTaP": 0,
     "totalLS": 0,
-    "totalCTR": 3.75,
-    "totalViews": 133912,
-    "totalSold": 171,
+    "totalCTR": 3.84,
+    "totalViews": 150200,
+    "totalSold": 190,
     "tapGMV": 0,
     "tapYTD": 79.24,
     "manager": "Genie",
@@ -16911,8 +17015,8 @@ const allShopData = [
     "agg_tap": 0,
     "agg_ls": 0,
     "agg_views": 0,
-    "agg_sold": 171,
-    "gmvPace": 8600.99,
+    "agg_sold": 190,
+    "gmvPace": 8205.82,
     "historyMonths": [
       "Jun 2026",
       "Jul 2026",
@@ -16920,7 +17024,7 @@ const allShopData = [
       "Sep 2026",
       "Oct 2026",
       "Nov 2026",
-      "Dec 17"
+      "Dec 20"
     ],
     "commHistory": [
       1002.75,
@@ -16929,7 +17033,7 @@ const allShopData = [
       583.38,
       762.35,
       1807.08,
-      481.27
+      538.08
     ],
     "bonusHistory": [
       0,
@@ -16950,21 +17054,21 @@ const allShopData = [
       {
         "handle": "rondadaly",
         "tiktokLink": "https://www.tiktok.com/@rondadaly",
-        "sv": 83,
+        "sv": 100,
         "tap": 0,
         "tapGMV": 25.99,
         "ls": 0,
         "liveHours": 0,
         "liveMinutes": 0,
-        "ctr": "2.77%",
+        "ctr": "2.62%",
         "views": 0,
-        "sold": 92,
-        "gmv": 3450.04,
-        "commDollars": 342.79,
+        "sold": 101,
+        "gmv": 3759.43,
+        "commDollars": 377.96,
         "bonus": 0,
         "gmvLM": 10620.96,
-        "gmvPace": 6291.25,
-        "commPct": "9.94%",
+        "gmvPace": 5827.12,
+        "commPct": "10.05%",
         "tier": "Core",
         "acctRank": 1
       }
@@ -16979,7 +17083,7 @@ const allShopData = [
           12908.32,
           12808.51,
           10620.96,
-          3450.04
+          3759.43
         ],
         "tap": [
           0,
@@ -16997,7 +17101,7 @@ const allShopData = [
           1320.13,
           1296.63,
           1175.78,
-          342.79
+          377.96
         ]
       }
     ],
@@ -17011,11 +17115,11 @@ const allShopData = [
       25.99
     ],
     "points": 1,
-    "totalGMV": 3450.04,
-    "totalComm": 342.79,
-    "avgComm": 9.94,
+    "totalGMV": 3759.43,
+    "totalComm": 377.96,
+    "avgComm": 10.05,
     "levelLabel": "L2",
-    "productRank": "113",
+    "productRank": "114",
     "cashBonus": 0,
     "bonusMTD": 0,
     "bonusYTD": 0,
@@ -17024,12 +17128,12 @@ const allShopData = [
     "tapLQ": 0,
     "tapGoalQ": 0,
     "tapTotalTQ": 1524.15,
-    "totalSV": 83,
+    "totalSV": 100,
     "totalTaP": 0,
     "totalLS": 0,
-    "totalCTR": 2.77,
-    "totalViews": 87458,
-    "totalSold": 92,
+    "totalCTR": 2.62,
+    "totalViews": 105678,
+    "totalSold": 101,
     "tapGMV": 25.99,
     "tapYTD": 2637.77,
     "manager": "Genie",
@@ -17041,12 +17145,12 @@ const allShopData = [
     "tapMLabel": "",
     "tapLLabel": "",
     "livesLabel": "",
-    "agg_sv": 83,
+    "agg_sv": 100,
     "agg_tap": 0,
     "agg_ls": 0,
     "agg_views": 0,
-    "agg_sold": 92,
-    "gmvPace": 6291.25,
+    "agg_sold": 101,
+    "gmvPace": 5827.12,
     "historyMonths": [
       "Jun 2026",
       "Jul 2026",
@@ -17054,7 +17158,7 @@ const allShopData = [
       "Sep 2026",
       "Oct 2026",
       "Nov 2026",
-      "Dec 17"
+      "Dec 20"
     ],
     "commHistory": [
       1409.61,
@@ -17063,7 +17167,7 @@ const allShopData = [
       1320.13,
       1296.63,
       1175.78,
-      342.79
+      377.96
     ],
     "bonusHistory": [
       0,
@@ -17090,15 +17194,15 @@ const allShopData = [
         "ls": 0,
         "liveHours": 0,
         "liveMinutes": 0,
-        "ctr": "4.44%",
+        "ctr": "4.25%",
         "views": 0,
-        "sold": 14,
-        "gmv": 166.57,
-        "commDollars": 9.69,
+        "sold": 15,
+        "gmv": 169.61,
+        "commDollars": 9.83,
         "bonus": 0,
         "gmvLM": 366.86,
-        "gmvPace": 303.75,
-        "commPct": "5.82%",
+        "gmvPace": 262.9,
+        "commPct": "5.80%",
         "tier": "Core",
         "acctRank": 1
       }
@@ -17113,7 +17217,7 @@ const allShopData = [
           734.57,
           374.52,
           366.86,
-          166.57
+          169.61
         ],
         "tap": [
           0,
@@ -17131,7 +17235,7 @@ const allShopData = [
           51.48,
           24.55,
           32.43,
-          9.69
+          9.83
         ]
       }
     ],
@@ -17145,11 +17249,11 @@ const allShopData = [
       0
     ],
     "points": 1,
-    "totalGMV": 166.57,
-    "totalComm": 9.69,
-    "avgComm": 5.82,
+    "totalGMV": 169.61,
+    "totalComm": 9.83,
+    "avgComm": 5.8,
     "levelLabel": "L1",
-    "productRank": "114",
+    "productRank": "115",
     "cashBonus": 0,
     "bonusMTD": 0,
     "bonusYTD": 0,
@@ -17161,9 +17265,9 @@ const allShopData = [
     "totalSV": 0,
     "totalTaP": 0,
     "totalLS": 0,
-    "totalCTR": 4.44,
-    "totalViews": 8645,
-    "totalSold": 14,
+    "totalCTR": 4.25,
+    "totalViews": 10664,
+    "totalSold": 15,
     "tapGMV": 0,
     "tapYTD": 0,
     "manager": "Genie",
@@ -17179,8 +17283,8 @@ const allShopData = [
     "agg_tap": 0,
     "agg_ls": 0,
     "agg_views": 0,
-    "agg_sold": 14,
-    "gmvPace": 303.75,
+    "agg_sold": 15,
+    "gmvPace": 262.9,
     "historyMonths": [
       "Jun 2026",
       "Jul 2026",
@@ -17188,7 +17292,7 @@ const allShopData = [
       "Sep 2026",
       "Oct 2026",
       "Nov 2026",
-      "Dec 17"
+      "Dec 20"
     ],
     "commHistory": [
       33.78,
@@ -17197,7 +17301,7 @@ const allShopData = [
       51.48,
       24.55,
       32.43,
-      9.69
+      9.83
     ],
     "bonusHistory": [
       0,
@@ -17224,15 +17328,15 @@ const allShopData = [
         "ls": 0,
         "liveHours": 0,
         "liveMinutes": 0,
-        "ctr": "4.41%",
+        "ctr": "4.27%",
         "views": 0,
-        "sold": 84,
-        "gmv": 2934.78,
-        "commDollars": 347.77,
+        "sold": 97,
+        "gmv": 3494.29,
+        "commDollars": 415.58,
         "bonus": 0,
         "gmvLM": 7965.66,
-        "gmvPace": 5351.66,
-        "commPct": "11.85%",
+        "gmvPace": 5416.15,
+        "commPct": "11.89%",
         "tier": "Core",
         "acctRank": 1
       }
@@ -17247,7 +17351,7 @@ const allShopData = [
           19175.17,
           13631.58,
           7965.66,
-          2934.78
+          3494.29
         ],
         "tap": [
           0,
@@ -17265,7 +17369,7 @@ const allShopData = [
           2154.41,
           1591.36,
           990.99,
-          347.77
+          415.58
         ]
       }
     ],
@@ -17279,11 +17383,11 @@ const allShopData = [
       0
     ],
     "points": 1,
-    "totalGMV": 2934.78,
-    "totalComm": 347.77,
-    "avgComm": 11.85,
+    "totalGMV": 3494.29,
+    "totalComm": 415.58,
+    "avgComm": 11.89,
     "levelLabel": "L2",
-    "productRank": "115",
+    "productRank": "116",
     "cashBonus": 0,
     "bonusMTD": 0,
     "bonusYTD": 0,
@@ -17295,9 +17399,9 @@ const allShopData = [
     "totalSV": 0,
     "totalTaP": 0,
     "totalLS": 0,
-    "totalCTR": 4.41,
-    "totalViews": 40536,
-    "totalSold": 84,
+    "totalCTR": 4.27,
+    "totalViews": 47529,
+    "totalSold": 97,
     "tapGMV": 0,
     "tapYTD": 0,
     "manager": "Genie",
@@ -17313,8 +17417,8 @@ const allShopData = [
     "agg_tap": 0,
     "agg_ls": 0,
     "agg_views": 0,
-    "agg_sold": 84,
-    "gmvPace": 5351.66,
+    "agg_sold": 97,
+    "gmvPace": 5416.15,
     "historyMonths": [
       "Jun 2026",
       "Jul 2026",
@@ -17322,7 +17426,7 @@ const allShopData = [
       "Sep 2026",
       "Oct 2026",
       "Nov 2026",
-      "Dec 17"
+      "Dec 20"
     ],
     "commHistory": [
       2117.38,
@@ -17331,7 +17435,7 @@ const allShopData = [
       2154.41,
       1591.36,
       990.99,
-      347.77
+      415.58
     ],
     "bonusHistory": [
       0,
@@ -17365,7 +17469,7 @@ const allShopData = [
         "commDollars": 32.95,
         "bonus": 0,
         "gmvLM": 541.12,
-        "gmvPace": 352.65,
+        "gmvPace": 299.75,
         "commPct": "17.04%",
         "tier": "Core",
         "acctRank": 1
@@ -17417,7 +17521,7 @@ const allShopData = [
     "totalComm": 32.95,
     "avgComm": 17.04,
     "levelLabel": "L1",
-    "productRank": "116",
+    "productRank": "117",
     "cashBonus": 0,
     "bonusMTD": 0,
     "bonusYTD": 0,
@@ -17448,7 +17552,7 @@ const allShopData = [
     "agg_ls": 0,
     "agg_views": 0,
     "agg_sold": 6,
-    "gmvPace": 352.65,
+    "gmvPace": 299.75,
     "historyMonths": [
       "Jun 2026",
       "Jul 2026",
@@ -17456,7 +17560,7 @@ const allShopData = [
       "Sep 2026",
       "Oct 2026",
       "Nov 2026",
-      "Dec 17"
+      "Dec 20"
     ],
     "commHistory": [
       209.63,
@@ -17492,15 +17596,15 @@ const allShopData = [
         "ls": 0,
         "liveHours": 0,
         "liveMinutes": 0,
-        "ctr": "4.84%",
+        "ctr": "4.79%",
         "views": 0,
-        "sold": 18,
-        "gmv": 469.14,
-        "commDollars": 62.98,
+        "sold": 20,
+        "gmv": 516.49,
+        "commDollars": 70.28,
         "bonus": 0,
         "gmvLM": 1741.92,
-        "gmvPace": 855.49,
-        "commPct": "13.42%",
+        "gmvPace": 800.56,
+        "commPct": "13.61%",
         "tier": "Select",
         "acctRank": 1
       }
@@ -17515,7 +17619,7 @@ const allShopData = [
           1293.38,
           504.62,
           1741.92,
-          469.14
+          516.49
         ],
         "tap": [
           0,
@@ -17533,7 +17637,7 @@ const allShopData = [
           123.32,
           50.02,
           208.5,
-          62.98
+          70.28
         ]
       }
     ],
@@ -17547,11 +17651,11 @@ const allShopData = [
       0
     ],
     "points": 1,
-    "totalGMV": 469.14,
-    "totalComm": 62.98,
-    "avgComm": 13.42,
+    "totalGMV": 516.49,
+    "totalComm": 70.28,
+    "avgComm": 13.61,
     "levelLabel": "L1",
-    "productRank": "117",
+    "productRank": "118",
     "cashBonus": 0,
     "bonusMTD": 0,
     "bonusYTD": 1850,
@@ -17563,9 +17667,9 @@ const allShopData = [
     "totalSV": 0,
     "totalTaP": 0,
     "totalLS": 0,
-    "totalCTR": 4.84,
-    "totalViews": 11873,
-    "totalSold": 18,
+    "totalCTR": 4.79,
+    "totalViews": 12994,
+    "totalSold": 20,
     "tapGMV": 0,
     "tapYTD": 63.2,
     "manager": "EMILEE",
@@ -17581,8 +17685,8 @@ const allShopData = [
     "agg_tap": 0,
     "agg_ls": 0,
     "agg_views": 0,
-    "agg_sold": 18,
-    "gmvPace": 855.49,
+    "agg_sold": 20,
+    "gmvPace": 800.56,
     "historyMonths": [
       "Jun 2026",
       "Jul 2026",
@@ -17590,7 +17694,7 @@ const allShopData = [
       "Sep 2026",
       "Oct 2026",
       "Nov 2026",
-      "Dec 17"
+      "Dec 20"
     ],
     "commHistory": [
       137.84,
@@ -17599,7 +17703,7 @@ const allShopData = [
       123.32,
       50.02,
       208.5,
-      62.98
+      70.28
     ],
     "bonusHistory": [
       0,
@@ -17626,14 +17730,14 @@ const allShopData = [
         "ls": 0,
         "liveHours": 0,
         "liveMinutes": 0,
-        "ctr": "0.73%",
+        "ctr": "0.67%",
         "views": 0,
         "sold": 0,
         "gmv": 227.35,
         "commDollars": 41.58,
         "bonus": 0,
         "gmvLM": 344.84,
-        "gmvPace": 414.58,
+        "gmvPace": 352.39,
         "commPct": "18.29%",
         "tier": "STAFF",
         "acctRank": 1
@@ -17685,7 +17789,7 @@ const allShopData = [
     "totalComm": 41.58,
     "avgComm": 18.29,
     "levelLabel": "L1",
-    "productRank": "118",
+    "productRank": "119",
     "cashBonus": 0,
     "bonusMTD": 0,
     "bonusYTD": 0,
@@ -17697,8 +17801,8 @@ const allShopData = [
     "totalSV": 2,
     "totalTaP": 2,
     "totalLS": 0,
-    "totalCTR": 0.73,
-    "totalViews": 2334,
+    "totalCTR": 0.67,
+    "totalViews": 2543,
     "totalSold": 0,
     "tapGMV": 0,
     "tapYTD": 104.5,
@@ -17716,7 +17820,7 @@ const allShopData = [
     "agg_ls": 0,
     "agg_views": 0,
     "agg_sold": 0,
-    "gmvPace": 414.58,
+    "gmvPace": 352.39,
     "historyMonths": [
       "Jun 2026",
       "Jul 2026",
@@ -17724,7 +17828,7 @@ const allShopData = [
       "Sep 2026",
       "Oct 2026",
       "Nov 2026",
-      "Dec 17"
+      "Dec 20"
     ],
     "commHistory": [
       24.26,
@@ -17760,7 +17864,7 @@ const allShopData = [
         "ls": 0,
         "liveHours": 0,
         "liveMinutes": 0,
-        "ctr": "5.13%",
+        "ctr": "4.99%",
         "views": 0,
         "sold": 0,
         "gmv": 0,
@@ -17819,7 +17923,7 @@ const allShopData = [
     "totalComm": 0,
     "avgComm": 0,
     "levelLabel": "L1",
-    "productRank": "119",
+    "productRank": "120",
     "cashBonus": 0,
     "bonusMTD": 0,
     "bonusYTD": 0,
@@ -17831,8 +17935,8 @@ const allShopData = [
     "totalSV": 0,
     "totalTaP": 0,
     "totalLS": 0,
-    "totalCTR": 5.13,
-    "totalViews": 1851,
+    "totalCTR": 4.99,
+    "totalViews": 2083,
     "totalSold": 0,
     "tapGMV": 0,
     "tapYTD": 0,
@@ -17858,7 +17962,7 @@ const allShopData = [
       "Sep 2026",
       "Oct 2026",
       "Nov 2026",
-      "Dec 17"
+      "Dec 20"
     ],
     "commHistory": [
       7.21,
@@ -18004,7 +18108,7 @@ const allShopData = [
     "totalComm": 0,
     "avgComm": 0,
     "levelLabel": "L1",
-    "productRank": "120",
+    "productRank": "121",
     "cashBonus": 0,
     "bonusMTD": 0,
     "bonusYTD": 0,
@@ -18017,7 +18121,7 @@ const allShopData = [
     "totalTaP": 0,
     "totalLS": 0,
     "totalCTR": 0,
-    "totalViews": 59,
+    "totalViews": 60,
     "totalSold": 0,
     "tapGMV": 0,
     "tapYTD": 0,
@@ -18043,7 +18147,7 @@ const allShopData = [
       "Sep 2026",
       "Oct 2026",
       "Nov 2026",
-      "Dec 17"
+      "Dec 20"
     ],
     "commHistory": [
       0,
@@ -18138,7 +18242,7 @@ const allShopData = [
     "totalComm": 0,
     "avgComm": 0,
     "levelLabel": "L1",
-    "productRank": "121",
+    "productRank": "122",
     "cashBonus": 0,
     "bonusMTD": 0,
     "bonusYTD": 0,
@@ -18151,7 +18255,7 @@ const allShopData = [
     "totalTaP": 0,
     "totalLS": 0,
     "totalCTR": 0,
-    "totalViews": 11,
+    "totalViews": 15,
     "totalSold": 0,
     "tapGMV": 0,
     "tapYTD": 102.13,
@@ -18177,7 +18281,7 @@ const allShopData = [
       "Sep 2026",
       "Oct 2026",
       "Nov 2026",
-      "Dec 17"
+      "Dec 20"
     ],
     "commHistory": [
       0,
@@ -18213,7 +18317,7 @@ const allShopData = [
         "ls": 0,
         "liveHours": 0,
         "liveMinutes": 0,
-        "ctr": "4.98%",
+        "ctr": "5.18%",
         "views": 0,
         "sold": 0,
         "gmv": 0,
@@ -18272,7 +18376,7 @@ const allShopData = [
     "totalComm": 0,
     "avgComm": 0,
     "levelLabel": "L1",
-    "productRank": "122",
+    "productRank": "123",
     "cashBonus": 0,
     "bonusMTD": 0,
     "bonusYTD": 900,
@@ -18284,8 +18388,8 @@ const allShopData = [
     "totalSV": 2,
     "totalTaP": 0,
     "totalLS": 0,
-    "totalCTR": 4.98,
-    "totalViews": 1306,
+    "totalCTR": 5.18,
+    "totalViews": 1429,
     "totalSold": 0,
     "tapGMV": 0,
     "tapYTD": 0,
@@ -18311,7 +18415,7 @@ const allShopData = [
       "Sep 2026",
       "Oct 2026",
       "Nov 2026",
-      "Dec 17"
+      "Dec 20"
     ],
     "commHistory": [
       13.68,
@@ -18406,7 +18510,7 @@ const allShopData = [
     "totalComm": 0,
     "avgComm": 0,
     "levelLabel": "L1",
-    "productRank": "123",
+    "productRank": "124",
     "cashBonus": 0,
     "bonusMTD": 0,
     "bonusYTD": 0,
@@ -18445,7 +18549,7 @@ const allShopData = [
       "Sep 2026",
       "Oct 2026",
       "Nov 2026",
-      "Dec 17"
+      "Dec 20"
     ],
     "commHistory": [
       0,
@@ -18475,13 +18579,13 @@ const allShopData = [
       {
         "handle": "ivannajackson",
         "tiktokLink": "https://www.tiktok.com/@ivannajackson",
-        "sv": 2,
+        "sv": 3,
         "tap": 0,
         "tapGMV": 0,
         "ls": 0,
         "liveHours": 0,
         "liveMinutes": 0,
-        "ctr": "2.50%",
+        "ctr": "2.45%",
         "views": 0,
         "sold": 0,
         "gmv": 0,
@@ -18540,7 +18644,7 @@ const allShopData = [
     "totalComm": 0,
     "avgComm": 0,
     "levelLabel": "L1",
-    "productRank": "124",
+    "productRank": "125",
     "cashBonus": 0,
     "bonusMTD": 0,
     "bonusYTD": 0,
@@ -18549,11 +18653,11 @@ const allShopData = [
     "tapLQ": 0,
     "tapGoalQ": 0,
     "tapTotalTQ": 0,
-    "totalSV": 2,
+    "totalSV": 3,
     "totalTaP": 0,
     "totalLS": 0,
-    "totalCTR": 2.5,
-    "totalViews": 1920,
+    "totalCTR": 2.45,
+    "totalViews": 2039,
     "totalSold": 0,
     "tapGMV": 0,
     "tapYTD": 0,
@@ -18566,7 +18670,7 @@ const allShopData = [
     "tapMLabel": "",
     "tapLLabel": "",
     "livesLabel": "",
-    "agg_sv": 2,
+    "agg_sv": 3,
     "agg_tap": 0,
     "agg_ls": 0,
     "agg_views": 0,
@@ -18579,7 +18683,7 @@ const allShopData = [
       "Sep 2026",
       "Oct 2026",
       "Nov 2026",
-      "Dec 17"
+      "Dec 20"
     ],
     "commHistory": [
       5,
@@ -18588,140 +18692,6 @@ const allShopData = [
       0,
       0,
       15.34,
-      0
-    ],
-    "bonusHistory": [
-      0,
-      0,
-      0,
-      0,
-      0,
-      0,
-      0
-    ]
-  },
-  {
-    "username": "jaydongunnett@gmail.com",
-    "email": "jaydongunnett@gmail.com",
-    "name": "Jaydon Walker",
-    "topLevel": "L1",
-    "accounts": [
-      {
-        "handle": "thejaydonwalker",
-        "tiktokLink": "https://www.tiktok.com/@thejaydonwalker",
-        "sv": 11,
-        "tap": 0,
-        "tapGMV": 0,
-        "ls": 0,
-        "liveHours": 0,
-        "liveMinutes": 0,
-        "ctr": "1.82%",
-        "views": 0,
-        "sold": 0,
-        "gmv": 0,
-        "commDollars": 0,
-        "bonus": 0,
-        "gmvLM": 88.08,
-        "gmvPace": 0,
-        "commPct": "0%",
-        "tier": "Core",
-        "acctRank": 1
-      }
-    ],
-    "accountsHistory": [
-      {
-        "handle": "thejaydonwalker",
-        "gmv": [
-          3020.34,
-          674.28,
-          702.44,
-          377.6,
-          148.65,
-          88.08,
-          0
-        ],
-        "tap": [
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0
-        ],
-        "comm": [
-          272.64,
-          75.25,
-          78.91,
-          33.84,
-          17.03,
-          10.35,
-          0
-        ]
-      }
-    ],
-    "tapHistory": [
-      0,
-      0,
-      0,
-      0,
-      0,
-      0,
-      0
-    ],
-    "points": 0,
-    "totalGMV": 0,
-    "totalComm": 0,
-    "avgComm": 0,
-    "levelLabel": "L1",
-    "productRank": "125",
-    "cashBonus": 0,
-    "bonusMTD": 0,
-    "bonusYTD": 0,
-    "tapLM": 0,
-    "tapGoalM": 10000,
-    "tapLQ": 0,
-    "tapGoalQ": 0,
-    "tapTotalTQ": 0,
-    "totalSV": 11,
-    "totalTaP": 0,
-    "totalLS": 0,
-    "totalCTR": 1.82,
-    "totalViews": 10288,
-    "totalSold": 0,
-    "tapGMV": 0,
-    "tapYTD": 0,
-    "manager": "Genie",
-    "joined": "May 2026",
-    "tier": "Core",
-    "accts": "1",
-    "score": 0,
-    "detailsLabel": "",
-    "tapMLabel": "",
-    "tapLLabel": "",
-    "livesLabel": "",
-    "agg_sv": 11,
-    "agg_tap": 0,
-    "agg_ls": 0,
-    "agg_views": 0,
-    "agg_sold": 0,
-    "gmvPace": 0,
-    "historyMonths": [
-      "Jun 2026",
-      "Jul 2026",
-      "Aug 2026",
-      "Sep 2026",
-      "Oct 2026",
-      "Nov 2026",
-      "Dec 17"
-    ],
-    "commHistory": [
-      272.64,
-      75.25,
-      78.91,
-      33.84,
-      17.03,
-      10.35,
       0
     ],
     "bonusHistory": [
@@ -18847,7 +18817,7 @@ const allShopData = [
       "Sep 2026",
       "Oct 2026",
       "Nov 2026",
-      "Dec 17"
+      "Dec 20"
     ],
     "commHistory": [
       0,
@@ -18883,7 +18853,7 @@ const allShopData = [
         "ls": 0,
         "liveHours": 0,
         "liveMinutes": 0,
-        "ctr": "0.91%",
+        "ctr": "0.81%",
         "views": 0,
         "sold": 0,
         "gmv": 0,
@@ -18954,8 +18924,8 @@ const allShopData = [
     "totalSV": 4,
     "totalTaP": 0,
     "totalLS": 0,
-    "totalCTR": 0.91,
-    "totalViews": 1543,
+    "totalCTR": 0.81,
+    "totalViews": 1729,
     "totalSold": 0,
     "tapGMV": 0,
     "tapYTD": 0,
@@ -18981,7 +18951,7 @@ const allShopData = [
       "Sep 2026",
       "Oct 2026",
       "Nov 2026",
-      "Dec 17"
+      "Dec 20"
     ],
     "commHistory": [
       0,
@@ -19089,7 +19059,7 @@ const allShopData = [
     "totalTaP": 0,
     "totalLS": 0,
     "totalCTR": 0,
-    "totalViews": 11,
+    "totalViews": 14,
     "totalSold": 0,
     "tapGMV": 0,
     "tapYTD": 0,
@@ -19115,7 +19085,7 @@ const allShopData = [
       "Sep 2026",
       "Oct 2026",
       "Nov 2026",
-      "Dec 17"
+      "Dec 20"
     ],
     "commHistory": [
       0,
@@ -19151,7 +19121,7 @@ const allShopData = [
         "ls": 0,
         "liveHours": 0,
         "liveMinutes": 0,
-        "ctr": "1.65%",
+        "ctr": "1.59%",
         "views": 0,
         "sold": 0,
         "gmv": 0,
@@ -19222,8 +19192,8 @@ const allShopData = [
     "totalSV": 0,
     "totalTaP": 0,
     "totalLS": 0,
-    "totalCTR": 1.65,
-    "totalViews": 303,
+    "totalCTR": 1.59,
+    "totalViews": 314,
     "totalSold": 0,
     "tapGMV": 0,
     "tapYTD": 0,
@@ -19249,7 +19219,7 @@ const allShopData = [
       "Sep 2026",
       "Oct 2026",
       "Nov 2026",
-      "Dec 17"
+      "Dec 20"
     ],
     "commHistory": [
       0,
@@ -19272,7 +19242,7 @@ const allShopData = [
   }
 ];
 
-window.SHOP_LAST_UPDATED = "Dec 17 at 11:59 PM PT";
+window.SHOP_LAST_UPDATED = "Dec 20 at 11:59 PM PT";
 if (typeof window !== "undefined") {
     window.TABOOST_SHOP_DATA = allShopData;
 }
