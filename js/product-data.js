@@ -1,5 +1,5 @@
 // TABOOST Discovery Platform - Product & Campaign Data Pipeline
-// Generated: 2026-12-24T01:29:48.309Z
+// Generated: 2026-12-25T01:53:46.572Z
 // Dataset: midmonth
 // Total Products: 2958 | Active Campaigns: 2958 | TAP Campaigns: 103
 // Unique de-duped names: 2958
@@ -29352,7 +29352,7 @@ window.PRODUCT_DATA = [
     "category": "Beauty & Personal Care",
     "type": "campaign",
     "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/7a376bfcab464e059613aee73cc966db~tplv-fhlh96nyum-crop-webp:1604:1604.webp?dr=12190&amp;t=555f072d&amp;ps=933b5bde&amp;shp=8dbd94bf&amp;shcp=607f11de&amp;idc=useast5&amp;from=2378011839",
-    "link": "https://affiliate-us.tiktok.com/api/v1/share/AJOvEEdWl4vl",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKLF5cXPQPYd",
     "rank": 1,
     "sold": "1,784",
     "isAI": false,
@@ -91473,7 +91473,7 @@ window.CAMPAIGN_DATA = [
     "category": "Beauty & Personal Care",
     "type": "campaign",
     "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/7a376bfcab464e059613aee73cc966db~tplv-fhlh96nyum-crop-webp:1604:1604.webp?dr=12190&amp;t=555f072d&amp;ps=933b5bde&amp;shp=8dbd94bf&amp;shcp=607f11de&amp;idc=useast5&amp;from=2378011839",
-    "link": "https://affiliate-us.tiktok.com/api/v1/share/AJOvEEdWl4vl",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKLF5cXPQPYd",
     "rank": 1,
     "sold": "1,784",
     "isAI": false,

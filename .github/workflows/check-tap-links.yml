@@ -1,0 +1,70 @@
+name: Check TAP links daily
+
+# The storefront hides products whose TAP link is dead, from js/tap-link-status.js.
+# This refreshes that list once a day, so a link that dies is hidden and a link that
+# works again brings its products back.
+on:
+  workflow_dispatch:
+    inputs:
+      force:
+        description: 'Write the result even if far more links died than last time'
+        type: boolean
+        default: false
+  schedule:
+    - cron: '20 10 * * *'   # early morning US time
+
+# Own group on purpose: sharing "rebuild-shop-data" would let this cancel a data rebuild.
+concurrency:
+  group: check-tap-links
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+  actions: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      # Writes nothing and fails if the result looks wrong (see Safety in the script).
+      - name: Check every TAP link
+        run: node check-tap-links.js ${{ inputs.force && '--force' || '' }}
+
+      # The check takes minutes, and a data rebuild may land on main meanwhile (it edits
+      # the next line of index.html). So put the results on top of the latest main.
+      # A rebuild already running would have its push refused, so let it finish first.
+      - name: Commit the results
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          for wait in $(seq 30); do
+            BUSY=$(gh run list --workflow rebuild-shop-data.yml --limit 5 --json status --jq '[.[] | select(.status != "completed")] | length')
+            [ "$BUSY" = "0" ] && break
+            sleep 20
+          done
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          TAG=$(grep -oE 'js/tap-link-status\.js\?v=[A-Za-z0-9]+' index.html)
+          test -n "$TAG"
+          cp js/tap-link-status.js data/shop/tap-link-report.csv "$RUNNER_TEMP/"
+          for attempt in 1 2 3; do
+            git fetch origin main
+            git reset --hard origin/main
+            cp "$RUNNER_TEMP/tap-link-status.js" js/tap-link-status.js
+            cp "$RUNNER_TEMP/tap-link-report.csv" data/shop/tap-link-report.csv
+            sed -i -E "s#js/tap-link-status\.js\?v=[A-Za-z0-9]+#$TAG#" index.html
+            git add js/tap-link-status.js data/shop/tap-link-report.csv index.html
+            git commit -m "Daily TAP link check"
+            git push origin HEAD:main && exit 0
+            sleep 10
+          done
+          exit 1

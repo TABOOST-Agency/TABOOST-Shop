@@ -166,12 +166,12 @@
   }
   // Angles match Kyra's genie-scripts.md (no Unboxing). 'balanced' === her "Generic".
   var ANGLES = [
-    { id: 'balanced', label: '⚖️ Basic', fn: angleBalanced },
-    { id: 'storytime', label: '🎬 Storytime', fn: angleStorytime },
-    { id: 'educational', label: '🎓 Educational', fn: angleEducational },
-    { id: 'beforeafter', label: '🔄 Before & After', fn: angleBeforeAfter },
-    { id: 'demo', label: '🎥 Product Demo', fn: angleProductDemo },
-    { id: 'skit', label: '😂 Skit/Comedy', fn: angleSkit }
+    { id: 'balanced', label: 'Basic', fn: angleBalanced },
+    { id: 'storytime', label: 'Storytime', fn: angleStorytime },
+    { id: 'educational', label: 'Educational', fn: angleEducational },
+    { id: 'beforeafter', label: 'Before & After', fn: angleBeforeAfter },
+    { id: 'demo', label: 'Product Demo', fn: angleProductDemo },
+    { id: 'skit', label: 'Skit/Comedy', fn: angleSkit }
   ];
 
   // Granular product category -> Kyra script bucket (window.GENIE_SCRIPTS keys).
@@ -223,7 +223,7 @@
     ];
   }
   function scriptToText(item, blocks) {
-    var out = '🧞‍♀️ TABOOST Genie script — ' + shortName(item.name) + '\n';
+    var out = 'TABOOST Genie script — ' + shortName(item.name) + '\n';
     blocks.forEach(function (bl) {
       out += '\n' + bl.title + ' (' + bl.hint + ')\n';
       bl.bullets.forEach(function (x) { out += '• ' + x + '\n'; });
@@ -248,10 +248,9 @@
 
   function buildChrome() {
     // floating button
-    fab = el('button', 'genie-fab pulsing');
+    fab = el('button', 'genie-fab');
     fab.setAttribute('aria-label', 'Ask the TABOOST Genie');
-    fab.innerHTML = '<img src="' + GENIE_IMG + '" alt="Genie">' +
-      '<span class="genie-fab-spark">✨</span>' +
+    fab.innerHTML = '<img src="' + GENIE_IMG + '" alt="">' +
       '<span class="genie-fab-label">Ask the Genie</span>';
     fab.addEventListener('click', togglePanel);
     document.body.appendChild(fab);
@@ -266,8 +265,8 @@
       '</div>' +
       '<div class="genie-body" id="genie-body"></div>' +
       '<div class="genie-foot">' +
-        '<button class="genie-quick" data-view="menu">🏠 Menu</button>' +
-        '<button class="genie-quick" data-view="faq">❓ How it works</button>' +
+        '<button class="genie-quick" data-view="menu">Menu</button>' +
+        '<button class="genie-quick" data-view="faq">How it works</button>' +
       '</div>';
     document.body.appendChild(panel);
     panelBody = panel.querySelector('#genie-body');
@@ -283,8 +282,6 @@
 
   function openPanel() {
     panel.classList.add('open');
-    fab.classList.remove('pulsing');
-    var st = loadState(); st.hasGreeted = true; saveState(st);
   }
   function closePanel() { panel.classList.remove('open'); }
   function togglePanel() {
@@ -314,7 +311,7 @@
   function choiceRow(choices) {
     var wrap = el('div', 'genie-choices');
     choices.forEach(function (ch) {
-      var b = el('button', 'genie-choice', '<span class="genie-choice-emoji">' + ch.emoji + '</span><span>' + esc(ch.label) + '</span>');
+      var b = el('button', 'genie-choice', esc(ch.label));
       b.addEventListener('click', ch.onClick);
       wrap.appendChild(b);
     });
@@ -322,11 +319,11 @@
   }
 
   function viewGreeter() {
-    addMsg("Hey! I'm the <b>TABOOST Genie</b>. 🧞‍♀️");
+    addMsg("Hey! I'm the <b>TABOOST Genie</b>.");
     addMsg("I help TikTok creators find hot products <b>and</b> know exactly what to say to sell them. What describes you?");
     choiceRow([
-      { emoji: '🌱', label: "I'm new to TikTok Shop", onClick: function () { setSegment('new'); render('orient', 0); } },
-      { emoji: '🔥', label: 'I already create on TikTok', onClick: function () { setSegment('experienced'); render('niche'); } }
+      { label: "I'm new to TikTok Shop", onClick: function () { setSegment('new'); render('orient', 0); } },
+      { label: 'I already create on TikTok', onClick: function () { setSegment('experienced'); render('niche'); } }
     ]);
   }
   function setSegment(seg) { var st = loadState(); st.segment = seg; st.firstVisitTs = st.firstVisitTs || Date.now(); saveState(st); }
@@ -334,7 +331,7 @@
   var ORIENT = [
     { t: "Quick version: <b>TikTok Shop affiliate</b> = you post a video, tag a product, and earn commission on every sale through your link. No inventory, no shipping. You just create." },
     { t: "Why come through <b>TABOOST</b> instead of TikTok direct? We broker <b>higher commission rates</b> with brands than the open rates — so the same video pays you more. Same products, better cut." },
-    { t: "Your first move: browse the products below, tap one, and hit <b>🧞‍♀️ Genie Script</b> — I'll hand you the exact talking points to film. Pick something you'd actually use." }
+    { t: "Your first move: browse the products below, tap one, and hit <b>Genie script</b> — I'll hand you the exact talking points to film. Pick something you'd actually use." }
   ];
   function viewOrient(step) {
     step = Math.max(0, Math.min(ORIENT.length - 1, step));
@@ -347,7 +344,7 @@
     if (step < ORIENT.length - 1) {
       var next = el('button', 'genie-btn', 'Next →'); next.addEventListener('click', function () { render('orient', step + 1); }); actions.appendChild(next);
     } else {
-      var done = el('button', 'genie-btn green', "Let's browse 👇"); done.addEventListener('click', function () { closePanel(); window.scrollTo({ top: Math.max(0, (document.getElementById('featured-section') || document.body).offsetTop - 80), behavior: 'smooth' }); }); actions.appendChild(done);
+      var done = el('button', 'genie-btn green', "Let's browse"); done.addEventListener('click', function () { closePanel(); }); actions.appendChild(done);
       var su = el('button', 'genie-btn secondary', 'Sign up'); su.addEventListener('click', function () { window.location.href = 'shop-signup.html'; }); actions.appendChild(su);
     }
     panelBody.appendChild(actions);
@@ -374,9 +371,6 @@
     var input = document.getElementById('main-search');
     var trigger = document.getElementById('search-trigger');
     if (input && trigger) { input.value = niche; trigger.click(); }
-    // handleSearch runs synchronously on click, so results are now rendered — bring them into view
-    var results = document.getElementById('search-results-container');
-    if (results) window.scrollTo({ top: Math.max(0, results.offsetTop - 80), behavior: 'smooth' });
   }
 
   // ---------- two-step product finder (main category → data subcategory) ----------
@@ -407,7 +401,7 @@
     var have = distinctCats();
     var chips = el('div', 'genie-chips');
     // Match the top-bar pills: Priority Campaigns + High Commission first (no subcategory step)
-    var pc = el('button', 'genie-chip', '🎯 Priority Campaigns');
+    var pc = el('button', 'genie-chip', 'Priority Campaigns');
     pc.addEventListener('click', function () {
       closePanel();
       // Call the exact same handler the homepage Priority Campaigns pill uses (clearSearch + scroll)
@@ -447,20 +441,21 @@
   }
 
   function viewMenu() {
-    var hi = isLoggedIn() ? 'Welcome back! 👋' : 'What can I help with?';
+    var hi = isLoggedIn() ? 'Welcome back!' : 'What can I help with?';
     addMsg(hi);
     choiceRow([
-      { emoji: '🛍️', label: 'Find a product to promote', onClick: function () { render('findcat'); } },
-      { emoji: '❓', label: 'How does TABOOST work?', onClick: function () { render('faq'); } },
-      { emoji: '🚀', label: 'Join TABOOST', onClick: function () { window.open('https://www.taboost.me/join', '_blank'); } }
+      { label: 'Find a product to promote', onClick: function () { render('findcat'); } },
+      { label: 'Saved scripts', onClick: function () { render('saved'); } },
+      { label: 'How does TABOOST work?', onClick: function () { render('faq'); } },
+      { label: 'Join TABOOST', onClick: function () { window.open('https://www.taboost.me/join', '_blank'); } }
     ]);
-    addMsg("Tip: tap any product and hit <b>🧞‍♀️ Genie Script</b> for ready-to-film talking points. ✨");
+    addMsg("Tip: tap any product and hit <b>Genie script</b> for ready-to-film talking points.");
   }
 
   function viewSaved() {
     var arr = loadSaved();
-    if (!arr.length) { addMsg("No saved scripts yet. When you generate a script and tap <b>Open in TikTok</b>, I'll offer to save it for filming."); return; }
-    addMsg("Your saved scripts 📁");
+    if (!arr.length) { addMsg("No saved scripts yet. When you generate a script and tap <b>Add in TikTok</b>, I'll offer to save it for filming."); return; }
+    addMsg("Your saved scripts");
     arr.forEach(function (entry) {
       var card = el('div', 'genie-msg', '<b>' + esc(entry.name) + '</b><br><span style="color:var(--genie-text-dim);font-size:12px;">' + esc(entry.angleLabel || '') + ' · ' + new Date(entry.ts).toLocaleDateString() + '</span>');
       var act = el('div', 'genie-actions');
@@ -482,18 +477,14 @@
   }
 
   // ---------- product pop-up: Genie Script section ----------
-  function mountScriptSection() {
-    var bar = document.getElementById('action-bar');
-    if (!bar || document.getElementById('genie-script-mount')) return;
-    var wrap = el('div');
-    wrap.id = 'genie-script-mount';
-    wrap.innerHTML =
-      '<hr class="genie-script-divider">' +
-      '<div class="genie-script-trigger">' +
-        '<span class="genie-script-pill"><img src="' + GENIE_IMG + '" alt="" class="genie-script-pill-icon">Genie Script<span class="genie-script-pill-sparkle">✨</span></span>' +
-      '</div>' +
-      '<div class="genie-script-content" id="genie-script-content"></div>';
-    bar.appendChild(wrap);
+  function setScriptOpen(open) {
+    var box = document.getElementById('genie-script-content');
+    var btn = document.getElementById('genie-script-toggle');
+    if (!box || !btn) return;
+    box.classList.toggle('expanded', open);
+    btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    btn.textContent = open ? 'Hide script' : 'Genie script';
+    if (open && !lastBlocks) renderScript();
   }
 
   function renderScript() {
@@ -513,9 +504,9 @@
       html += '</div>';
     });
     html += '<div class="genie-script-actions">' +
-      '<button class="genie-copy" id="genie-copy">📋 Copy Script</button>' +
-      '<button id="genie-shuffle">🔀 Shuffle lines</button>' +
-      '<button id="genie-regen">🎭 Different angle</button>' +
+      '<button class="genie-copy" id="genie-copy">Copy Script</button>' +
+      '<button id="genie-shuffle">Shuffle lines</button>' +
+      '<button id="genie-regen">Different angle</button>' +
       '</div>';
     box.innerHTML = html;
     box.querySelectorAll('.genie-angle').forEach(function (b) {
@@ -535,7 +526,7 @@
   }
 
   function copyText(text, btn) {
-    function ok() { if (btn) { btn.classList.add('copied'); var t = btn.textContent; btn.textContent = '✓ Copied'; setTimeout(function () { btn.classList.remove('copied'); btn.textContent = t; }, 1600); } }
+    function ok() { if (btn) { btn.classList.add('copied'); var t = btn.textContent; btn.textContent = 'Copied'; setTimeout(function () { btn.classList.remove('copied'); btn.textContent = t; }, 1600); } }
     if (navigator.clipboard && navigator.clipboard.writeText) {
       navigator.clipboard.writeText(text).then(ok, function () { fallbackCopy(text); ok(); });
     } else { fallbackCopy(text); ok(); }
@@ -556,13 +547,10 @@
       currentProduct = findProduct(id);
       currentAngle = 'balanced';
       lastBlocks = null;
-      mountScriptSection();
-      var box = document.getElementById('genie-script-content');
-      if (box) { box.classList.add('expanded'); renderScript(); }
+      setScriptOpen(false);
     },
     onProductCleared: function () {
-      var box = document.getElementById('genie-script-content');
-      if (box) { box.classList.remove('expanded'); }
+      setScriptOpen(false);
     },
     onLaunch: function () {
       // If they generated a script, offer to save it for filming.
@@ -583,7 +571,7 @@
     toast.querySelector('#genie-save-yes').addEventListener('click', function () {
       var lbl = (ANGLES.filter(function (a) { return a.id === currentAngle; })[0] || ANGLES[0]).label;
       pushSaved({ name: shortName(item.name), angleLabel: lbl, text: scriptToText(item, blocks), ts: Date.now(), link: item.link || '' });
-      toast.querySelector('.genie-toast-body').textContent = 'Saved! Find it under 📁 Saved scripts.';
+      toast.querySelector('.genie-toast-body').textContent = 'Saved! Find it in the Genie menu under Saved scripts.';
       toast.querySelector('.genie-toast-actions').innerHTML = '';
       setTimeout(hide, 1800);
     });
@@ -591,43 +579,25 @@
     setTimeout(hide, 8000);
   }
 
-  // ---------- greeter auto-open ----------
-  function maybeGreet() {
-    var st = loadState();
-    if (st.hasGreeted || st.segment || isLoggedIn()) return;
-    setTimeout(function () {
-      if (panel.classList.contains('open')) return;
-      openPanel();
-      render('greeter');
-    }, 2500);
-  }
-
-  // ---------- freshness: read "Generated:" date from product-data.js header ----------
+  // ---------- catalog date, from the "Generated:" header of the loaded product file ----------
   function showFreshness() {
-    if (!window.fetch) return;
-    fetch('js/product-data.js').then(function (r) {
-      // Read only the first chunk (the header comment) — avoid pulling the whole 3.9MB file.
-      if (r.body && r.body.getReader) {
-        var reader = r.body.getReader();
-        return reader.read().then(function (res) {
-          try { reader.cancel(); } catch (e) {}
-          return new TextDecoder().decode(res.value || new Uint8Array());
-        });
-      }
-      return r.text();
+    var out = document.getElementById('catalog-date');
+    var src = document.querySelector('script[src*="product-data-midmonth.js"]');
+    if (!out || !src || !window.fetch) return;
+    fetch(src.src, { cache: 'force-cache' }).then(function (r) {
+      // Read only the first chunk (the header comment), not the whole file.
+      if (!r.body || !r.body.getReader) return '';
+      var reader = r.body.getReader();
+      return reader.read().then(function (res) {
+        reader.cancel().catch(function () {});
+        return new TextDecoder().decode((res.value || new Uint8Array()).subarray(0, 2000));
+      });
     }).then(function (t) {
-      if (!t) return;
       var m = t.match(/Generated:\s*(\d{4})-(\d{2})-(\d{2})/);
       if (!m) return;
-      var total = (t.match(/Total Products:\s*([0-9,]+)/) || [])[1];
       var months = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
-      var label = months[parseInt(m[2], 10) - 1] + ' ' + parseInt(m[3], 10) + ', ' + m[1];
-      var badge = el('div', 'genie-fresh-badge');
-      badge.innerHTML = '<span class="dot"></span><span>Catalog refreshed ' + label + (total ? (' · ' + total + ' products') : '') + '</span>';
-      var anchor = document.getElementById('featured-section') || document.querySelector('.product-grid');
-      if (anchor && anchor.parentNode && !document.querySelector('.genie-fresh-badge')) {
-        anchor.parentNode.insertBefore(badge, anchor);
-      }
+      out.textContent = 'Products updated ' + months[m[2] - 1] + ' ' + Number(m[3]) + ', ' + m[1] +
+        ' · ' + (window.PRODUCT_DATA || []).length.toLocaleString('en-US') + ' available';
     }).catch(function () {});
   }
 
@@ -635,7 +605,10 @@
   function init() {
     buildChrome();
     showFreshness();
-    maybeGreet();
+    var toggle = document.getElementById('genie-script-toggle');
+    if (toggle) toggle.addEventListener('click', function () {
+      setScriptOpen(toggle.getAttribute('aria-expanded') !== 'true');
+    });
   }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init);
   else init();
