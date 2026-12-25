@@ -294,6 +294,7 @@
 
   // Bring the top of the view under the search box. The logo row stays scrolled away if it was.
   function toListTop() {
+    if (current && current.home) { window.scrollTo(0, 0); return; }
     const top = document.querySelector('.site-head').offsetHeight;
     if (window.scrollY > top) window.scrollTo(0, top);
   }
