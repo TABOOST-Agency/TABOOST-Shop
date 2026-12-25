@@ -538,6 +538,8 @@
 
   // ---------- public hooks (called from index.html) ----------
   window.Genie = {
+    toggle: togglePanel,
+    close: closePanel,
     open: function () {
       openPanel();
       var st = loadState();
@@ -593,10 +595,10 @@
         return new TextDecoder().decode((res.value || new Uint8Array()).subarray(0, 2000));
       });
     }).then(function (t) {
-      var m = t.match(/Generated:\s*(\d{4})-(\d{2})-(\d{2})/);
-      if (!m) return;
-      var months = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
-      out.textContent = 'Products updated ' + months[m[2] - 1] + ' ' + Number(m[3]) + ', ' + m[1] +
+      var m = t.match(/Generated:\s*([\dT:.Z-]+)/);
+      var made = m && new Date(m[1]);
+      if (!made || isNaN(made)) return;
+      out.textContent = 'Products updated ' + made.toLocaleDateString('en-US', { month: 'short', day: 'numeric', year: 'numeric' }) +
         ' · ' + (window.PRODUCT_DATA || []).length.toLocaleString('en-US') + ' available';
     }).catch(function () {});
   }

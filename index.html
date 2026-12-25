@@ -6,7 +6,7 @@
     <meta name="robots" content="noindex, nofollow">
     <title>TABOOST Shop: higher TikTok Shop commissions</title>
     <meta name="description" content="TikTok Shop products with commission rates TABOOST negotiated with the brands. Find one and add it to your showcase.">
-    <meta name="theme-color" content="#0b0b0c">
+    <meta name="theme-color" content="#ff0050">
 
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://shop.taboost.me/">
@@ -17,54 +17,78 @@
     <meta name="twitter:card" content="summary">
 
     <link rel="icon" type="image/jpeg" href="images/taboost-genie.jpg">
-    <link rel="stylesheet" href="css/shop.css?v=20261224">
-    <link rel="stylesheet" href="css/genie.css?v=20261224">
+    <link rel="preload" href="fonts/anton-latin.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="css/shop.css?v=20261224d">
+    <link rel="stylesheet" href="css/genie.css?v=20261224d">
 </head>
 <body>
-    <div class="wrap">
-        <header class="site-head">
-            <a href="./" class="logo">
-                <img src="images/genie-icon.png" alt="" width="34" height="34">
-                <span>TABOOST</span>
-            </a>
+  <div id="page">
+    <header class="site-head">
+        <div class="wrap">
+            <a href="./" class="logo" aria-label="TABOOST Shop home"><img src="images/taboost-logo-black.png" alt="TABOOST"><span>Shop</span></a>
             <nav class="site-nav">
                 <a href="shop-signup.html" id="nav-signup-link">Sign Up</a>
-                <a href="shop-login.html" id="nav-login-link" class="btn">Login</a>
+                <a href="shop-login.html" id="nav-login-link" class="nav-btn">Login</a>
             </nav>
-        </header>
-
-        <section class="intro">
-            <h1>Higher commission on TikTok Shop products</h1>
-            <p>TABOOST negotiates the rates with the brands. Pick a product and add it to your showcase.</p>
-        </section>
-    </div>
+        </div>
+    </header>
 
     <div class="toolbar" id="toolbar">
         <div class="wrap">
             <div class="search" role="search">
                 <input type="search" id="main-search" placeholder="Search products or brands" aria-label="Search products or brands" autocomplete="off" enterkeyhint="search">
-                <button type="button" class="btn btn-red" id="search-trigger">Search</button>
+                <button type="button" id="search-trigger" aria-label="Search"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 21 21"/></svg></button>
             </div>
             <nav class="cats" id="cats" aria-label="Categories"></nav>
         </div>
     </div>
 
+    <section class="hero" id="hero">
+        <div class="wrap">
+            <h1>Get the <em>bigger<svg viewBox="0 0 200 18" preserveAspectRatio="none" aria-hidden="true"><path d="M4 13C52 3 120 2 195 8" fill="none" stroke="currentColor" stroke-width="7" stroke-linecap="round"/></svg></em> cut</h1>
+            <p><span id="hero-count">Many</span> products here pay more than the open rate. Pick one, add it in TikTok, go film it.</p>
+        </div>
+    </section>
+
     <main class="wrap" id="view">
         <p class="notice" id="notice" role="status" hidden></p>
 
-        <section id="featured-section">
-            <div class="section-head">
-                <h2>Campaigns</h2>
-                <a href="#campaigns" id="view-all-campaigns">See all</a>
-            </div>
-            <div class="campaign-row" id="featured-grid"></div>
-        </section>
+        <!-- Home shelves, filled by js/shop-page.js -->
+        <div id="featured-section">
+            <section id="shelf-boost"></section>
+            <section>
+                <div class="section-head">
+                    <h2>Brand <em>campaigns</em></h2>
+                    <a href="#campaigns" id="view-all-campaigns">See all</a>
+                </div>
+                <div class="rail" id="featured-grid"></div>
+            </section>
+            <section id="shelf-sold"></section>
+            <button type="button" class="genie-banner" id="genie-banner">
+                <img src="images/genie-icon.png" alt="" width="84" height="84">
+                <span><strong>Can't pick? Ask the Genie</strong><small>Find a product and get a script to film it.</small></span>
+            </button>
+            <section>
+                <div class="section-head"><h2>Shop by <em>category</em></h2></div>
+                <div class="cat-tiles" id="cat-tiles"></div>
+            </section>
+            <section id="shelf-picks"></section>
+        </div>
 
         <section id="search-results-container">
             <div class="section-head">
                 <h2><span id="search-results-title">All products</span><span class="count" id="results-count" aria-live="polite"></span></h2>
                 <a href="#" id="clear-search" hidden>Show all</a>
             </div>
+            <div class="campaign-link" id="campaign-link" hidden></div>
+            <label class="sort" id="sort-row">Sort by
+                <select id="sort">
+                    <option value="">Featured</option>
+                    <option value="rate">Highest commission</option>
+                    <option value="boost">Most above open rate</option>
+                    <option value="sold">Most sold</option>
+                </select>
+            </label>
             <div class="product-grid" id="search-results-grid"></div>
             <div class="empty" id="no-results" hidden>
                 <p>Try a brand, a product type, or one of the categories above.</p>
@@ -76,41 +100,57 @@
         </section>
     </main>
 
-    <div class="wrap">
-        <footer class="site-foot">
-            <span>© 2026 TABOOST</span>
-            <a href="https://www.taboost.me/join" target="_blank" rel="noopener">Join TABOOST</a>
-            <button id="footer-logout" type="button" hidden>Log out</button>
-            <span id="catalog-date"></span>
-        </footer>
-    </div>
-
-    <!-- Selected product. js/genie.js adds the script section to the end of it. -->
-    <div id="action-bar" class="action-bar" role="region" aria-label="Selected product">
+    <!-- Facts and wording from taboost.me -->
+    <footer class="site-foot">
         <div class="wrap">
-            <div class="action-main">
-                <span id="action-thumb"></span>
-                <div>
-                    <div class="action-name" id="action-count"></div>
-                    <div class="action-est" id="action-est"></div>
-                </div>
-                <div class="action-btns">
-                    <button type="button" class="btn" id="genie-script-toggle" aria-expanded="false" aria-controls="genie-script-content">Genie script</button>
-                    <button type="button" class="btn btn-red" id="launch-btn">Copy link</button>
-                </div>
-                <button type="button" class="action-close" id="action-close" aria-label="Close">×</button>
-            </div>
-            <div class="genie-script-content" id="genie-script-content"></div>
+            <h2>Count the <em>trophies</em></h2>
+            <ul>
+                <li><b>#1</b> in average creator revenue, TikTok Shop</li>
+                <li><b>Top 5</b> in sales in 2024, TikTok Shop</li>
+                <li><b>Top selling</b> live stream, TikTok Shop</li>
+                <li><b>1st</b> agency partner in 2022, TikTok Live and Shop</li>
+            </ul>
+            <a class="join" href="https://www.taboost.me/join" target="_blank" rel="noopener">Join TABOOST</a>
+            <p class="fine"><span>© 2026 TABOOST</span> <span id="catalog-date"></span> <button id="footer-logout" type="button" hidden>Log out</button></p>
         </div>
+    </footer>
+
+    <!-- Phones only -->
+    <nav class="tabbar" aria-label="Main">
+        <a href="#" data-tab="home"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 8h14l1 12H4L5 8Zm4 0V7a3 3 0 0 1 6 0v1"/></svg>Shop</a>
+        <a href="#campaigns" data-tab="campaigns"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h7v7H4zM13 4h7v7h-7zM4 13h7v7H4zM13 13h7v7h-7z"/></svg>Campaigns</a>
+        <button type="button" id="tab-genie"><img src="images/genie-icon.png" alt="" width="26" height="26">Genie</button>
+        <a href="shop-login.html" id="tab-login"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 12a4 4 0 1 0 0-8 4 4 0 0 0 0 8Zm-8 9c0-4 3.5-6 8-6s8 2 8 6"/></svg><span>Login</span></a>
+    </nav>
+  </div>
+
+    <!-- One product. js/genie.js fills the script section at the end of it. -->
+    <div class="backdrop" id="backdrop"></div>
+    <div id="action-bar" class="action-bar" role="dialog" aria-modal="true" aria-labelledby="action-count">
+        <button type="button" class="action-close" id="action-close" aria-label="Close">×</button>
+        <div class="action-main">
+            <span id="action-thumb"></span>
+            <div>
+                <div class="action-rate" id="action-rate"></div>
+                <div class="action-name" id="action-count"></div>
+                <div class="action-facts" id="action-facts"></div>
+                <div class="action-est" id="action-est"></div>
+            </div>
+        </div>
+        <p class="action-where" id="action-where"></p>
+        <a class="add" id="launch-btn" href="#" target="_blank" rel="noopener">Add in TikTok</a>
+        <button type="button" class="btn" id="genie-script-toggle" aria-expanded="false" aria-controls="genie-script-content">Genie script</button>
+        <div class="genie-script-content" id="genie-script-content"></div>
     </div>
+    <div class="toast" id="toast" role="status"></div>
 
     <!-- The ?v= tags on the first two are rewritten by check-tap-links.js and build-dual-products.js -->
     <script src="js/tap-link-status.js?v=4d76af63"></script>
-    <script src="js/product-data-midmonth.js?v=028e3aad"></script>
+    <script src="js/product-data-midmonth.js?v=2a6fe407"></script>
     <script src="js/scoring.js?v=20260625"></script>
     <script src="js/genie-scripts-data.js?v=20260702"></script>
-    <script src="js/shop-page.js?v=20261224"></script>
-    <script src="js/genie.js?v=20261224"></script>
+    <script src="js/shop-page.js?v=20261224d"></script>
+    <script src="js/genie.js?v=20261224d"></script>
 
     <!-- Nav: reflect signed-in state (Login -> Your Dashboard, Sign Up -> Log Out) -->
     <script type="module">
@@ -130,6 +170,7 @@
         const auth = getAuth(initializeApp(firebaseConfig));
         const signupLink = document.getElementById('nav-signup-link');
         const loginLink = document.getElementById('nav-login-link');
+        const tabLogin = document.getElementById('tab-login');
         const footerLogout = document.getElementById('footer-logout');
 
         const doLogout = (e) => {
@@ -141,6 +182,8 @@
             if (user) {
                 loginLink.textContent = 'Dashboard';
                 loginLink.href = 'shop-dashboard.html';
+                tabLogin.lastElementChild.textContent = 'Dashboard';
+                tabLogin.href = 'shop-dashboard.html';
 
                 // Log Out lives at the bottom of the page (footer), like Live — hide the header link
                 signupLink.style.display = 'none';
@@ -153,6 +196,8 @@
             } else {
                 loginLink.textContent = 'Login';
                 loginLink.href = 'shop-login.html';
+                tabLogin.lastElementChild.textContent = 'Login';
+                tabLogin.href = 'shop-login.html';
 
                 signupLink.textContent = 'Sign Up';
                 signupLink.href = 'shop-signup.html';

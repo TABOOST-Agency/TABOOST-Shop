@@ -29,6 +29,13 @@
   const items = (window.PRODUCT_DATA || []).filter(hasLiveLink);
 
   const rateOf = p => parseFloat(String(p.commission || '0').split('\n')[0]) || 0;
+  // Open-collab rate anyone gets without TABOOST. A range ("15%-18%") counts as its top.
+  const openOf = p => Math.max(0, ...(String(p.vsText || '').match(/[\d.]+(?=%)/g) || []).map(Number));
+  const boostOf = p => openOf(p) ? rateOf(p) - openOf(p) : 0;
+  const soldOf = p => parseInt(String(p.sold || '0').replace(/\D/g, ''), 10) || 0;
+  // Most TAP links open a brand's whole list in TikTok, so many products share one link.
+  const onLink = {};
+  items.forEach(p => { onLink[p.link] = (onLink[p.link] || 0) + 1; });
   const inCampaign = {};
   items.forEach(p => (p.campaignIds || []).forEach(cid => (inCampaign[cid] = inCampaign[cid] || []).push(p)));
   const campaigns = everyCampaign.filter(c => inCampaign[c.id])
@@ -60,6 +67,23 @@
     return Object.keys(tiers).map(Number).sort((a, b) => b - a).flatMap(s => shuffle(tiers[s]));
   }
 
+  // ---------- shelves: also reachable as #q=<key> ----------
+  const by = f => (a, b) => f(b) - f(a);
+  const COLLECTIONS = {
+    'biggest boost': { title: 'Biggest boost', list: () => items.filter(p => boostOf(p) > 0).sort(by(boostOf)) },
+    'best sellers': { title: 'Best sellers', list: () => items.filter(soldOf).sort(by(soldOf)) },
+    'top picks': { title: 'Top picks', list: () => scoreTierShuffle(items.filter(p => (p.score || 0) >= 5)) }
+  };
+  // A shelf shows at most two products per shop, so one brand can't fill it.
+  function varied(list, n) {
+    const seen = {}, out = [];
+    for (const p of list) {
+      if ((seen[p.creator] = (seen[p.creator] || 0) + 1) <= 2) out.push(p);
+      if (out.length === n) break;
+    }
+    return out;
+  }
+
   // ---------- search ----------
   function search(query) {
     if (query === 'high commission') {
@@ -68,6 +92,7 @@
         list: items.filter(p => rateOf(p) >= 15).sort((a, b) => rateOf(b) - rateOf(a))
       };
     }
+    if (COLLECTIONS[query]) return { title: COLLECTIONS[query].title, list: COLLECTIONS[query].list() };
     if (categoryNames[query]) {
       return { title: categoryNames[query], list: scoreTierShuffle(items.filter(p => (p.category || '').toLowerCase() === query)) };
     }
@@ -101,6 +126,11 @@
   }
 
   // ---------- html ----------
+  const isPhone = /Android|iPhone|iPad|iPod/i.test(navigator.userAgent) ||
+    (/Macintosh/.test(navigator.userAgent) && navigator.maxTouchPoints > 1);
+  // On a phone a TAP link opens the TikTok app. On a computer it goes nowhere, so copy it.
+  const addLabel = isPhone ? 'Add in TikTok' : 'Copy TAP link';
+
   function esc(t) { return String(t == null ? '' : t).replace(/[&<>"]/g, m => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[m]); }
   const plural = (n, word) => n.toLocaleString('en-US') + ' ' + word + (n === 1 ? '' : 's');
 
@@ -129,29 +159,42 @@
     return (p.campaignIds || []).some(cid => startMonth[cid] === now);
   }
 
+  // The sheet has a few rates cut short, like "14.", so a dot with nothing after it is dropped.
+  const rateText = p => { const r = String(p.commission || '0%').split('\n')[0].trim().replace(/\.(?=%?$)/, ''); return r.includes('%') ? r : r + '%'; };
+  const openText = p => String(p.vsText || '').replace(/^vs\.?\s*open collab\s*/i, '').trim();
+  const addLink = p => '<a class="add" href="' + esc(p.link) + '" target="_blank" rel="noopener" data-add="' + esc(p.id) + '" aria-label="' +
+    addLabel + ': ' + esc(p.name) + '">' + addLabel + '</a>';
+
   function productCard(p) {
-    let rate = String(p.commission || '0%').split('\n')[0].trim();
-    if (!rate.includes('%')) rate += '%';
-    const open = String(p.vsText || '').replace(/^vs\.?\s*/i, '').trim();
     const tag = (p.score || 0) >= 5 ? 'Top pick' : isNewThisMonth(p) ? 'New drop' : '';
-    const sold = String(p.sold || '0');
-    const picked = p.id === selectedId;
-    return '<button type="button" class="product' + (picked ? ' selected' : '') + '" data-id="' + esc(p.id) + '" aria-pressed="' + picked + '">' +
-      thumb(p.image, p.category || 'No photo', 500, true) +
+    const sold = soldOf(p), open = openText(p);
+    return '<article class="product"><button type="button" class="look" data-id="' + esc(p.id) + '">' +
+      '<span class="photo">' + thumb(p.image, p.category || 'No photo', 500, true) +
       (tag ? '<span class="tag">' + tag + '</span>' : '') +
-      '<span class="rate">' + esc(rate) + '<small>commission</small></span>' +
-      '<span class="open">' + esc(open.charAt(0).toUpperCase() + open.slice(1)) + '</span>' +
+      '<span class="rate">' + esc(rateText(p)) + '</span></span>' +
+      '<span class="open">' + (open ? 'Open rate ' + esc(open) : 'Commission') + '</span>' +
       '<span class="name">' + esc(p.name) + '</span>' +
-      '<span class="meta"><b>' + esc(p.price) + '</b>' + (sold !== '0' ? '<span>' + esc(sold) + ' sold</span>' : '') + '</span>' +
-      '</button>';
+      '<span class="meta"><b>' + esc(p.price) + '</b>' + (sold ? '<span>' + short(sold) + ' sold</span>' : '') + '</span>' +
+      '</button>' + addLink(p) + '</article>';
   }
+  const short = n => n >= 1e6 ? (Math.floor(n / 1e5) / 10) + 'M' : n >= 1e4 ? Math.floor(n / 1e3) + 'K' : n.toLocaleString('en-US');
 
   function campaignCard(c) {
     const best = Math.max.apply(null, inCampaign[c.id].map(rateOf));
-    return '<a class="campaign" href="#c=' + encodeURIComponent(c.id) + '">' +
-      thumb(c.image, '', 200, true) +
-      '<span><strong>' + esc(c.name) + '</strong><small>' + plural(c.productCount, 'product') +
-      (best ? ', up to ' + best + '%' : '') + '</small></span></a>';
+    return '<a class="campaign" href="#c=' + encodeURIComponent(c.id) + '">' + thumb(c.image, '', 500, true) +
+      '<strong>' + esc(c.name) + '</strong><small>' + plural(c.productCount, 'product') + '</small>' +
+      (best ? '<span class="upto">Up to <b>' + best + '%</b></span>' : '') + '</a>';
+  }
+
+  // One tap for a whole campaign: its TAP link opens the brand's list in TikTok.
+  function campaignLink(c) {
+    const count = {};
+    inCampaign[c.id].forEach(p => { count[p.link] = (count[p.link] || 0) + 1; });
+    const link = Object.keys(count).sort((a, b) => count[b] - count[a])[0];
+    if (count[link] < 2) return '';
+    return '<a class="add" href="' + esc(link) + '" target="_blank" rel="noopener" data-add="">' +
+      (isPhone ? 'Open the list in TikTok' : 'Copy the list link') + '</a>' +
+      '<p>One link for ' + count[link] + ' of the products here. Add the ones you want to film.</p>';
   }
 
   // ---------- views ----------
@@ -159,8 +202,9 @@
   const grid = $('search-results-grid');
   let list = [];            // products in the current view, in display order
   let shown = 0;
+  let current = null;       // the view on screen
   let typed = false;        // current view came from typing in the search box
-  const kept = new Map();   // address -> built view, so Back returns to the same order
+  const kept = new Map();   // history entry -> built view, so Back returns to the same order
 
   const campaignOrder = shuffle(campaigns.filter(c => c.featured)).concat(shuffle(campaigns.filter(c => !c.featured)));
 
@@ -180,7 +224,7 @@
     if (view.type === 'campaigns') return { title: 'Campaigns', list: [], campaigns: campaignOrder };
     if (view.type === 'campaign') {
       const c = campaigns.find(x => x.id === view.id);
-      if (c) return { title: c.name, list: scoreTierShuffle(inCampaign[c.id]) };
+      if (c) return { title: c.name, list: scoreTierShuffle(inCampaign[c.id]), campaign: c };
       const gone = everyCampaign.find(x => x.id === view.id);
       return Object.assign(home(), { notice: (gone ? gone.name + ' is' : 'That campaign is') + ' not available right now. Here is everything you can add today.' });
     }
@@ -192,30 +236,45 @@
     return { title: 'All products', list: homeList, home: true };
   }
 
+  const SORTS = { rate: rateOf, boost: boostOf, sold: soldOf };
+  const sorted = v => SORTS[v.sort] ? v.list.slice().sort(by(SORTS[v.sort])) : v.list;
+
+  function drawGrid() {
+    grid.innerHTML = list.slice(0, shown).map(productCard).join('');
+    $('load-more-container').hidden = shown >= list.length;
+  }
+
   function show(opts) {
     opts = opts || {};
     const view = readAddress();
-    const key = location.hash;
-    const v = (opts.back && kept.get(key)) || build(view);
-    kept.set(key, v);
+    const v = (opts.back && kept.get(entry)) || build(view);
+    if (opts.sort) v.sort = opts.sort;
+    kept.set(entry, v);
 
     clearSelection();
-    list = v.list;
+    current = v;
+    list = sorted(v);
     shown = Math.min(Math.max(opts.shown || 0, PER_PAGE), list.length);
 
     $('notice').hidden = !v.notice;
     $('notice').textContent = v.notice || '';
-    $('featured-section').hidden = !v.home || !campaigns.length;
+    $('featured-section').hidden = !v.home;
+    $('hero').hidden = !v.home;
+    document.body.classList.toggle('at-home', !!v.home);
+    $('campaign-link').innerHTML = v.campaign ? campaignLink(v.campaign) : '';
+    $('campaign-link').hidden = !$('campaign-link').innerHTML;
+    $('sort-row').hidden = v.list.length < 2;
+    $('sort').value = v.sort || '';
     $('search-results-title').textContent = v.title;
     $('results-count').textContent = v.campaigns ? plural(v.campaigns.length, 'campaign') : list.length ? plural(list.length, 'product') : '';
     $('clear-search').hidden = !!v.home;
     grid.className = v.campaigns ? 'campaign-grid' : 'product-grid';
-    grid.innerHTML = v.campaigns ? v.campaigns.map(campaignCard).join('') : list.slice(0, shown).map(productCard).join('');
+    drawGrid();
+    if (v.campaigns) grid.innerHTML = v.campaigns.map(campaignCard).join('');
     $('no-results').hidden = !!(list.length || v.campaigns);
-    $('load-more-container').hidden = shown >= list.length;
 
     if (!typed) {
-      const plain = view.type === 'search' && !categoryNames[view.q] && view.q !== 'high commission';
+      const plain = view.type === 'search' && !categoryNames[view.q] && !COLLECTIONS[view.q] && view.q !== 'high commission';
       input.value = plain ? view.q : '';
     }
     let active = null;
@@ -226,23 +285,41 @@
       a.classList.toggle('active', on);
       if (on) { a.setAttribute('aria-current', 'page'); active = a; } else a.removeAttribute('aria-current');
     });
+    document.querySelectorAll('.tabbar [data-tab]').forEach(a => {
+      const on = a.dataset.tab === (v.home ? 'home' : /^campaign/.test(view.type) ? 'campaigns' : '');
+      if (on) a.setAttribute('aria-current', 'page'); else a.removeAttribute('aria-current');
+    });
     if (active) { const row = active.parentElement; row.scrollLeft = active.offsetLeft - (row.clientWidth - active.offsetWidth) / 2; }
   }
 
-  // Bring the top of the list under the search box, but never scroll down past the intro.
+  // Bring the top of the view under the search box. The logo row stays scrolled away if it was.
   function toListTop() {
-    const top = $('view').offsetTop - $('toolbar').offsetHeight;
+    const top = document.querySelector('.site-head').offsetHeight;
     if (window.scrollY > top) window.scrollTo(0, top);
   }
 
-  function remember() { history.replaceState({ y: window.scrollY, shown: shown }, '', location.href); }
+  // Where the creator was in each history entry. Kept for the visit, because phones often
+  // drop this page while the creator is over in TikTok and reload it on the way back.
+  let entry = '', places = {};
+  try { places = JSON.parse(sessionStorage.getItem('shop_places')) || {}; } catch (e) { /* start fresh */ }
+  const newEntry = () => { entry = Date.now().toString(36) + Math.random().toString(36).slice(2, 6); return { id: entry }; };
+  function remember() {
+    if (!current) return;
+    places[entry] = { y: Math.round(window.scrollY), shown: shown, sort: current.sort };
+    try { sessionStorage.setItem('shop_places', JSON.stringify(places)); } catch (e) { /* private mode */ }
+  }
+  function restore() {
+    const at = places[entry] || {};
+    show({ back: true, shown: at.shown, sort: at.sort });
+    if (at.y != null) window.scrollTo(0, at.y); else toListTop();
+  }
 
   function go(hash, opts) {
     opts = opts || {};
     const url = hash || location.pathname + location.search;
     typed = !!opts.typed;
-    if (opts.replace || location.hash === hash) history.replaceState(null, '', url);
-    else { remember(); history.pushState(null, '', url); }
+    if (opts.replace || location.hash === hash) history.replaceState(newEntry(), '', url);
+    else { remember(); history.pushState(newEntry(), '', url); }
     show();
     toListTop();
   }
@@ -256,52 +333,50 @@
     go('#q=' + encodeURIComponent(q), { typed: fromTyping, replace: wasTyping });
   }
 
-  // ---------- selection ----------
-  let selectedId = null;
-  const isPhone = /Android|iPhone|iPad|iPod/i.test(navigator.userAgent) ||
-    (/Macintosh/.test(navigator.userAgent) && navigator.maxTouchPoints > 1);
+  // ---------- one product ----------
+  let selectedId = null, openedFrom = null;
   const launchBtn = $('launch-btn');
-  // On a phone the link opens the TikTok app. On a computer it goes nowhere, so copy it.
-  const launchLabel = isPhone ? 'Add in TikTok' : 'Copy link';
-  launchBtn.textContent = launchLabel;
   let copiedTimer = null;
 
   function clearSelection() {
     clearTimeout(copiedTimer);
-    launchBtn.textContent = launchLabel;
     if (!selectedId) return;
     selectedId = null;
-    const card = grid.querySelector('.product.selected');
-    if (card && $('action-bar').contains(document.activeElement)) card.focus({ preventScroll: true });
-    grid.querySelectorAll('.product.selected').forEach(el => { el.classList.remove('selected'); el.setAttribute('aria-pressed', 'false'); });
+    $('page').inert = false;
     $('action-bar').classList.remove('visible');
-    document.body.classList.remove('bar-open');
+    document.body.classList.remove('sheet-open');
+    if (openedFrom) openedFrom.focus({ preventScroll: true });
+    openedFrom = null;
     if (window.Genie) window.Genie.onProductCleared();
   }
 
-  // byKeyboard: the bar is after the whole grid, so move focus there and back on close.
-  function select(card, byKeyboard) {
+  function select(card) {
     const p = byId.get(card.dataset.id);
     if (!p) return;
     if (window.CreatorScore) window.CreatorScore.trackCategory(p.category);
-    const again = selectedId === p.id;
-    clearSelection();
-    if (again) return;
-
     selectedId = p.id;
-    card.classList.add('selected');
-    card.setAttribute('aria-pressed', 'true');
+    openedFrom = card;
     const price = parseFloat(String(p.price || '').replace(/[^0-9.]/g, '')) || 0;
     const tenSales = price * (rateOf(p) / 100) * 10;
     const level = tenSales >= HIGH_POTENTIAL ? 'High' : tenSales >= MEDIUM_POTENTIAL ? 'Medium' : 'Base';
-    $('action-thumb').innerHTML = thumb(p.image, '', 200);
+    const open = openText(p), sold = soldOf(p);
+    $('action-thumb').innerHTML = thumb(p.image, '', 500);
+    $('action-rate').innerHTML = '<span class="rate">' + esc(rateText(p)) + '</span>' + (open ? '<span>Open rate ' + esc(open) + '</span>' : '');
     $('action-count').textContent = p.name;
+    $('action-facts').innerHTML = '<b>' + esc(p.price) + '</b>' + (sold ? ' <span>' + sold.toLocaleString('en-US') + ' sold</span>' : '');
     $('action-est').textContent = 'Commission potential: ' + level;
+    $('action-where').textContent = onLink[p.link] > 1
+      ? 'The link opens ' + (p.campaignName ? 'the ' + p.campaignName : 'this brand\u2019s') + ' list in TikTok. Find this product there and add it.'
+      : 'The link opens this product in TikTok.';
+    launchBtn.href = p.link;
+    launchBtn.dataset.add = p.id;
+    launchBtn.textContent = addLabel;
     if (window.Genie) window.Genie.onProductSelected(p.id);
     $('action-bar').scrollTop = 0;
     $('action-bar').classList.add('visible');
-    document.body.classList.add('bar-open');
-    if (byKeyboard) launchBtn.focus({ preventScroll: true });
+    document.body.classList.add('sheet-open');
+    launchBtn.focus({ preventScroll: true });
+    $('page').inert = true;
   }
 
   function copyLink(text) {
@@ -318,15 +393,34 @@
     return Promise.resolve(old());
   }
 
-  launchBtn.addEventListener('click', () => {
-    const p = byId.get(selectedId);
-    if (!p) return;
-    if (window.Genie) window.Genie.onLaunch(p.id);
-    if (isPhone) { window.open(p.link, '_blank'); clearSelection(); return; }
-    copyLink(p.link).then(ok => {
-      if (selectedId !== p.id) return;
-      launchBtn.textContent = ok ? 'Copied' : 'Could not copy';
-      copiedTimer = setTimeout(clearSelection, 1600);
+  let toastTimer;
+  function toast(text) {
+    clearTimeout(toastTimer);
+    $('toast').textContent = text;
+    $('toast').classList.add('show');
+    toastTimer = setTimeout(() => $('toast').classList.remove('show'), 3200);
+  }
+
+  // Every TAP link on the page: cards, campaigns and the product sheet.
+  document.addEventListener('click', e => {
+    const a = e.target.closest('a[data-add]');
+    if (!a) return;
+    const p = byId.get(a.dataset.add), inSheet = a === launchBtn;
+    if (p && window.CreatorScore) window.CreatorScore.trackCategory(p.category);
+    if (inSheet && window.Genie) window.Genie.onLaunch(p.id);
+    if (isPhone) {                       // the link itself opens the app
+      if (inSheet) setTimeout(clearSelection, 0);
+      return;
+    }
+    e.preventDefault();
+    const label = a.textContent;
+    copyLink(a.href).then(ok => {
+      if (!ok) { window.prompt('Copy this TAP link:', a.href); return; }
+      toast('TAP link copied. Open it on your phone to add it in TikTok.');
+      if (label === 'Copied') return;
+      a.textContent = 'Copied';
+      const reset = setTimeout(() => { a.textContent = label; if (inSheet) clearSelection(); }, 1600);
+      if (inSheet) copiedTimer = reset;
     });
   });
 
@@ -348,9 +442,19 @@
     const hash = a.getAttribute('href');
     const name = categoryNames[a.dataset.q];
     if (name && window.CreatorScore) window.CreatorScore.trackCategory(name);
+    if (window.Genie) window.Genie.close();
     go(hash === '#' ? '' : hash);
   });
-  grid.addEventListener('click', e => { const card = e.target.closest('.product'); if (card) select(card, e.detail === 0); });
+  $('view').addEventListener('click', e => { const card = e.target.closest('.look'); if (card) select(card); });
+  $('backdrop').addEventListener('click', clearSelection);
+  $('sort').addEventListener('change', e => {
+    current.sort = e.target.value;
+    list = sorted(current);
+    shown = Math.min(PER_PAGE, list.length);
+    drawGrid();
+  });
+  $('tab-genie').addEventListener('click', () => window.Genie && window.Genie.toggle());
+  $('genie-banner').addEventListener('click', () => window.Genie && window.Genie.open());
   $('action-close').addEventListener('click', clearSelection);
   document.addEventListener('keydown', e => { if (e.key === 'Escape') clearSelection(); });
 
@@ -360,7 +464,7 @@
     grid.insertAdjacentHTML('beforeend', next.map(productCard).join(''));
     shown += next.length;
     $('load-more-container').hidden = shown >= list.length;
-    if (grid.children[first]) grid.children[first].focus({ preventScroll: true });
+    if (grid.children[first]) grid.children[first].querySelector('.look').focus({ preventScroll: true });
   });
 
   let typing;
@@ -377,10 +481,13 @@
   window.addEventListener('popstate', e => {
     clearTimeout(typing);
     typed = false;
-    show({ back: true, shown: e.state && e.state.shown });
-    if (e.state && e.state.y != null) window.scrollTo(0, e.state.y); else toListTop();
+    if (window.Genie) window.Genie.close();
+    remember();                          // the entry being left
+    if (e.state && e.state.id) entry = e.state.id; else history.replaceState(newEntry(), '', location.href);
+    restore();
   });
   window.addEventListener('pagehide', remember);
+  document.addEventListener('visibilitychange', () => { if (document.hidden) remember(); });
 
   window.showPriorityCampaigns = () => go('#campaigns');
 
@@ -389,10 +496,28 @@
     $('notice').hidden = false;
     $('notice').textContent = 'The products did not load. Refresh the page to try again.';
     $('featured-section').hidden = true;
-    $('view').hidden = true;
+    $('search-results-container').hidden = true;
     return;
   }
   if (window.CreatorScore) window.CreatorScore.init(items);
+  $('featured-grid').parentElement.hidden = !campaigns.length;
   $('featured-grid').innerHTML = campaignOrder.slice(0, 12).map(campaignCard).join('');
-  show();
+  $('hero-count').textContent = COLLECTIONS['biggest boost'].list().length.toLocaleString('en-US');
+  const shelf = (id, key, plain, strong) => {
+    const all = COLLECTIONS[key].list();
+    $(id).hidden = all.length < 4;
+    $(id).innerHTML = '<div class="section-head"><h2>' + plain + ' <em>' + strong + '</em></h2><a href="#q=' + encodeURIComponent(key) + '">See all</a></div>' +
+      '<div class="rail">' + varied(all, 12).map(productCard).join('') + '</div>';
+  };
+  shelf('shelf-boost', 'biggest boost', 'Biggest', 'boost');
+  shelf('shelf-sold', 'best sellers', 'Best', 'sellers');
+  shelf('shelf-picks', 'top picks', 'Top', 'picks');
+  $('cat-tiles').innerHTML = CATEGORIES.filter(c => categoryNames[c[1].toLowerCase()]).map(c => {
+    const q = c[1].toLowerCase();
+    const face = items.filter(p => p.category === categoryNames[q] && p.image).sort(by(soldOf))[0];
+    return '<a href="#q=' + encodeURIComponent(q) + '" data-q="' + esc(q) + '">' + thumb(face && face.image, '', 200, true) + '<span>' + c[0] + '</span></a>';
+  }).join('');
+  if (history.state && history.state.id) entry = history.state.id;
+  else history.replaceState(newEntry(), '', location.href);
+  if (places[entry]) restore(); else show();
 })();
