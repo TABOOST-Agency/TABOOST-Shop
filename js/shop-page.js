@@ -31,11 +31,12 @@
   // TikTok's last good check: what it says is gone or sold out, and approved new products.
   const live = window.TIKTOK_LIVE || {};
   const offTikTok = new Set(live.hide || []);
-  // Our own link for one product, used when its list link is dead. TikTok takes these only
+  // Our own link for one product, sent only when its list link is dead or its campaign is
+  // over (renewed as a new one). TikTok takes these only
   // pasted (Add product > link icon); tapping one fails inside the app. Hence `paste`.
   const ownLinks = live.links || {};
   const items = (window.PRODUCT_DATA || []).filter(p => !offTikTok.has(p.id))
-    .map(p => !hasLiveLink(p) && ownLinks[p.id] ? Object.assign({}, p, { link: ownLinks[p.id], paste: true }) : p)
+    .map(p => ownLinks[p.id] ? Object.assign({}, p, { link: ownLinks[p.id], paste: true }) : p)
     .concat((live.add || []).map(p => Object.assign({}, p, { paste: true }))).filter(hasLiveLink);
 
   const rateOf = p => parseFloat(String(p.commission || '0').split('\n')[0]) || 0;
