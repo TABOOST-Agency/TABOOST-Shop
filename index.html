@@ -18,7 +18,7 @@
 
     <link rel="icon" type="image/jpeg" href="images/taboost-genie.jpg">
     <link rel="preload" href="fonts/anton-latin.woff2" as="font" type="font/woff2" crossorigin>
-    <link rel="stylesheet" href="css/shop.css?v=20261224e">
+    <link rel="stylesheet" href="css/shop.css?v=20261226a">
     <link rel="stylesheet" href="css/genie.css?v=20261224e">
 </head>
 <body>
@@ -36,6 +36,9 @@
     <section class="hero" id="hero">
         <div class="wrap">
             <h1>Get the <em>bigger<svg viewBox="0 0 200 18" preserveAspectRatio="none" aria-hidden="true"><path d="M4 13C52 3 120 2 195 8" fill="none" stroke="currentColor" stroke-width="7" stroke-linecap="round"/></svg></em> cut</h1>
+            <p>Same product. Same video. TABOOST negotiated a higher commission with the brand.</p>
+            <!-- One real product, both rates. Filled by js/shop-page.js -->
+            <div class="proof" id="proof" hidden></div>
             <p><span id="hero-count">Many</span> products here pay more than the open rate. Pick one, add it in TikTok, go film it.</p>
         </div>
     </section>
@@ -140,18 +143,25 @@
             </div>
         </div>
         <p class="action-where" id="action-where"></p>
-        <a class="add" id="launch-btn" href="#" target="_blank" rel="noopener">Add in TikTok</a>
+        <a class="add" id="launch-btn" href="#">Add in TikTok</a>
         <button type="button" class="btn" id="genie-script-toggle" aria-expanded="false" aria-controls="genie-script-content">Genie script</button>
         <div class="genie-script-content" id="genie-script-content"></div>
+    </div>
+    <div class="open-help" id="open-help" role="alert" hidden>
+        <button type="button" class="action-close" id="help-close" aria-label="Close">×</button>
+        <strong>TikTok didn't open?</strong>
+        <p>Add it by hand: copy the link, then in TikTok go to TikTok Shop, Add product, the link icon, and paste it.</p>
+        <button type="button" class="add" id="help-copy">Copy link</button>
+        <p>Inside Instagram, Discord or another app? Open this page in Safari or Chrome and tap again.</p>
     </div>
     <div class="toast" id="toast" role="status"></div>
 
     <!-- The ?v= tags on the first two are rewritten by check-tap-links.js and build-dual-products.js -->
     <script src="js/tap-link-status.js?v=4d76af63"></script>
-    <script src="js/product-data-midmonth.js?v=2a6fe407"></script>
+    <script src="js/product-data-midmonth.js?v=04fe28b4"></script>
     <script src="js/scoring.js?v=20260625"></script>
     <script src="js/genie-scripts-data.js?v=20260702"></script>
-    <script src="js/shop-page.js?v=20261224e"></script>
+    <script src="js/shop-page.js?v=20261226a"></script>
     <script src="js/genie.js?v=20261224e"></script>
 
     <!-- Nav: reflect signed-in state (Login -> Your Dashboard, Sign Up -> Log Out) -->

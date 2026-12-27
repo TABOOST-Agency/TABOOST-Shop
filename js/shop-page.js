@@ -128,7 +128,8 @@
   // ---------- html ----------
   const isPhone = /Android|iPhone|iPad|iPod/i.test(navigator.userAgent) ||
     (/Macintosh/.test(navigator.userAgent) && navigator.maxTouchPoints > 1);
-  // On a phone a TAP link opens the TikTok app. On a computer it goes nowhere, so copy it.
+  // On a phone a TAP link asks to open the TikTok app; when that fails, #open-help offers the
+  // link to paste instead. On a computer it goes nowhere, so copy it.
   const addLabel = isPhone ? 'Add in TikTok' : 'Copy TAP link';
 
   function esc(t) { return String(t == null ? '' : t).replace(/[&<>"]/g, m => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[m]); }
@@ -162,7 +163,7 @@
   // The sheet has a few rates cut short, like "14.", so a dot with nothing after it is dropped.
   const rateText = p => { const r = String(p.commission || '0%').split('\n')[0].trim().replace(/\.(?=%?$)/, ''); return r.includes('%') ? r : r + '%'; };
   const openText = p => String(p.vsText || '').replace(/^vs\.?\s*open collab\s*/i, '').trim();
-  const addLink = p => '<a class="add" href="' + esc(p.link) + '" target="_blank" rel="noopener" data-add="' + esc(p.id) + '" aria-label="' +
+  const addLink = p => '<a class="add" href="' + esc(p.link) + '" data-add="' + esc(p.id) + '" aria-label="' +
     addLabel + ': ' + esc(p.name) + '">' + addLabel + '</a>';
 
   function productCard(p) {
@@ -192,7 +193,7 @@
     inCampaign[c.id].forEach(p => { count[p.link] = (count[p.link] || 0) + 1; });
     const link = Object.keys(count).sort((a, b) => count[b] - count[a])[0];
     if (count[link] < 2) return '';
-    return '<a class="add" href="' + esc(link) + '" target="_blank" rel="noopener" data-add="">' +
+    return '<a class="add" href="' + esc(link) + '" data-add="">' +
       (isPhone ? 'Open the list in TikTok' : 'Copy the list link') + '</a>' +
       '<p>One link for ' + count[link] + ' of the products here. Add the ones you want to film.</p>';
   }
@@ -402,6 +403,24 @@
     toastTimer = setTimeout(() => $('toast').classList.remove('show'), 3200);
   }
 
+  // Still on this page a moment after the tap: TikTok did not open (prompt cancelled, app
+  // missing, or the page is inside another app). Offer the link to paste. Leaving hides it.
+  let helpTimer, helpLink = '';
+  function closeHelp() { clearTimeout(helpTimer); $('open-help').hidden = true; }
+  function waitForTikTok(link) {
+    closeHelp();
+    helpLink = link;
+    $('help-copy').textContent = 'Copy link';
+    helpTimer = setTimeout(() => { if (!document.hidden) $('open-help').hidden = false; }, 2500);
+  }
+  document.addEventListener('visibilitychange', () => { if (document.hidden) closeHelp(); });
+  window.addEventListener('pagehide', closeHelp);
+  $('help-close').addEventListener('click', closeHelp);
+  $('help-copy').addEventListener('click', () => copyLink(helpLink).then(ok => {
+    if (ok) $('help-copy').textContent = 'Copied. Now open TikTok';
+    else window.prompt('Copy this TAP link:', helpLink);
+  }));
+
   // Every TAP link on the page: cards, campaigns and the product sheet.
   document.addEventListener('click', e => {
     const a = e.target.closest('a[data-add]');
@@ -410,6 +429,7 @@
     if (p && window.CreatorScore) window.CreatorScore.trackCategory(p.category);
     if (inSheet && window.Genie) window.Genie.onLaunch(p.id);
     if (isPhone) {                       // the link itself opens the app
+      waitForTikTok(a.href);
       if (inSheet) setTimeout(clearSelection, 0);
       return;
     }
@@ -504,6 +524,17 @@
   $('featured-grid').parentElement.hidden = !campaigns.length;
   $('featured-grid').innerHTML = campaignOrder.slice(0, 12).map(campaignCard).join('');
   $('hero-count').textContent = COLLECTIONS['biggest boost'].list().length.toLocaleString('en-US');
+  // Why the shop exists, on one real product: the best seller that pays 10+ points over the open rate.
+  const proof = items.filter(p => boostOf(p) >= 10 && p.image && soldOf(p)).sort(by(soldOf))[0];
+  const proofPrice = proof ? parseFloat(String(proof.price).replace(/[^0-9.]/g, ' ').trim()) || 0 : 0;
+  if (proofPrice) {
+    const earn = rate => '$' + Math.round(proofPrice * rate).toLocaleString('en-US');  // 100 sales x rate%
+    $('proof').innerHTML = thumb(proof.image, '', 200) +
+      '<div><p>Sell 100 of this ' + esc(proof.creator) + ' product at $' + proofPrice.toLocaleString('en-US') + '</p><dl>' +
+      '<div><dt>On your own</dt><dd>' + earn(openOf(proof)) + '</dd><dd>' + openOf(proof) + '%</dd></div>' +
+      '<div class="ours"><dt>With TABOOST</dt><dd>' + earn(rateOf(proof)) + '</dd><dd>' + rateOf(proof) + '%</dd></div></dl></div>';
+    $('proof').hidden = false;
+  }
   const shelf = (id, key, plain, strong) => {
     const all = COLLECTIONS[key].list();
     $(id).hidden = all.length < 4;

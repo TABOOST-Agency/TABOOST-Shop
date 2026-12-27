@@ -391,6 +391,12 @@ if (fs.existsSync(localLinksPath)) {
             console.warn(`Warning: tap-links-local.csv campaign ${cid} is not an active campaign in tap-links.csv - ignored`);
             continue;
         }
+        // One-product links made by the API can answer our check and still fail inside TikTok
+        // (Supergoop, 2026-12-26), so one is used only after somebody opened it on a phone.
+        if (pid && row['status'] !== 'phone-ok') {
+            console.warn(`Not used until opened on a phone: product ${pid}`);
+            continue;
+        }
         if (pid) { localProductLinks.set(cid + '|' + pid, link); localProduct++; }
         else { linksMap.get(cid).link = link; localCampaign++; }
     }
