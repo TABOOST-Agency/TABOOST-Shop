@@ -1606,13 +1606,34 @@
             document.body.removeChild(ta);
         }
 
+        // Still on this page a moment after the tap: TikTok did not open (prompt cancelled, app
+        // missing, or the page is inside another app). Offer the link to paste. Leaving hides it.
+        let openHelpTimer, openHelpLink = '';
+        window.closeOpenHelp = function () { clearTimeout(openHelpTimer); document.getElementById('open-help').hidden = true; };
+        window.copyOpenHelp = function () {
+            Promise.resolve(copyLink(openHelpLink)).then(function () {
+                document.getElementById('open-help-copy').textContent = 'Copied. Now open TikTok';
+            });
+        };
+        function waitForTikTok(link) {
+            window.closeOpenHelp();
+            openHelpLink = link;
+            document.getElementById('open-help-copy').textContent = 'Copy link';
+            openHelpTimer = setTimeout(function () { if (!document.hidden) document.getElementById('open-help').hidden = false; }, 2500);
+        }
+        document.addEventListener('visibilitychange', function () { if (document.hidden) window.closeOpenHelp(); });
+        window.addEventListener('pagehide', window.closeOpenHelp);
+
         window.launchCampaign = function() {
             if (window.Genie && selectedProductId) Genie.onLaunch(selectedProductId);
             if (!selectedProductLink) { clearProductSelection(); return; }
 
             if (isMobileDevice()) {
-                window.open(selectedProductLink, '_blank');
+                // Same tab: a new one stays behind blank when TikTok does not open.
+                const link = selectedProductLink;
                 clearProductSelection();
+                waitForTikTok(link);
+                window.location.href = link;
             } else {
                 // Desktop: copy the affiliate link so the creator can paste/text it to themselves.
                 copyLink(selectedProductLink);
@@ -1656,6 +1677,23 @@
         loadAllData();
     </script>
     
+    <style>
+        #open-help { position: fixed; left: 0; right: 0; bottom: 0; z-index: 10000; padding: 18px 16px calc(18px + env(safe-area-inset-bottom)); background: #fff; color: #1a1014; border-top: 4px solid #ff0050; font-size: 15px; line-height: 1.4; }
+        #open-help[hidden] { display: none; }
+        #open-help strong { font-size: 20px; }
+        #open-help p { margin: 8px 0; }
+        #open-help button { font: inherit; border: 0; cursor: pointer; }
+        #open-help-copy { width: 100%; min-height: 48px; border-radius: 10px; background: #ff0050; color: #fff; font-weight: 700 !important; }
+        #open-help .x { float: right; width: 44px; height: 44px; margin: -10px -8px 0 0; background: none; color: inherit; font-size: 28px; }
+    </style>
+    <div id="open-help" role="alert" hidden>
+        <button type="button" class="x" aria-label="Close" onclick="closeOpenHelp()">&times;</button>
+        <strong>TikTok didn't open?</strong>
+        <p>Add it by hand: copy the link, then in TikTok go to TikTok Shop, Add product, the link icon, and paste it.</p>
+        <button type="button" id="open-help-copy" onclick="copyOpenHelp()">Copy link</button>
+        <p>Inside Instagram, Discord or another app? Open this page in Safari or Chrome and tap again.</p>
+    </div>
+
     <div id="action-bar" class="sticky-action-bar">
         <div class="action-top-row">
             <div class="action-stats">
