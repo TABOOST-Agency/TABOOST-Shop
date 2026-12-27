@@ -31,7 +31,12 @@
   // TikTok's last good check: what it says is gone or sold out, and approved new products.
   const live = window.TIKTOK_LIVE || {};
   const offTikTok = new Set(live.hide || []);
-  const items = (window.PRODUCT_DATA || []).filter(p => !offTikTok.has(p.id)).concat(live.add || []).filter(hasLiveLink);
+  // Our own link for one product, used when its list link is dead. TikTok takes these only
+  // pasted (Add product > link icon); tapping one fails inside the app. Hence `paste`.
+  const ownLinks = live.links || {};
+  const items = (window.PRODUCT_DATA || []).filter(p => !offTikTok.has(p.id))
+    .map(p => !hasLiveLink(p) && ownLinks[p.id] ? Object.assign({}, p, { link: ownLinks[p.id], paste: true }) : p)
+    .concat((live.add || []).map(p => Object.assign({}, p, { paste: true }))).filter(hasLiveLink);
 
   const rateOf = p => parseFloat(String(p.commission || '0').split('\n')[0]) || 0;
   // Open-collab rate anyone gets without TABOOST. A range ("15%-18%") counts as its top.
@@ -189,8 +194,9 @@
   // The sheet has a few rates cut short, like "14.", so a dot with nothing after it is dropped.
   const rateText = p => { const r = String(p.commission || '0%').split('\n')[0].trim().replace(/\.(?=%?$)/, ''); return r.includes('%') ? r : r + '%'; };
   const openText = p => String(p.vsText || '').replace(/^vs\.?\s*open collab\s*/i, '').trim();
+  const labelOf = p => p.paste ? 'Copy TAP link' : addLabel;
   const addLink = p => '<a class="add" href="' + esc(p.link) + '" data-add="' + esc(p.id) + '" aria-label="' +
-    addLabel + ': ' + esc(p.name) + '">' + addLabel + '</a>';
+    labelOf(p) + ': ' + esc(p.name) + '">' + labelOf(p) + '</a>';
 
   // tagOf: a view can put its own label on the photo ("Ends Dec 31").
   function productCard(p, tagOf) {
@@ -217,9 +223,9 @@
   // One tap for a whole campaign: its TAP link opens the brand's list in TikTok.
   function campaignLink(c) {
     const count = {};
-    inCampaign[c.id].forEach(p => { count[p.link] = (count[p.link] || 0) + 1; });
+    inCampaign[c.id].filter(p => !p.paste).forEach(p => { count[p.link] = (count[p.link] || 0) + 1; });
     const link = Object.keys(count).sort((a, b) => count[b] - count[a])[0];
-    if (count[link] < 2) return '';
+    if (!link || count[link] < 2) return '';
     return '<a class="add" href="' + esc(link) + '" data-add="">' +
       (isPhone ? 'Open the list in TikTok' : 'Copy the list link') + '</a>' +
       '<p>One link for ' + count[link] + ' of the products here. Add the ones you want to film.</p>';
@@ -396,10 +402,11 @@
     $('action-est').textContent = 'Commission potential: ' + level;
     $('action-where').textContent = onLink[p.link] > 1
       ? 'The link opens ' + (p.campaignName ? 'the ' + p.campaignName : 'this brand\u2019s') + ' list in TikTok. Find this product there and add it.'
+      : p.paste ? 'Copy the link, then paste it in TikTok: TikTok Shop, Add product, the link icon.'
       : 'The link opens this product in TikTok.';
     launchBtn.href = p.link;
     launchBtn.dataset.add = p.id;
-    launchBtn.textContent = addLabel;
+    launchBtn.textContent = labelOf(p);
     if (window.Genie) window.Genie.onProductSelected(p.id);
     $('action-bar').scrollTop = 0;
     $('action-bar').classList.add('visible');
@@ -437,8 +444,21 @@
   function waitForTikTok(link) {
     closeHelp();
     helpLink = link;
+    $('help-title').textContent = "TikTok didn't open?";
+    $('help-steps').textContent = 'Add it by hand: copy the link, then in TikTok go to TikTok Shop, Add product, the link icon, and paste it.';
     $('help-copy').textContent = 'Copy link';
+    $('help-app').hidden = false;
     helpTimer = setTimeout(() => { if (!document.hidden) $('open-help').hidden = false; }, 2500);
+  }
+  // A link that has to be pasted: say where, right after copying it.
+  function showHelp(link, copied) {
+    closeHelp();
+    helpLink = link;
+    $('help-title').textContent = copied ? 'Link copied' : 'Copy the link';
+    $('help-steps').textContent = 'Now paste it in TikTok: go to TikTok Shop, Add product, then tap the link icon.';
+    $('help-copy').textContent = copied ? 'Copy again' : 'Copy link';
+    $('help-app').hidden = true;
+    $('open-help').hidden = false;
   }
   document.addEventListener('visibilitychange', () => { if (document.hidden) closeHelp(); });
   window.addEventListener('pagehide', closeHelp);
@@ -455,6 +475,15 @@
     const p = byId.get(a.dataset.add), inSheet = a === launchBtn;
     if (p && window.CreatorScore) window.CreatorScore.trackCategory(p.category);
     if (inSheet && window.Genie) window.Genie.onLaunch(p.id);
+    if (isPhone && p && p.paste) {
+      e.preventDefault();
+      const link = a.href;
+      copyLink(link).then(ok => {
+        if (inSheet) clearSelection();
+        showHelp(link, ok);
+      });
+      return;
+    }
     if (isPhone) {                       // the link itself opens the app
       waitForTikTok(a.href);
       if (inSheet) setTimeout(clearSelection, 0);
