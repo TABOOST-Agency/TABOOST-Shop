@@ -110,6 +110,7 @@ h1 em, h2 em { font-style: normal; display: inline-block; transform: skewX(-10de
 .section-head a { flex: none; padding: 8px 0; font-weight: 700; text-decoration: underline; text-decoration-color: var(--red); text-decoration-thickness: 2px; text-underline-offset: 5px; }
 #featured-section > section:first-child .section-head { padding-top: 14px; }
 .notice { margin-top: 16px; padding: 13px 15px; background: #fff; color: var(--ink); border-radius: var(--radius); font-weight: 600; }
+.checked { padding-top: 14px; font-size: 13px; color: var(--dim); }
 .rail {
   display: flex; gap: 10px; overflow-x: auto; scrollbar-width: none; overscroll-behavior-x: contain;
   margin: 0 calc(var(--gutter) * -1); padding: 0 var(--gutter); scroll-padding: 0 var(--gutter); scroll-snap-type: x proximity;

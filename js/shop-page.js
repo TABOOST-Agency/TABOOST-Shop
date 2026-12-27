@@ -1,6 +1,8 @@
 /* shop.taboost.me storefront (index.html).
  * Reads window.PRODUCT_DATA / TAP_CAMPAIGNS (js/product-data-midmonth.js), the dead-link
  * list (js/tap-link-status.js, written by check-tap-links.js) and ranks with js/scoring.js.
+ * window.TIKTOK_LIVE (js/tiktok-live.js, from the hourly TikTok check) is optional: without
+ * it the page shows everything in the data and none of the TikTok shelves.
  *
  * Views live in the address: "" home, #q=<search or category>, #c=<campaign id>, #campaigns.
  */
@@ -26,7 +28,10 @@
   const dead = new Set((window.TAP_LINK_STATUS && window.TAP_LINK_STATUS.dead) || []);
   const hasLiveLink = p => /^https:\/\//.test(p.link || '') && !dead.has(p.link);
   const everyCampaign = window.TAP_CAMPAIGNS || [];
-  const items = (window.PRODUCT_DATA || []).filter(hasLiveLink);
+  // TikTok's last good check: what it says is gone or sold out, and approved new products.
+  const live = window.TIKTOK_LIVE || {};
+  const offTikTok = new Set(live.hide || []);
+  const items = (window.PRODUCT_DATA || []).filter(p => !offTikTok.has(p.id)).concat(live.add || []).filter(hasLiveLink);
 
   const rateOf = p => parseFloat(String(p.commission || '0').split('\n')[0]) || 0;
   // Open-collab rate anyone gets without TABOOST. A range ("15%-18%") counts as its top.
@@ -67,12 +72,33 @@
     return Object.keys(tiers).map(Number).sort((a, b) => b - a).flatMap(s => shuffle(tiers[s]));
   }
 
+  // ---------- from TikTok's check: new products and end dates ----------
+  const DAY = 864e5;
+  const etDay = t => new Date(t).toLocaleDateString('en-CA', { timeZone: 'America/New_York' });  // 2026-12-31
+  const dayNumber = ymd => Date.parse(ymd + 'T00:00:00Z') / DAY;
+  const campaignStart = {};
+  campaigns.forEach(c => { if (/^\d{4}-\d\d-\d\d/.test(c.startDate || '')) campaignStart[c.id] = String(c.startDate).slice(0, 10); });
+  // The Eastern day a product arrived, if that was in the last 14 days. Otherwise ''.
+  function droppedOn(p) {
+    const today = dayNumber(etDay(Date.now()));
+    const days = (p.campaignIds || []).map(cid => campaignStart[cid]);
+    if ((live.dropped || {})[p.id]) days.push(etDay(live.dropped[p.id]));
+    return days.filter(d => d && dayNumber(d) <= today && today - dayNumber(d) <= 14).sort().pop() || '';
+  }
+  // When the last campaign it can be added from closes, in ms. 0 = not known.
+  const endOf = p => Date.parse((live.until || {})[p.id]) ||
+    Math.max(0, ...(p.campaignIds || []).map(cid => Date.parse((live.ends || {})[cid]) || 0));
+  const endsSoon = p => { const left = endOf(p) - Date.now(); return left > 0 && left <= 7 * DAY; };
+  const endTag = p => 'Ends ' + new Date(endOf(p)).toLocaleDateString('en-US', { month: 'short', day: 'numeric', timeZone: 'America/New_York' });
+
   // ---------- shelves: also reachable as #q=<key> ----------
   const by = f => (a, b) => f(b) - f(a);
   const COLLECTIONS = {
     'biggest boost': { title: 'Biggest boost', list: () => items.filter(p => boostOf(p) > 0).sort(by(boostOf)) },
     'best sellers': { title: 'Best sellers', list: () => items.filter(soldOf).sort(by(soldOf)) },
-    'top picks': { title: 'Top picks', list: () => scoreTierShuffle(items.filter(p => (p.score || 0) >= 5)) }
+    'top picks': { title: 'Top picks', list: () => scoreTierShuffle(items.filter(p => (p.score || 0) >= 5)) },
+    'just dropped': { title: 'Just dropped', list: () => live.checkedAt ? items.filter(droppedOn).sort((a, b) => droppedOn(b).localeCompare(droppedOn(a)) || soldOf(b) - soldOf(a)) : [] },
+    'ending soon': { title: 'Ending soon', tag: endTag, list: () => items.filter(endsSoon).sort(by(soldOf)) }
   };
   // A shelf shows at most two products per shop, so one brand can't fill it.
   function varied(list, n) {
@@ -92,7 +118,7 @@
         list: items.filter(p => rateOf(p) >= 15).sort((a, b) => rateOf(b) - rateOf(a))
       };
     }
-    if (COLLECTIONS[query]) return { title: COLLECTIONS[query].title, list: COLLECTIONS[query].list() };
+    if (COLLECTIONS[query]) return { title: COLLECTIONS[query].title, tag: COLLECTIONS[query].tag, list: COLLECTIONS[query].list() };
     if (categoryNames[query]) {
       return { title: categoryNames[query], list: scoreTierShuffle(items.filter(p => (p.category || '').toLowerCase() === query)) };
     }
@@ -166,8 +192,9 @@
   const addLink = p => '<a class="add" href="' + esc(p.link) + '" data-add="' + esc(p.id) + '" aria-label="' +
     addLabel + ': ' + esc(p.name) + '">' + addLabel + '</a>';
 
-  function productCard(p) {
-    const tag = (p.score || 0) >= 5 ? 'Top pick' : isNewThisMonth(p) ? 'New drop' : '';
+  // tagOf: a view can put its own label on the photo ("Ends Dec 31").
+  function productCard(p, tagOf) {
+    const tag = tagOf ? tagOf(p) : (p.score || 0) >= 5 ? 'Top pick' : isNewThisMonth(p) ? 'New drop' : '';
     const sold = soldOf(p), open = openText(p);
     return '<article class="product"><button type="button" class="look" data-id="' + esc(p.id) + '">' +
       '<span class="photo">' + thumb(p.image, p.category || 'No photo', 500, true) +
@@ -241,7 +268,7 @@
   const sorted = v => SORTS[v.sort] ? v.list.slice().sort(by(SORTS[v.sort])) : v.list;
 
   function drawGrid() {
-    grid.innerHTML = list.slice(0, shown).map(productCard).join('');
+    grid.innerHTML = list.slice(0, shown).map(p => productCard(p, current.tag)).join('');
     $('load-more-container').hidden = shown >= list.length;
   }
 
@@ -482,7 +509,7 @@
   $('load-more-btn').addEventListener('click', () => {
     const next = list.slice(shown, shown + PER_PAGE);
     const first = grid.children.length;
-    grid.insertAdjacentHTML('beforeend', next.map(productCard).join(''));
+    grid.insertAdjacentHTML('beforeend', next.map(p => productCard(p, current.tag)).join(''));
     shown += next.length;
     $('load-more-container').hidden = shown >= list.length;
     if (grid.children[first]) grid.children[first].querySelector('.look').focus({ preventScroll: true });
@@ -512,6 +539,19 @@
 
   window.showPriorityCampaigns = () => go('#campaigns');
 
+  // The time of the last good check, not of the last try.
+  function showChecked() {
+    const at = Date.parse(live.checkedAt);
+    if (!at) return;
+    const min = Math.max(0, Math.floor((Date.now() - at) / 6e4)), hours = Math.floor(min / 60);
+    $('checked').textContent = 'Checked with TikTok ' + (min < 1 ? 'just now' :
+      min < 60 ? plural(min, 'minute') + ' ago' : hours < 48 ? plural(hours, 'hour') + ' ago' : plural(Math.floor(hours / 24), 'day') + ' ago');
+    $('checked').hidden = false;
+  }
+  showChecked();
+  setInterval(showChecked, 30000);
+  document.addEventListener('visibilitychange', showChecked);
+
   // ---------- start ----------
   if (!items.length) {
     $('notice').hidden = false;
@@ -539,9 +579,11 @@
     const all = COLLECTIONS[key].list();
     $(id).hidden = all.length < 4;
     $(id).innerHTML = '<div class="section-head"><h2>' + plain + ' <em>' + strong + '</em></h2><a href="#q=' + encodeURIComponent(key) + '">See all</a></div>' +
-      '<div class="rail">' + varied(all, 12).map(productCard).join('') + '</div>';
+      '<div class="rail">' + varied(all, 12).map(p => productCard(p, COLLECTIONS[key].tag)).join('') + '</div>';
   };
   shelf('shelf-boost', 'biggest boost', 'Biggest', 'boost');
+  shelf('shelf-new', 'just dropped', 'Just', 'dropped');
+  shelf('shelf-ending', 'ending soon', 'Ending', 'soon');
   shelf('shelf-sold', 'best sellers', 'Best', 'sellers');
   shelf('shelf-picks', 'top picks', 'Top', 'picks');
   $('cat-tiles').innerHTML = CATEGORIES.filter(c => categoryNames[c[1].toLowerCase()]).map(c => {
