@@ -9,6 +9,9 @@ const path = require('path');
 
 console.log('Building dual product datasets...\n');
 
+// The sheet sync can bring back dead TAP links; put the replacements in first.
+execSync('node apply-tap-link-fixes.js', { stdio: 'inherit' });
+
 // Build midmonth version
 console.log('=== Building MIDMONTH products ===');
 execSync('node build-product-data.js data/shop midmonth', { stdio: 'inherit' });
