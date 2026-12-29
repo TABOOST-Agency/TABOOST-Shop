@@ -1,8 +1,8 @@
 // TABOOST Discovery Platform - Product & Campaign Data Pipeline
-// Generated: 2026-12-29T00:11:02.719Z
+// Generated: 2026-12-29T05:06:14.599Z
 // Dataset: monthend
-// Total Products: 3007 | Active Campaigns: 3007 | TAP Campaigns: 108
-// Unique de-duped names: 3007
+// Total Products: 3188 | Active Campaigns: 3188 | TAP Campaigns: 112
+// Unique de-duped names: 3188
 
 window.PRODUCT_DATA_MONTHEND = [
   {
@@ -23520,7 +23520,7 @@ window.PRODUCT_DATA_MONTHEND = [
     "isAI": false,
     "score": 5,
     "campaignId": "7558513652259014413",
-    "campaignName": "ColourPop 2026",
+    "campaignName": "ColourPop 2027",
     "campaignIds": [
       "7558513652259014413"
     ]
@@ -23541,7 +23541,7 @@ window.PRODUCT_DATA_MONTHEND = [
     "isAI": false,
     "score": 5,
     "campaignId": "7558513652259014413",
-    "campaignName": "ColourPop 2026",
+    "campaignName": "ColourPop 2027",
     "campaignIds": [
       "7558513652259014413"
     ]
@@ -23562,7 +23562,7 @@ window.PRODUCT_DATA_MONTHEND = [
     "isAI": false,
     "score": 5,
     "campaignId": "7558513652259014413",
-    "campaignName": "ColourPop 2026",
+    "campaignName": "ColourPop 2027",
     "campaignIds": [
       "7558513652259014413"
     ]
@@ -23583,7 +23583,7 @@ window.PRODUCT_DATA_MONTHEND = [
     "isAI": false,
     "score": 5,
     "campaignId": "7558513652259014413",
-    "campaignName": "ColourPop 2026",
+    "campaignName": "ColourPop 2027",
     "campaignIds": [
       "7558513652259014413"
     ]
@@ -23604,7 +23604,7 @@ window.PRODUCT_DATA_MONTHEND = [
     "isAI": false,
     "score": 4,
     "campaignId": "7558513652259014413",
-    "campaignName": "ColourPop 2026",
+    "campaignName": "ColourPop 2027",
     "campaignIds": [
       "7558513652259014413"
     ]
@@ -23625,7 +23625,7 @@ window.PRODUCT_DATA_MONTHEND = [
     "isAI": false,
     "score": 4,
     "campaignId": "7558513652259014413",
-    "campaignName": "ColourPop 2026",
+    "campaignName": "ColourPop 2027",
     "campaignIds": [
       "7558513652259014413"
     ]
@@ -23646,7 +23646,7 @@ window.PRODUCT_DATA_MONTHEND = [
     "isAI": false,
     "score": 4,
     "campaignId": "7558513652259014413",
-    "campaignName": "ColourPop 2026",
+    "campaignName": "ColourPop 2027",
     "campaignIds": [
       "7558513652259014413"
     ]
@@ -23667,7 +23667,7 @@ window.PRODUCT_DATA_MONTHEND = [
     "isAI": false,
     "score": 5,
     "campaignId": "7558513652259014413",
-    "campaignName": "ColourPop 2026",
+    "campaignName": "ColourPop 2027",
     "campaignIds": [
       "7558513652259014413"
     ]
@@ -23688,7 +23688,7 @@ window.PRODUCT_DATA_MONTHEND = [
     "isAI": false,
     "score": 5,
     "campaignId": "7558513652259014413",
-    "campaignName": "ColourPop 2026",
+    "campaignName": "ColourPop 2027",
     "campaignIds": [
       "7558513652259014413"
     ]
@@ -23709,7 +23709,7 @@ window.PRODUCT_DATA_MONTHEND = [
     "isAI": false,
     "score": 5,
     "campaignId": "7558513652259014413",
-    "campaignName": "ColourPop 2026",
+    "campaignName": "ColourPop 2027",
     "campaignIds": [
       "7558513652259014413"
     ]
@@ -23730,7 +23730,7 @@ window.PRODUCT_DATA_MONTHEND = [
     "isAI": false,
     "score": 5,
     "campaignId": "7558513652259014413",
-    "campaignName": "ColourPop 2026",
+    "campaignName": "ColourPop 2027",
     "campaignIds": [
       "7558513652259014413"
     ]
@@ -23751,7 +23751,7 @@ window.PRODUCT_DATA_MONTHEND = [
     "isAI": false,
     "score": 3,
     "campaignId": "7558513652259014413",
-    "campaignName": "ColourPop 2026",
+    "campaignName": "ColourPop 2027",
     "campaignIds": [
       "7558513652259014413"
     ]
@@ -23772,7 +23772,7 @@ window.PRODUCT_DATA_MONTHEND = [
     "isAI": false,
     "score": 4,
     "campaignId": "7558513652259014413",
-    "campaignName": "ColourPop 2026",
+    "campaignName": "ColourPop 2027",
     "campaignIds": [
       "7558513652259014413"
     ]
@@ -23793,7 +23793,7 @@ window.PRODUCT_DATA_MONTHEND = [
     "isAI": false,
     "score": 4,
     "campaignId": "7558513652259014413",
-    "campaignName": "ColourPop 2026",
+    "campaignName": "ColourPop 2027",
     "campaignIds": [
       "7558513652259014413"
     ]
@@ -23814,7 +23814,7 @@ window.PRODUCT_DATA_MONTHEND = [
     "isAI": false,
     "score": 3,
     "campaignId": "7558513652259014413",
-    "campaignName": "ColourPop 2026",
+    "campaignName": "ColourPop 2027",
     "campaignIds": [
       "7558513652259014413"
     ]
@@ -23835,7 +23835,7 @@ window.PRODUCT_DATA_MONTHEND = [
     "isAI": false,
     "score": 5,
     "campaignId": "7558513652259014413",
-    "campaignName": "ColourPop 2026",
+    "campaignName": "ColourPop 2027",
     "campaignIds": [
       "7558513652259014413"
     ]
@@ -23856,7 +23856,7 @@ window.PRODUCT_DATA_MONTHEND = [
     "isAI": false,
     "score": 4,
     "campaignId": "7558513652259014413",
-    "campaignName": "ColourPop 2026",
+    "campaignName": "ColourPop 2027",
     "campaignIds": [
       "7558513652259014413"
     ]
@@ -23877,7 +23877,7 @@ window.PRODUCT_DATA_MONTHEND = [
     "isAI": false,
     "score": 5,
     "campaignId": "7558513652259014413",
-    "campaignName": "ColourPop 2026",
+    "campaignName": "ColourPop 2027",
     "campaignIds": [
       "7558513652259014413"
     ]
@@ -23898,7 +23898,7 @@ window.PRODUCT_DATA_MONTHEND = [
     "isAI": false,
     "score": 4,
     "campaignId": "7558513652259014413",
-    "campaignName": "ColourPop 2026",
+    "campaignName": "ColourPop 2027",
     "campaignIds": [
       "7558513652259014413"
     ]
@@ -23919,7 +23919,7 @@ window.PRODUCT_DATA_MONTHEND = [
     "isAI": false,
     "score": 3,
     "campaignId": "7558513652259014413",
-    "campaignName": "ColourPop 2026",
+    "campaignName": "ColourPop 2027",
     "campaignIds": [
       "7558513652259014413"
     ]
@@ -23940,7 +23940,7 @@ window.PRODUCT_DATA_MONTHEND = [
     "isAI": false,
     "score": 4,
     "campaignId": "7558513652259014413",
-    "campaignName": "ColourPop 2026",
+    "campaignName": "ColourPop 2027",
     "campaignIds": [
       "7558513652259014413"
     ]
@@ -23961,7 +23961,7 @@ window.PRODUCT_DATA_MONTHEND = [
     "isAI": false,
     "score": 4,
     "campaignId": "7558513652259014413",
-    "campaignName": "ColourPop 2026",
+    "campaignName": "ColourPop 2027",
     "campaignIds": [
       "7558513652259014413"
     ]
@@ -23982,7 +23982,7 @@ window.PRODUCT_DATA_MONTHEND = [
     "isAI": false,
     "score": 3,
     "campaignId": "7558513652259014413",
-    "campaignName": "ColourPop 2026",
+    "campaignName": "ColourPop 2027",
     "campaignIds": [
       "7558513652259014413"
     ]
@@ -24003,7 +24003,7 @@ window.PRODUCT_DATA_MONTHEND = [
     "isAI": false,
     "score": 4,
     "campaignId": "7558513652259014413",
-    "campaignName": "ColourPop 2026",
+    "campaignName": "ColourPop 2027",
     "campaignIds": [
       "7558513652259014413"
     ]
@@ -24024,7 +24024,7 @@ window.PRODUCT_DATA_MONTHEND = [
     "isAI": false,
     "score": 3,
     "campaignId": "7558513652259014413",
-    "campaignName": "ColourPop 2026",
+    "campaignName": "ColourPop 2027",
     "campaignIds": [
       "7558513652259014413"
     ]
@@ -24045,7 +24045,7 @@ window.PRODUCT_DATA_MONTHEND = [
     "isAI": false,
     "score": 4,
     "campaignId": "7558513652259014413",
-    "campaignName": "ColourPop 2026",
+    "campaignName": "ColourPop 2027",
     "campaignIds": [
       "7558513652259014413"
     ]
@@ -24066,7 +24066,7 @@ window.PRODUCT_DATA_MONTHEND = [
     "isAI": false,
     "score": 4,
     "campaignId": "7558513652259014413",
-    "campaignName": "ColourPop 2026",
+    "campaignName": "ColourPop 2027",
     "campaignIds": [
       "7558513652259014413"
     ]
@@ -24087,7 +24087,7 @@ window.PRODUCT_DATA_MONTHEND = [
     "isAI": false,
     "score": 3,
     "campaignId": "7558513652259014413",
-    "campaignName": "ColourPop 2026",
+    "campaignName": "ColourPop 2027",
     "campaignIds": [
       "7558513652259014413"
     ]
@@ -24108,7 +24108,7 @@ window.PRODUCT_DATA_MONTHEND = [
     "isAI": false,
     "score": 3,
     "campaignId": "7558513652259014413",
-    "campaignName": "ColourPop 2026",
+    "campaignName": "ColourPop 2027",
     "campaignIds": [
       "7558513652259014413"
     ]
@@ -24129,7 +24129,7 @@ window.PRODUCT_DATA_MONTHEND = [
     "isAI": false,
     "score": 4,
     "campaignId": "7558513652259014413",
-    "campaignName": "ColourPop 2026",
+    "campaignName": "ColourPop 2027",
     "campaignIds": [
       "7558513652259014413"
     ]
@@ -24150,7 +24150,7 @@ window.PRODUCT_DATA_MONTHEND = [
     "isAI": false,
     "score": 4,
     "campaignId": "7558513652259014413",
-    "campaignName": "ColourPop 2026",
+    "campaignName": "ColourPop 2027",
     "campaignIds": [
       "7558513652259014413"
     ]
@@ -24171,7 +24171,7 @@ window.PRODUCT_DATA_MONTHEND = [
     "isAI": false,
     "score": 3,
     "campaignId": "7558513652259014413",
-    "campaignName": "ColourPop 2026",
+    "campaignName": "ColourPop 2027",
     "campaignIds": [
       "7558513652259014413"
     ]
@@ -24192,7 +24192,7 @@ window.PRODUCT_DATA_MONTHEND = [
     "isAI": false,
     "score": 3,
     "campaignId": "7558513652259014413",
-    "campaignName": "ColourPop 2026",
+    "campaignName": "ColourPop 2027",
     "campaignIds": [
       "7558513652259014413"
     ]
@@ -24213,7 +24213,7 @@ window.PRODUCT_DATA_MONTHEND = [
     "isAI": false,
     "score": 3,
     "campaignId": "7558513652259014413",
-    "campaignName": "ColourPop 2026",
+    "campaignName": "ColourPop 2027",
     "campaignIds": [
       "7558513652259014413"
     ]
@@ -24234,7 +24234,7 @@ window.PRODUCT_DATA_MONTHEND = [
     "isAI": false,
     "score": 3,
     "campaignId": "7558513652259014413",
-    "campaignName": "ColourPop 2026",
+    "campaignName": "ColourPop 2027",
     "campaignIds": [
       "7558513652259014413"
     ]
@@ -24255,7 +24255,7 @@ window.PRODUCT_DATA_MONTHEND = [
     "isAI": false,
     "score": 3,
     "campaignId": "7558513652259014413",
-    "campaignName": "ColourPop 2026",
+    "campaignName": "ColourPop 2027",
     "campaignIds": [
       "7558513652259014413"
     ]
@@ -24276,7 +24276,7 @@ window.PRODUCT_DATA_MONTHEND = [
     "isAI": false,
     "score": 3,
     "campaignId": "7558513652259014413",
-    "campaignName": "ColourPop 2026",
+    "campaignName": "ColourPop 2027",
     "campaignIds": [
       "7558513652259014413"
     ]
@@ -24297,7 +24297,7 @@ window.PRODUCT_DATA_MONTHEND = [
     "isAI": false,
     "score": 3,
     "campaignId": "7558513652259014413",
-    "campaignName": "ColourPop 2026",
+    "campaignName": "ColourPop 2027",
     "campaignIds": [
       "7558513652259014413"
     ]
@@ -24318,7 +24318,7 @@ window.PRODUCT_DATA_MONTHEND = [
     "isAI": false,
     "score": 3,
     "campaignId": "7558513652259014413",
-    "campaignName": "ColourPop 2026",
+    "campaignName": "ColourPop 2027",
     "campaignIds": [
       "7558513652259014413"
     ]
@@ -24339,7 +24339,7 @@ window.PRODUCT_DATA_MONTHEND = [
     "isAI": false,
     "score": 3,
     "campaignId": "7558513652259014413",
-    "campaignName": "ColourPop 2026",
+    "campaignName": "ColourPop 2027",
     "campaignIds": [
       "7558513652259014413"
     ]
@@ -24360,7 +24360,7 @@ window.PRODUCT_DATA_MONTHEND = [
     "isAI": false,
     "score": 3,
     "campaignId": "7558513652259014413",
-    "campaignName": "ColourPop 2026",
+    "campaignName": "ColourPop 2027",
     "campaignIds": [
       "7558513652259014413"
     ]
@@ -24381,7 +24381,7 @@ window.PRODUCT_DATA_MONTHEND = [
     "isAI": false,
     "score": 3,
     "campaignId": "7558513652259014413",
-    "campaignName": "ColourPop 2026",
+    "campaignName": "ColourPop 2027",
     "campaignIds": [
       "7558513652259014413"
     ]
@@ -25773,111 +25773,6 @@ window.PRODUCT_DATA_MONTHEND = [
     ]
   },
   {
-    "id": "1729386006127546919",
-    "name": "EVELLYHOOTD Winter Warm Flat Padded Ankle Snow Boots ...",
-    "creator": "EVELLYHOOTD US",
-    "price": "$33.99-$35.99",
-    "commission": "13%",
-    "vsText": "vs. open collab 10%",
-    "category": "Shoes",
-    "type": "campaign",
-    "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/15f8a738238946cab660730b39758a68~tplv-fhlh96nyum-crop-webp:1600:1600.webp?dr=12190&amp;t=555f072d&amp;ps=933b5bde&amp;shp=8dbd94bf&amp;shcp=607f11de&amp;idc=useast5&amp;from=2378011839",
-    "link": "https://affiliate-us.tiktok.com/api/v1/share/AJOuwhk045Qy",
-    "rank": 1,
-    "sold": "82,223",
-    "isAI": false,
-    "score": 5,
-    "campaignId": "7572694956437079863",
-    "campaignName": "EVELLYHOOTD",
-    "campaignIds": [
-      "7572694956437079863"
-    ]
-  },
-  {
-    "id": "1729435479694873127",
-    "name": "EVELLYHOOTD Women Men Genuine Suede Round Toe Cork ...",
-    "creator": "EVELLYHOOTD US",
-    "price": "$36.79-$38.99",
-    "commission": "13%",
-    "vsText": "vs. open collab 10%",
-    "category": "Shoes",
-    "type": "campaign",
-    "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/ba9957a503cf44d0b727c70b11663607~tplv-fhlh96nyum-crop-webp:1179:1179.webp?dr=12190&amp;t=555f072d&amp;ps=933b5bde&amp;shp=8dbd94bf&amp;shcp=607f11de&amp;idc=useast5&amp;from=2378011839",
-    "link": "https://affiliate-us.tiktok.com/api/v1/share/AJOuwhk045Qy",
-    "rank": 1,
-    "sold": "155,288",
-    "isAI": false,
-    "score": 5,
-    "campaignId": "7572694956437079863",
-    "campaignName": "EVELLYHOOTD",
-    "campaignIds": [
-      "7572694956437079863"
-    ]
-  },
-  {
-    "id": "1729551073277678119",
-    "name": "EVELLYHOOTD Women's Braided Leather Outdoor Suede Slip...",
-    "creator": "EVELLYHOOTD US",
-    "price": "$39.99-$42.99",
-    "commission": "13%",
-    "vsText": "vs. open collab 10%",
-    "category": "Shoes",
-    "type": "campaign",
-    "image": "https://p16-oec-general-useast8.ttcdn-us.com/tos-useast8-i-rt0ujvrtvp-tx2/ac171fb2abf04e8c9337648150501943~tplv-fhlh96nyum-crop-webp:1600:1600.webp?dr=12190&amp;t=555f072d&amp;ps=933b5bde&amp;shp=8dbd94bf&amp;shcp=607f11de&amp;idc=useast5&amp;from=2378011839",
-    "link": "https://affiliate-us.tiktok.com/api/v1/share/AJOuwhk045Qy",
-    "rank": 1,
-    "sold": "190,431",
-    "isAI": false,
-    "score": 5,
-    "campaignId": "7572694956437079863",
-    "campaignName": "EVELLYHOOTD",
-    "campaignIds": [
-      "7572694956437079863"
-    ]
-  },
-  {
-    "id": "1731565057708626471",
-    "name": "EVELLYHOOTD Women's Chestnut Genuine Leather Platform ...",
-    "creator": "EVELLYHOOTD US",
-    "price": "$29.99",
-    "commission": "13%",
-    "vsText": "vs. open collab 10%",
-    "category": "Shoes",
-    "type": "campaign",
-    "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/ecd9a2325f1544e5b7ff2526de1f7ca3~tplv-fhlh96nyum-crop-webp:1600:1600.webp?dr=12190&amp;t=555f072d&amp;ps=933b5bde&amp;shp=8dbd94bf&amp;shcp=607f11de&amp;idc=useast5&amp;from=2378011839",
-    "link": "https://affiliate-us.tiktok.com/api/v1/share/AJOuwhk045Qy",
-    "rank": 1,
-    "sold": "5,809",
-    "isAI": false,
-    "score": 4,
-    "campaignId": "7572694956437079863",
-    "campaignName": "EVELLYHOOTD",
-    "campaignIds": [
-      "7572694956437079863"
-    ]
-  },
-  {
-    "id": "1731840127871586855",
-    "name": "EVELLYHOOTD Women's Autumn Winter Warm Plush Sneak...",
-    "creator": "EVELLYHOOTD US",
-    "price": "$49.99",
-    "commission": "13%",
-    "vsText": "vs. open collab 10%",
-    "category": "Shoes",
-    "type": "campaign",
-    "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/3c538a3efd0c4b669c225a88d8f88d34~tplv-fhlh96nyum-crop-webp:1600:1600.webp?dr=12190&amp;t=555f072d&amp;ps=933b5bde&amp;shp=8dbd94bf&amp;shcp=607f11de&amp;idc=useast5&amp;from=2378011839",
-    "link": "https://affiliate-us.tiktok.com/api/v1/share/AJOuwhk045Qy",
-    "rank": 1,
-    "sold": "4,935",
-    "isAI": false,
-    "score": 4,
-    "campaignId": "7572694956437079863",
-    "campaignName": "EVELLYHOOTD",
-    "campaignIds": [
-      "7572694956437079863"
-    ]
-  },
-  {
     "id": "1729438841571218111",
     "name": "Merach Vibration Plate Exercise Machine with Lymphatic Drain...",
     "creator": "Merach fitness",
@@ -26043,6 +25938,825 @@ window.PRODUCT_DATA_MONTHEND = [
     "campaignName": "MERACH",
     "campaignIds": [
       "7574130666121463566"
+    ]
+  },
+  {
+    "id": "1729472361177518315",
+    "name": "[medicube] 310M Celebrity Glass Skin Duo\u3163Booster Pro Kore...",
+    "creator": "medicube US Store",
+    "price": "$219.99",
+    "commission": "18%",
+    "vsText": "vs. open collab 15%",
+    "category": "Beauty & Personal Care",
+    "type": "campaign",
+    "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/805ddeca08184d8a81dc40da7e23ad93~tplv-fhlh96nyum-crop-webp:1000:1000.webp?dr=12190&amp;t=555f072d&amp;ps=933b5bde&amp;shp=8dbd94bf&amp;shcp=607f11de&amp;idc=useast5&amp;from=2378011839",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AJOuztiA7MeH",
+    "rank": 1,
+    "sold": "24,359",
+    "isAI": false,
+    "score": 5,
+    "campaignId": "7584251740517304119",
+    "campaignName": "medicube",
+    "campaignIds": [
+      "7584251740517304119"
+    ]
+  },
+  {
+    "id": "1729472398099321067",
+    "name": "[medicube] Korean Home Aesthetic Duo l Experience Glass Gl...",
+    "creator": "medicube US Store",
+    "price": "$38.90-$40.90",
+    "commission": "18%",
+    "vsText": "vs. open collab 15%",
+    "category": "Beauty & Personal Care",
+    "type": "campaign",
+    "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/cb35e091223342f5b56ad4472e11aaaa~tplv-fhlh96nyum-crop-webp:1000:1000.webp?dr=12190&amp;t=555f072d&amp;ps=933b5bde&amp;shp=8dbd94bf&amp;shcp=607f11de&amp;idc=useast5&amp;from=2378011839",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AJOuztiA7MeH",
+    "rank": 1,
+    "sold": "132,097",
+    "isAI": false,
+    "score": 5,
+    "campaignId": "7584251740517304119",
+    "campaignName": "medicube",
+    "campaignIds": [
+      "7584251740517304119"
+    ]
+  },
+  {
+    "id": "1729602359581118699",
+    "name": "[medicube] 310M K-beauty PDRN Spot Care SET \u3163Booster ...",
+    "creator": "medicube US Store",
+    "price": "$219.99",
+    "commission": "18%",
+    "vsText": "vs. open collab 15%",
+    "category": "Beauty & Personal Care",
+    "type": "campaign",
+    "image": "https://p19-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/05f3ff8b30aa41239b095e7f9f192844~tplv-fhlh96nyum-crop-webp:1080:1080.webp?dr=12190&amp;t=555f072d&amp;ps=933b5bde&amp;shp=8dbd94bf&amp;shcp=607f11de&amp;idc=useast5&amp;from=2378011839",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AJOuztiA7MeH",
+    "rank": 1,
+    "sold": "9,458",
+    "isAI": false,
+    "score": 4,
+    "campaignId": "7584251740517304119",
+    "campaignName": "medicube",
+    "campaignIds": [
+      "7584251740517304119"
+    ]
+  },
+  {
+    "id": "1729602580835045611",
+    "name": "[medicube] Home Aesthetic Spot & Pore Duo l Experience Gl...",
+    "creator": "medicube US Store",
+    "price": "$37.90-$39.90",
+    "commission": "18%",
+    "vsText": "vs. open collab 15%",
+    "category": "Beauty & Personal Care",
+    "type": "campaign",
+    "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/0920ceb95bb3432289536994c6a87023~tplv-fhlh96nyum-crop-webp:1000:1000.webp?dr=12190&amp;t=555f072d&amp;ps=933b5bde&amp;shp=8dbd94bf&amp;shcp=607f11de&amp;idc=useast5&amp;from=2378011839",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AJOuztiA7MeH",
+    "rank": 1,
+    "sold": "6,913",
+    "isAI": false,
+    "score": 4,
+    "campaignId": "7584251740517304119",
+    "campaignName": "medicube",
+    "campaignIds": [
+      "7584251740517304119"
+    ]
+  },
+  {
+    "id": "1729606769780232427",
+    "name": "[medicube] Affordable Glass Glow Skincare Set | Includes 8 p...",
+    "creator": "medicube US Store",
+    "price": "$93.00-$94.00",
+    "commission": "18%",
+    "vsText": "vs. open collab 15%",
+    "category": "Beauty & Personal Care",
+    "type": "campaign",
+    "image": "https://p19-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/6c01ec0aede541e1a803d102c4ad953e~tplv-fhlh96nyum-crop-webp:1000:1000.webp?dr=12190&amp;t=555f072d&amp;ps=933b5bde&amp;shp=8dbd94bf&amp;shcp=607f11de&amp;idc=useast5&amp;from=2378011839",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AJOuztiA7MeH",
+    "rank": 1,
+    "sold": "497,332",
+    "isAI": false,
+    "score": 5,
+    "campaignId": "7584251740517304119",
+    "campaignName": "medicube",
+    "campaignIds": [
+      "7584251740517304119"
+    ]
+  },
+  {
+    "id": "1729837028530163947",
+    "name": "[medicube] Ultimate Dry Skin Saviour Routine\u3163Hydrating Kor...",
+    "creator": "medicube US Store",
+    "price": "$98.00",
+    "commission": "18%",
+    "vsText": "vs. open collab 15%",
+    "category": "Beauty & Personal Care",
+    "type": "campaign",
+    "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/75cc10f81fde41e999ffce0fdbbbc783~tplv-fhlh96nyum-crop-webp:2000:2000.webp?dr=12190&amp;t=555f072d&amp;ps=933b5bde&amp;shp=8dbd94bf&amp;shcp=607f11de&amp;idc=useast5&amp;from=2378011839",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AJOuztiA7MeH",
+    "rank": 1,
+    "sold": "2,012",
+    "isAI": false,
+    "score": 4,
+    "campaignId": "7584251740517304119",
+    "campaignName": "medicube",
+    "campaignIds": [
+      "7584251740517304119"
+    ]
+  },
+  {
+    "id": "1729844840615022827",
+    "name": "[medicube] Pink Glass Glow Routine SET\u3163K-beauty Viral Gla...",
+    "creator": "medicube US Store",
+    "price": "$299.00",
+    "commission": "18%",
+    "vsText": "vs. open collab 15%",
+    "category": "Beauty & Personal Care",
+    "type": "campaign",
+    "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/54f2bc2cece2491a9232eb3729cba5b8~tplv-fhlh96nyum-crop-webp:1080:1080.webp?dr=12190&amp;t=555f072d&amp;ps=933b5bde&amp;shp=8dbd94bf&amp;shcp=607f11de&amp;idc=useast5&amp;from=2378011839",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AJOuztiA7MeH",
+    "rank": 1,
+    "sold": "4,946",
+    "isAI": false,
+    "score": 4,
+    "campaignId": "7584251740517304119",
+    "campaignName": "medicube",
+    "campaignIds": [
+      "7584251740517304119"
+    ]
+  },
+  {
+    "id": "1729939247737966827",
+    "name": "[medicube] PINK Salmon DNA SET | PDRN Pink Toner + PDRN...",
+    "creator": "medicube US Store",
+    "price": "$80.99",
+    "commission": "18%",
+    "vsText": "vs. open collab 15%",
+    "category": "Beauty & Personal Care",
+    "type": "campaign",
+    "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/09bf51ddeb1a4c7ab63c1b29b2427588~tplv-fhlh96nyum-crop-webp:2000:2000.webp?dr=12190&amp;t=555f072d&amp;ps=933b5bde&amp;shp=8dbd94bf&amp;shcp=607f11de&amp;idc=useast5&amp;from=2378011839",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AJOuztiA7MeH",
+    "rank": 1,
+    "sold": "10,182",
+    "isAI": false,
+    "score": 5,
+    "campaignId": "7584251740517304119",
+    "campaignName": "medicube",
+    "campaignIds": [
+      "7584251740517304119"
+    ]
+  },
+  {
+    "id": "1730276862207693035",
+    "name": "[medicube] Clear & Glow on a Budget SET | Glutathione Glow ...",
+    "creator": "medicube US Store",
+    "price": "$53.00",
+    "commission": "18%",
+    "vsText": "vs. open collab 15%",
+    "category": "Beauty & Personal Care",
+    "type": "campaign",
+    "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/96c1870a68d54858ba43691f04e9b1ff~tplv-fhlh96nyum-crop-webp:1080:1080.webp?dr=12190&amp;t=555f072d&amp;ps=933b5bde&amp;shp=8dbd94bf&amp;shcp=607f11de&amp;idc=useast5&amp;from=2378011839",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AJOuztiA7MeH",
+    "rank": 1,
+    "sold": "65,399",
+    "isAI": false,
+    "score": 5,
+    "campaignId": "7584251740517304119",
+    "campaignName": "medicube",
+    "campaignIds": [
+      "7584251740517304119"
+    ]
+  },
+  {
+    "id": "1730357708169449707",
+    "name": "[medicube] Double Cleansing Duo for Deep Pore Cleansing\u3163...",
+    "creator": "medicube US Store",
+    "price": "$29.99",
+    "commission": "18%",
+    "vsText": "vs. open collab 15%",
+    "category": "Beauty & Personal Care",
+    "type": "campaign",
+    "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/085bd51f4a334d2681d0e2d5f353af33~tplv-fhlh96nyum-crop-webp:1080:1080.webp?dr=12190&amp;t=555f072d&amp;ps=933b5bde&amp;shp=8dbd94bf&amp;shcp=607f11de&amp;idc=useast5&amp;from=2378011839",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AJOuztiA7MeH",
+    "rank": 1,
+    "sold": "44,016",
+    "isAI": false,
+    "score": 5,
+    "campaignId": "7584251740517304119",
+    "campaignName": "medicube",
+    "campaignIds": [
+      "7584251740517304119"
+    ]
+  },
+  {
+    "id": "1730460271165542635",
+    "name": "[medicube] Pore-fect SET\u3163Deep Pore Cleansing, Mud Clay M...",
+    "creator": "medicube US Store",
+    "price": "$37.00-$57.00",
+    "commission": "18%",
+    "vsText": "vs. open collab 15%",
+    "category": "Beauty & Personal Care",
+    "type": "campaign",
+    "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/8ae7a960b35e41279f2d9348dc92920e~tplv-fhlh96nyum-crop-webp:1080:1080.webp?dr=12190&amp;t=555f072d&amp;ps=933b5bde&amp;shp=8dbd94bf&amp;shcp=607f11de&amp;idc=useast5&amp;from=2378011839",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AJOuztiA7MeH",
+    "rank": 1,
+    "sold": "5,856",
+    "isAI": false,
+    "score": 4,
+    "campaignId": "7584251740517304119",
+    "campaignName": "medicube",
+    "campaignIds": [
+      "7584251740517304119"
+    ]
+  },
+  {
+    "id": "1730651564489543915",
+    "name": "[LIVE Exclusive] [medicube] Pocket-friendly At Home Facial S...",
+    "creator": "medicube US Store",
+    "price": "$105.00-$185.00",
+    "commission": "18%",
+    "vsText": "vs. open collab 15%",
+    "category": "Beauty & Personal Care",
+    "type": "campaign",
+    "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/cc7ce4d41b454bc98c335a2f301ac28f~tplv-fhlh96nyum-crop-webp:2000:2000.webp?dr=12190&amp;t=555f072d&amp;ps=933b5bde&amp;shp=8dbd94bf&amp;shcp=607f11de&amp;idc=useast5&amp;from=2378011839",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AJOuztiA7MeH",
+    "rank": 1,
+    "sold": "18,497",
+    "isAI": false,
+    "score": 5,
+    "campaignId": "7584251740517304119",
+    "campaignName": "medicube",
+    "campaignIds": [
+      "7584251740517304119"
+    ]
+  },
+  {
+    "id": "1730875175118606571",
+    "name": "[medicube] The Power Couple l TXA Niacinamide 15% Glow S...",
+    "creator": "medicube US Store",
+    "price": "$39.90",
+    "commission": "18%",
+    "vsText": "vs. open collab 15%",
+    "category": "Beauty & Personal Care",
+    "type": "campaign",
+    "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/56f3e804816d4f06afacd729247aeb85~tplv-fhlh96nyum-crop-webp:1080:1080.webp?dr=12190&amp;t=555f072d&amp;ps=933b5bde&amp;shp=8dbd94bf&amp;shcp=607f11de&amp;idc=useast5&amp;from=2378011839",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AJOuztiA7MeH",
+    "rank": 1,
+    "sold": "6,656",
+    "isAI": false,
+    "score": 4,
+    "campaignId": "7584251740517304119",
+    "campaignName": "medicube",
+    "campaignIds": [
+      "7584251740517304119"
+    ]
+  },
+  {
+    "id": "1731166319792460011",
+    "name": "[medicube] TXA + Niacinamide Glow Duo | Tranexamic Acid, ...",
+    "creator": "medicube US Store",
+    "price": "$31.50",
+    "commission": "18%",
+    "vsText": "vs. open collab 15%",
+    "category": "Beauty & Personal Care",
+    "type": "campaign",
+    "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/36ed11ce23634f6ea587a5ca4ca8c89b~tplv-fhlh96nyum-crop-webp:1080:1080.webp?dr=12190&amp;t=555f072d&amp;ps=933b5bde&amp;shp=8dbd94bf&amp;shcp=607f11de&amp;idc=useast5&amp;from=2378011839",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AJOuztiA7MeH",
+    "rank": 1,
+    "sold": "11,767",
+    "isAI": false,
+    "score": 5,
+    "campaignId": "7584251740517304119",
+    "campaignName": "medicube",
+    "campaignIds": [
+      "7584251740517304119"
+    ]
+  },
+  {
+    "id": "1731174836359172331",
+    "name": "[medicube] Salmon DNA Home Aesthetic Duo \u3163 Glass Glow ...",
+    "creator": "Unknown Shop",
+    "price": "$37.90-$39.90",
+    "commission": "18%",
+    "vsText": "vs. open collab 15%",
+    "category": "Beauty & Personal Care",
+    "type": "campaign",
+    "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/87e5794bafea4696893e1f2b99cfc1c8~tplv-fhlh96nyum-crop-webp:4500:4500.webp?dr=12190&amp;t=555f072d&amp;ps=933b5bde&amp;shp=8dbd94bf&amp;shcp=607f11de&amp;idc=useast5&amp;from=2378011839",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AJOuztiA7MeH",
+    "rank": 1,
+    "sold": "51,118",
+    "isAI": false,
+    "score": 5,
+    "campaignId": "7584251740517304119",
+    "campaignName": "medicube",
+    "campaignIds": [
+      "7584251740517304119"
+    ]
+  },
+  {
+    "id": "1731175871658496235",
+    "name": "[medicube] 99% Salmon DNA Miracle Duo \u3163 99% Salmon P...",
+    "creator": "medicube US Store",
+    "price": "$34.00",
+    "commission": "18%",
+    "vsText": "vs. open collab 15%",
+    "category": "Beauty & Personal Care",
+    "type": "campaign",
+    "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/05f2cc65ee024b5fb5e20c9443874a15~tplv-fhlh96nyum-crop-webp:4500:4500.webp?dr=12190&amp;t=555f072d&amp;ps=933b5bde&amp;shp=8dbd94bf&amp;shcp=607f11de&amp;idc=useast5&amp;from=2378011839",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AJOuztiA7MeH",
+    "rank": 1,
+    "sold": "12,191",
+    "isAI": false,
+    "score": 5,
+    "campaignId": "7584251740517304119",
+    "campaignName": "medicube",
+    "campaignIds": [
+      "7584251740517304119"
+    ]
+  },
+  {
+    "id": "1731192157304754411",
+    "name": "[medicube] Mix & Match Toner Pad Set\u3163 Pore, Use After Spo...",
+    "creator": "medicube US Store",
+    "price": "$36.90-$54.00",
+    "commission": "18%",
+    "vsText": "vs. open collab 15%",
+    "category": "Beauty & Personal Care",
+    "type": "campaign",
+    "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/888b71f6640b4b8fafdd44437e6ae6df~tplv-fhlh96nyum-crop-webp:600:600.webp?dr=12190&amp;t=555f072d&amp;ps=933b5bde&amp;shp=8dbd94bf&amp;shcp=607f11de&amp;idc=useast5&amp;from=2378011839",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AJOuztiA7MeH",
+    "rank": 1,
+    "sold": "113,167",
+    "isAI": false,
+    "score": 5,
+    "campaignId": "7584251740517304119",
+    "campaignName": "medicube",
+    "campaignIds": [
+      "7584251740517304119"
+    ]
+  },
+  {
+    "id": "1731201696187912427",
+    "name": "[medicube] Retinol Solution Youth Boosting Duo \u3163 Intensive ...",
+    "creator": "medicube US Store",
+    "price": "$35.90",
+    "commission": "18%",
+    "vsText": "vs. open collab 15%",
+    "category": "Beauty & Personal Care",
+    "type": "campaign",
+    "image": "https://p19-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/9406bfa1263248acb1c80e8707944fa5~tplv-fhlh96nyum-crop-webp:4500:4500.webp?dr=12190&amp;t=555f072d&amp;ps=933b5bde&amp;shp=8dbd94bf&amp;shcp=607f11de&amp;idc=useast5&amp;from=2378011839",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AJOuztiA7MeH",
+    "rank": 1,
+    "sold": "12,910",
+    "isAI": false,
+    "score": 5,
+    "campaignId": "7584251740517304119",
+    "campaignName": "medicube",
+    "campaignIds": [
+      "7584251740517304119"
+    ]
+  },
+  {
+    "id": "1731233952622809323",
+    "name": "[medicube] Hypochlorous Power Relief SOS Spray Designed f...",
+    "creator": "medicube US Store",
+    "price": "$19.90-$49.99",
+    "commission": "18%",
+    "vsText": "vs. open collab 15%",
+    "category": "Beauty & Personal Care",
+    "type": "campaign",
+    "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/9d0881bd1cf044bbadf37a08d410aa59~tplv-fhlh96nyum-crop-webp:2000:2000.webp?dr=12190&amp;t=555f072d&amp;ps=933b5bde&amp;shp=8dbd94bf&amp;shcp=607f11de&amp;idc=useast5&amp;from=2378011839",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AJOuztiA7MeH",
+    "rank": 1,
+    "sold": "9,438",
+    "isAI": false,
+    "score": 4,
+    "campaignId": "7584251740517304119",
+    "campaignName": "medicube",
+    "campaignIds": [
+      "7584251740517304119"
+    ]
+  },
+  {
+    "id": "1731332437628129515",
+    "name": "[medicube] Kojic Acid Golden Glow & Radiance Full SET | Tur...",
+    "creator": "medicube US Store",
+    "price": "$99.99",
+    "commission": "18%",
+    "vsText": "vs. open collab 15%",
+    "category": "Beauty & Personal Care",
+    "type": "campaign",
+    "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/0cadf2a98d0c4f1fa5833fe720971662~tplv-fhlh96nyum-crop-webp:600:600.webp?dr=12190&amp;t=555f072d&amp;ps=933b5bde&amp;shp=8dbd94bf&amp;shcp=607f11de&amp;idc=useast5&amp;from=2378011839",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AJOuztiA7MeH",
+    "rank": 1,
+    "sold": "23,889",
+    "isAI": false,
+    "score": 5,
+    "campaignId": "7584251740517304119",
+    "campaignName": "medicube",
+    "campaignIds": [
+      "7584251740517304119"
+    ]
+  },
+  {
+    "id": "1731333050791203051",
+    "name": "[medicube] Affordable Glow in a WEEK Set | Includes 8 NEW ...",
+    "creator": "medicube US Store",
+    "price": "$79.99",
+    "commission": "18%",
+    "vsText": "vs. open collab 15%",
+    "category": "Beauty & Personal Care",
+    "type": "campaign",
+    "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/df679047dbfb4291b2846a28840e82d2~tplv-fhlh96nyum-crop-webp:2000:2000.webp?dr=12190&amp;t=555f072d&amp;ps=933b5bde&amp;shp=8dbd94bf&amp;shcp=607f11de&amp;idc=useast5&amp;from=2378011839",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AJOuztiA7MeH",
+    "rank": 1,
+    "sold": "180,922",
+    "isAI": false,
+    "score": 5,
+    "campaignId": "7584251740517304119",
+    "campaignName": "medicube",
+    "campaignIds": [
+      "7584251740517304119"
+    ]
+  },
+  {
+    "id": "1731390372797780203",
+    "name": "[medicube] Wrapped in Glow Trio : Viral Morning Shed Wrapp...",
+    "creator": "medicube US Store",
+    "price": "$59.00",
+    "commission": "18%",
+    "vsText": "vs. open collab 15%",
+    "category": "Beauty & Personal Care",
+    "type": "campaign",
+    "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/8f3bd7f2f9c34323bdd934a11faa05c3~tplv-fhlh96nyum-crop-webp:600:600.webp?dr=12190&amp;t=555f072d&amp;ps=933b5bde&amp;shp=8dbd94bf&amp;shcp=607f11de&amp;idc=useast5&amp;from=2378011839",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AJOuztiA7MeH",
+    "rank": 1,
+    "sold": "10,363",
+    "isAI": false,
+    "score": 5,
+    "campaignId": "7584251740517304119",
+    "campaignName": "medicube",
+    "campaignIds": [
+      "7584251740517304119"
+    ]
+  },
+  {
+    "id": "1731512380549009643",
+    "name": "[medicube] 99% Salmon DNA Home Aesthetic Duo | Liquid ...",
+    "creator": "Unknown Shop",
+    "price": "$35.99-$37.99",
+    "commission": "18%",
+    "vsText": "vs. open collab 15%",
+    "category": "Beauty & Personal Care",
+    "type": "campaign",
+    "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/50c47e7613854402935beb5e839a3f94~tplv-fhlh96nyum-crop-webp:1000:1000.webp?dr=12190&amp;t=555f072d&amp;ps=933b5bde&amp;shp=8dbd94bf&amp;shcp=607f11de&amp;idc=useast5&amp;from=2378011839",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AJOuztiA7MeH",
+    "rank": 1,
+    "sold": "1,803",
+    "isAI": false,
+    "score": 4,
+    "campaignId": "7584251740517304119",
+    "campaignName": "medicube",
+    "campaignIds": [
+      "7584251740517304119"
+    ]
+  },
+  {
+    "id": "1731513004788453611",
+    "name": "[medicube] Mix & Match Boba Cream Set | Tiktok Viral Caps...",
+    "creator": "medicube US Store",
+    "price": "$38.00-$53.99",
+    "commission": "18%",
+    "vsText": "vs. open collab 15%",
+    "category": "Beauty & Personal Care",
+    "type": "campaign",
+    "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/9a838cd493b74fe184f5289e19bb4d90~tplv-fhlh96nyum-crop-webp:931:931.webp?dr=12190&amp;t=555f072d&amp;ps=933b5bde&amp;shp=8dbd94bf&amp;shcp=607f11de&amp;idc=useast5&amp;from=2378011839",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AJOuztiA7MeH",
+    "rank": 1,
+    "sold": "127,456",
+    "isAI": false,
+    "score": 5,
+    "campaignId": "7584251740517304119",
+    "campaignName": "medicube",
+    "campaignIds": [
+      "7584251740517304119"
+    ]
+  },
+  {
+    "id": "1731636104152912107",
+    "name": "[medicube] Milky Glow Lock Collagen Duo l Collagen Glazed ...",
+    "creator": "medicube US Store",
+    "price": "$35.00",
+    "commission": "18%",
+    "vsText": "vs. open collab 15%",
+    "category": "Beauty & Personal Care",
+    "type": "campaign",
+    "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/2c9ef355f7a94655b81b1b60e91cb4e8~tplv-fhlh96nyum-crop-webp:600:600.webp?dr=12190&amp;t=555f072d&amp;ps=933b5bde&amp;shp=8dbd94bf&amp;shcp=607f11de&amp;idc=useast5&amp;from=2378011839",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AJOuztiA7MeH",
+    "rank": 1,
+    "sold": "110,494",
+    "isAI": false,
+    "score": 5,
+    "campaignId": "7584251740517304119",
+    "campaignName": "medicube",
+    "campaignIds": [
+      "7584251740517304119"
+    ]
+  },
+  {
+    "id": "1731712863879991531",
+    "name": "[medicube] Double Cleanse to Glow Duo | Zero Pore Blackhe...",
+    "creator": "medicube US Store",
+    "price": "$29.99",
+    "commission": "18%",
+    "vsText": "vs. open collab 15%",
+    "category": "Beauty & Personal Care",
+    "type": "campaign",
+    "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/433dd7b4367d466ba596158dbb5b9349~tplv-fhlh96nyum-crop-webp:1080:1080.webp?dr=12190&amp;t=555f072d&amp;ps=933b5bde&amp;shp=8dbd94bf&amp;shcp=607f11de&amp;idc=useast5&amp;from=2378011839",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AJOuztiA7MeH",
+    "rank": 1,
+    "sold": "17,826",
+    "isAI": false,
+    "score": 5,
+    "campaignId": "7584251740517304119",
+    "campaignName": "medicube",
+    "campaignIds": [
+      "7584251740517304119"
+    ]
+  },
+  {
+    "id": "1731738460512030955",
+    "name": "[medicube] Hypochlorous Acid Rice Peel Shot Duo For Face ...",
+    "creator": "medicube US Store",
+    "price": "$35.00",
+    "commission": "18%",
+    "vsText": "vs. open collab 15%",
+    "category": "Beauty & Personal Care",
+    "type": "campaign",
+    "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/f70704bdbe924564ab726a9833ef21f7~tplv-fhlh96nyum-crop-webp:1000:1000.webp?dr=12190&amp;t=555f072d&amp;ps=933b5bde&amp;shp=8dbd94bf&amp;shcp=607f11de&amp;idc=useast5&amp;from=2378011839",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AJOuztiA7MeH",
+    "rank": 1,
+    "sold": "143,779",
+    "isAI": false,
+    "score": 5,
+    "campaignId": "7584251740517304119",
+    "campaignName": "medicube",
+    "campaignIds": [
+      "7584251740517304119"
+    ]
+  },
+  {
+    "id": "1731751233539182827",
+    "name": "[medicube] Mix & Match Exosome Spicule Shot 7500 Set | Li...",
+    "creator": "medicube US Store",
+    "price": "$39.99-$56.00",
+    "commission": "18%",
+    "vsText": "vs. open collab 15%",
+    "category": "Beauty & Personal Care",
+    "type": "campaign",
+    "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/e4595285af1e43b3b36d98b2159226da~tplv-fhlh96nyum-crop-webp:1000:1000.webp?dr=12190&amp;t=555f072d&amp;ps=933b5bde&amp;shp=8dbd94bf&amp;shcp=607f11de&amp;idc=useast5&amp;from=2378011839",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AJOuztiA7MeH",
+    "rank": 1,
+    "sold": "3,093",
+    "isAI": false,
+    "score": 4,
+    "campaignId": "7584251740517304119",
+    "campaignName": "medicube",
+    "campaignIds": [
+      "7584251740517304119"
+    ]
+  },
+  {
+    "id": "1731761697513836779",
+    "name": "Kojic Acid Turmeric Power Duo for Face & body | Ideal for Tro...",
+    "creator": "Unknown Shop",
+    "price": "$36.99",
+    "commission": "18%",
+    "vsText": "vs. open collab 15%",
+    "category": "Health",
+    "type": "campaign",
+    "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/bea72008c55c478b9a9b02dd27e239c8~tplv-fhlh96nyum-crop-webp:600:600.webp?dr=12190&amp;t=555f072d&amp;ps=933b5bde&amp;shp=8dbd94bf&amp;shcp=607f11de&amp;idc=useast5&amp;from=2378011839",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AJOuztiA7MeH",
+    "rank": 1,
+    "sold": "46,100",
+    "isAI": false,
+    "score": 5,
+    "campaignId": "7584251740517304119",
+    "campaignName": "medicube",
+    "campaignIds": [
+      "7584251740517304119"
+    ]
+  },
+  {
+    "id": "1731761714593894635",
+    "name": "[medicube] Mix & Match Serum Set | For Uneven Skin Tone, Tr...",
+    "creator": "medicube US Store",
+    "price": "$33.00-$57.00",
+    "commission": "18%",
+    "vsText": "vs. open collab 15%",
+    "category": "Beauty & Personal Care",
+    "type": "campaign",
+    "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/6a3ee89a9f034a6198b634f090a07c15~tplv-fhlh96nyum-crop-webp:1000:1000.webp?dr=12190&amp;t=555f072d&amp;ps=933b5bde&amp;shp=8dbd94bf&amp;shcp=607f11de&amp;idc=useast5&amp;from=2378011839",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AJOuztiA7MeH",
+    "rank": 1,
+    "sold": "7,911",
+    "isAI": false,
+    "score": 4,
+    "campaignId": "7584251740517304119",
+    "campaignName": "medicube",
+    "campaignIds": [
+      "7584251740517304119"
+    ]
+  },
+  {
+    "id": "1731786049143804139",
+    "name": "[medicube] Hyaluronic Acid Capsule Cream | Daily Facial Moi...",
+    "creator": "Unknown Shop",
+    "price": "$25.00",
+    "commission": "18%",
+    "vsText": "vs. open collab 15%",
+    "category": "Beauty & Personal Care",
+    "type": "campaign",
+    "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/3c05bc02d75c4c00ad458f6c7f0b71a5~tplv-fhlh96nyum-crop-webp:1080:1080.webp?dr=12190&amp;t=555f072d&amp;ps=933b5bde&amp;shp=8dbd94bf&amp;shcp=607f11de&amp;idc=useast5&amp;from=2378011839",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AJOuztiA7MeH",
+    "rank": 1,
+    "sold": "9,899",
+    "isAI": false,
+    "score": 4,
+    "campaignId": "7584251740517304119",
+    "campaignName": "medicube",
+    "campaignIds": [
+      "7584251740517304119"
+    ]
+  },
+  {
+    "id": "1731786162059317483",
+    "name": "[medicube] Hyaluronic Acid Moisturizing Jelly Cream | Daily M...",
+    "creator": "Unknown Shop",
+    "price": "$23.00",
+    "commission": "18%",
+    "vsText": "vs. open collab 15%",
+    "category": "Beauty & Personal Care",
+    "type": "campaign",
+    "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/588065488ced40be866bd67137c2a6fb~tplv-fhlh96nyum-crop-webp:3188:3188.webp?dr=12190&amp;t=555f072d&amp;ps=933b5bde&amp;shp=8dbd94bf&amp;shcp=607f11de&amp;idc=useast5&amp;from=2378011839",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AJOuztiA7MeH",
+    "rank": 1,
+    "sold": "5,550",
+    "isAI": false,
+    "score": 4,
+    "campaignId": "7584251740517304119",
+    "campaignName": "medicube",
+    "campaignIds": [
+      "7584251740517304119"
+    ]
+  },
+  {
+    "id": "1731893022493348075",
+    "name": "[NEW] [medicube] No Cast Just Glow Collagen Sunscreen | SP...",
+    "creator": "medicube US Store",
+    "price": "$23.00",
+    "commission": "18%",
+    "vsText": "vs. open collab 15%",
+    "category": "Beauty & Personal Care",
+    "type": "campaign",
+    "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/56fd4a864db24d529bde46a0cf973ed7~tplv-fhlh96nyum-crop-webp:2000:2000.webp?dr=12190&amp;t=555f072d&amp;ps=933b5bde&amp;shp=8dbd94bf&amp;shcp=607f11de&amp;idc=useast5&amp;from=2378011839",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AJOuztiA7MeH",
+    "rank": 1,
+    "sold": "84,532",
+    "isAI": false,
+    "score": 5,
+    "campaignId": "7584251740517304119",
+    "campaignName": "medicube",
+    "campaignIds": [
+      "7584251740517304119"
+    ]
+  },
+  {
+    "id": "1731893073105162475",
+    "name": "[NEW] [medicube] PDRN Pink Collagen Bubble Serum | Dual-...",
+    "creator": "medicube US Store",
+    "price": "$23.00",
+    "commission": "18%",
+    "vsText": "vs. open collab 15%",
+    "category": "Beauty & Personal Care",
+    "type": "campaign",
+    "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/a62e346f985d48c0b9fc903ae5adbcde~tplv-fhlh96nyum-crop-webp:3244:3244.webp?dr=12190&amp;t=555f072d&amp;ps=933b5bde&amp;shp=8dbd94bf&amp;shcp=607f11de&amp;idc=useast5&amp;from=2378011839",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AJOuztiA7MeH",
+    "rank": 1,
+    "sold": "7,261",
+    "isAI": false,
+    "score": 4,
+    "campaignId": "7584251740517304119",
+    "campaignName": "medicube",
+    "campaignIds": [
+      "7584251740517304119"
+    ]
+  },
+  {
+    "id": "1731893076820267243",
+    "name": "[NEW] [medicube] Pink & Gold PDRN Kojic Acid Jelly Mist Se...",
+    "creator": "medicube US Store",
+    "price": "$45.00",
+    "commission": "18%",
+    "vsText": "vs. open collab 15%",
+    "category": "Beauty & Personal Care",
+    "type": "campaign",
+    "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/a30db56e909a46ffb740d2922bf5c3c0~tplv-fhlh96nyum-crop-webp:1000:1000.webp?dr=12190&amp;t=555f072d&amp;ps=933b5bde&amp;shp=8dbd94bf&amp;shcp=607f11de&amp;idc=useast5&amp;from=2378011839",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AJOuztiA7MeH",
+    "rank": 1,
+    "sold": "9,901",
+    "isAI": false,
+    "score": 4,
+    "campaignId": "7584251740517304119",
+    "campaignName": "medicube",
+    "campaignIds": [
+      "7584251740517304119"
+    ]
+  },
+  {
+    "id": "1731893082802589931",
+    "name": "[NEW] [medicube] Kojic Acid Turmeric Vita Brightening Body ...",
+    "creator": "medicube US Store",
+    "price": "$23.00",
+    "commission": "18%",
+    "vsText": "vs. open collab 15%",
+    "category": "Beauty & Personal Care",
+    "type": "campaign",
+    "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/79bfd10458a64a8dbdd8b6281de1058c~tplv-fhlh96nyum-crop-webp:4582:4583.webp?dr=12190&amp;t=555f072d&amp;ps=933b5bde&amp;shp=8dbd94bf&amp;shcp=607f11de&amp;idc=useast5&amp;from=2378011839",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AJOuztiA7MeH",
+    "rank": 1,
+    "sold": "51,012",
+    "isAI": false,
+    "score": 5,
+    "campaignId": "7584251740517304119",
+    "campaignName": "medicube",
+    "campaignIds": [
+      "7584251740517304119"
+    ]
+  },
+  {
+    "id": "1732052189676081387",
+    "name": "[NEW] [medicube] Smooth & Clear Body Care Set | Hypochlo...",
+    "creator": "medicube US Store",
+    "price": "$31.00-$85.00",
+    "commission": "18%",
+    "vsText": "vs. open collab 15%",
+    "category": "Beauty & Personal Care",
+    "type": "campaign",
+    "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/29510943b3664843abfd17e5371edd44~tplv-fhlh96nyum-crop-webp:2000:2000.webp?dr=12190&amp;t=555f072d&amp;ps=933b5bde&amp;shp=8dbd94bf&amp;shcp=607f11de&amp;idc=useast5&amp;from=2378011839",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AJOuztiA7MeH",
+    "rank": 1,
+    "sold": "76,458",
+    "isAI": false,
+    "score": 5,
+    "campaignId": "7584251740517304119",
+    "campaignName": "medicube",
+    "campaignIds": [
+      "7584251740517304119"
+    ]
+  },
+  {
+    "id": "1732109677179474155",
+    "name": "[medicube] PDRN Collagen Dissolving Strips | Salmon DNA, Ul...",
+    "creator": "Unknown Shop",
+    "price": "$15.00-$51.00",
+    "commission": "18%",
+    "vsText": "vs. open collab 15%",
+    "category": "Beauty & Personal Care",
+    "type": "campaign",
+    "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/33a2b2c32f1648fd8b792b2b0c4eb359~tplv-fhlh96nyum-crop-webp:2000:2000.webp?dr=12190&amp;t=555f072d&amp;ps=933b5bde&amp;shp=8dbd94bf&amp;shcp=607f11de&amp;idc=useast5&amp;from=2378011839",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AJOuztiA7MeH",
+    "rank": 1,
+    "sold": "3,803",
+    "isAI": false,
+    "score": 4,
+    "campaignId": "7584251740517304119",
+    "campaignName": "medicube",
+    "campaignIds": [
+      "7584251740517304119"
+    ]
+  },
+  {
+    "id": "1732133829067772139",
+    "name": "[NEW] [medicube] Mix & Match Eye Serum Set | Brightening, ...",
+    "creator": "Unknown Shop",
+    "price": "$41.00-$49.00",
+    "commission": "18%",
+    "vsText": "vs. open collab 15%",
+    "category": "Beauty & Personal Care",
+    "type": "campaign",
+    "image": "https://p16-oec-general-useast8.ttcdn-us.com/tos-useast8-i-rt0ujvrtvp-tx2/98aa57a1895f4d6a94e4ae69e763c05c~tplv-fhlh96nyum-crop-webp:2000:2000.webp?dr=12190&amp;t=555f072d&amp;ps=933b5bde&amp;shp=8dbd94bf&amp;shcp=607f11de&amp;idc=useast5&amp;from=2378011839",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AJOuztiA7MeH",
+    "rank": 1,
+    "sold": "74,249",
+    "isAI": false,
+    "score": 5,
+    "campaignId": "7584251740517304119",
+    "campaignName": "medicube",
+    "campaignIds": [
+      "7584251740517304119"
     ]
   },
   {
@@ -45555,27 +46269,6 @@ window.PRODUCT_DATA_MONTHEND = [
     ]
   },
   {
-    "id": "1729478100393758840",
-    "name": "Steel Nails Nail Hardener 12ml with Hyaluronic Acid Calcium ...",
-    "creator": "Unknown Shop",
-    "price": "$13.98",
-    "commission": "13%",
-    "vsText": "vs. open collab 12%-15%",
-    "category": "Beauty & Personal Care",
-    "type": "campaign",
-    "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/c54c829a87c24ed787252a0c043a617f~tplv-fhlh96nyum-crop-webp:679:679.webp?dr=12190&amp;t=555f072d&amp;ps=933b5bde&amp;shp=8dbd94bf&amp;shcp=607f11de&amp;idc=useast5&amp;from=2378011839",
-    "link": "https://affiliate-us.tiktok.com/api/v1/share/AJWoUpCZiwDk",
-    "rank": 1,
-    "sold": "75,732",
-    "isAI": false,
-    "score": 4,
-    "campaignId": "TABOOST026",
-    "campaignName": "Beauty / Personal Care",
-    "campaignIds": [
-      "TABOOST026"
-    ]
-  },
-  {
     "id": "1729482490192630949",
     "name": "\u3010New Arrivals\u3011DREAME AirStyle Pro 7-in-1 Hair Styler with ...",
     "creator": "Unknown Shop",
@@ -45849,27 +46542,6 @@ window.PRODUCT_DATA_MONTHEND = [
     ]
   },
   {
-    "id": "1731114039936193022",
-    "name": "NEW Pick a Scent: Ultra-Concentrated Perfume Mist",
-    "creator": "Scentual Fragrances",
-    "price": "$17.41-$24.95",
-    "commission": "16%",
-    "vsText": "vs. open collab 15%-20%",
-    "category": "Beauty & Personal Care",
-    "type": "campaign",
-    "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/6f3c5db7898f4cb4a29555d797d0c62b~tplv-fhlh96nyum-crop-webp:2000:2000.webp?dr=12190&amp;t=555f072d&amp;ps=933b5bde&amp;shp=8dbd94bf&amp;shcp=607f11de&amp;idc=useast5&amp;from=2378011839",
-    "link": "https://affiliate-us.tiktok.com/api/v1/share/AJWoUpCZiwDk",
-    "rank": 1,
-    "sold": "69,611",
-    "isAI": false,
-    "score": 4,
-    "campaignId": "TABOOST026",
-    "campaignName": "Beauty / Personal Care",
-    "campaignIds": [
-      "TABOOST026"
-    ]
-  },
-  {
     "id": "1731124750552503067",
     "name": "Plume | Kisslily Brown Lash Clusters Invisible Band Natural Las...",
     "creator": "Unknown Shop",
@@ -45926,27 +46598,6 @@ window.PRODUCT_DATA_MONTHEND = [
     "sold": "8,301",
     "isAI": false,
     "score": 3,
-    "campaignId": "TABOOST026",
-    "campaignName": "Beauty / Personal Care",
-    "campaignIds": [
-      "TABOOST026"
-    ]
-  },
-  {
-    "id": "1731292043696378329",
-    "name": "Professional Body Sculpting & Lymphatic Drainage Massage ...",
-    "creator": "Unknown Shop",
-    "price": "$35.88",
-    "commission": "16%",
-    "vsText": "vs. open collab 15%-18%",
-    "category": "Other",
-    "type": "campaign",
-    "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/901e12b4a37343b58c122a5f2895b0e1~tplv-fhlh96nyum-crop-webp:1600:1600.webp?dr=12190&amp;t=555f072d&amp;ps=933b5bde&amp;shp=8dbd94bf&amp;shcp=607f11de&amp;idc=useast5&amp;from=2378011839",
-    "link": "https://affiliate-us.tiktok.com/api/v1/share/AJWoUpCZiwDk",
-    "rank": 1,
-    "sold": "71,427",
-    "isAI": false,
-    "score": 4,
     "campaignId": "TABOOST026",
     "campaignName": "Beauty / Personal Care",
     "campaignIds": [
@@ -48222,27 +48873,6 @@ window.PRODUCT_DATA_MONTHEND = [
     ]
   },
   {
-    "id": "1729498782831383032",
-    "name": "\u3010Back to School\u3011molilito Premium Silk Ranunculus & Peon...",
-    "creator": "Unknown Shop",
-    "price": "$29.99-$65.99",
-    "commission": "11%",
-    "vsText": "vs. open collab 10%",
-    "category": "Other",
-    "type": "campaign",
-    "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/93352bc80d3f4e5086608c04356ba920~tplv-fhlh96nyum-crop-webp:800:800.webp?dr=12190&amp;t=555f072d&amp;ps=933b5bde&amp;shp=8dbd94bf&amp;shcp=607f11de&amp;idc=useast5&amp;from=2378011839",
-    "link": "https://affiliate-us.tiktok.com/api/v1/share/AJWoYWaKJWkK",
-    "rank": 1,
-    "sold": "13,731",
-    "isAI": false,
-    "score": 4,
-    "campaignId": "TABOOST028",
-    "campaignName": "Home / Furniture",
-    "campaignIds": [
-      "TABOOST028"
-    ]
-  },
-  {
     "id": "1729502091934537285",
     "name": "UFORU 360\u00b0 rotating cosmetic organizer, large capacity trans...",
     "creator": "Unknown Shop",
@@ -48474,27 +49104,6 @@ window.PRODUCT_DATA_MONTHEND = [
     ]
   },
   {
-    "id": "1730911760401470021",
-    "name": "UFORU four-layer tall and narrow storage cabinet, made of pl...",
-    "creator": "UFORU NEST",
-    "price": "$14.99-$39.99",
-    "commission": "11%",
-    "vsText": "vs. open collab 10%-11%",
-    "category": "Home Supplies",
-    "type": "campaign",
-    "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/eef25a6333dd4c1bb36cb7f1b897c44a~tplv-fhlh96nyum-crop-webp:1254:1254.webp?dr=12190&amp;t=555f072d&amp;ps=933b5bde&amp;shp=8dbd94bf&amp;shcp=607f11de&amp;idc=useast5&amp;from=2378011839",
-    "link": "https://affiliate-us.tiktok.com/api/v1/share/AJWoYWaKJWkK",
-    "rank": 1,
-    "sold": "68,753",
-    "isAI": false,
-    "score": 4,
-    "campaignId": "TABOOST028",
-    "campaignName": "Home / Furniture",
-    "campaignIds": [
-      "TABOOST028"
-    ]
-  },
-  {
     "id": "1730964868983985036",
     "name": "Diivoo Brass WiFi Water Timer, 2.4GHz Only Smart Hose Spri...",
     "creator": "Unknown Shop",
@@ -48591,48 +49200,6 @@ window.PRODUCT_DATA_MONTHEND = [
     "link": "https://affiliate-us.tiktok.com/api/v1/share/AJWoYWaKJWkK",
     "rank": 1,
     "sold": "11,294",
-    "isAI": false,
-    "score": 4,
-    "campaignId": "TABOOST028",
-    "campaignName": "Home / Furniture",
-    "campaignIds": [
-      "TABOOST028"
-    ]
-  },
-  {
-    "id": "1731091847735513669",
-    "name": "UFORU insect-proof airtight Rice Dispenser with Measuring C...",
-    "creator": "Unknown Shop",
-    "price": "$15.66-$27.99",
-    "commission": "11%",
-    "vsText": "vs. open collab 10%-11%",
-    "category": "Home Supplies",
-    "type": "campaign",
-    "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/17ba8c5a86304f91ac8a2b3260812512~tplv-fhlh96nyum-crop-webp:1600:1600.webp?dr=12190&amp;t=555f072d&amp;ps=933b5bde&amp;shp=8dbd94bf&amp;shcp=607f11de&amp;idc=useast5&amp;from=2378011839",
-    "link": "https://affiliate-us.tiktok.com/api/v1/share/AJWoYWaKJWkK",
-    "rank": 1,
-    "sold": "53,401",
-    "isAI": false,
-    "score": 4,
-    "campaignId": "TABOOST028",
-    "campaignName": "Home / Furniture",
-    "campaignIds": [
-      "TABOOST028"
-    ]
-  },
-  {
-    "id": "1731093726010380869",
-    "name": "UFORU folding shoe rack, magnetic transparent door shoe c...",
-    "creator": "Unknown Shop",
-    "price": "$45.99-$58.99",
-    "commission": "11%",
-    "vsText": "vs. open collab 10%-11%",
-    "category": "Furniture",
-    "type": "campaign",
-    "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/3e34448d86c54247bf85a79199137a04~tplv-fhlh96nyum-crop-webp:1254:1254.webp?dr=12190&amp;t=555f072d&amp;ps=933b5bde&amp;shp=8dbd94bf&amp;shcp=607f11de&amp;idc=useast5&amp;from=2378011839",
-    "link": "https://affiliate-us.tiktok.com/api/v1/share/AJWoYWaKJWkK",
-    "rank": 1,
-    "sold": "21,779",
     "isAI": false,
     "score": 4,
     "campaignId": "TABOOST028",
@@ -48971,27 +49538,6 @@ window.PRODUCT_DATA_MONTHEND = [
     "sold": "35,959",
     "isAI": false,
     "score": 4,
-    "campaignId": "TABOOST028",
-    "campaignName": "Home / Furniture",
-    "campaignIds": [
-      "TABOOST028"
-    ]
-  },
-  {
-    "id": "1731334600618906154",
-    "name": "Lifewit Portable Shampoo Basin & Bowl for Elderly, Kids & Pr...",
-    "creator": "Unknown Shop",
-    "price": "$32.99-$999.00",
-    "commission": "8%",
-    "vsText": "vs. open collab 7%",
-    "category": "Beauty & Personal Care",
-    "type": "campaign",
-    "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/ddb830b44b8e47acb749880ea4ec1537~tplv-fhlh96nyum-crop-webp:1657:1657.webp?dr=12190&amp;t=555f072d&amp;ps=933b5bde&amp;shp=8dbd94bf&amp;shcp=607f11de&amp;idc=useast5&amp;from=2378011839",
-    "link": "https://affiliate-us.tiktok.com/api/v1/share/AJWoYWaKJWkK",
-    "rank": 1,
-    "sold": "8,939",
-    "isAI": false,
-    "score": 3,
     "campaignId": "TABOOST028",
     "campaignName": "Home / Furniture",
     "campaignIds": [
@@ -49797,7 +50343,7 @@ window.PRODUCT_DATA_MONTHEND = [
     ]
   },
   {
-    "id": "1732321324337959493",
+    "id": "1732321525474628165",
     "name": "UFORU Laundry Basket with Wheels, Ventilated& Odor-Resis...",
     "creator": "Unknown Shop",
     "price": "$31.99-$59.99",
@@ -49805,33 +50351,12 @@ window.PRODUCT_DATA_MONTHEND = [
     "vsText": "vs. open collab 10%-11%",
     "category": "Home Supplies",
     "type": "campaign",
-    "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/ed0807a4c0a44b34b32d6b9a0c1840ee~tplv-fhlh96nyum-crop-webp:1600:1600.webp?dr=12190&amp;t=555f072d&amp;ps=933b5bde&amp;shp=8dbd94bf&amp;shcp=607f11de&amp;idc=useast5&amp;from=2378011839",
+    "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/b5e6c80d6fbb4ee58778f337f983385f~tplv-fhlh96nyum-crop-webp:1600:1600.webp?dr=12190&amp;t=555f072d&amp;ps=933b5bde&amp;shp=8dbd94bf&amp;shcp=607f11de&amp;idc=useast5&amp;from=2378011839",
     "link": "https://affiliate-us.tiktok.com/api/v1/share/AJWoYWaKJWkK",
     "rank": 1,
-    "sold": "8,762",
+    "sold": "1,478",
     "isAI": false,
     "score": 3,
-    "campaignId": "TABOOST028",
-    "campaignName": "Home / Furniture",
-    "campaignIds": [
-      "TABOOST028"
-    ]
-  },
-  {
-    "id": "1732356672501813829",
-    "name": "UFORU Upgraded Foldable Microwave Splatter Cover with Du...",
-    "creator": "Unknown Shop",
-    "price": "$13.99-$16.99",
-    "commission": "11%",
-    "vsText": "vs. open collab 10%-11%",
-    "category": "Kitchenware",
-    "type": "campaign",
-    "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/f61ef2a0487c46d98b9f7549df6f8980~tplv-fhlh96nyum-crop-webp:1600:1600.webp?dr=12190&amp;t=555f072d&amp;ps=933b5bde&amp;shp=8dbd94bf&amp;shcp=607f11de&amp;idc=useast5&amp;from=2378011839",
-    "link": "https://affiliate-us.tiktok.com/api/v1/share/AJWoYWaKJWkK",
-    "rank": 1,
-    "sold": "20,746",
-    "isAI": false,
-    "score": 4,
     "campaignId": "TABOOST028",
     "campaignName": "Home / Furniture",
     "campaignIds": [
@@ -49986,6 +50511,48 @@ window.PRODUCT_DATA_MONTHEND = [
     ]
   },
   {
+    "id": "1729439055643579230",
+    "name": "\u3010Summer Survivals\u3011Joytutus Universal Anti-Glare Polarized...",
+    "creator": "JOYTUTUS",
+    "price": "$13.99-$30.99",
+    "commission": "11%",
+    "vsText": "vs. open collab 10%",
+    "category": "Automotive & Motorcycle",
+    "type": "campaign",
+    "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/7f18f494207543f59270f80d02d5be35~tplv-fhlh96nyum-crop-webp:800:800.webp?dr=12190&amp;t=555f072d&amp;ps=933b5bde&amp;shp=8dbd94bf&amp;shcp=607f11de&amp;idc=useast5&amp;from=2378011839",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AJWoZ6fuIk28",
+    "rank": 1,
+    "sold": "68,658",
+    "isAI": false,
+    "score": 4,
+    "campaignId": "TABOOST029",
+    "campaignName": "Tech / Tools",
+    "campaignIds": [
+      "TABOOST029"
+    ]
+  },
+  {
+    "id": "1729449398014350174",
+    "name": "JOYTUTUS Multifunctional Car LED Sun Visor Vanity Mirror, V...",
+    "creator": "Unknown Shop",
+    "price": "$19.99",
+    "commission": "11%",
+    "vsText": "vs. open collab 10%",
+    "category": "Automotive & Motorcycle",
+    "type": "campaign",
+    "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/8ec0284d90d94d308b71af5c6afdd005~tplv-fhlh96nyum-crop-webp:800:800.webp?dr=12190&amp;t=555f072d&amp;ps=933b5bde&amp;shp=8dbd94bf&amp;shcp=607f11de&amp;idc=useast5&amp;from=2378011839",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AJWoZ6fuIk28",
+    "rank": 1,
+    "sold": "60,712",
+    "isAI": false,
+    "score": 4,
+    "campaignId": "TABOOST029",
+    "campaignName": "Tech / Tools",
+    "campaignIds": [
+      "TABOOST029"
+    ]
+  },
+  {
     "id": "1729479347343496958",
     "name": "\u3010SummerSurvivals\u3011Joytutus Car Truck Inverter 12V-24V to ...",
     "creator": "Unknown Shop",
@@ -50019,6 +50586,27 @@ window.PRODUCT_DATA_MONTHEND = [
     "link": "https://affiliate-us.tiktok.com/api/v1/share/AJWoZ6fuIk28",
     "rank": 1,
     "sold": "44,273",
+    "isAI": false,
+    "score": 4,
+    "campaignId": "TABOOST029",
+    "campaignName": "Tech / Tools",
+    "campaignIds": [
+      "TABOOST029"
+    ]
+  },
+  {
+    "id": "1729485230716654430",
+    "name": "11.81in Universal Panoramic Convex Extended Re...",
+    "creator": "JOYTUTUS",
+    "price": "$12.73-$15.28",
+    "commission": "11%",
+    "vsText": "vs. open collab 10%",
+    "category": "Automotive & Motorcycle",
+    "type": "campaign",
+    "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/47a28981ea704a4ead9d067dd900f943~tplv-fhlh96nyum-crop-webp:800:800.webp?dr=12190&amp;t=555f072d&amp;ps=933b5bde&amp;shp=8dbd94bf&amp;shcp=607f11de&amp;idc=useast5&amp;from=2378011839",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AJWoZ6fuIk28",
+    "rank": 1,
+    "sold": "124,039",
     "isAI": false,
     "score": 4,
     "campaignId": "TABOOST029",
@@ -50250,6 +50838,27 @@ window.PRODUCT_DATA_MONTHEND = [
     "link": "https://affiliate-us.tiktok.com/api/v1/share/AJWoZ6fuIk28",
     "rank": 1,
     "sold": "14,605",
+    "isAI": false,
+    "score": 4,
+    "campaignId": "TABOOST029",
+    "campaignName": "Tech / Tools",
+    "campaignIds": [
+      "TABOOST029"
+    ]
+  },
+  {
+    "id": "1730848184358835038",
+    "name": "JOYTUTUS Summervibes Steering Wheel Lock with 3 Keys - ...",
+    "creator": "Unknown Shop",
+    "price": "$18.99",
+    "commission": "11%",
+    "vsText": "vs. open collab 10%",
+    "category": "Automotive & Motorcycle",
+    "type": "campaign",
+    "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/6bff1bffd7b5400992332719dd15f239~tplv-fhlh96nyum-crop-webp:800:800.webp?dr=12190&amp;t=555f072d&amp;ps=933b5bde&amp;shp=8dbd94bf&amp;shcp=607f11de&amp;idc=useast5&amp;from=2378011839",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AJWoZ6fuIk28",
+    "rank": 1,
+    "sold": "17,795",
     "isAI": false,
     "score": 4,
     "campaignId": "TABOOST029",
@@ -50679,6 +51288,27 @@ window.PRODUCT_DATA_MONTHEND = [
     ]
   },
   {
+    "id": "1731635972063400798",
+    "name": "\u3010Summer Survivals\u3011Joytutus 15W Super Fast Wireless Char...",
+    "creator": "Unknown Shop",
+    "price": "$15.99",
+    "commission": "11%",
+    "vsText": "vs. open collab 10%",
+    "category": "Phones & Electronics",
+    "type": "campaign",
+    "image": "https://p19-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/c21fc31c2a1b41a182fe5a30915838db~tplv-fhlh96nyum-crop-webp:800:800.webp?dr=12190&amp;t=555f072d&amp;ps=933b5bde&amp;shp=8dbd94bf&amp;shcp=607f11de&amp;idc=useast5&amp;from=2378011839",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AJWoZ6fuIk28",
+    "rank": 1,
+    "sold": "11,175",
+    "isAI": false,
+    "score": 4,
+    "campaignId": "TABOOST029",
+    "campaignName": "Tech / Tools",
+    "campaignIds": [
+      "TABOOST029"
+    ]
+  },
+  {
     "id": "1731656660507923347",
     "name": "4 USB-C & 4 USB-A Fast Charging USB Hub PortableSmart 8...",
     "creator": "Unknown Shop",
@@ -50756,6 +51386,27 @@ window.PRODUCT_DATA_MONTHEND = [
     "sold": "15",
     "isAI": false,
     "score": 2,
+    "campaignId": "TABOOST029",
+    "campaignName": "Tech / Tools",
+    "campaignIds": [
+      "TABOOST029"
+    ]
+  },
+  {
+    "id": "1731761618854974302",
+    "name": "JOYTUTUS 2-Pack Magnetic Car Sun Visor Photo Clips Clear...",
+    "creator": "Unknown Shop",
+    "price": "$8.99-$17.99",
+    "commission": "11%",
+    "vsText": "vs. open collab 10%",
+    "category": "Automotive & Motorcycle",
+    "type": "campaign",
+    "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/923e0308a5d449e1bb7e1fa04fc4204b~tplv-fhlh96nyum-crop-webp:800:792.webp?dr=12190&amp;t=555f072d&amp;ps=933b5bde&amp;shp=8dbd94bf&amp;shcp=607f11de&amp;idc=useast5&amp;from=2378011839",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AJWoZ6fuIk28",
+    "rank": 1,
+    "sold": "26,951",
+    "isAI": false,
+    "score": 4,
     "campaignId": "TABOOST029",
     "campaignName": "Tech / Tools",
     "campaignIds": [
@@ -52863,27 +53514,6 @@ window.PRODUCT_DATA_MONTHEND = [
     ]
   },
   {
-    "id": "1732071803240878381",
-    "name": "Gynable Myo & D-Chiro Inositol Supplement 40:1 Natural Diet...",
-    "creator": "Unknown Shop",
-    "price": "$24.99-$126.50",
-    "commission": "16%",
-    "vsText": "vs. open collab 15%",
-    "category": "Health",
-    "type": "campaign",
-    "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/8fdb78c7220c43afbf5e5e26c863a6c7~tplv-fhlh96nyum-crop-webp:1500:1500.webp?dr=12190&amp;t=555f072d&amp;ps=933b5bde&amp;shp=8dbd94bf&amp;shcp=607f11de&amp;idc=useast5&amp;from=2378011839",
-    "link": "https://affiliate-us.tiktok.com/api/v1/share/AJWoaZSxbhVN",
-    "rank": 1,
-    "sold": "12,268",
-    "isAI": false,
-    "score": 4,
-    "campaignId": "TABOOST031",
-    "campaignName": "Health / Food & Bev",
-    "campaignIds": [
-      "TABOOST031"
-    ]
-  },
-  {
     "id": "1732123477195658135",
     "name": "Magnesium Complex 10 Essential Magnesium Supplement 12...",
     "creator": "Unknown Shop",
@@ -53190,27 +53820,6 @@ window.PRODUCT_DATA_MONTHEND = [
     "link": "https://affiliate-us.tiktok.com/api/v1/share/AJWoXmGK1mhm",
     "rank": 1,
     "sold": "6,786",
-    "isAI": false,
-    "score": 3,
-    "campaignId": "TABOOST032",
-    "campaignName": "Sports / Pets",
-    "campaignIds": [
-      "TABOOST032"
-    ]
-  },
-  {
-    "id": "1731764942359532080",
-    "name": "SkyBound 600 LBS Tested Foldable Mini Trampoline, 40'' Fitn...",
-    "creator": "Unknown Shop",
-    "price": "$69.99-$86.99",
-    "commission": "7%",
-    "vsText": "vs. open collab 6%",
-    "category": "Womenswear & Underwear",
-    "type": "campaign",
-    "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/9926cc82de3f4fc0b8a43c1bf8bf2327~tplv-fhlh96nyum-crop-webp:1000:1000.webp?dr=12190&amp;t=555f072d&amp;ps=933b5bde&amp;shp=8dbd94bf&amp;shcp=607f11de&amp;idc=useast5&amp;from=2378011839",
-    "link": "https://affiliate-us.tiktok.com/api/v1/share/AJWoXmGK1mhm",
-    "rank": 1,
-    "sold": "7,726",
     "isAI": false,
     "score": 3,
     "campaignId": "TABOOST032",
@@ -53535,27 +54144,6 @@ window.PRODUCT_DATA_MONTHEND = [
     ]
   },
   {
-    "id": "1731362299346325726",
-    "name": "hahaland Surprise Barn with Stuffed Farm Animals with Real ...",
-    "creator": "Unknown Shop",
-    "price": "$29.99",
-    "commission": "10%",
-    "vsText": "vs. open collab 9%",
-    "category": "Toys & Hobbies",
-    "type": "campaign",
-    "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/74bdda11b503464e92c760243fb2bc9e~tplv-fhlh96nyum-crop-webp:1601:1601.webp?dr=12190&amp;t=555f072d&amp;ps=933b5bde&amp;shp=8dbd94bf&amp;shcp=607f11de&amp;idc=useast5&amp;from=2378011839",
-    "link": "https://affiliate-us.tiktok.com/api/v1/share/AJWoe67O5s19",
-    "rank": 1,
-    "sold": "14,986",
-    "isAI": false,
-    "score": 4,
-    "campaignId": "TABOOST033",
-    "campaignName": "Toys / Books",
-    "campaignIds": [
-      "TABOOST033"
-    ]
-  },
-  {
     "id": "1731591215730102310",
     "name": "The Dry Mix Pantry",
     "creator": "Unknown Shop",
@@ -53591,27 +54179,6 @@ window.PRODUCT_DATA_MONTHEND = [
     "sold": "20",
     "isAI": false,
     "score": 2,
-    "campaignId": "TABOOST033",
-    "campaignName": "Toys / Books",
-    "campaignIds": [
-      "TABOOST033"
-    ]
-  },
-  {
-    "id": "1731937908436078949",
-    "name": "Scrambled Dice Word Game for 1-5 Players Brain Exercise Part...",
-    "creator": "Unknown Shop",
-    "price": "$23.99",
-    "commission": "16%",
-    "vsText": "vs. open collab 15%",
-    "category": "Sports & Outdoor",
-    "type": "campaign",
-    "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/3e9fae8557d248c1a82115b7a1ce7753~tplv-fhlh96nyum-crop-webp:1080:1080.webp?dr=12190&amp;t=555f072d&amp;ps=933b5bde&amp;shp=8dbd94bf&amp;shcp=607f11de&amp;idc=useast5&amp;from=2378011839",
-    "link": "https://affiliate-us.tiktok.com/api/v1/share/AJWoe67O5s19",
-    "rank": 1,
-    "sold": "5,927",
-    "isAI": false,
-    "score": 3,
     "campaignId": "TABOOST033",
     "campaignName": "Toys / Books",
     "campaignIds": [
@@ -59735,7 +60302,7 @@ window.PRODUCT_DATA_MONTHEND = [
     "creator": "Unknown Shop",
     "price": "$15.28",
     "commission": "11%",
-    "vsText": "vs. open collab 8%",
+    "vsText": "",
     "category": "Womenswear & Underwear",
     "type": "campaign",
     "image": "https://p19-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/f315f3f4073a44738c089a5b3d175b3c~tplv-fhlh96nyum-crop-webp:1350:1800.webp?dr=12190&amp;t=555f072d&amp;ps=933b5bde&amp;shp=8dbd94bf&amp;shcp=607f11de&amp;idc=useast5&amp;from=2378011839",
@@ -59756,7 +60323,7 @@ window.PRODUCT_DATA_MONTHEND = [
     "creator": "Unknown Shop",
     "price": "$7.55",
     "commission": "11%",
-    "vsText": "vs. open collab 8%",
+    "vsText": "",
     "category": "Womenswear & Underwear",
     "type": "campaign",
     "image": "https://p16-oec-general.ttcdn-us.com/tos-maliva-i-o3syd03w52-us/72817e44cd0d4c68a96f65fdd4d1cc18~tplv-fhlh96nyum-crop-webp:1350:1800.webp?dr=12190&amp;t=555f072d&amp;ps=933b5bde&amp;shp=8dbd94bf&amp;shcp=607f11de&amp;idc=useast5&amp;from=2378011839",
@@ -59777,7 +60344,7 @@ window.PRODUCT_DATA_MONTHEND = [
     "creator": "Unknown Shop",
     "price": "$8.37-$8.51",
     "commission": "11%",
-    "vsText": "vs. open collab 8%",
+    "vsText": "",
     "category": "Womenswear & Underwear",
     "type": "campaign",
     "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/7dd1497115e04774a45618c73a2c73b2~tplv-fhlh96nyum-crop-webp:1350:1800.webp?dr=12190&amp;t=555f072d&amp;ps=933b5bde&amp;shp=8dbd94bf&amp;shcp=607f11de&amp;idc=useast5&amp;from=2378011839",
@@ -59798,7 +60365,7 @@ window.PRODUCT_DATA_MONTHEND = [
     "creator": "Unknown Shop",
     "price": "$9.02",
     "commission": "11%",
-    "vsText": "vs. open collab 8%",
+    "vsText": "",
     "category": "Womenswear & Underwear",
     "type": "campaign",
     "image": "https://p19-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/604b6d9b60e3486db4486fdbc30d59fe~tplv-fhlh96nyum-crop-webp:1350:1800.webp?dr=12190&amp;t=555f072d&amp;ps=933b5bde&amp;shp=8dbd94bf&amp;shcp=607f11de&amp;idc=useast5&amp;from=2378011839",
@@ -59819,7 +60386,7 @@ window.PRODUCT_DATA_MONTHEND = [
     "creator": "Unknown Shop",
     "price": "$7.64",
     "commission": "11%",
-    "vsText": "vs. open collab 8%",
+    "vsText": "",
     "category": "Womenswear & Underwear",
     "type": "campaign",
     "image": "https://p16-oec-general.ttcdn-us.com/tos-maliva-i-o3syd03w52-us/d9e069f2e9ed4b2f8ee38a9bad1b8b6b~tplv-fhlh96nyum-crop-webp:1350:1800.webp?dr=12190&amp;t=555f072d&amp;ps=933b5bde&amp;shp=8dbd94bf&amp;shcp=607f11de&amp;idc=useast5&amp;from=2378011839",
@@ -59840,7 +60407,7 @@ window.PRODUCT_DATA_MONTHEND = [
     "creator": "Unknown Shop",
     "price": "$15.50-$22.60",
     "commission": "11%",
-    "vsText": "vs. open collab 8%",
+    "vsText": "",
     "category": "Womenswear & Underwear",
     "type": "campaign",
     "image": "https://p16-oec-general.ttcdn-us.com/tos-alisg-i-aphluv4xwc-sg/a562a248d63844d488c0582f48d72465~tplv-fhlh96nyum-crop-webp:1350:1800.webp?dr=12190&amp;t=555f072d&amp;ps=933b5bde&amp;shp=8dbd94bf&amp;shcp=607f11de&amp;idc=useast5&amp;from=2378011839",
@@ -59861,7 +60428,7 @@ window.PRODUCT_DATA_MONTHEND = [
     "creator": "Unknown Shop",
     "price": "$15.74",
     "commission": "11%",
-    "vsText": "vs. open collab 8%",
+    "vsText": "",
     "category": "Womenswear & Underwear",
     "type": "campaign",
     "image": "https://p19-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/6fb4c874e1914176ab5199b025bc0b84~tplv-fhlh96nyum-crop-webp:1350:1800.webp?dr=12190&amp;t=555f072d&amp;ps=933b5bde&amp;shp=8dbd94bf&amp;shcp=607f11de&amp;idc=useast5&amp;from=2378011839",
@@ -59882,7 +60449,7 @@ window.PRODUCT_DATA_MONTHEND = [
     "creator": "Unknown Shop",
     "price": "$9.21-$10.94",
     "commission": "11%",
-    "vsText": "vs. open collab 8%",
+    "vsText": "",
     "category": "Womenswear & Underwear",
     "type": "campaign",
     "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/fc05948a600b46f1980e1cff73ee5f39~tplv-fhlh96nyum-crop-webp:1350:1800.webp?dr=12190&amp;t=555f072d&amp;ps=933b5bde&amp;shp=8dbd94bf&amp;shcp=607f11de&amp;idc=useast5&amp;from=2378011839",
@@ -59903,7 +60470,7 @@ window.PRODUCT_DATA_MONTHEND = [
     "creator": "Unknown Shop",
     "price": "$22.89",
     "commission": "11%",
-    "vsText": "vs. open collab 8%",
+    "vsText": "",
     "category": "Womenswear & Underwear",
     "type": "campaign",
     "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/4b5e56fef292416f9fc4dfccb54ba9d1~tplv-fhlh96nyum-crop-webp:1350:1800.webp?dr=12190&amp;t=555f072d&amp;ps=933b5bde&amp;shp=8dbd94bf&amp;shcp=607f11de&amp;idc=useast5&amp;from=2378011839",
@@ -59924,7 +60491,7 @@ window.PRODUCT_DATA_MONTHEND = [
     "creator": "Unknown Shop",
     "price": "$8.91",
     "commission": "11%",
-    "vsText": "vs. open collab 8%",
+    "vsText": "",
     "category": "Womenswear & Underwear",
     "type": "campaign",
     "image": "https://p16-oec-general.ttcdn-us.com/tos-maliva-i-o3syd03w52-us/7a2634a995774c43979e4a6cce34e5bf~tplv-fhlh96nyum-crop-webp:1350:1800.webp?dr=12190&amp;t=555f072d&amp;ps=933b5bde&amp;shp=8dbd94bf&amp;shcp=607f11de&amp;idc=useast5&amp;from=2378011839",
@@ -59945,7 +60512,7 @@ window.PRODUCT_DATA_MONTHEND = [
     "creator": "Unknown Shop",
     "price": "$12.34",
     "commission": "11%",
-    "vsText": "vs. open collab 8%",
+    "vsText": "",
     "category": "Womenswear & Underwear",
     "type": "campaign",
     "image": "https://p19-oec-general.ttcdn-us.com/tos-maliva-i-o3syd03w52-us/538335fd41264aeabc39769a11a4d17b~tplv-fhlh96nyum-crop-webp:1350:1800.webp?dr=12190&amp;t=555f072d&amp;ps=933b5bde&amp;shp=8dbd94bf&amp;shcp=607f11de&amp;idc=useast5&amp;from=2378011839",
@@ -59966,7 +60533,7 @@ window.PRODUCT_DATA_MONTHEND = [
     "creator": "Unknown Shop",
     "price": "$20.69",
     "commission": "11%",
-    "vsText": "vs. open collab 8%",
+    "vsText": "",
     "category": "Womenswear & Underwear",
     "type": "campaign",
     "image": "https://p16-oec-general.ttcdn-us.com/tos-maliva-i-o3syd03w52-us/daffe2d7d38a4a2fb582b278659edf82~tplv-fhlh96nyum-crop-webp:1350:1800.webp?dr=12190&amp;t=555f072d&amp;ps=933b5bde&amp;shp=8dbd94bf&amp;shcp=607f11de&amp;idc=useast5&amp;from=2378011839",
@@ -59987,7 +60554,7 @@ window.PRODUCT_DATA_MONTHEND = [
     "creator": "Unknown Shop",
     "price": "$45.28-$45.93",
     "commission": "11%",
-    "vsText": "vs. open collab 8%",
+    "vsText": "",
     "category": "Womenswear & Underwear",
     "type": "campaign",
     "image": "https://p16-oec-general.ttcdn-us.com/tos-maliva-i-o3syd03w52-us/4c0b3e1ca3494a8799928ee53aa976d9~tplv-fhlh96nyum-crop-webp:1350:1800.webp?dr=12190&amp;t=555f072d&amp;ps=933b5bde&amp;shp=8dbd94bf&amp;shcp=607f11de&amp;idc=useast5&amp;from=2378011839",
@@ -60008,7 +60575,7 @@ window.PRODUCT_DATA_MONTHEND = [
     "creator": "Unknown Shop",
     "price": "$5.80",
     "commission": "11%",
-    "vsText": "vs. open collab 8%",
+    "vsText": "",
     "category": "Womenswear & Underwear",
     "type": "campaign",
     "image": "https://p16-oec-general.ttcdn-us.com/tos-maliva-i-o3syd03w52-us/40b0923ab13e4efebb68298e2644217f~tplv-fhlh96nyum-crop-webp:1350:1800.webp?dr=12190&amp;t=555f072d&amp;ps=933b5bde&amp;shp=8dbd94bf&amp;shcp=607f11de&amp;idc=useast5&amp;from=2378011839",
@@ -60029,7 +60596,7 @@ window.PRODUCT_DATA_MONTHEND = [
     "creator": "Unknown Shop",
     "price": "$11.46",
     "commission": "11%",
-    "vsText": "vs. open collab 8%",
+    "vsText": "",
     "category": "Womenswear & Underwear",
     "type": "campaign",
     "image": "https://p16-oec-general.ttcdn-us.com/tos-maliva-i-o3syd03w52-us/b2cd34ce1806424484997e452910f76e~tplv-fhlh96nyum-crop-webp:1350:1800.webp?dr=12190&amp;t=555f072d&amp;ps=933b5bde&amp;shp=8dbd94bf&amp;shcp=607f11de&amp;idc=useast5&amp;from=2378011839",
@@ -60050,7 +60617,7 @@ window.PRODUCT_DATA_MONTHEND = [
     "creator": "Unknown Shop",
     "price": "$9.34",
     "commission": "11%",
-    "vsText": "vs. open collab 8%",
+    "vsText": "",
     "category": "Sports & Outdoor",
     "type": "campaign",
     "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/a819d314036a4541a132d90bc20d710b~tplv-fhlh96nyum-crop-webp:1350:1800.webp?dr=12190&amp;t=555f072d&amp;ps=933b5bde&amp;shp=8dbd94bf&amp;shcp=607f11de&amp;idc=useast5&amp;from=2378011839",
@@ -60071,7 +60638,7 @@ window.PRODUCT_DATA_MONTHEND = [
     "creator": "Unknown Shop",
     "price": "$18.14",
     "commission": "11%",
-    "vsText": "vs. open collab 8%",
+    "vsText": "",
     "category": "Womenswear & Underwear",
     "type": "campaign",
     "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/5bf0be01c2df48a6950b6dfb421cfb9f~tplv-fhlh96nyum-crop-webp:1350:1800.webp?dr=12190&amp;t=555f072d&amp;ps=933b5bde&amp;shp=8dbd94bf&amp;shcp=607f11de&amp;idc=useast5&amp;from=2378011839",
@@ -60092,7 +60659,7 @@ window.PRODUCT_DATA_MONTHEND = [
     "creator": "Unknown Shop",
     "price": "$9.25",
     "commission": "11%",
-    "vsText": "vs. open collab 8%",
+    "vsText": "",
     "category": "Womenswear & Underwear",
     "type": "campaign",
     "image": "https://p19-oec-general.ttcdn-us.com/tos-maliva-i-o3syd03w52-us/2ea6091932ed408aadf18cab576a3a49~tplv-fhlh96nyum-crop-webp:1350:1800.webp?dr=12190&amp;t=555f072d&amp;ps=933b5bde&amp;shp=8dbd94bf&amp;shcp=607f11de&amp;idc=useast5&amp;from=2378011839",
@@ -60113,7 +60680,7 @@ window.PRODUCT_DATA_MONTHEND = [
     "creator": "Unknown Shop",
     "price": "$6.00-$7.97",
     "commission": "11%",
-    "vsText": "vs. open collab 8%",
+    "vsText": "",
     "category": "Womenswear & Underwear",
     "type": "campaign",
     "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/e223be62cae04110a712f981e767e1e7~tplv-fhlh96nyum-crop-webp:1350:1800.webp?dr=12190&amp;t=555f072d&amp;ps=933b5bde&amp;shp=8dbd94bf&amp;shcp=607f11de&amp;idc=useast5&amp;from=2378011839",
@@ -60134,7 +60701,7 @@ window.PRODUCT_DATA_MONTHEND = [
     "creator": "Unknown Shop",
     "price": "$17.97",
     "commission": "11%",
-    "vsText": "vs. open collab 8%",
+    "vsText": "",
     "category": "Womenswear & Underwear",
     "type": "campaign",
     "image": "https://p16-oec-general.ttcdn-us.com/tos-maliva-i-o3syd03w52-us/30d0314e043c4f96b5fd992c7ba670f7~tplv-fhlh96nyum-crop-webp:1350:1800.webp?dr=12190&amp;t=555f072d&amp;ps=933b5bde&amp;shp=8dbd94bf&amp;shcp=607f11de&amp;idc=useast5&amp;from=2378011839",
@@ -60155,7 +60722,7 @@ window.PRODUCT_DATA_MONTHEND = [
     "creator": "Unknown Shop",
     "price": "$10.95",
     "commission": "11%",
-    "vsText": "vs. open collab 8%",
+    "vsText": "",
     "category": "Womenswear & Underwear",
     "type": "campaign",
     "image": "https://p16-oec-general.ttcdn-us.com/tos-maliva-i-o3syd03w52-us/843f4ffa0a66481eaf354e449507379c~tplv-fhlh96nyum-crop-webp:1350:1800.webp?dr=12190&amp;t=555f072d&amp;ps=933b5bde&amp;shp=8dbd94bf&amp;shcp=607f11de&amp;idc=useast5&amp;from=2378011839",
@@ -60176,7 +60743,7 @@ window.PRODUCT_DATA_MONTHEND = [
     "creator": "Unknown Shop",
     "price": "$16.51-$17.89",
     "commission": "11%",
-    "vsText": "vs. open collab 8%",
+    "vsText": "",
     "category": "Womenswear & Underwear",
     "type": "campaign",
     "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/d2fbb8fa22ae4c2fa758b3e66a71efd7~tplv-fhlh96nyum-crop-webp:1350:1800.webp?dr=12190&amp;t=555f072d&amp;ps=933b5bde&amp;shp=8dbd94bf&amp;shcp=607f11de&amp;idc=useast5&amp;from=2378011839",
@@ -60197,7 +60764,7 @@ window.PRODUCT_DATA_MONTHEND = [
     "creator": "Unknown Shop",
     "price": "$10.97",
     "commission": "11%",
-    "vsText": "vs. open collab 8%",
+    "vsText": "",
     "category": "Womenswear & Underwear",
     "type": "campaign",
     "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/cd8385bbf56d4ed581fb058de450a79b~tplv-fhlh96nyum-crop-webp:1350:1800.webp?dr=12190&amp;t=555f072d&amp;ps=933b5bde&amp;shp=8dbd94bf&amp;shcp=607f11de&amp;idc=useast5&amp;from=2378011839",
@@ -60218,7 +60785,7 @@ window.PRODUCT_DATA_MONTHEND = [
     "creator": "Unknown Shop",
     "price": "$4.83-$16.03",
     "commission": "11%",
-    "vsText": "vs. open collab 8%",
+    "vsText": "",
     "category": "Womenswear & Underwear",
     "type": "campaign",
     "image": "https://p16-oec-general.ttcdn-us.com/tos-maliva-i-o3syd03w52-us/89559d4ca1814d2f85ff4c9616ee9155~tplv-fhlh96nyum-crop-webp:1350:1800.webp?dr=12190&amp;t=555f072d&amp;ps=933b5bde&amp;shp=8dbd94bf&amp;shcp=607f11de&amp;idc=useast5&amp;from=2378011839",
@@ -60239,7 +60806,7 @@ window.PRODUCT_DATA_MONTHEND = [
     "creator": "Unknown Shop",
     "price": "$18.33",
     "commission": "11%",
-    "vsText": "vs. open collab 8%",
+    "vsText": "",
     "category": "Womenswear & Underwear",
     "type": "campaign",
     "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/b9cffc840ab84565b23f62877d940013~tplv-fhlh96nyum-crop-webp:1350:1800.webp?dr=12190&amp;t=555f072d&amp;ps=933b5bde&amp;shp=8dbd94bf&amp;shcp=607f11de&amp;idc=useast5&amp;from=2378011839",
@@ -62124,6 +62691,4038 @@ window.PRODUCT_DATA_MONTHEND = [
     ]
   },
   {
+    "id": "1729401438540697648",
+    "name": "Brow Wiz - Portable Blendable Angle Tip Eyebrow Pencil, Bro...",
+    "creator": "Unknown Shop",
+    "price": "$26.00",
+    "commission": "16%",
+    "vsText": "",
+    "category": "Beauty & Personal Care",
+    "type": "campaign",
+    "image": "",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AJmvZG265S4S",
+    "rank": 1,
+    "sold": "5,489",
+    "isAI": false,
+    "score": 3,
+    "campaignId": "7691470121210677006",
+    "campaignName": "Anastasia Beverly Hills",
+    "campaignIds": [
+      "7691470121210677006"
+    ]
+  },
+  {
+    "id": "1729430884357345328",
+    "name": "Lip Velvet - Smoothing Lip Mousse for True-Matte Comf...",
+    "creator": "Unknown Shop",
+    "price": "$28.00",
+    "commission": "16%",
+    "vsText": "",
+    "category": "Beauty & Personal Care",
+    "type": "campaign",
+    "image": "",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AJmvZG265S4S",
+    "rank": 1,
+    "sold": "80,225",
+    "isAI": false,
+    "score": 4,
+    "campaignId": "7691470121210677006",
+    "campaignName": "Anastasia Beverly Hills",
+    "campaignIds": [
+      "7691470121210677006"
+    ]
+  },
+  {
+    "id": "1729430884378578992",
+    "name": "Brow Freeze Gel For Precisely Sculpted Brows",
+    "creator": "Unknown Shop",
+    "price": "$26.00",
+    "commission": "16%",
+    "vsText": "",
+    "category": "Beauty & Personal Care",
+    "type": "campaign",
+    "image": "",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AJmvZG265S4S",
+    "rank": 1,
+    "sold": "1,534",
+    "isAI": false,
+    "score": 3,
+    "campaignId": "7691470121210677006",
+    "campaignName": "Anastasia Beverly Hills",
+    "campaignIds": [
+      "7691470121210677006"
+    ]
+  },
+  {
+    "id": "1730465044995936304",
+    "name": "Impeccable Blurring Second-Skin Matte Foundation",
+    "creator": "Unknown Shop",
+    "price": "$49.00",
+    "commission": "14%",
+    "vsText": "",
+    "category": "Beauty & Personal Care",
+    "type": "campaign",
+    "image": "",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AJmvZG265S4S",
+    "rank": 1,
+    "sold": "12,195",
+    "isAI": false,
+    "score": 6,
+    "campaignId": "7691470121210677006",
+    "campaignName": "Anastasia Beverly Hills",
+    "campaignIds": [
+      "7691470121210677006"
+    ]
+  },
+  {
+    "id": "1730820363052355632",
+    "name": "Smooth Blur Contour Stick",
+    "creator": "Unknown Shop",
+    "price": "$34.00",
+    "commission": "16%",
+    "vsText": "",
+    "category": "Beauty & Personal Care",
+    "type": "campaign",
+    "image": "",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AJmvZG265S4S",
+    "rank": 1,
+    "sold": "16,666",
+    "isAI": false,
+    "score": 4,
+    "campaignId": "7691470121210677006",
+    "campaignName": "Anastasia Beverly Hills",
+    "campaignIds": [
+      "7691470121210677006"
+    ]
+  },
+  {
+    "id": "1731867037977382960",
+    "name": "MicroStroke Brow Pen Eyebrow Shape Eyebrow Filler Pens Na...",
+    "creator": "Unknown Shop",
+    "price": "$28.00",
+    "commission": "16%",
+    "vsText": "",
+    "category": "Beauty & Personal Care",
+    "type": "campaign",
+    "image": "",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AJmvZG265S4S",
+    "rank": 1,
+    "sold": "1,316",
+    "isAI": false,
+    "score": 3,
+    "campaignId": "7691470121210677006",
+    "campaignName": "Anastasia Beverly Hills",
+    "campaignIds": [
+      "7691470121210677006"
+    ]
+  },
+  {
+    "id": "1732634500101214256",
+    "name": "TikTok Shop Exclusive - Soft Glam Essentials Matte Lip Vel...",
+    "creator": "Unknown Shop",
+    "price": "$42.00",
+    "commission": "11%",
+    "vsText": "",
+    "category": "Beauty & Personal Care",
+    "type": "campaign",
+    "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/b06214b27ec143c7a8182c859168a18c~tplv-fhlh96nyum-origin-jpeg.jpeg?dr=12178&from=520841845&idc=useast5&ps=933b5bde&shcp=b3125ac7&shp=1f0b6a75&t=555f072d",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AJmvZG265S4S",
+    "rank": 1,
+    "sold": "1,781",
+    "isAI": false,
+    "score": 3,
+    "campaignId": "7691470121210677006",
+    "campaignName": "Anastasia Beverly Hills",
+    "campaignIds": [
+      "7691470121210677006"
+    ]
+  },
+  {
+    "id": "1729490892152149019",
+    "name": "[Dr.Melaxin Official] Kojic Acid Turmeric Amber Face & Body ...",
+    "creator": "Unknown Shop",
+    "price": "$31.50-$46.50",
+    "commission": "21%",
+    "vsText": "",
+    "category": "Health",
+    "type": "campaign",
+    "image": "https://p19-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/43231833f1ed4c3c8dc7311287fd26a6~tplv-fhlh96nyum-origin-jpeg.jpeg?dr=12178&from=520841845&idc=useast5&ps=933b5bde&shcp=b3125ac7&shp=1f0b6a75&t=555f072d",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKJLwWptkvOV",
+    "rank": 1,
+    "sold": "59,622",
+    "isAI": false,
+    "score": 6,
+    "campaignId": "7721568527869970189",
+    "campaignName": "DR.MELAXIN",
+    "campaignIds": [
+      "7721568527869970189"
+    ]
+  },
+  {
+    "id": "1729499157284099099",
+    "name": "[Dr.Melaxin Official] Kojic Acid Turmeric Serum Soap formula...",
+    "creator": "Unknown Shop",
+    "price": "$11.25-$33.00",
+    "commission": "21%",
+    "vsText": "",
+    "category": "Health",
+    "type": "campaign",
+    "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/4a82b8b5cb384833b014e428c3d4341b~tplv-fhlh96nyum-origin-jpeg.jpeg?dr=12178&from=520841845&idc=useast5&ps=933b5bde&shcp=b3125ac7&shp=1f0b6a75&t=555f072d",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKJLwWptkvOV",
+    "rank": 1,
+    "sold": "57,683",
+    "isAI": false,
+    "score": 6,
+    "campaignId": "7721568527869970189",
+    "campaignName": "DR.MELAXIN",
+    "campaignIds": [
+      "7721568527869970189"
+    ]
+  },
+  {
+    "id": "1729718097057910811",
+    "name": "[Dr.Melaxin Official] Calcium Dark Spot Eye Cream - Dark C...",
+    "creator": "Unknown Shop",
+    "price": "$13.80-$24.00",
+    "commission": "21%",
+    "vsText": "",
+    "category": "Beauty & Personal Care",
+    "type": "campaign",
+    "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/7551a5ae43554216b14295f8bce9d569~tplv-fhlh96nyum-origin-jpeg.jpeg?dr=12178&from=520841845&idc=useast5&ps=933b5bde&shcp=b3125ac7&shp=1f0b6a75&t=555f072d",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKJLwWptkvOV",
+    "rank": 1,
+    "sold": "796,870",
+    "isAI": false,
+    "score": 6,
+    "campaignId": "7721568527869970189",
+    "campaignName": "DR.MELAXIN",
+    "campaignIds": [
+      "7721568527869970189"
+    ]
+  },
+  {
+    "id": "1730145325626134555",
+    "name": "[Dr.Melaxin Official] Calcium Intense Volume Eye Cream | A...",
+    "creator": "Unknown Shop",
+    "price": "$15.40-$26.00",
+    "commission": "21%",
+    "vsText": "",
+    "category": "Beauty & Personal Care",
+    "type": "campaign",
+    "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/80f605702490480f90560d68c2d08a38~tplv-fhlh96nyum-origin-jpeg.jpeg?dr=12178&from=520841845&idc=useast5&ps=933b5bde&shcp=b3125ac7&shp=1f0b6a75&t=555f072d",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKJLwWptkvOV",
+    "rank": 1,
+    "sold": "117,630",
+    "isAI": false,
+    "score": 6,
+    "campaignId": "7721568527869970189",
+    "campaignName": "DR.MELAXIN",
+    "campaignIds": [
+      "7721568527869970189"
+    ]
+  },
+  {
+    "id": "1730488432499724315",
+    "name": "[Dr.Melaxin Official] Tech Neck Firming Set, 3-Piece | Necksp...",
+    "creator": "Unknown Shop",
+    "price": "$39.75",
+    "commission": "21%",
+    "vsText": "",
+    "category": "Other",
+    "type": "campaign",
+    "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/804ff1b62832438085df4fe47118f08d~tplv-fhlh96nyum-origin-jpeg.jpeg?dr=12178&from=520841845&idc=useast5&ps=933b5bde&shcp=b3125ac7&shp=1f0b6a75&t=555f072d",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKJLwWptkvOV",
+    "rank": 1,
+    "sold": "127,070",
+    "isAI": false,
+    "score": 6,
+    "campaignId": "7721568527869970189",
+    "campaignName": "DR.MELAXIN",
+    "campaignIds": [
+      "7721568527869970189"
+    ]
+  },
+  {
+    "id": "1730612955451985947",
+    "name": "[Dr.Melaxin Official] BP Spicule Plumping Lip Shot - Maxi, No...",
+    "creator": "Dr.Melaxin Global",
+    "price": "$10.50-$11.25",
+    "commission": "21%",
+    "vsText": "",
+    "category": "Beauty & Personal Care",
+    "type": "campaign",
+    "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/f22865986e8f453f81a14b911b9c4748~tplv-fhlh96nyum-origin-jpeg.jpeg?dr=12178&from=520841845&idc=useast5&ps=933b5bde&shcp=b3125ac7&shp=1f0b6a75&t=555f072d",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKJLwWptkvOV",
+    "rank": 1,
+    "sold": "297,151",
+    "isAI": false,
+    "score": 6,
+    "campaignId": "7721568527869970189",
+    "campaignName": "DR.MELAXIN",
+    "campaignIds": [
+      "7721568527869970189"
+    ]
+  },
+  {
+    "id": "1732133297298182171",
+    "name": "[Dr.Melaxin Official] CACTOX V-LIFTING MEWING BAND with ...",
+    "creator": "Unknown Shop",
+    "price": "$12.75",
+    "commission": "21%",
+    "vsText": "",
+    "category": "Other",
+    "type": "campaign",
+    "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/e210a74b73064321922ee8f3c9fcff43~tplv-fhlh96nyum-origin-jpeg.jpeg?dr=12178&from=520841845&idc=useast5&ps=933b5bde&shcp=b3125ac7&shp=1f0b6a75&t=555f072d",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKJLwWptkvOV",
+    "rank": 1,
+    "sold": "162,289",
+    "isAI": false,
+    "score": 6,
+    "campaignId": "7721568527869970189",
+    "campaignName": "DR.MELAXIN",
+    "campaignIds": [
+      "7721568527869970189"
+    ]
+  },
+  {
+    "id": "1732184337828778011",
+    "name": "[Dr.Melaxin Official] Peel Shot TX Dark Spot Duo, 2-Piece | E...",
+    "creator": "Unknown Shop",
+    "price": "$33.75",
+    "commission": "21%",
+    "vsText": "",
+    "category": "Beauty & Personal Care",
+    "type": "campaign",
+    "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/2f89aada661e4bb0a9ae251da072c9fe~tplv-fhlh96nyum-origin-jpeg.jpeg?dr=12178&from=520841845&idc=useast5&ps=933b5bde&shcp=b3125ac7&shp=1f0b6a75&t=555f072d",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKJLwWptkvOV",
+    "rank": 1,
+    "sold": "34,848",
+    "isAI": false,
+    "score": 6,
+    "campaignId": "7721568527869970189",
+    "campaignName": "DR.MELAXIN",
+    "campaignIds": [
+      "7721568527869970189"
+    ]
+  },
+  {
+    "id": "1732243946083160091",
+    "name": "[Dr.Melaxin Official] Kojic Acid Turmeric TX Toner Pad 70pad...",
+    "creator": "Unknown Shop",
+    "price": "$15.40",
+    "commission": "21%",
+    "vsText": "",
+    "category": "Health",
+    "type": "campaign",
+    "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/48d38670da0449d0a7e5fc585edad937~tplv-fhlh96nyum-origin-jpeg.jpeg?dr=12178&from=520841845&idc=useast5&ps=933b5bde&shcp=b3125ac7&shp=1f0b6a75&t=555f072d",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKJLwWptkvOV",
+    "rank": 1,
+    "sold": "108,613",
+    "isAI": false,
+    "score": 6,
+    "campaignId": "7721568527869970189",
+    "campaignName": "DR.MELAXIN",
+    "campaignIds": [
+      "7721568527869970189"
+    ]
+  },
+  {
+    "id": "1732268813241258011",
+    "name": "[Dr.Melaxin Official] Kojic Acid Turmeric Body Glow Duo, 2-Pi...",
+    "creator": "Unknown Shop",
+    "price": "$33.75",
+    "commission": "21%",
+    "vsText": "",
+    "category": "Health",
+    "type": "campaign",
+    "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/86fdd0583c2142799acc7cff79bf837f~tplv-fhlh96nyum-origin-jpeg.jpeg?dr=12178&from=520841845&idc=useast5&ps=933b5bde&shcp=b3125ac7&shp=1f0b6a75&t=555f072d",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKJLwWptkvOV",
+    "rank": 1,
+    "sold": "58,340",
+    "isAI": false,
+    "score": 6,
+    "campaignId": "7721568527869970189",
+    "campaignName": "DR.MELAXIN",
+    "campaignIds": [
+      "7721568527869970189"
+    ]
+  },
+  {
+    "id": "1732273382370938907",
+    "name": "[Dr.Melaxin Official] 8-Piece Glass Skin Glow & Firming Ro...",
+    "creator": "Unknown Shop",
+    "price": "$60.00",
+    "commission": "21%",
+    "vsText": "",
+    "category": "Beauty & Personal Care",
+    "type": "campaign",
+    "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/94acecabb1a245848475e5a11974631e~tplv-fhlh96nyum-origin-jpeg.jpeg?dr=12178&from=520841845&idc=useast5&ps=933b5bde&shcp=b3125ac7&shp=1f0b6a75&t=555f072d",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKJLwWptkvOV",
+    "rank": 1,
+    "sold": "40,413",
+    "isAI": false,
+    "score": 6,
+    "campaignId": "7721568527869970189",
+    "campaignName": "DR.MELAXIN",
+    "campaignIds": [
+      "7721568527869970189"
+    ]
+  },
+  {
+    "id": "1732275087424393243",
+    "name": "[Dr.Melaxin Official] Peel Shot Exfoliating Cactox Serum with...",
+    "creator": "Unknown Shop",
+    "price": "$13.50",
+    "commission": "21%",
+    "vsText": "",
+    "category": "Beauty & Personal Care",
+    "type": "campaign",
+    "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/ccd54903dac54e50b1b86f4feab7bb07~tplv-fhlh96nyum-origin-jpeg.jpeg?dr=12178&from=520841845&idc=useast5&ps=933b5bde&shcp=b3125ac7&shp=1f0b6a75&t=555f072d",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKJLwWptkvOV",
+    "rank": 1,
+    "sold": "45,409",
+    "isAI": false,
+    "score": 6,
+    "campaignId": "7721568527869970189",
+    "campaignName": "DR.MELAXIN",
+    "campaignIds": [
+      "7721568527869970189"
+    ]
+  },
+  {
+    "id": "1732335755292348443",
+    "name": "[Dr.Melaxin Official] Face & Body Dark Spot Brightening S...",
+    "creator": "Unknown Shop",
+    "price": "$51.75",
+    "commission": "21%",
+    "vsText": "",
+    "category": "Other",
+    "type": "campaign",
+    "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/9dc679768e1244c3830c665a0a14face~tplv-fhlh96nyum-origin-jpeg.jpeg?dr=12178&from=520841845&idc=useast5&ps=933b5bde&shcp=b3125ac7&shp=1f0b6a75&t=555f072d",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKJLwWptkvOV",
+    "rank": 1,
+    "sold": "22,757",
+    "isAI": false,
+    "score": 6,
+    "campaignId": "7721568527869970189",
+    "campaignName": "DR.MELAXIN",
+    "campaignIds": [
+      "7721568527869970189"
+    ]
+  },
+  {
+    "id": "1732544791635398683",
+    "name": "[Dr.Melaxin Official] Zero-Fit Korean Pimple Patch Duo, 14...",
+    "creator": "Unknown Shop",
+    "price": "$17.25-$32.25",
+    "commission": "21%",
+    "vsText": "",
+    "category": "Beauty & Personal Care",
+    "type": "campaign",
+    "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/d053775026324607afa2ac012b2c524d~tplv-fhlh96nyum-crop-webp:600:600.webp?dr=12190&amp;t=555f072d&amp;ps=933b5bde&amp;shp=8dbd94bf&amp;shcp=607f11de&amp;idc=useast5&amp;from=2378011839",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKJLwWptkvOV",
+    "rank": 1,
+    "sold": "58,608",
+    "isAI": false,
+    "score": 6,
+    "campaignId": "7721568527869970189",
+    "campaignName": "DR.MELAXIN",
+    "campaignIds": [
+      "7721568527869970189"
+    ]
+  },
+  {
+    "id": "1732624146236543003",
+    "name": "[Dr.Melaxin Official] MELA-C\u00b7E Vitamin C Glow Reset Set, 7-P...",
+    "creator": "Unknown Shop",
+    "price": "$46.50-$60.00",
+    "commission": "21%",
+    "vsText": "",
+    "category": "Beauty & Personal Care",
+    "type": "campaign",
+    "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/5b7395a044fd447f99350a2814b80042~tplv-fhlh96nyum-origin-jpeg.jpeg?dr=12178&from=520841845&idc=useast5&ps=933b5bde&shcp=b3125ac7&shp=1f0b6a75&t=555f072d",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKJLwWptkvOV",
+    "rank": 1,
+    "sold": "328",
+    "isAI": false,
+    "score": 4,
+    "campaignId": "7721568527869970189",
+    "campaignName": "DR.MELAXIN",
+    "campaignIds": [
+      "7721568527869970189"
+    ]
+  },
+  {
+    "id": "1732630800732491803",
+    "name": "[Dr.Melaxin Official] Calcium Skin Longevity Routine Set, 5...",
+    "creator": "Unknown Shop",
+    "price": "$42.00",
+    "commission": "21%",
+    "vsText": "",
+    "category": "Beauty & Personal Care",
+    "type": "campaign",
+    "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/0e69337061c04594afd6a276fbbc5e7b~tplv-fhlh96nyum-origin-jpeg.jpeg?dr=12178&from=520841845&idc=useast5&ps=933b5bde&shcp=b3125ac7&shp=1f0b6a75&t=555f072d",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKJLwWptkvOV",
+    "rank": 1,
+    "sold": "18,240",
+    "isAI": false,
+    "score": 6,
+    "campaignId": "7721568527869970189",
+    "campaignName": "DR.MELAXIN",
+    "campaignIds": [
+      "7721568527869970189"
+    ]
+  },
+  {
+    "id": "1732630827059548187",
+    "name": "[Dr.Melaxin Official] Post-Blemish Dark Spot Glow Set, ...",
+    "creator": "Unknown Shop",
+    "price": "$44.25",
+    "commission": "21%",
+    "vsText": "",
+    "category": "Other",
+    "type": "campaign",
+    "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/1fe4e846bdb64839ac1ab225df28219c~tplv-fhlh96nyum-origin-jpeg.jpeg?dr=12178&from=520841845&idc=useast5&ps=933b5bde&shcp=b3125ac7&shp=1f0b6a75&t=555f072d",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKJLwWptkvOV",
+    "rank": 1,
+    "sold": "206",
+    "isAI": false,
+    "score": 4,
+    "campaignId": "7721568527869970189",
+    "campaignName": "DR.MELAXIN",
+    "campaignIds": [
+      "7721568527869970189"
+    ]
+  },
+  {
+    "id": "1732630893397315611",
+    "name": "[Dr.Melaxin Official] TXA & Kojic Acid Dark Spot Reset Ro...",
+    "creator": "Unknown Shop",
+    "price": "$57.75",
+    "commission": "21%",
+    "vsText": "",
+    "category": "Other",
+    "type": "campaign",
+    "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/422411eb35fb480f82ab37e4dbb3fb47~tplv-fhlh96nyum-origin-jpeg.jpeg?dr=12178&from=520841845&idc=useast5&ps=933b5bde&shcp=b3125ac7&shp=1f0b6a75&t=555f072d",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKJLwWptkvOV",
+    "rank": 1,
+    "sold": "430",
+    "isAI": false,
+    "score": 4,
+    "campaignId": "7721568527869970189",
+    "campaignName": "DR.MELAXIN",
+    "campaignIds": [
+      "7721568527869970189"
+    ]
+  },
+  {
+    "id": "1732748601885954075",
+    "name": "[FREE GIFT_Dr.Melaxin Official] Top Shelf Face-to-Neck Set, ...",
+    "creator": "Unknown Shop",
+    "price": "$79.20",
+    "commission": "21%",
+    "vsText": "",
+    "category": "Home Supplies",
+    "type": "campaign",
+    "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/c566a0a0c0a24b95a94ba51c20fb6bed~tplv-fhlh96nyum-origin-jpeg.jpeg?dr=12178&from=520841845&idc=useast5&ps=933b5bde&shcp=b3125ac7&shp=1f0b6a75&t=555f072d",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKJLwWptkvOV",
+    "rank": 1,
+    "sold": "1,891",
+    "isAI": false,
+    "score": 5,
+    "campaignId": "7721568527869970189",
+    "campaignName": "DR.MELAXIN",
+    "campaignIds": [
+      "7721568527869970189"
+    ]
+  },
+  {
+    "id": "1732403887776764139",
+    "name": "[NEW] [medicube Official] Pilates for Your Face SET\u3163Pin...",
+    "creator": "Unknown Shop",
+    "price": "$250.00",
+    "commission": "18%",
+    "vsText": "",
+    "category": "Beauty & Personal Care",
+    "type": "campaign",
+    "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/af682ef74ed24f539fe9eaed1e2445d0~tplv-fhlh96nyum-origin-jpeg.jpeg?dr=12178&from=520841845&idc=useast5&ps=933b5bde&shcp=b3125ac7&shp=1f0b6a75&t=555f072d",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKJLyK0EqUyz",
+    "rank": 1,
+    "sold": "6,493",
+    "isAI": false,
+    "score": 4,
+    "campaignId": "7721567457782712077",
+    "campaignName": "medicube 2027",
+    "campaignIds": [
+      "7721567457782712077"
+    ]
+  },
+  {
+    "id": "1732463578397708523",
+    "name": "[medicube] Youth-Lock Gua Sha Routine Set l Firming, Scu...",
+    "creator": "Unknown Shop",
+    "price": "$74.00-$120.40",
+    "commission": "18%",
+    "vsText": "",
+    "category": "Beauty & Personal Care",
+    "type": "campaign",
+    "image": "https://p19-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/6514832ba99a48a19a9587fe5b97cc0b~tplv-fhlh96nyum-origin-jpeg.jpeg?dr=12178&from=520841845&idc=useast5&ps=933b5bde&shcp=b3125ac7&shp=1f0b6a75&t=555f072d",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKJLyK0EqUyz",
+    "rank": 1,
+    "sold": "18,789",
+    "isAI": false,
+    "score": 5,
+    "campaignId": "7721567457782712077",
+    "campaignName": "medicube 2027",
+    "campaignIds": [
+      "7721567457782712077"
+    ]
+  },
+  {
+    "id": "1732507573713932523",
+    "name": "[medicube] NAD+ EGF Power Duo | NAD+, EGF, Collagen Ex...",
+    "creator": "Unknown Shop",
+    "price": "$34.99",
+    "commission": "18%",
+    "vsText": "",
+    "category": "Beauty & Personal Care",
+    "type": "campaign",
+    "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/62ad511a0c414209ab8a4eeb143b6f33~tplv-fhlh96nyum-origin-jpeg.jpeg?dr=12178&from=520841845&idc=useast5&ps=933b5bde&shcp=b3125ac7&shp=1f0b6a75&t=555f072d",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKJLyK0EqUyz",
+    "rank": 1,
+    "sold": "40,110",
+    "isAI": false,
+    "score": 5,
+    "campaignId": "7721567457782712077",
+    "campaignName": "medicube 2027",
+    "campaignIds": [
+      "7721567457782712077"
+    ]
+  },
+  {
+    "id": "1732621368377970923",
+    "name": "[medicube] Tangle-Free Silky Hair Set | Conditioner Spray &...",
+    "creator": "Unknown Shop",
+    "price": "$35.00-$47.00",
+    "commission": "18%",
+    "vsText": "",
+    "category": "Beauty & Personal Care",
+    "type": "campaign",
+    "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/29c3bf5fdf4a4d41b15f086952c90d47~tplv-fhlh96nyum-origin-jpeg.jpeg?dr=12178&from=520841845&idc=useast5&ps=933b5bde&shcp=b3125ac7&shp=1f0b6a75&t=555f072d",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKJLyK0EqUyz",
+    "rank": 1,
+    "sold": "11,328",
+    "isAI": false,
+    "score": 5,
+    "campaignId": "7721567457782712077",
+    "campaignName": "medicube 2027",
+    "campaignIds": [
+      "7721567457782712077"
+    ]
+  },
+  {
+    "id": "1732682478459195627",
+    "name": "[medicube] Azelaic \u00d7 Retinal Power Duo I Retinal, Volufiline...",
+    "creator": "Unknown Shop",
+    "price": "$35.00",
+    "commission": "18%",
+    "vsText": "",
+    "category": "Beauty & Personal Care",
+    "type": "campaign",
+    "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/870b90bce2d944f99a85e27dcd0370ab~tplv-fhlh96nyum-origin-jpeg.jpeg?dr=12178&from=520841845&idc=useast5&ps=933b5bde&shcp=b3125ac7&shp=1f0b6a75&t=555f072d",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKJLyK0EqUyz",
+    "rank": 1,
+    "sold": "2,681",
+    "isAI": false,
+    "score": 4,
+    "campaignId": "7721567457782712077",
+    "campaignName": "medicube 2027",
+    "campaignIds": [
+      "7721567457782712077"
+    ]
+  },
+  {
+    "id": "1732702287607402731",
+    "name": "[medicube] [NEW] NAD+ EGF Firming Multi Balm | NAD+, EG...",
+    "creator": "Unknown Shop",
+    "price": "$19.99-$34.00",
+    "commission": "18%",
+    "vsText": "",
+    "category": "Beauty & Personal Care",
+    "type": "campaign",
+    "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/f75eea728ae74899aa7ba7bfe56785d4~tplv-fhlh96nyum-origin-jpeg.jpeg?dr=12178&from=520841845&idc=useast5&ps=933b5bde&shcp=b3125ac7&shp=1f0b6a75&t=555f072d",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKJLyK0EqUyz",
+    "rank": 1,
+    "sold": "175,026",
+    "isAI": false,
+    "score": 5,
+    "campaignId": "7721567457782712077",
+    "campaignName": "medicube 2027",
+    "campaignIds": [
+      "7721567457782712077"
+    ]
+  },
+  {
+    "id": "1732750540154835179",
+    "name": "[NEW] [medicube] Affordable PDRN Pink Glow Edit | Ultimat...",
+    "creator": "Unknown Shop",
+    "price": "$69.99",
+    "commission": "18%",
+    "vsText": "",
+    "category": "Beauty & Personal Care",
+    "type": "campaign",
+    "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/aef0267e69eb4f8c95580c551ea0afd9~tplv-fhlh96nyum-origin-jpeg.jpeg?dr=12178&from=520841845&idc=useast5&ps=933b5bde&shcp=b3125ac7&shp=1f0b6a75&t=555f072d",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKJLyK0EqUyz",
+    "rank": 1,
+    "sold": "33,744",
+    "isAI": false,
+    "score": 5,
+    "campaignId": "7721567457782712077",
+    "campaignName": "medicube 2027",
+    "campaignIds": [
+      "7721567457782712077"
+    ]
+  },
+  {
+    "id": "1732775254864072939",
+    "name": "[NEW][medicube] Deep Moisture Body Lotion, Creamy...",
+    "creator": "Unknown Shop",
+    "price": "$19.90-$66.00",
+    "commission": "18%",
+    "vsText": "",
+    "category": "Beauty & Personal Care",
+    "type": "campaign",
+    "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/5ce91a602b4a4fb89aba97c0cf950798~tplv-fhlh96nyum-origin-jpeg.jpeg?dr=12178&from=520841845&idc=useast5&ps=933b5bde&shcp=b3125ac7&shp=1f0b6a75&t=555f072d",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKJLyK0EqUyz",
+    "rank": 1,
+    "sold": "22,140",
+    "isAI": false,
+    "score": 5,
+    "campaignId": "7721567457782712077",
+    "campaignName": "medicube 2027",
+    "campaignIds": [
+      "7721567457782712077"
+    ]
+  },
+  {
+    "id": "1732775258662080747",
+    "name": "[NEW] [medicube] Vita A Retinal Body Peel Shot Spray ...",
+    "creator": "Unknown Shop",
+    "price": "$19.99",
+    "commission": "18%",
+    "vsText": "",
+    "category": "Beauty & Personal Care",
+    "type": "campaign",
+    "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/2b42de21c19c49ce830c02944a895d6b~tplv-fhlh96nyum-origin-jpeg.jpeg?dr=12178&from=520841845&idc=useast5&ps=933b5bde&shcp=b3125ac7&shp=1f0b6a75&t=555f072d",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKJLyK0EqUyz",
+    "rank": 1,
+    "sold": "1,991",
+    "isAI": false,
+    "score": 4,
+    "campaignId": "7721567457782712077",
+    "campaignName": "medicube 2027",
+    "campaignIds": [
+      "7721567457782712077"
+    ]
+  },
+  {
+    "id": "1732775265460981995",
+    "name": "[NEW] [medicube] PDRN Peptide Glow Mist | Hydrating...",
+    "creator": "Unknown Shop",
+    "price": "$19.90",
+    "commission": "18%",
+    "vsText": "",
+    "category": "Beauty & Personal Care",
+    "type": "campaign",
+    "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/04d28a00aa404b029c7e6b0ad8fb288b~tplv-fhlh96nyum-origin-jpeg.jpeg?dr=12178&from=520841845&idc=useast5&ps=933b5bde&shcp=b3125ac7&shp=1f0b6a75&t=555f072d",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKJLyK0EqUyz",
+    "rank": 1,
+    "sold": "3,227",
+    "isAI": false,
+    "score": 4,
+    "campaignId": "7721567457782712077",
+    "campaignName": "medicube 2027",
+    "campaignIds": [
+      "7721567457782712077"
+    ]
+  },
+  {
+    "id": "1732793362960453867",
+    "name": "[NEW] [medicube] AGE-R Glow Booster - Rose Pink / Grey | G...",
+    "creator": "Unknown Shop",
+    "price": "$139.99",
+    "commission": "18%",
+    "vsText": "",
+    "category": "Beauty & Personal Care",
+    "type": "campaign",
+    "image": "https://p19-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/02d4c1710b1d492fb31c40b51c776978~tplv-fhlh96nyum-origin-jpeg.jpeg?dr=12178&from=520841845&idc=useast5&ps=933b5bde&shcp=b3125ac7&shp=1f0b6a75&t=555f072d",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKJLyK0EqUyz",
+    "rank": 1,
+    "sold": "8,844",
+    "isAI": false,
+    "score": 4,
+    "campaignId": "7721567457782712077",
+    "campaignName": "medicube 2027",
+    "campaignIds": [
+      "7721567457782712077"
+    ]
+  },
+  {
+    "id": "1732835223317745899",
+    "name": "[NEW] [medicube] Smooth & Clear Body Care Set Ver.2-Hy...",
+    "creator": "Unknown Shop",
+    "price": "$49.00-$66.00",
+    "commission": "18%",
+    "vsText": "",
+    "category": "Beauty & Personal Care",
+    "type": "campaign",
+    "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/c009717c68104da2a303bc14cee4652d~tplv-fhlh96nyum-origin-jpeg.jpeg?dr=12178&from=520841845&idc=useast5&ps=933b5bde&shcp=b3125ac7&shp=1f0b6a75&t=555f072d",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKJLyK0EqUyz",
+    "rank": 1,
+    "sold": "5,898",
+    "isAI": false,
+    "score": 4,
+    "campaignId": "7721567457782712077",
+    "campaignName": "medicube 2027",
+    "campaignIds": [
+      "7721567457782712077"
+    ]
+  },
+  {
+    "id": "1732167572901433579",
+    "name": "[medicube] 3H Relief Cream | Daily Soothing Moisturizer for...",
+    "creator": "Unknown Shop",
+    "price": "$19.90-$59.00",
+    "commission": "18%",
+    "vsText": "",
+    "category": "Beauty & Personal Care",
+    "type": "campaign",
+    "image": "",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKJM2aEtWf3J",
+    "rank": 1,
+    "sold": "29,893",
+    "isAI": false,
+    "score": 5,
+    "campaignId": "7721570225212524301",
+    "campaignName": "medicube Q1",
+    "campaignIds": [
+      "7721570225212524301"
+    ]
+  },
+  {
+    "id": "1729386870588608685",
+    "name": "MontVoo Vintage Medallion Rustic Soft Flat Weave Area R...",
+    "creator": "MontVoo Rugs",
+    "price": "$35.76-$199.99",
+    "commission": "10%",
+    "vsText": "",
+    "category": "Textiles & Soft Furnishings",
+    "type": "campaign",
+    "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/fdd35f90a43842faa49def95b5aac66a~tplv-fhlh96nyum-crop-webp:2000:2000.webp?dr=12190&amp;t=555f072d&amp;ps=933b5bde&amp;shp=8dbd94bf&amp;shcp=607f11de&amp;idc=useast5&amp;from=2378011839",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKJLoqxBoSwX",
+    "rank": 1,
+    "sold": "35,265",
+    "isAI": false,
+    "score": 4,
+    "campaignId": "TABOOST045",
+    "campaignName": "Holiday Haul",
+    "campaignIds": [
+      "TABOOST045"
+    ]
+  },
+  {
+    "id": "1729388899586183382",
+    "name": "Artist Quality Pencils Kit, 103/116/124-Pack ...",
+    "creator": "Shuttle Art",
+    "price": "$26.31-$34.99",
+    "commission": "7%",
+    "vsText": "",
+    "category": "Computers & Office Equipment",
+    "type": "campaign",
+    "image": "",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKJLoqxBoSwX",
+    "rank": 1,
+    "sold": "37,556",
+    "isAI": false,
+    "score": 4,
+    "campaignId": "TABOOST045",
+    "campaignName": "Holiday Haul",
+    "campaignIds": [
+      "TABOOST045"
+    ]
+  },
+  {
+    "id": "1729389453329862915",
+    "name": "Sirena Twister Black Original Aromatizer, Household Home ...",
+    "creator": "Sirena Inc",
+    "price": "$39.88",
+    "commission": "17%",
+    "vsText": "",
+    "category": "Household Appliances",
+    "type": "campaign",
+    "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/0cca29804fed46fa884bd89de043d768~tplv-fhlh96nyum-crop-webp:1200:1200.webp?dr=12190&amp;t=555f072d&amp;ps=933b5bde&amp;shp=8dbd94bf&amp;shcp=607f11de&amp;idc=useast5&amp;from=2378011839",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKJLoqxBoSwX",
+    "rank": 1,
+    "sold": "200,298",
+    "isAI": false,
+    "score": 4,
+    "campaignId": "TABOOST045",
+    "campaignName": "Holiday Haul",
+    "campaignIds": [
+      "TABOOST045"
+    ]
+  },
+  {
+    "id": "1729401988159869378",
+    "name": "[SKIN1004 Official Shop] ZOMBIE BEAUTY Zombie Pac...",
+    "creator": "SKIN1004 US",
+    "price": "$13.80",
+    "commission": "18%",
+    "vsText": "",
+    "category": "Beauty & Personal Care",
+    "type": "campaign",
+    "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/1673e9365e924036a270f4b8091a6b2b~tplv-fhlh96nyum-crop-webp:1000:1000.webp?dr=12190&amp;t=555f072d&amp;ps=933b5bde&amp;shp=8dbd94bf&amp;shcp=607f11de&amp;idc=useast5&amp;from=2378011839",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKJLoqxBoSwX",
+    "rank": 1,
+    "sold": "79,542",
+    "isAI": false,
+    "score": 4,
+    "campaignId": "TABOOST045",
+    "campaignName": "Holiday Haul",
+    "campaignIds": [
+      "TABOOST045"
+    ]
+  },
+  {
+    "id": "1729402018486259926",
+    "name": "Dual-Tip Alcohol-Based Art Materials - 24/89/1...",
+    "creator": "Shuttle Art",
+    "price": "$17.45-$56.99",
+    "commission": "7%",
+    "vsText": "",
+    "category": "Computers & Office Equipment",
+    "type": "campaign",
+    "image": "",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKJLoqxBoSwX",
+    "rank": 1,
+    "sold": "15,233",
+    "isAI": false,
+    "score": 4,
+    "campaignId": "TABOOST045",
+    "campaignName": "Holiday Haul",
+    "campaignIds": [
+      "TABOOST045"
+    ]
+  },
+  {
+    "id": "1729408816995078528",
+    "name": "Collagen Supplement - Type I, II, III, V and X - with Bi...",
+    "creator": "Zoyava",
+    "price": "$23.97-$65.25",
+    "commission": "22%",
+    "vsText": "",
+    "category": "Health",
+    "type": "campaign",
+    "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/a708994dcc424c908db3f81d9109c678~tplv-fhlh96nyum-crop-webp:2000:2000.webp?dr=12190&amp;t=555f072d&amp;ps=933b5bde&amp;shp=8dbd94bf&amp;shcp=607f11de&amp;idc=useast5&amp;from=2378011839",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKJLoqxBoSwX",
+    "rank": 1,
+    "sold": "169,099",
+    "isAI": false,
+    "score": 4,
+    "campaignId": "TABOOST045",
+    "campaignName": "Holiday Haul",
+    "campaignIds": [
+      "TABOOST045"
+    ]
+  },
+  {
+    "id": "1729415041173000751",
+    "name": "BUXOM Full-On Plumping Lip Polish Gloss - Hydrating, Mois...",
+    "creator": "Buxom Cosmetics",
+    "price": "$17.50-$23.40",
+    "commission": "20%",
+    "vsText": "",
+    "category": "Beauty & Personal Care",
+    "type": "campaign",
+    "image": "",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKJLoqxBoSwX",
+    "rank": 1,
+    "sold": "8,600",
+    "isAI": false,
+    "score": 3,
+    "campaignId": "TABOOST045",
+    "campaignName": "Holiday Haul",
+    "campaignIds": [
+      "TABOOST045"
+    ]
+  },
+  {
+    "id": "1729474950811588521",
+    "name": "LAURA MERCIER Tinted Blur Balm - Flexible Shade Range -...",
+    "creator": "Unknown Shop",
+    "price": "$39.60",
+    "commission": "20%",
+    "vsText": "",
+    "category": "Beauty & Personal Care",
+    "type": "campaign",
+    "image": "",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKJLoqxBoSwX",
+    "rank": 1,
+    "sold": "9,656",
+    "isAI": false,
+    "score": 3,
+    "campaignId": "TABOOST045",
+    "campaignName": "Holiday Haul",
+    "campaignIds": [
+      "TABOOST045"
+    ]
+  },
+  {
+    "id": "1729478100393758840",
+    "name": "Sohochic 12ml Steel Hardener Nail Care Liquid - Youth-Focu...",
+    "creator": "Unknown Shop",
+    "price": "$14.98",
+    "commission": "14%",
+    "vsText": "",
+    "category": "Beauty & Personal Care",
+    "type": "campaign",
+    "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/c54c829a87c24ed787252a0c043a617f~tplv-fhlh96nyum-crop-webp:679:679.webp?dr=12190&amp;t=555f072d&amp;ps=933b5bde&amp;shp=8dbd94bf&amp;shcp=607f11de&amp;idc=useast5&amp;from=2378011839",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKJLoqxBoSwX",
+    "rank": 1,
+    "sold": "99,657",
+    "isAI": false,
+    "score": 4,
+    "campaignId": "TABOOST045",
+    "campaignName": "Holiday Haul",
+    "campaignIds": [
+      "TABOOST045"
+    ]
+  },
+  {
+    "id": "1729487294558279106",
+    "name": "[SKIN1004 Official Shop] Centella Daily-Rescue Jumbo ...",
+    "creator": "Unknown Shop",
+    "price": "$72.00",
+    "commission": "23%",
+    "vsText": "",
+    "category": "Other",
+    "type": "campaign",
+    "image": "",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKJLoqxBoSwX",
+    "rank": 1,
+    "sold": "2,431",
+    "isAI": false,
+    "score": 3,
+    "campaignId": "TABOOST045",
+    "campaignName": "Holiday Haul",
+    "campaignIds": [
+      "TABOOST045"
+    ]
+  },
+  {
+    "id": "1729487303134582210",
+    "name": "[SKIN1004 Official Shop] Hyalu-Cica 24H UV-Glass Ski...",
+    "creator": "Unknown Shop",
+    "price": "$64.80",
+    "commission": "23%",
+    "vsText": "",
+    "category": "Other",
+    "type": "campaign",
+    "image": "",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKJLoqxBoSwX",
+    "rank": 1,
+    "sold": "4,863",
+    "isAI": false,
+    "score": 3,
+    "campaignId": "TABOOST045",
+    "campaignName": "Holiday Haul",
+    "campaignIds": [
+      "TABOOST045"
+    ]
+  },
+  {
+    "id": "1729487349399000514",
+    "name": "[SKIN1004 Official Shop] Tea-Trica SOS Acne Care Set | SO...",
+    "creator": "Unknown Shop",
+    "price": "$51.60",
+    "commission": "23%",
+    "vsText": "",
+    "category": "Beauty & Personal Care",
+    "type": "campaign",
+    "image": "",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKJLoqxBoSwX",
+    "rank": 1,
+    "sold": "5,068",
+    "isAI": false,
+    "score": 3,
+    "campaignId": "TABOOST045",
+    "campaignName": "Holiday Haul",
+    "campaignIds": [
+      "TABOOST045"
+    ]
+  },
+  {
+    "id": "1729498653224243650",
+    "name": "[SKIN1004 Official Shop] Madagascar Centella Travel Ki...",
+    "creator": "SKIN1004 US",
+    "price": "$18.20",
+    "commission": "18%",
+    "vsText": "",
+    "category": "Beauty & Personal Care",
+    "type": "campaign",
+    "image": "https://p19-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/36db5a5eb93f41bcae170b557b4a4332~tplv-fhlh96nyum-crop-webp:1000:1000.webp?dr=12190&amp;t=555f072d&amp;ps=933b5bde&amp;shp=8dbd94bf&amp;shcp=607f11de&amp;idc=useast5&amp;from=2378011839",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKJLoqxBoSwX",
+    "rank": 1,
+    "sold": "128,168",
+    "isAI": false,
+    "score": 4,
+    "campaignId": "TABOOST045",
+    "campaignName": "Holiday Haul",
+    "campaignIds": [
+      "TABOOST045"
+    ]
+  },
+  {
+    "id": "1729498782831383032",
+    "name": "ValentinesDayGift,Molilito Lifelike Artificial Peony Flower...",
+    "creator": "Unknown Shop",
+    "price": "$29.99-$59.99",
+    "commission": "12%",
+    "vsText": "",
+    "category": "Other",
+    "type": "campaign",
+    "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/93352bc80d3f4e5086608c04356ba920~tplv-fhlh96nyum-crop-webp:800:800.webp?dr=12190&amp;t=555f072d&amp;ps=933b5bde&amp;shp=8dbd94bf&amp;shcp=607f11de&amp;idc=useast5&amp;from=2378011839",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKJLoqxBoSwX",
+    "rank": 1,
+    "sold": "17,343",
+    "isAI": false,
+    "score": 4,
+    "campaignId": "TABOOST045",
+    "campaignName": "Holiday Haul",
+    "campaignIds": [
+      "TABOOST045"
+    ]
+  },
+  {
+    "id": "1729502669946328445",
+    "name": "Olayks Multifunctional Hot Pot Kitchen Appliances, 2L/3L Co...",
+    "creator": "Unknown Shop",
+    "price": "$34.19-$71.99",
+    "commission": "8%",
+    "vsText": "",
+    "category": "Kitchenware",
+    "type": "campaign",
+    "image": "",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKJLoqxBoSwX",
+    "rank": 1,
+    "sold": "5,128",
+    "isAI": false,
+    "score": 3,
+    "campaignId": "TABOOST045",
+    "campaignName": "Holiday Haul",
+    "campaignIds": [
+      "TABOOST045"
+    ]
+  },
+  {
+    "id": "1729687745063391517",
+    "name": "Gloveleya Plush Dolls for Girls, Soft plush baby doll, Cute Val...",
+    "creator": "Unknown Shop",
+    "price": "$9.39-$19.73",
+    "commission": "22%",
+    "vsText": "",
+    "category": "Toys & Hobbies",
+    "type": "campaign",
+    "image": "",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKJLoqxBoSwX",
+    "rank": 1,
+    "sold": "23,011",
+    "isAI": false,
+    "score": 4,
+    "campaignId": "TABOOST045",
+    "campaignName": "Holiday Haul",
+    "campaignIds": [
+      "TABOOST045"
+    ]
+  },
+  {
+    "id": "1730393745372124078",
+    "name": "YEOREO CoreFlex Women's High Waisted Leggings - Hidd...",
+    "creator": "Unknown Shop",
+    "price": "$22.13-$29.43",
+    "commission": "12%",
+    "vsText": "",
+    "category": "Womenswear & Underwear",
+    "type": "campaign",
+    "image": "",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKJLoqxBoSwX",
+    "rank": 1,
+    "sold": "241,232",
+    "isAI": false,
+    "score": 4,
+    "campaignId": "TABOOST045",
+    "campaignName": "Holiday Haul",
+    "campaignIds": [
+      "TABOOST045"
+    ]
+  },
+  {
+    "id": "1730522943029285165",
+    "name": "Gynable Women's Probiotics for HPV,BV,UTIs,Yeast,pH Bal...",
+    "creator": "Unknown Shop",
+    "price": "$24.99-$126.50",
+    "commission": "17%",
+    "vsText": "",
+    "category": "Health",
+    "type": "campaign",
+    "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/283395be3c62418789e58f63b51c125b~tplv-fhlh96nyum-crop-webp:1500:1500.webp?dr=12190&amp;t=555f072d&amp;ps=933b5bde&amp;shp=8dbd94bf&amp;shcp=607f11de&amp;idc=useast5&amp;from=2378011839",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKJLoqxBoSwX",
+    "rank": 1,
+    "sold": "55,908",
+    "isAI": false,
+    "score": 4,
+    "campaignId": "TABOOST045",
+    "campaignName": "Holiday Haul",
+    "campaignIds": [
+      "TABOOST045"
+    ]
+  },
+  {
+    "id": "1730911760401470021",
+    "name": "UFORU Narrow Bathroom Cabinet Organizer - 8.3\" Narr...",
+    "creator": "UFORU NEST",
+    "price": "$16.99-$42.99",
+    "commission": "12%",
+    "vsText": "",
+    "category": "Home Supplies",
+    "type": "campaign",
+    "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/eef25a6333dd4c1bb36cb7f1b897c44a~tplv-fhlh96nyum-crop-webp:1254:1254.webp?dr=12190&amp;t=555f072d&amp;ps=933b5bde&amp;shp=8dbd94bf&amp;shcp=607f11de&amp;idc=useast5&amp;from=2378011839",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKJLoqxBoSwX",
+    "rank": 1,
+    "sold": "94,793",
+    "isAI": false,
+    "score": 4,
+    "campaignId": "TABOOST045",
+    "campaignName": "Holiday Haul",
+    "campaignIds": [
+      "TABOOST045"
+    ]
+  },
+  {
+    "id": "1730930924147675358",
+    "name": "Hahaland Automatic Musical Crab Plush Toy - 20 Songs, R...",
+    "creator": "Unknown Shop",
+    "price": "$17.09-$47.68",
+    "commission": "11%",
+    "vsText": "",
+    "category": "Toys & Hobbies",
+    "type": "campaign",
+    "image": "",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKJLoqxBoSwX",
+    "rank": 1,
+    "sold": "57,560",
+    "isAI": false,
+    "score": 4,
+    "campaignId": "TABOOST045",
+    "campaignName": "Holiday Haul",
+    "campaignIds": [
+      "TABOOST045"
+    ]
+  },
+  {
+    "id": "1730936042118549726",
+    "name": "hahaland Toddler Cloth Fishing Set - 10-in-1 Fishing Game wi...",
+    "creator": "Unknown Shop",
+    "price": "$18.05-$18.80",
+    "commission": "11%",
+    "vsText": "",
+    "category": "Sports & Outdoor",
+    "type": "campaign",
+    "image": "",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKJLoqxBoSwX",
+    "rank": 1,
+    "sold": "27,719",
+    "isAI": false,
+    "score": 4,
+    "campaignId": "TABOOST045",
+    "campaignName": "Holiday Haul",
+    "campaignIds": [
+      "TABOOST045"
+    ]
+  },
+  {
+    "id": "1730936638389129438",
+    "name": "hahaland Unicorn Ballerina Dress-Up Doll with Rainbow C...",
+    "creator": "Unknown Shop",
+    "price": "$16.24-$39.32",
+    "commission": "12%",
+    "vsText": "",
+    "category": "Womenswear & Underwear",
+    "type": "campaign",
+    "image": "",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKJLoqxBoSwX",
+    "rank": 1,
+    "sold": "26,805",
+    "isAI": false,
+    "score": 4,
+    "campaignId": "TABOOST045",
+    "campaignName": "Holiday Haul",
+    "campaignIds": [
+      "TABOOST045"
+    ]
+  },
+  {
+    "id": "1730964478199763166",
+    "name": "Hahaland 16Pcs Colorful Play Food Set - Crinkle, Rattle Feat...",
+    "creator": "Unknown Shop",
+    "price": "$22.22-$38.69",
+    "commission": "11%",
+    "vsText": "",
+    "category": "Toys & Hobbies",
+    "type": "campaign",
+    "image": "",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKJLoqxBoSwX",
+    "rank": 1,
+    "sold": "27,811",
+    "isAI": false,
+    "score": 4,
+    "campaignId": "TABOOST045",
+    "campaignName": "Holiday Haul",
+    "campaignIds": [
+      "TABOOST045"
+    ]
+  },
+  {
+    "id": "1731046330118541688",
+    "name": "Women's Bodysuits Sexy Piece Long Sleeve Crew Neck Curve...",
+    "creator": "Unknown Shop",
+    "price": "$22.57-$24.24",
+    "commission": "10%",
+    "vsText": "",
+    "category": "Womenswear & Underwear",
+    "type": "campaign",
+    "image": "",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKJLoqxBoSwX",
+    "rank": 1,
+    "sold": "4,890",
+    "isAI": false,
+    "score": 3,
+    "campaignId": "TABOOST045",
+    "campaignName": "Holiday Haul",
+    "campaignIds": [
+      "TABOOST045"
+    ]
+  },
+  {
+    "id": "1731091847735513669",
+    "name": "UFORU Airtight Pest-Block 22lb Rice Dispenser & Food Storag...",
+    "creator": "Unknown Shop",
+    "price": "$18.99-$29.99",
+    "commission": "12%",
+    "vsText": "",
+    "category": "Home Supplies",
+    "type": "campaign",
+    "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/17ba8c5a86304f91ac8a2b3260812512~tplv-fhlh96nyum-crop-webp:1600:1600.webp?dr=12190&amp;t=555f072d&amp;ps=933b5bde&amp;shp=8dbd94bf&amp;shcp=607f11de&amp;idc=useast5&amp;from=2378011839",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKJLoqxBoSwX",
+    "rank": 1,
+    "sold": "67,597",
+    "isAI": false,
+    "score": 4,
+    "campaignId": "TABOOST045",
+    "campaignName": "Holiday Haul",
+    "campaignIds": [
+      "TABOOST045"
+    ]
+  },
+  {
+    "id": "1731093726010380869",
+    "name": "UFORU folding shoe rack, magnetic transparent door sh...",
+    "creator": "Unknown Shop",
+    "price": "$38.99-$69.99",
+    "commission": "12%",
+    "vsText": "",
+    "category": "Furniture",
+    "type": "campaign",
+    "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/3e34448d86c54247bf85a79199137a04~tplv-fhlh96nyum-crop-webp:1254:1254.webp?dr=12190&amp;t=555f072d&amp;ps=933b5bde&amp;shp=8dbd94bf&amp;shcp=607f11de&amp;idc=useast5&amp;from=2378011839",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKJLoqxBoSwX",
+    "rank": 1,
+    "sold": "51,152",
+    "isAI": false,
+    "score": 4,
+    "campaignId": "TABOOST045",
+    "campaignName": "Holiday Haul",
+    "campaignIds": [
+      "TABOOST045"
+    ]
+  },
+  {
+    "id": "1731114039936193022",
+    "name": "NEW Pick a Scent: Ultra-Concentrated Perfume Mist",
+    "creator": "Scentual Fragrances",
+    "price": "$17.70-$24.65",
+    "commission": "17%",
+    "vsText": "",
+    "category": "Beauty & Personal Care",
+    "type": "campaign",
+    "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/6f3c5db7898f4cb4a29555d797d0c62b~tplv-fhlh96nyum-crop-webp:2000:2000.webp?dr=12190&amp;t=555f072d&amp;ps=933b5bde&amp;shp=8dbd94bf&amp;shcp=607f11de&amp;idc=useast5&amp;from=2378011839",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKJLoqxBoSwX",
+    "rank": 1,
+    "sold": "100,275",
+    "isAI": false,
+    "score": 4,
+    "campaignId": "TABOOST045",
+    "campaignName": "Holiday Haul",
+    "campaignIds": [
+      "TABOOST045"
+    ]
+  },
+  {
+    "id": "1731154088031588802",
+    "name": "[SKIN1004 Official Shop] Must-Have Sensitive Skin Set | Cen...",
+    "creator": "Unknown Shop",
+    "price": "$52.20",
+    "commission": "23%",
+    "vsText": "",
+    "category": "Beauty & Personal Care",
+    "type": "campaign",
+    "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/15b90d5c964a408bb20477d99458e9d3~tplv-fhlh96nyum-crop-webp:1000:1000.webp?dr=12190&amp;t=555f072d&amp;ps=933b5bde&amp;shp=8dbd94bf&amp;shcp=607f11de&amp;idc=useast5&amp;from=2378011839",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKJLoqxBoSwX",
+    "rank": 1,
+    "sold": "31,620",
+    "isAI": false,
+    "score": 4,
+    "campaignId": "TABOOST045",
+    "campaignName": "Holiday Haul",
+    "campaignIds": [
+      "TABOOST045"
+    ]
+  },
+  {
+    "id": "1731155129152213442",
+    "name": "[SKIN1004 Official Shop] Essential Skincare Ritual Set | ...",
+    "creator": "SKIN1004 US",
+    "price": "$49.60",
+    "commission": "23%",
+    "vsText": "",
+    "category": "Beauty & Personal Care",
+    "type": "campaign",
+    "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/6a0e1f062b1f4d5795835073111bd34f~tplv-fhlh96nyum-crop-webp:1000:1000.webp?dr=12190&amp;t=555f072d&amp;ps=933b5bde&amp;shp=8dbd94bf&amp;shcp=607f11de&amp;idc=useast5&amp;from=2378011839",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKJLoqxBoSwX",
+    "rank": 1,
+    "sold": "18,538",
+    "isAI": false,
+    "score": 4,
+    "campaignId": "TABOOST045",
+    "campaignName": "Holiday Haul",
+    "campaignIds": [
+      "TABOOST045"
+    ]
+  },
+  {
+    "id": "1731219770220777953",
+    "name": "2027 Upgraded RORRY CharmGo 5000mAh Power Ba...",
+    "creator": "Unknown Shop",
+    "price": "$24.43-$32.89",
+    "commission": "11%",
+    "vsText": "",
+    "category": "Fashion Accessories",
+    "type": "campaign",
+    "image": "",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKJLoqxBoSwX",
+    "rank": 1,
+    "sold": "131,649",
+    "isAI": false,
+    "score": 4,
+    "campaignId": "TABOOST045",
+    "campaignName": "Holiday Haul",
+    "campaignIds": [
+      "TABOOST045"
+    ]
+  },
+  {
+    "id": "1731244906762572035",
+    "name": "SASPOO 12 Colors Metallic Vibrant Sparkle Glitter Gel Pe...",
+    "creator": "Unknown Shop",
+    "price": "$10.37-$95.86",
+    "commission": "14%",
+    "vsText": "",
+    "category": "Toys & Hobbies",
+    "type": "campaign",
+    "image": "",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKJLoqxBoSwX",
+    "rank": 1,
+    "sold": "51,291",
+    "isAI": false,
+    "score": 4,
+    "campaignId": "TABOOST045",
+    "campaignName": "Holiday Haul",
+    "campaignIds": [
+      "TABOOST045"
+    ]
+  },
+  {
+    "id": "1731292043696378329",
+    "name": "\u3010Black Friday\u3011YUONRY Handheld Massage Device wi...",
+    "creator": "Unknown Shop",
+    "price": "$34.80",
+    "commission": "17%",
+    "vsText": "",
+    "category": "Other",
+    "type": "campaign",
+    "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/901e12b4a37343b58c122a5f2895b0e1~tplv-fhlh96nyum-crop-webp:1600:1600.webp?dr=12190&amp;t=555f072d&amp;ps=933b5bde&amp;shp=8dbd94bf&amp;shcp=607f11de&amp;idc=useast5&amp;from=2378011839",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKJLoqxBoSwX",
+    "rank": 1,
+    "sold": "82,450",
+    "isAI": false,
+    "score": 4,
+    "campaignId": "TABOOST045",
+    "campaignName": "Holiday Haul",
+    "campaignIds": [
+      "TABOOST045"
+    ]
+  },
+  {
+    "id": "1731322479449969090",
+    "name": "[SKIN1004 Official Shop] Complete Skin Barrier Care S...",
+    "creator": "SKIN1004 US",
+    "price": "$38.40",
+    "commission": "23%",
+    "vsText": "",
+    "category": "Beauty & Personal Care",
+    "type": "campaign",
+    "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/d60e8a1652014fffbb2b6ec1f8000939~tplv-fhlh96nyum-crop-webp:1000:1000.webp?dr=12190&amp;t=555f072d&amp;ps=933b5bde&amp;shp=8dbd94bf&amp;shcp=607f11de&amp;idc=useast5&amp;from=2378011839",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKJLoqxBoSwX",
+    "rank": 1,
+    "sold": "14,012",
+    "isAI": false,
+    "score": 4,
+    "campaignId": "TABOOST045",
+    "campaignName": "Holiday Haul",
+    "campaignIds": [
+      "TABOOST045"
+    ]
+  },
+  {
+    "id": "1731322512937947586",
+    "name": "[SKIN1004 Official Shop] Tone Brightening Set | Gel Foam + ...",
+    "creator": "Unknown Shop",
+    "price": "$35.55",
+    "commission": "23%",
+    "vsText": "",
+    "category": "Other",
+    "type": "campaign",
+    "image": "",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKJLoqxBoSwX",
+    "rank": 1,
+    "sold": "14,835",
+    "isAI": false,
+    "score": 4,
+    "campaignId": "TABOOST045",
+    "campaignName": "Holiday Haul",
+    "campaignIds": [
+      "TABOOST045"
+    ]
+  },
+  {
+    "id": "1731322559537320386",
+    "name": "[SKIN1004 Official Shop] Perfect Pore Set | Deep Clean...",
+    "creator": "SKIN1004 US",
+    "price": "$39.60",
+    "commission": "23%",
+    "vsText": "",
+    "category": "Beauty & Personal Care",
+    "type": "campaign",
+    "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/e35682a61709424b8b82735b768034d8~tplv-fhlh96nyum-crop-webp:1000:1000.webp?dr=12190&amp;t=555f072d&amp;ps=933b5bde&amp;shp=8dbd94bf&amp;shcp=607f11de&amp;idc=useast5&amp;from=2378011839",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKJLoqxBoSwX",
+    "rank": 1,
+    "sold": "45,021",
+    "isAI": false,
+    "score": 4,
+    "campaignId": "TABOOST045",
+    "campaignName": "Holiday Haul",
+    "campaignIds": [
+      "TABOOST045"
+    ]
+  },
+  {
+    "id": "1731334600618906154",
+    "name": "Lifewit Portable Shampoo Basin & Bowl - Modern Self C...",
+    "creator": "Unknown Shop",
+    "price": "$33.01-$36.79",
+    "commission": "9%",
+    "vsText": "",
+    "category": "Beauty & Personal Care",
+    "type": "campaign",
+    "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/ddb830b44b8e47acb749880ea4ec1537~tplv-fhlh96nyum-crop-webp:1657:1657.webp?dr=12190&amp;t=555f072d&amp;ps=933b5bde&amp;shp=8dbd94bf&amp;shcp=607f11de&amp;idc=useast5&amp;from=2378011839",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKJLoqxBoSwX",
+    "rank": 1,
+    "sold": "17,628",
+    "isAI": false,
+    "score": 4,
+    "campaignId": "TABOOST045",
+    "campaignName": "Holiday Haul",
+    "campaignIds": [
+      "TABOOST045"
+    ]
+  },
+  {
+    "id": "1731360478416310494",
+    "name": "Hahaland Montessori BPA-Free Farm Train Multi-Activity Plays...",
+    "creator": "Unknown Shop",
+    "price": "$19.66-$40.18",
+    "commission": "11%",
+    "vsText": "",
+    "category": "Other",
+    "type": "campaign",
+    "image": "",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKJLoqxBoSwX",
+    "rank": 1,
+    "sold": "29,932",
+    "isAI": false,
+    "score": 4,
+    "campaignId": "TABOOST045",
+    "campaignName": "Holiday Haul",
+    "campaignIds": [
+      "TABOOST045"
+    ]
+  },
+  {
+    "id": "1731362299346325726",
+    "name": "hahaland Surprise Barn / Jungle Plush Animal Set with Sounds...",
+    "creator": "Unknown Shop",
+    "price": "$17.09-$51.29",
+    "commission": "11%",
+    "vsText": "",
+    "category": "Phones & Electronics",
+    "type": "campaign",
+    "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/74bdda11b503464e92c760243fb2bc9e~tplv-fhlh96nyum-crop-webp:1601:1601.webp?dr=12190&amp;t=555f072d&amp;ps=933b5bde&amp;shp=8dbd94bf&amp;shcp=607f11de&amp;idc=useast5&amp;from=2378011839",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKJLoqxBoSwX",
+    "rank": 1,
+    "sold": "50,986",
+    "isAI": false,
+    "score": 4,
+    "campaignId": "TABOOST045",
+    "campaignName": "Holiday Haul",
+    "campaignIds": [
+      "TABOOST045"
+    ]
+  },
+  {
+    "id": "1731389252602335649",
+    "name": "Bringstar 6ft/7 ft Pre-Lit and Pre-Decorated Pop-Up Christ...",
+    "creator": "Unknown Shop",
+    "price": "$100.00-$107.35",
+    "commission": "10%",
+    "vsText": "",
+    "category": "Home Supplies",
+    "type": "campaign",
+    "image": "",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKJLoqxBoSwX",
+    "rank": 1,
+    "sold": "1,575",
+    "isAI": false,
+    "score": 3,
+    "campaignId": "TABOOST045",
+    "campaignName": "Holiday Haul",
+    "campaignIds": [
+      "TABOOST045"
+    ]
+  },
+  {
+    "id": "1731489419239461281",
+    "name": "6ft 7.5ft Pre-lit Pre-decorated Christmas Tree Pop-up Christ...",
+    "creator": "Unknown Shop",
+    "price": "$92.00-$102.00",
+    "commission": "10%",
+    "vsText": "",
+    "category": "Home Supplies",
+    "type": "campaign",
+    "image": "",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKJLoqxBoSwX",
+    "rank": 1,
+    "sold": "1,511",
+    "isAI": false,
+    "score": 3,
+    "campaignId": "TABOOST045",
+    "campaignName": "Holiday Haul",
+    "campaignIds": [
+      "TABOOST045"
+    ]
+  },
+  {
+    "id": "1731581114818794403",
+    "name": "Ultimate Portable Blender! USB Rechargeable & Compact for ...",
+    "creator": "Unknown Shop",
+    "price": "$19.86",
+    "commission": "10%",
+    "vsText": "",
+    "category": "Kitchenware",
+    "type": "campaign",
+    "image": "",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKJLoqxBoSwX",
+    "rank": 1,
+    "sold": "124,153",
+    "isAI": false,
+    "score": 4,
+    "campaignId": "TABOOST045",
+    "campaignName": "Holiday Haul",
+    "campaignIds": [
+      "TABOOST045"
+    ]
+  },
+  {
+    "id": "1731621879303541721",
+    "name": "YEOREO CoreFlex High Waist Sports Leggings - Tummy Co...",
+    "creator": "Unknown Shop",
+    "price": "$22.13-$52.43",
+    "commission": "12%",
+    "vsText": "",
+    "category": "Womenswear & Underwear",
+    "type": "campaign",
+    "image": "",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKJLoqxBoSwX",
+    "rank": 1,
+    "sold": "55,652",
+    "isAI": false,
+    "score": 4,
+    "campaignId": "TABOOST045",
+    "campaignName": "Holiday Haul",
+    "campaignIds": [
+      "TABOOST045"
+    ]
+  },
+  {
+    "id": "1731651035921551884",
+    "name": "Gift Box Included\u3010Christmas Gifts\u3011GEOKAY 2026 Upgrad...",
+    "creator": "Unknown Shop",
+    "price": "$8.42-$28.98",
+    "commission": "10%",
+    "vsText": "",
+    "category": "Other",
+    "type": "campaign",
+    "image": "",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKJLoqxBoSwX",
+    "rank": 1,
+    "sold": "4,518",
+    "isAI": false,
+    "score": 3,
+    "campaignId": "TABOOST045",
+    "campaignName": "Holiday Haul",
+    "campaignIds": [
+      "TABOOST045"
+    ]
+  },
+  {
+    "id": "1731708156234404831",
+    "name": "ORADO LED Desk Lamp 16-Color Waterproof Color-Chan...",
+    "creator": "Unknown Shop",
+    "price": "$22.49",
+    "commission": "12%",
+    "vsText": "",
+    "category": "Toys & Hobbies",
+    "type": "campaign",
+    "image": "",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKJLoqxBoSwX",
+    "rank": 1,
+    "sold": "23,423",
+    "isAI": false,
+    "score": 4,
+    "campaignId": "TABOOST045",
+    "campaignName": "Holiday Haul",
+    "campaignIds": [
+      "TABOOST045"
+    ]
+  },
+  {
+    "id": "1731764942359532080",
+    "name": "\u3010Holiday Haul\u3011SkyBound Folding Fitness Trampoline - ...",
+    "creator": "Unknown Shop",
+    "price": "$63.04-$111.54",
+    "commission": "9%",
+    "vsText": "",
+    "category": "Sports & Outdoor",
+    "type": "campaign",
+    "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/9926cc82de3f4fc0b8a43c1bf8bf2327~tplv-fhlh96nyum-crop-webp:1000:1000.webp?dr=12190&amp;t=555f072d&amp;ps=933b5bde&amp;shp=8dbd94bf&amp;shcp=607f11de&amp;idc=useast5&amp;from=2378011839",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKJLoqxBoSwX",
+    "rank": 1,
+    "sold": "13,621",
+    "isAI": false,
+    "score": 4,
+    "campaignId": "TABOOST045",
+    "campaignName": "Holiday Haul",
+    "campaignIds": [
+      "TABOOST045"
+    ]
+  },
+  {
+    "id": "1731801479505350763",
+    "name": "3-Piece 64oz Cylindrical Glass Water Kettle Set - Leakproof ...",
+    "creator": "Unknown Shop",
+    "price": "$22.80",
+    "commission": "12%",
+    "vsText": "",
+    "category": "Food & Beverages",
+    "type": "campaign",
+    "image": "",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKJLoqxBoSwX",
+    "rank": 1,
+    "sold": "28,043",
+    "isAI": false,
+    "score": 4,
+    "campaignId": "TABOOST045",
+    "campaignName": "Holiday Haul",
+    "campaignIds": [
+      "TABOOST045"
+    ]
+  },
+  {
+    "id": "1731876300087661125",
+    "name": "UFORU 5.3 Qt 3-in-1 Rotating Salad Spinner Set - Battery-Fr...",
+    "creator": "Unknown Shop",
+    "price": "$25.99",
+    "commission": "12%",
+    "vsText": "",
+    "category": "Other",
+    "type": "campaign",
+    "image": "",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKJLoqxBoSwX",
+    "rank": 1,
+    "sold": "38,745",
+    "isAI": false,
+    "score": 4,
+    "campaignId": "TABOOST045",
+    "campaignName": "Holiday Haul",
+    "campaignIds": [
+      "TABOOST045"
+    ]
+  },
+  {
+    "id": "1731937908436078949",
+    "name": "Scrambled Dice Word Game for 1-5 Players Brain Exercise Part...",
+    "creator": "Unknown Shop",
+    "price": "$24.99",
+    "commission": "17%",
+    "vsText": "",
+    "category": "Sports & Outdoor",
+    "type": "campaign",
+    "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/3e9fae8557d248c1a82115b7a1ce7753~tplv-fhlh96nyum-crop-webp:1080:1080.webp?dr=12190&amp;t=555f072d&amp;ps=933b5bde&amp;shp=8dbd94bf&amp;shcp=607f11de&amp;idc=useast5&amp;from=2378011839",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKJLoqxBoSwX",
+    "rank": 1,
+    "sold": "10,778",
+    "isAI": false,
+    "score": 4,
+    "campaignId": "TABOOST045",
+    "campaignName": "Holiday Haul",
+    "campaignIds": [
+      "TABOOST045"
+    ]
+  },
+  {
+    "id": "1732024827487293591",
+    "name": "\u3010Free 3-Day Delivery\u30111/3/5-PACK Adjustable Straps Built-...",
+    "creator": "Unknown Shop",
+    "price": "$11.62-$39.98",
+    "commission": "12%",
+    "vsText": "",
+    "category": "Furniture",
+    "type": "campaign",
+    "image": "",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKJLoqxBoSwX",
+    "rank": 1,
+    "sold": "42,702",
+    "isAI": false,
+    "score": 4,
+    "campaignId": "TABOOST045",
+    "campaignName": "Holiday Haul",
+    "campaignIds": [
+      "TABOOST045"
+    ]
+  },
+  {
+    "id": "1732063892744540311",
+    "name": "\u3010Free 3-day Shipping\u30112/3/4-Piece Workout Set S-2XL - Lo...",
+    "creator": "Unknown Shop",
+    "price": "$19.98-$35.98",
+    "commission": "12%",
+    "vsText": "",
+    "category": "Sports & Outdoor",
+    "type": "campaign",
+    "image": "",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKJLoqxBoSwX",
+    "rank": 1,
+    "sold": "11,383",
+    "isAI": false,
+    "score": 4,
+    "campaignId": "TABOOST045",
+    "campaignName": "Holiday Haul",
+    "campaignIds": [
+      "TABOOST045"
+    ]
+  },
+  {
+    "id": "1732068087703311321",
+    "name": "YEOREO Ease Women Off Shoulder Long Sleeve Shirts ...",
+    "creator": "Unknown Shop",
+    "price": "$18.37-$26.67",
+    "commission": "12%",
+    "vsText": "",
+    "category": "Other",
+    "type": "campaign",
+    "image": "",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKJLoqxBoSwX",
+    "rank": 1,
+    "sold": "93,579",
+    "isAI": false,
+    "score": 4,
+    "campaignId": "TABOOST045",
+    "campaignName": "Holiday Haul",
+    "campaignIds": [
+      "TABOOST045"
+    ]
+  },
+  {
+    "id": "1732070400116035941",
+    "name": "I Can Name\u2026 The Fast-Paced Party Card Game of Bragging,...",
+    "creator": "Unknown Shop",
+    "price": "$16.49",
+    "commission": "17%",
+    "vsText": "",
+    "category": "Toys & Hobbies",
+    "type": "campaign",
+    "image": "",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKJLoqxBoSwX",
+    "rank": 1,
+    "sold": "6,249",
+    "isAI": false,
+    "score": 3,
+    "campaignId": "TABOOST045",
+    "campaignName": "Holiday Haul",
+    "campaignIds": [
+      "TABOOST045"
+    ]
+  },
+  {
+    "id": "1732071803240878381",
+    "name": "Gynable Myo & D-Chiro Inositol Supplement 40:1 Natural Diet...",
+    "creator": "Unknown Shop",
+    "price": "$24.99-$200.00",
+    "commission": "17%",
+    "vsText": "",
+    "category": "Health",
+    "type": "campaign",
+    "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/8fdb78c7220c43afbf5e5e26c863a6c7~tplv-fhlh96nyum-crop-webp:1500:1500.webp?dr=12190&amp;t=555f072d&amp;ps=933b5bde&amp;shp=8dbd94bf&amp;shcp=607f11de&amp;idc=useast5&amp;from=2378011839",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKJLoqxBoSwX",
+    "rank": 1,
+    "sold": "39,207",
+    "isAI": false,
+    "score": 4,
+    "campaignId": "TABOOST045",
+    "campaignName": "Holiday Haul",
+    "campaignIds": [
+      "TABOOST045"
+    ]
+  },
+  {
+    "id": "1732095437244961689",
+    "name": "Wireless CarPlay & Android Auto Digital Media Receiver A...",
+    "creator": "Unknown Shop",
+    "price": "$19.49-$26.49",
+    "commission": "13%",
+    "vsText": "",
+    "category": "Phones & Electronics",
+    "type": "campaign",
+    "image": "",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKJLoqxBoSwX",
+    "rank": 1,
+    "sold": "38,966",
+    "isAI": false,
+    "score": 4,
+    "campaignId": "TABOOST045",
+    "campaignName": "Holiday Haul",
+    "campaignIds": [
+      "TABOOST045"
+    ]
+  },
+  {
+    "id": "1732121380530393150",
+    "name": "Renegade Cleaning Pine 80 Multi-Surface Cleaner - Refill ...",
+    "creator": "Unknown Shop",
+    "price": "$21.60-$65.57",
+    "commission": "18%",
+    "vsText": "",
+    "category": "Home Supplies",
+    "type": "campaign",
+    "image": "",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKJLoqxBoSwX",
+    "rank": 1,
+    "sold": "24,085",
+    "isAI": false,
+    "score": 4,
+    "campaignId": "TABOOST045",
+    "campaignName": "Holiday Haul",
+    "campaignIds": [
+      "TABOOST045"
+    ]
+  },
+  {
+    "id": "1732122892505813470",
+    "name": "Outdoor Faucet Cover Pack (4 Pcs / 8 Pcs) - 5.5x7.9 in Acryli...",
+    "creator": "Unknown Shop",
+    "price": "$10.98-$16.98",
+    "commission": "14%",
+    "vsText": "",
+    "category": "Other",
+    "type": "campaign",
+    "image": "",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKJLoqxBoSwX",
+    "rank": 1,
+    "sold": "40,234",
+    "isAI": false,
+    "score": 4,
+    "campaignId": "TABOOST045",
+    "campaignName": "Holiday Haul",
+    "campaignIds": [
+      "TABOOST045"
+    ]
+  },
+  {
+    "id": "1732195182250922665",
+    "name": "Havenity BBQ Prep Tub Combo - 3-in-1 Collapsible Camping ...",
+    "creator": "Unknown Shop",
+    "price": "$67.99-$218.99",
+    "commission": "12%",
+    "vsText": "",
+    "category": "Sports & Outdoor",
+    "type": "campaign",
+    "image": "",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKJLoqxBoSwX",
+    "rank": 1,
+    "sold": "4,435",
+    "isAI": false,
+    "score": 3,
+    "campaignId": "TABOOST045",
+    "campaignName": "Holiday Haul",
+    "campaignIds": [
+      "TABOOST045"
+    ]
+  },
+  {
+    "id": "1732321324337959493",
+    "name": "UFORU PP Plastic Wheeled Laundry Basket - 19x13.78x24...",
+    "creator": "Unknown Shop",
+    "price": "$37.99-$73.99",
+    "commission": "12%",
+    "vsText": "",
+    "category": "Home Supplies",
+    "type": "campaign",
+    "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/ed0807a4c0a44b34b32d6b9a0c1840ee~tplv-fhlh96nyum-crop-webp:1600:1600.webp?dr=12190&amp;t=555f072d&amp;ps=933b5bde&amp;shp=8dbd94bf&amp;shcp=607f11de&amp;idc=useast5&amp;from=2378011839",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKJLoqxBoSwX",
+    "rank": 1,
+    "sold": "24,316",
+    "isAI": false,
+    "score": 4,
+    "campaignId": "TABOOST045",
+    "campaignName": "Holiday Haul",
+    "campaignIds": [
+      "TABOOST045"
+    ]
+  },
+  {
+    "id": "1732347120305082818",
+    "name": "[SKIN1004 Official Shop] Breakout Reset Full Routine S...",
+    "creator": "Unknown Shop",
+    "price": "$49.20",
+    "commission": "23%",
+    "vsText": "",
+    "category": "Other",
+    "type": "campaign",
+    "image": "",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKJLoqxBoSwX",
+    "rank": 1,
+    "sold": "5,651",
+    "isAI": false,
+    "score": 3,
+    "campaignId": "TABOOST045",
+    "campaignName": "Holiday Haul",
+    "campaignIds": [
+      "TABOOST045"
+    ]
+  },
+  {
+    "id": "1732356490094416094",
+    "name": "hahaland 38 PCS Magnetic Tiles Road Toppers Set for Ki...",
+    "creator": "Unknown Shop",
+    "price": "$24.79-$47.02",
+    "commission": "12%",
+    "vsText": "",
+    "category": "Other",
+    "type": "campaign",
+    "image": "",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKJLoqxBoSwX",
+    "rank": 1,
+    "sold": "18,237",
+    "isAI": false,
+    "score": 4,
+    "campaignId": "TABOOST045",
+    "campaignName": "Holiday Haul",
+    "campaignIds": [
+      "TABOOST045"
+    ]
+  },
+  {
+    "id": "1732356672501813829",
+    "name": "UFORU Upgraded Foldable Microwave Splatter Cover - 10...",
+    "creator": "Unknown Shop",
+    "price": "$12.34-$24.69",
+    "commission": "12%",
+    "vsText": "",
+    "category": "Kitchenware",
+    "type": "campaign",
+    "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/f61ef2a0487c46d98b9f7549df6f8980~tplv-fhlh96nyum-crop-webp:1600:1600.webp?dr=12190&amp;t=555f072d&amp;ps=933b5bde&amp;shp=8dbd94bf&amp;shcp=607f11de&amp;idc=useast5&amp;from=2378011839",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKJLoqxBoSwX",
+    "rank": 1,
+    "sold": "32,077",
+    "isAI": false,
+    "score": 4,
+    "campaignId": "TABOOST045",
+    "campaignName": "Holiday Haul",
+    "campaignIds": [
+      "TABOOST045"
+    ]
+  },
+  {
+    "id": "1732394555309461594",
+    "name": "\u3010Christmas Hot Seller\u3011Women's 3-Pack Fleece-Line...",
+    "creator": "Unknown Shop",
+    "price": "$22.99-$45.99",
+    "commission": "10%",
+    "vsText": "",
+    "category": "Womenswear & Underwear",
+    "type": "campaign",
+    "image": "",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKJLoqxBoSwX",
+    "rank": 1,
+    "sold": "4,956",
+    "isAI": false,
+    "score": 3,
+    "campaignId": "TABOOST045",
+    "campaignName": "Holiday Haul",
+    "campaignIds": [
+      "TABOOST045"
+    ]
+  },
+  {
+    "id": "1732474546073211821",
+    "name": "\u3010Litpot\u3011Adults' Foldable Electric Bike (Ebikes), 500W R...",
+    "creator": "Unknown Shop",
+    "price": "$219.00-$249.00",
+    "commission": "6%",
+    "vsText": "",
+    "category": "Household Appliances",
+    "type": "campaign",
+    "image": "",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKJLoqxBoSwX",
+    "rank": 1,
+    "sold": "1,648",
+    "isAI": false,
+    "score": 3,
+    "campaignId": "TABOOST045",
+    "campaignName": "Holiday Haul",
+    "campaignIds": [
+      "TABOOST045"
+    ]
+  },
+  {
+    "id": "1732476659995218479",
+    "name": "BUXOM Plump Shot Fill & Blur Face Primer - Lightweight, Tar...",
+    "creator": "Unknown Shop",
+    "price": "$31.20",
+    "commission": "17%",
+    "vsText": "",
+    "category": "Beauty & Personal Care",
+    "type": "campaign",
+    "image": "",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKJLoqxBoSwX",
+    "rank": 1,
+    "sold": "3,379",
+    "isAI": false,
+    "score": 3,
+    "campaignId": "TABOOST045",
+    "campaignName": "Holiday Haul",
+    "campaignIds": [
+      "TABOOST045"
+    ]
+  },
+  {
+    "id": "1732477755324011514",
+    "name": "5000mAh Portable Power Bank with Built-in Cables, Digital Ba...",
+    "creator": "Unknown Shop",
+    "price": "$15.19",
+    "commission": "10%",
+    "vsText": "",
+    "category": "Phones & Electronics",
+    "type": "campaign",
+    "image": "",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKJLoqxBoSwX",
+    "rank": 1,
+    "sold": "16,574",
+    "isAI": false,
+    "score": 4,
+    "campaignId": "TABOOST045",
+    "campaignName": "Holiday Haul",
+    "campaignIds": [
+      "TABOOST045"
+    ]
+  },
+  {
+    "id": "1732509174213284601",
+    "name": "Glamlite Lip Shakes 3-Piece Lip Kit \u2013 Vitamin E Infused Lipstic...",
+    "creator": "Unknown Shop",
+    "price": "$19.20-$101.20",
+    "commission": "17%",
+    "vsText": "",
+    "category": "Health",
+    "type": "campaign",
+    "image": "",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKJLoqxBoSwX",
+    "rank": 1,
+    "sold": "8,595",
+    "isAI": false,
+    "score": 3,
+    "campaignId": "TABOOST045",
+    "campaignName": "Holiday Haul",
+    "campaignIds": [
+      "TABOOST045"
+    ]
+  },
+  {
+    "id": "1732517477815194591",
+    "name": "ORADO Vintage Pleated Fabric Plug-In Night Light, Dusk-to-...",
+    "creator": "Unknown Shop",
+    "price": "$22.99-$41.99",
+    "commission": "12%",
+    "vsText": "",
+    "category": "Other",
+    "type": "campaign",
+    "image": "",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKJLoqxBoSwX",
+    "rank": 1,
+    "sold": "3,592",
+    "isAI": false,
+    "score": 3,
+    "campaignId": "TABOOST045",
+    "campaignName": "Holiday Haul",
+    "campaignIds": [
+      "TABOOST045"
+    ]
+  },
+  {
+    "id": "1732520381181891545",
+    "name": "YEOREO Women's 2-Piece Minimalist Off-Shoulder Chic ...",
+    "creator": "Unknown Shop",
+    "price": "$36.78",
+    "commission": "12%",
+    "vsText": "",
+    "category": "Womenswear & Underwear",
+    "type": "campaign",
+    "image": "",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKJLoqxBoSwX",
+    "rank": 1,
+    "sold": "9,161",
+    "isAI": false,
+    "score": 3,
+    "campaignId": "TABOOST045",
+    "campaignName": "Holiday Haul",
+    "campaignIds": [
+      "TABOOST045"
+    ]
+  },
+  {
+    "id": "1732524251922403689",
+    "name": "WateLves House Slippers for Women \u2013 Fuzzy Cozy Barefoo...",
+    "creator": "Unknown Shop",
+    "price": "$15.51-$15.99",
+    "commission": "12%",
+    "vsText": "",
+    "category": "Other",
+    "type": "campaign",
+    "image": "",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKJLoqxBoSwX",
+    "rank": 1,
+    "sold": "35,281",
+    "isAI": false,
+    "score": 4,
+    "campaignId": "TABOOST045",
+    "campaignName": "Holiday Haul",
+    "campaignIds": [
+      "TABOOST045"
+    ]
+  },
+  {
+    "id": "1732530624372576929",
+    "name": "JBuds Mini ANC True Wireless Earbuds, Active Noise Cancell...",
+    "creator": "Unknown Shop",
+    "price": "$32.24",
+    "commission": "14%",
+    "vsText": "",
+    "category": "Phones & Electronics",
+    "type": "campaign",
+    "image": "",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKJLoqxBoSwX",
+    "rank": 1,
+    "sold": "9,150",
+    "isAI": false,
+    "score": 3,
+    "campaignId": "TABOOST045",
+    "campaignName": "Holiday Haul",
+    "campaignIds": [
+      "TABOOST045"
+    ]
+  },
+  {
+    "id": "1732538261766508994",
+    "name": "[SKIN1004 Official Shop] Hyalu-Teca Glass Skin Milk (21...",
+    "creator": "Unknown Shop",
+    "price": "$14.30",
+    "commission": "18%",
+    "vsText": "",
+    "category": "Beauty & Personal Care",
+    "type": "campaign",
+    "image": "",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKJLoqxBoSwX",
+    "rank": 1,
+    "sold": "4,935",
+    "isAI": false,
+    "score": 3,
+    "campaignId": "TABOOST045",
+    "campaignName": "Holiday Haul",
+    "campaignIds": [
+      "TABOOST045"
+    ]
+  },
+  {
+    "id": "1732544970651832770",
+    "name": "[SKIN1004 Official Shop] Hyalu-Teca Glow Essentials S...",
+    "creator": "Unknown Shop",
+    "price": "$27.90",
+    "commission": "23%",
+    "vsText": "",
+    "category": "Other",
+    "type": "campaign",
+    "image": "",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKJLoqxBoSwX",
+    "rank": 1,
+    "sold": "4,121",
+    "isAI": false,
+    "score": 3,
+    "campaignId": "TABOOST045",
+    "campaignName": "Holiday Haul",
+    "campaignIds": [
+      "TABOOST045"
+    ]
+  },
+  {
+    "id": "1732548484494758886",
+    "name": "\u3010Black Friday\u30113/6 PCS Women High Waist Thermal Fl...",
+    "creator": "Unknown Shop",
+    "price": "$16.99-$42.99",
+    "commission": "10%",
+    "vsText": "",
+    "category": "Other",
+    "type": "campaign",
+    "image": "",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKJLoqxBoSwX",
+    "rank": 1,
+    "sold": "6,277",
+    "isAI": false,
+    "score": 3,
+    "campaignId": "TABOOST045",
+    "campaignName": "Holiday Haul",
+    "campaignIds": [
+      "TABOOST045"
+    ]
+  },
+  {
+    "id": "1732569600692621845",
+    "name": "4-Pack Christmas Squishy Fidgets, Slow Rising Squishy ...",
+    "creator": "Unknown Shop",
+    "price": "$14.39",
+    "commission": "12%",
+    "vsText": "",
+    "category": "Other",
+    "type": "campaign",
+    "image": "",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKJLoqxBoSwX",
+    "rank": 1,
+    "sold": "3,438",
+    "isAI": false,
+    "score": 3,
+    "campaignId": "TABOOST045",
+    "campaignName": "Holiday Haul",
+    "campaignIds": [
+      "TABOOST045"
+    ]
+  },
+  {
+    "id": "1732598639225377320",
+    "name": "Black Friday Women's High Waisted Light Sculpting Skinn...",
+    "creator": "Unknown Shop",
+    "price": "$25.21-$29.99",
+    "commission": "12%",
+    "vsText": "",
+    "category": "Womenswear & Underwear",
+    "type": "campaign",
+    "image": "",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKJLoqxBoSwX",
+    "rank": 1,
+    "sold": "3,845",
+    "isAI": false,
+    "score": 3,
+    "campaignId": "TABOOST045",
+    "campaignName": "Holiday Haul",
+    "campaignIds": [
+      "TABOOST045"
+    ]
+  },
+  {
+    "id": "1732624848143946145",
+    "name": "Bringstar 6FT/7FT Premium Pre-Lit and Pre-Decorated Po...",
+    "creator": "Unknown Shop",
+    "price": "$98.99-$132.00",
+    "commission": "10%",
+    "vsText": "",
+    "category": "Home Supplies",
+    "type": "campaign",
+    "image": "",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKJLoqxBoSwX",
+    "rank": 1,
+    "sold": "647",
+    "isAI": false,
+    "score": 2,
+    "campaignId": "TABOOST045",
+    "campaignName": "Holiday Haul",
+    "campaignIds": [
+      "TABOOST045"
+    ]
+  },
+  {
+    "id": "1732671028641960526",
+    "name": "Aroma Diffuser Humidifier - 300ml Portable Essential Oil ...",
+    "creator": "Unknown Shop",
+    "price": "$16.18-$50.39",
+    "commission": "13%",
+    "vsText": "",
+    "category": "Household Appliances",
+    "type": "campaign",
+    "image": "",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKJLoqxBoSwX",
+    "rank": 1,
+    "sold": "1,371",
+    "isAI": false,
+    "score": 3,
+    "campaignId": "TABOOST045",
+    "campaignName": "Holiday Haul",
+    "campaignIds": [
+      "TABOOST045"
+    ]
+  },
+  {
+    "id": "1732673592564879384",
+    "name": "PECHOIN Polypeptide Collagen Illuminating Mask\uff5cNo-Rinse ...",
+    "creator": "Unknown Shop",
+    "price": "$8.82-$26.82",
+    "commission": "17%",
+    "vsText": "",
+    "category": "Beauty & Personal Care",
+    "type": "campaign",
+    "image": "",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKJLoqxBoSwX",
+    "rank": 1,
+    "sold": "2,604",
+    "isAI": false,
+    "score": 3,
+    "campaignId": "TABOOST045",
+    "campaignName": "Holiday Haul",
+    "campaignIds": [
+      "TABOOST045"
+    ]
+  },
+  {
+    "id": "1732673889188680270",
+    "name": "300ML Flame Cool Mist Humidifier & Essential Oil Diff...",
+    "creator": "Unknown Shop",
+    "price": "$8.98-$49.49",
+    "commission": "15%",
+    "vsText": "",
+    "category": "Household Appliances",
+    "type": "campaign",
+    "image": "",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKJLoqxBoSwX",
+    "rank": 1,
+    "sold": "4,222",
+    "isAI": false,
+    "score": 3,
+    "campaignId": "TABOOST045",
+    "campaignName": "Holiday Haul",
+    "campaignIds": [
+      "TABOOST045"
+    ]
+  },
+  {
+    "id": "1732715164594573822",
+    "name": "NEW WINTER '27 Pick-a-Scent: Ultra-Concentrated Perfume ...",
+    "creator": "Unknown Shop",
+    "price": "$17.05-$24.95",
+    "commission": "17%",
+    "vsText": "",
+    "category": "Beauty & Personal Care",
+    "type": "campaign",
+    "image": "",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKJLoqxBoSwX",
+    "rank": 1,
+    "sold": "14,456",
+    "isAI": false,
+    "score": 4,
+    "campaignId": "TABOOST045",
+    "campaignName": "Holiday Haul",
+    "campaignIds": [
+      "TABOOST045"
+    ]
+  },
+  {
+    "id": "1729414532202795425",
+    "name": "5-Pack Nursing Bra Set, Pregnancy Nursing Bras, Mate...",
+    "creator": "Unknown Shop",
+    "price": "$14.05-$17.70",
+    "commission": "11%",
+    "vsText": "",
+    "category": "Womenswear & Underwear",
+    "type": "campaign",
+    "image": "",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKMqqyuFICN8",
+    "rank": 1,
+    "sold": "58,766",
+    "isAI": false,
+    "score": 4,
+    "campaignId": "TABOOST046",
+    "campaignName": "GS Fashion / Accessories",
+    "campaignIds": [
+      "TABOOST046"
+    ]
+  },
+  {
+    "id": "1729421679011401894",
+    "name": "25 fall&winter Women's Casual Solid Color Zipper Crossbody ...",
+    "creator": "CharmBag",
+    "price": "$12.18-$19.58",
+    "commission": "11%",
+    "vsText": "",
+    "category": "Luggage & Bags",
+    "type": "campaign",
+    "image": "",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKMqqyuFICN8",
+    "rank": 1,
+    "sold": "60,710",
+    "isAI": false,
+    "score": 4,
+    "campaignId": "TABOOST046",
+    "campaignName": "GS Fashion / Accessories",
+    "campaignIds": [
+      "TABOOST046"
+    ]
+  },
+  {
+    "id": "1729421687222538543",
+    "name": "Six-Piece Set Women's Basic Plain Fitted Ribbed Shorts Set...",
+    "creator": "Unknown Shop",
+    "price": "$28.25",
+    "commission": "11%",
+    "vsText": "",
+    "category": "Womenswear & Underwear",
+    "type": "campaign",
+    "image": "",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKMqqyuFICN8",
+    "rank": 1,
+    "sold": "23,984",
+    "isAI": false,
+    "score": 4,
+    "campaignId": "TABOOST046",
+    "campaignName": "GS Fashion / Accessories",
+    "campaignIds": [
+      "TABOOST046"
+    ]
+  },
+  {
+    "id": "1729436993408111248",
+    "name": "Women's Fashion Solid Color Nylon Crossbody Bag, Large-...",
+    "creator": "Huanqiu Small Store",
+    "price": "$9.07-$15.57",
+    "commission": "11%",
+    "vsText": "",
+    "category": "Luggage & Bags",
+    "type": "campaign",
+    "image": "",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKMqqyuFICN8",
+    "rank": 1,
+    "sold": "40,209",
+    "isAI": false,
+    "score": 4,
+    "campaignId": "TABOOST046",
+    "campaignName": "GS Fashion / Accessories",
+    "campaignIds": [
+      "TABOOST046"
+    ]
+  },
+  {
+    "id": "1729449318398792153",
+    "name": "Minimalist Seamless Body-Sculpting Spaghetti Strap Bo...",
+    "creator": "TIANFUC",
+    "price": "$6.03-$28.25",
+    "commission": "11%",
+    "vsText": "",
+    "category": "Womenswear & Underwear",
+    "type": "campaign",
+    "image": "",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKMqqyuFICN8",
+    "rank": 1,
+    "sold": "79,859",
+    "isAI": false,
+    "score": 4,
+    "campaignId": "TABOOST046",
+    "campaignName": "GS Fashion / Accessories",
+    "campaignIds": [
+      "TABOOST046"
+    ]
+  },
+  {
+    "id": "1729478799361216919",
+    "name": "Women's elegant simple fashion handbag, fashionable...",
+    "creator": "QK BAG",
+    "price": "$19.78-$25.32",
+    "commission": "11%",
+    "vsText": "",
+    "category": "Luggage & Bags",
+    "type": "campaign",
+    "image": "",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKMqqyuFICN8",
+    "rank": 1,
+    "sold": "42,206",
+    "isAI": false,
+    "score": 4,
+    "campaignId": "TABOOST046",
+    "campaignName": "GS Fashion / Accessories",
+    "campaignIds": [
+      "TABOOST046"
+    ]
+  },
+  {
+    "id": "1729480969923825818",
+    "name": "Cute Soft Goose Plush Toy, Huggable Stuffed Animal for ...",
+    "creator": "Unknown Shop",
+    "price": "$6.83-$48.08",
+    "commission": "11%",
+    "vsText": "",
+    "category": "Toys & Hobbies",
+    "type": "campaign",
+    "image": "",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKMqqyuFICN8",
+    "rank": 1,
+    "sold": "29,501",
+    "isAI": false,
+    "score": 4,
+    "campaignId": "TABOOST046",
+    "campaignName": "GS Fashion / Accessories",
+    "campaignIds": [
+      "TABOOST046"
+    ]
+  },
+  {
+    "id": "1729495001119429015",
+    "name": "Women's Random Leopard Print Shoulder Bag, Style Larg...",
+    "creator": "Unknown Shop",
+    "price": "$13.06-$34.73",
+    "commission": "11%",
+    "vsText": "",
+    "category": "Womenswear & Underwear",
+    "type": "campaign",
+    "image": "",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKMqqyuFICN8",
+    "rank": 1,
+    "sold": "25,138",
+    "isAI": false,
+    "score": 4,
+    "campaignId": "TABOOST046",
+    "campaignName": "GS Fashion / Accessories",
+    "campaignIds": [
+      "TABOOST046"
+    ]
+  },
+  {
+    "id": "1729550377993343383",
+    "name": "Christmas, Elegant Personalized Handbags, Wom...",
+    "creator": "Unknown Shop",
+    "price": "$13.93-$22.02",
+    "commission": "11%",
+    "vsText": "",
+    "category": "Fashion Accessories",
+    "type": "campaign",
+    "image": "",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKMqqyuFICN8",
+    "rank": 1,
+    "sold": "11,775",
+    "isAI": false,
+    "score": 4,
+    "campaignId": "TABOOST046",
+    "campaignName": "GS Fashion / Accessories",
+    "campaignIds": [
+      "TABOOST046"
+    ]
+  },
+  {
+    "id": "1729609330115580360",
+    "name": "Two-Piece Set Women's Patchwork High Elastic Soft R...",
+    "creator": "NcmRyu",
+    "price": "$17.91-$49.02",
+    "commission": "11%",
+    "vsText": "",
+    "category": "Sports & Outdoor",
+    "type": "campaign",
+    "image": "",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKMqqyuFICN8",
+    "rank": 1,
+    "sold": "182,916",
+    "isAI": false,
+    "score": 4,
+    "campaignId": "TABOOST046",
+    "campaignName": "GS Fashion / Accessories",
+    "campaignIds": [
+      "TABOOST046"
+    ]
+  },
+  {
+    "id": "1729620328453804227",
+    "name": "Men's Ethnic Pattern Zip Up Plush Sweatshirt, Casual Long...",
+    "creator": "Unknown Shop",
+    "price": "$10.25-$60.99",
+    "commission": "11%",
+    "vsText": "",
+    "category": "Womenswear & Underwear",
+    "type": "campaign",
+    "image": "",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKMqqyuFICN8",
+    "rank": 1,
+    "sold": "50,362",
+    "isAI": false,
+    "score": 4,
+    "campaignId": "TABOOST046",
+    "campaignName": "GS Fashion / Accessories",
+    "campaignIds": [
+      "TABOOST046"
+    ]
+  },
+  {
+    "id": "1729653802349400662",
+    "name": "Weeme Electric Shaver Set, USB Rechargeable Trimmer, I...",
+    "creator": "WEEME PERSONAL CARE",
+    "price": "$6.10-$24.83",
+    "commission": "11%",
+    "vsText": "",
+    "category": "Beauty & Personal Care",
+    "type": "campaign",
+    "image": "",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKMqqyuFICN8",
+    "rank": 1,
+    "sold": "24,197",
+    "isAI": false,
+    "score": 4,
+    "campaignId": "TABOOST046",
+    "campaignName": "GS Fashion / Accessories",
+    "campaignIds": [
+      "TABOOST046"
+    ]
+  },
+  {
+    "id": "1729664240695939238",
+    "name": "Women's Strawberry Pattern Tote Bag & Pouch, Casual Ver...",
+    "creator": "Unknown Shop",
+    "price": "$15.11-$17.00",
+    "commission": "11%",
+    "vsText": "",
+    "category": "Womenswear & Underwear",
+    "type": "campaign",
+    "image": "",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKMqqyuFICN8",
+    "rank": 1,
+    "sold": "14,852",
+    "isAI": false,
+    "score": 4,
+    "campaignId": "TABOOST046",
+    "campaignName": "GS Fashion / Accessories",
+    "campaignIds": [
+      "TABOOST046"
+    ]
+  },
+  {
+    "id": "1729665580582998643",
+    "name": "Women's Plain Drawstring Waist Cargo Pants, Casual Re...",
+    "creator": "Unknown Shop",
+    "price": "$10.84-$10.93",
+    "commission": "11%",
+    "vsText": "",
+    "category": "Womenswear & Underwear",
+    "type": "campaign",
+    "image": "",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKMqqyuFICN8",
+    "rank": 1,
+    "sold": "29,091",
+    "isAI": false,
+    "score": 4,
+    "campaignId": "TABOOST046",
+    "campaignName": "GS Fashion / Accessories",
+    "campaignIds": [
+      "TABOOST046"
+    ]
+  },
+  {
+    "id": "1729670933383975275",
+    "name": "Women's Checked Pattern Fanny Pack, with Headphone ...",
+    "creator": "Lynis vogue",
+    "price": "$14.90-$17.01",
+    "commission": "11%",
+    "vsText": "",
+    "category": "Luggage & Bags",
+    "type": "campaign",
+    "image": "",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKMqqyuFICN8",
+    "rank": 1,
+    "sold": "46,828",
+    "isAI": false,
+    "score": 4,
+    "campaignId": "TABOOST046",
+    "campaignName": "GS Fashion / Accessories",
+    "campaignIds": [
+      "TABOOST046"
+    ]
+  },
+  {
+    "id": "1729709327086686344",
+    "name": "Women's Knee-High Pointed-Toe Heeled, Elegant Solid Col...",
+    "creator": "Hellen Shoes",
+    "price": "$27.74-$33.46",
+    "commission": "11%",
+    "vsText": "",
+    "category": "Shoes",
+    "type": "campaign",
+    "image": "",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKMqqyuFICN8",
+    "rank": 1,
+    "sold": "39,968",
+    "isAI": false,
+    "score": 4,
+    "campaignId": "TABOOST046",
+    "campaignName": "GS Fashion / Accessories",
+    "campaignIds": [
+      "TABOOST046"
+    ]
+  },
+  {
+    "id": "1729724246835171735",
+    "name": "27 fall&winter Women's Elegant Solid Color Handbag, Fashion...",
+    "creator": "Unknown Shop",
+    "price": "$17.44-$36.84",
+    "commission": "11%",
+    "vsText": "",
+    "category": "Womenswear & Underwear",
+    "type": "campaign",
+    "image": "",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKMqqyuFICN8",
+    "rank": 1,
+    "sold": "26,658",
+    "isAI": false,
+    "score": 4,
+    "campaignId": "TABOOST046",
+    "campaignName": "GS Fashion / Accessories",
+    "campaignIds": [
+      "TABOOST046"
+    ]
+  },
+  {
+    "id": "1729737447767380093",
+    "name": "Women's Solid Patched Drop Shoulder Sweatshirt & Elastic ...",
+    "creator": "Unknown Shop",
+    "price": "$25.38",
+    "commission": "11%",
+    "vsText": "",
+    "category": "Womenswear & Underwear",
+    "type": "campaign",
+    "image": "",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKMqqyuFICN8",
+    "rank": 1,
+    "sold": "11,746",
+    "isAI": false,
+    "score": 4,
+    "campaignId": "TABOOST046",
+    "campaignName": "GS Fashion / Accessories",
+    "campaignIds": [
+      "TABOOST046"
+    ]
+  },
+  {
+    "id": "1729743768231579880",
+    "name": "3D-Printed Dragon Statue, Decorative Sculptures, Decor...",
+    "creator": "Unknown Shop",
+    "price": "$4.74-$11.08",
+    "commission": "11%",
+    "vsText": "",
+    "category": "Home Supplies",
+    "type": "campaign",
+    "image": "",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKMqqyuFICN8",
+    "rank": 1,
+    "sold": "25,419",
+    "isAI": false,
+    "score": 4,
+    "campaignId": "TABOOST046",
+    "campaignName": "GS Fashion / Accessories",
+    "campaignIds": [
+      "TABOOST046"
+    ]
+  },
+  {
+    "id": "1729760272315879776",
+    "name": "12.17 oz Stainless Steel Insulated Thermal Cup with L...",
+    "creator": "Unknown Shop",
+    "price": "$10.58",
+    "commission": "11%",
+    "vsText": "",
+    "category": "Kitchenware",
+    "type": "campaign",
+    "image": "",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKMqqyuFICN8",
+    "rank": 1,
+    "sold": "25,322",
+    "isAI": false,
+    "score": 4,
+    "campaignId": "TABOOST046",
+    "campaignName": "GS Fashion / Accessories",
+    "campaignIds": [
+      "TABOOST046"
+    ]
+  },
+  {
+    "id": "1729809956724249163",
+    "name": "Women's Fashionable Solid Color Zipper Knee Boots, Cas...",
+    "creator": "Unknown Shop",
+    "price": "$29.49-$32.15",
+    "commission": "11%",
+    "vsText": "",
+    "category": "Womenswear & Underwear",
+    "type": "campaign",
+    "image": "",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKMqqyuFICN8",
+    "rank": 1,
+    "sold": "11,257",
+    "isAI": false,
+    "score": 4,
+    "campaignId": "TABOOST046",
+    "campaignName": "GS Fashion / Accessories",
+    "campaignIds": [
+      "TABOOST046"
+    ]
+  },
+  {
+    "id": "1729877101776244742",
+    "name": "Autumn Winter New Christmas Gift, Valentine's Day Gift, Fas...",
+    "creator": "Unknown Shop",
+    "price": "$12.40-$15.79",
+    "commission": "11%",
+    "vsText": "",
+    "category": "Other",
+    "type": "campaign",
+    "image": "",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKMqqyuFICN8",
+    "rank": 1,
+    "sold": "26,386",
+    "isAI": false,
+    "score": 4,
+    "campaignId": "TABOOST046",
+    "campaignName": "GS Fashion / Accessories",
+    "campaignIds": [
+      "TABOOST046"
+    ]
+  },
+  {
+    "id": "1729936028358774949",
+    "name": "Men's 3-Pack Heavyweight Jacquard Sweatshirts, New Fa...",
+    "creator": "Unknown Shop",
+    "price": "$16.75-$51.83",
+    "commission": "11%",
+    "vsText": "",
+    "category": "Womenswear & Underwear",
+    "type": "campaign",
+    "image": "",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKMqqyuFICN8",
+    "rank": 1,
+    "sold": "11,255",
+    "isAI": false,
+    "score": 4,
+    "campaignId": "TABOOST046",
+    "campaignName": "GS Fashion / Accessories",
+    "campaignIds": [
+      "TABOOST046"
+    ]
+  },
+  {
+    "id": "1730052125421572735",
+    "name": "Checked Pattern Crossbody Bags for Women, Women's Fa...",
+    "creator": "Unknown Shop",
+    "price": "$18.24-$20.72",
+    "commission": "11%",
+    "vsText": "",
+    "category": "Fashion Accessories",
+    "type": "campaign",
+    "image": "",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKMqqyuFICN8",
+    "rank": 1,
+    "sold": "13,170",
+    "isAI": false,
+    "score": 4,
+    "campaignId": "TABOOST046",
+    "campaignName": "GS Fashion / Accessories",
+    "campaignIds": [
+      "TABOOST046"
+    ]
+  },
+  {
+    "id": "1730059768003334703",
+    "name": "Christmas Decoration Building Blocks Set, Includes Snowma...",
+    "creator": "Unknown Shop",
+    "price": "$2.86-$17.69",
+    "commission": "11%",
+    "vsText": "",
+    "category": "Home Supplies",
+    "type": "campaign",
+    "image": "",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKMqqyuFICN8",
+    "rank": 1,
+    "sold": "119,828",
+    "isAI": false,
+    "score": 4,
+    "campaignId": "TABOOST046",
+    "campaignName": "GS Fashion / Accessories",
+    "campaignIds": [
+      "TABOOST046"
+    ]
+  },
+  {
+    "id": "1730112706966950527",
+    "name": "Mini Tote Bag for Women, Shoulder Bags Crossbody Ba...",
+    "creator": "Unknown Shop",
+    "price": "$10.29-$19.65",
+    "commission": "11%",
+    "vsText": "",
+    "category": "Fashion Accessories",
+    "type": "campaign",
+    "image": "",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKMqqyuFICN8",
+    "rank": 1,
+    "sold": "11,831",
+    "isAI": false,
+    "score": 4,
+    "campaignId": "TABOOST046",
+    "campaignName": "GS Fashion / Accessories",
+    "campaignIds": [
+      "TABOOST046"
+    ]
+  },
+  {
+    "id": "1730316085085180149",
+    "name": "5-Pack Solid-Color Maternity Nursing Bras with Removable ...",
+    "creator": "Unknown Shop",
+    "price": "$18.16",
+    "commission": "11%",
+    "vsText": "",
+    "category": "Toys & Hobbies",
+    "type": "campaign",
+    "image": "",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKMqqyuFICN8",
+    "rank": 1,
+    "sold": "15,429",
+    "isAI": false,
+    "score": 4,
+    "campaignId": "TABOOST046",
+    "campaignName": "GS Fashion / Accessories",
+    "campaignIds": [
+      "TABOOST046"
+    ]
+  },
+  {
+    "id": "1731001988304900638",
+    "name": "Unisex Fashionable All-match Tinted Lens Sunglasses, Tren...",
+    "creator": "Unknown Shop",
+    "price": "$7.68",
+    "commission": "11%",
+    "vsText": "",
+    "category": "Fashion Accessories",
+    "type": "campaign",
+    "image": "",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKMqqyuFICN8",
+    "rank": 1,
+    "sold": "16,593",
+    "isAI": false,
+    "score": 4,
+    "campaignId": "TABOOST046",
+    "campaignName": "GS Fashion / Accessories",
+    "campaignIds": [
+      "TABOOST046"
+    ]
+  },
+  {
+    "id": "1731101445391093809",
+    "name": "Women's Leopard Print Cami Top & Pants Two-piece Pajam...",
+    "creator": "Unknown Shop",
+    "price": "$10.16",
+    "commission": "11%",
+    "vsText": "",
+    "category": "Womenswear & Underwear",
+    "type": "campaign",
+    "image": "",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKMqqyuFICN8",
+    "rank": 1,
+    "sold": "19,523",
+    "isAI": false,
+    "score": 4,
+    "campaignId": "TABOOST046",
+    "campaignName": "GS Fashion / Accessories",
+    "campaignIds": [
+      "TABOOST046"
+    ]
+  },
+  {
+    "id": "1731218245019669254",
+    "name": "Large Twisted Hollow Heart Hoop Earrings for Women, Lig...",
+    "creator": "Unknown Shop",
+    "price": "$2.14",
+    "commission": "11%",
+    "vsText": "",
+    "category": "Fashion Accessories",
+    "type": "campaign",
+    "image": "",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKMqqyuFICN8",
+    "rank": 1,
+    "sold": "11,042",
+    "isAI": false,
+    "score": 4,
+    "campaignId": "TABOOST046",
+    "campaignName": "GS Fashion / Accessories",
+    "campaignIds": [
+      "TABOOST046"
+    ]
+  },
+  {
+    "id": "1731275712944115721",
+    "name": "Men's Square Glasses, Classic Fashion Glasses, Casual Fashi...",
+    "creator": "Unknown Shop",
+    "price": "$2.58-$3.61",
+    "commission": "11%",
+    "vsText": "",
+    "category": "Other",
+    "type": "campaign",
+    "image": "",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKMqqyuFICN8",
+    "rank": 1,
+    "sold": "12,232",
+    "isAI": false,
+    "score": 4,
+    "campaignId": "TABOOST046",
+    "campaignName": "GS Fashion / Accessories",
+    "campaignIds": [
+      "TABOOST046"
+    ]
+  },
+  {
+    "id": "1731290540974641951",
+    "name": "Women's All Over Print Knit Tee & Shorts Pyjama Set, Casual ...",
+    "creator": "Unknown Shop",
+    "price": "$8.23",
+    "commission": "11%",
+    "vsText": "",
+    "category": "Womenswear & Underwear",
+    "type": "campaign",
+    "image": "",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKMqqyuFICN8",
+    "rank": 1,
+    "sold": "14,848",
+    "isAI": false,
+    "score": 4,
+    "campaignId": "TABOOST046",
+    "campaignName": "GS Fashion / Accessories",
+    "campaignIds": [
+      "TABOOST046"
+    ]
+  },
+  {
+    "id": "1731490175053173545",
+    "name": "1 Roll/200 Sheets Christmas-Themed Stickers, includes lab...",
+    "creator": "Unknown Shop",
+    "price": "$2.50",
+    "commission": "11%",
+    "vsText": "",
+    "category": "Toys & Hobbies",
+    "type": "campaign",
+    "image": "",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKMqqyuFICN8",
+    "rank": 1,
+    "sold": "11,637",
+    "isAI": false,
+    "score": 4,
+    "campaignId": "TABOOST046",
+    "campaignName": "GS Fashion / Accessories",
+    "campaignIds": [
+      "TABOOST046"
+    ]
+  },
+  {
+    "id": "1731591110459559955",
+    "name": "2pcs Christmas Cash Gift, Surprise Money Clips for Men ...",
+    "creator": "Unknown Shop",
+    "price": "$1.94-$8.85",
+    "commission": "11%",
+    "vsText": "",
+    "category": "Other",
+    "type": "campaign",
+    "image": "",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKMqqyuFICN8",
+    "rank": 1,
+    "sold": "16,068",
+    "isAI": false,
+    "score": 4,
+    "campaignId": "TABOOST046",
+    "campaignName": "GS Fashion / Accessories",
+    "campaignIds": [
+      "TABOOST046"
+    ]
+  },
+  {
+    "id": "1731593806049742914",
+    "name": "DEFATU \u00b7 S 1pc Winter Warm Hat, Neck Mask Ear Protectio...",
+    "creator": "Unknown Shop",
+    "price": "$6.32-$7.98",
+    "commission": "11%",
+    "vsText": "",
+    "category": "Fashion Accessories",
+    "type": "campaign",
+    "image": "",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKMqqyuFICN8",
+    "rank": 1,
+    "sold": "11,281",
+    "isAI": false,
+    "score": 4,
+    "campaignId": "TABOOST046",
+    "campaignName": "GS Fashion / Accessories",
+    "campaignIds": [
+      "TABOOST046"
+    ]
+  },
+  {
+    "id": "1731697980807548994",
+    "name": "DEFATU\u00b7S 1pc Winter Thermal All-in-One Hat with Integrate...",
+    "creator": "Unknown Shop",
+    "price": "$6.38-$9.27",
+    "commission": "11%",
+    "vsText": "",
+    "category": "Fashion Accessories",
+    "type": "campaign",
+    "image": "",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKMqqyuFICN8",
+    "rank": 1,
+    "sold": "22,956",
+    "isAI": false,
+    "score": 4,
+    "campaignId": "TABOOST046",
+    "campaignName": "GS Fashion / Accessories",
+    "campaignIds": [
+      "TABOOST046"
+    ]
+  },
+  {
+    "id": "1731800957117239639",
+    "name": "Girls' Short Baseball Jacket, Fun Cartoon Girl Pattern, Playf...",
+    "creator": "Unknown Shop",
+    "price": "$9.75",
+    "commission": "11%",
+    "vsText": "",
+    "category": "Sports & Outdoor",
+    "type": "campaign",
+    "image": "",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKMqqyuFICN8",
+    "rank": 1,
+    "sold": "40,814",
+    "isAI": false,
+    "score": 4,
+    "campaignId": "TABOOST046",
+    "campaignName": "GS Fashion / Accessories",
+    "campaignIds": [
+      "TABOOST046"
+    ]
+  },
+  {
+    "id": "1731833711082311995",
+    "name": "American Vintage Fashion Slim-Fit Letter Print Pants, baggy l...",
+    "creator": "Unknown Shop",
+    "price": "$13.05",
+    "commission": "11%",
+    "vsText": "",
+    "category": "Womenswear & Underwear",
+    "type": "campaign",
+    "image": "",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKMqqyuFICN8",
+    "rank": 1,
+    "sold": "26,736",
+    "isAI": false,
+    "score": 4,
+    "campaignId": "TABOOST046",
+    "campaignName": "GS Fashion / Accessories",
+    "campaignIds": [
+      "TABOOST046"
+    ]
+  },
+  {
+    "id": "1731842228738495402",
+    "name": "Large Capacity Quilted Cosmetic & Hair Dryer Organi...",
+    "creator": "Unknown Shop",
+    "price": "$11.47-$17.63",
+    "commission": "11%",
+    "vsText": "",
+    "category": "Beauty & Personal Care",
+    "type": "campaign",
+    "image": "",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKMqqyuFICN8",
+    "rank": 1,
+    "sold": "11,028",
+    "isAI": false,
+    "score": 4,
+    "campaignId": "TABOOST046",
+    "campaignName": "GS Fashion / Accessories",
+    "campaignIds": [
+      "TABOOST046"
+    ]
+  },
+  {
+    "id": "1731954889462616200",
+    "name": "Women's All Over Floral Print Scallop Trim High-Waisted Bri...",
+    "creator": "Unknown Shop",
+    "price": "$7.99",
+    "commission": "11%",
+    "vsText": "",
+    "category": "Womenswear & Underwear",
+    "type": "campaign",
+    "image": "",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKMqqyuFICN8",
+    "rank": 1,
+    "sold": "18,208",
+    "isAI": false,
+    "score": 4,
+    "campaignId": "TABOOST046",
+    "campaignName": "GS Fashion / Accessories",
+    "campaignIds": [
+      "TABOOST046"
+    ]
+  },
+  {
+    "id": "1731986661299622231",
+    "name": "Cartoon Print 2-Piece Set for Girls, Casual Sporty Short Sle...",
+    "creator": "Unknown Shop",
+    "price": "$9.23",
+    "commission": "11%",
+    "vsText": "",
+    "category": "Sports & Outdoor",
+    "type": "campaign",
+    "image": "",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKMqqyuFICN8",
+    "rank": 1,
+    "sold": "17,284",
+    "isAI": false,
+    "score": 4,
+    "campaignId": "TABOOST046",
+    "campaignName": "GS Fashion / Accessories",
+    "campaignIds": [
+      "TABOOST046"
+    ]
+  },
+  {
+    "id": "1732035416239018605",
+    "name": "Stainless Steel 18k Plated Y-Shape Necklace, Heart Penda...",
+    "creator": "Unknown Shop",
+    "price": "$2.67-$4.75",
+    "commission": "11%",
+    "vsText": "",
+    "category": "Fashion Accessories",
+    "type": "campaign",
+    "image": "",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKMqqyuFICN8",
+    "rank": 1,
+    "sold": "11,943",
+    "isAI": false,
+    "score": 4,
+    "campaignId": "TABOOST046",
+    "campaignName": "GS Fashion / Accessories",
+    "campaignIds": [
+      "TABOOST046"
+    ]
+  },
+  {
+    "id": "1732045832207241743",
+    "name": "\u3010Black Friday\u3011Women's Elegant Vintage Square Toe M...",
+    "creator": "Unknown Shop",
+    "price": "$11.92-$13.13",
+    "commission": "11%",
+    "vsText": "",
+    "category": "Womenswear & Underwear",
+    "type": "campaign",
+    "image": "",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKMqqyuFICN8",
+    "rank": 1,
+    "sold": "40,190",
+    "isAI": false,
+    "score": 4,
+    "campaignId": "TABOOST046",
+    "campaignName": "GS Fashion / Accessories",
+    "campaignIds": [
+      "TABOOST046"
+    ]
+  },
+  {
+    "id": "1732258014251487280",
+    "name": "\u3010Black Friday\u3011Women's Classical Linen Palazzo Pants ...",
+    "creator": "Unknown Shop",
+    "price": "$17.65",
+    "commission": "11%",
+    "vsText": "",
+    "category": "Womenswear & Underwear",
+    "type": "campaign",
+    "image": "",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKMqqyuFICN8",
+    "rank": 1,
+    "sold": "23,012",
+    "isAI": false,
+    "score": 4,
+    "campaignId": "TABOOST046",
+    "campaignName": "GS Fashion / Accessories",
+    "campaignIds": [
+      "TABOOST046"
+    ]
+  },
+  {
+    "id": "1732413413838394152",
+    "name": "Women's Polka Dot Print Vintage Elegant Denim Curvy ...",
+    "creator": "Unknown Shop",
+    "price": "$20.95-$23.91",
+    "commission": "11%",
+    "vsText": "",
+    "category": "Womenswear & Underwear",
+    "type": "campaign",
+    "image": "",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKMqqyuFICN8",
+    "rank": 1,
+    "sold": "11,753",
+    "isAI": false,
+    "score": 4,
+    "campaignId": "TABOOST046",
+    "campaignName": "GS Fashion / Accessories",
+    "campaignIds": [
+      "TABOOST046"
+    ]
+  },
+  {
+    "id": "1732466567429263594",
+    "name": "Women's Fashion Lace Trim Tank Top, Pure Desire Slim Fit ...",
+    "creator": "Unknown Shop",
+    "price": "$6.09",
+    "commission": "11%",
+    "vsText": "",
+    "category": "Womenswear & Underwear",
+    "type": "campaign",
+    "image": "",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKMqqyuFICN8",
+    "rank": 1,
+    "sold": "21,591",
+    "isAI": false,
+    "score": 4,
+    "campaignId": "TABOOST046",
+    "campaignName": "GS Fashion / Accessories",
+    "campaignIds": [
+      "TABOOST046"
+    ]
+  },
+  {
+    "id": "1732472656167932176",
+    "name": "Women's Blue Plaid Oversized Pouch Pocket Long Sleeve Sh...",
+    "creator": "Unknown Shop",
+    "price": "$15.35",
+    "commission": "11%",
+    "vsText": "",
+    "category": "Womenswear & Underwear",
+    "type": "campaign",
+    "image": "",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKMqqyuFICN8",
+    "rank": 1,
+    "sold": "12,064",
+    "isAI": false,
+    "score": 4,
+    "campaignId": "TABOOST046",
+    "campaignName": "GS Fashion / Accessories",
+    "campaignIds": [
+      "TABOOST046"
+    ]
+  },
+  {
+    "id": "1732477923578581997",
+    "name": "Women's Fashion Retro Plaid Stand Collar Short Coat Draw...",
+    "creator": "Unknown Shop",
+    "price": "$21.71",
+    "commission": "11%",
+    "vsText": "",
+    "category": "Womenswear & Underwear",
+    "type": "campaign",
+    "image": "",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKMqqyuFICN8",
+    "rank": 1,
+    "sold": "35,527",
+    "isAI": false,
+    "score": 4,
+    "campaignId": "TABOOST046",
+    "campaignName": "GS Fashion / Accessories",
+    "campaignIds": [
+      "TABOOST046"
+    ]
+  },
+  {
+    "id": "1732537371345195804",
+    "name": "Women Low Waist Drawstring Flared Sweatpants, Y2K Low ...",
+    "creator": "Unknown Shop",
+    "price": "$14.44-$39.40",
+    "commission": "11%",
+    "vsText": "",
+    "category": "Womenswear & Underwear",
+    "type": "campaign",
+    "image": "",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKMqqyuFICN8",
+    "rank": 1,
+    "sold": "21,144",
+    "isAI": false,
+    "score": 4,
+    "campaignId": "TABOOST046",
+    "campaignName": "GS Fashion / Accessories",
+    "campaignIds": [
+      "TABOOST046"
+    ]
+  },
+  {
+    "id": "1732553846251295452",
+    "name": "Women's Casual Fall & Winter Basic Two-Piece Set Asymme...",
+    "creator": "Unknown Shop",
+    "price": "$32.19",
+    "commission": "11%",
+    "vsText": "",
+    "category": "Womenswear & Underwear",
+    "type": "campaign",
+    "image": "",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKMqqyuFICN8",
+    "rank": 1,
+    "sold": "35,321",
+    "isAI": false,
+    "score": 4,
+    "campaignId": "TABOOST046",
+    "campaignName": "GS Fashion / Accessories",
+    "campaignIds": [
+      "TABOOST046"
+    ]
+  },
+  {
+    "id": "1732557393413837596",
+    "name": "Women White Low Waist Drawstring Flared Sweatpants...",
+    "creator": "Unknown Shop",
+    "price": "$12.20",
+    "commission": "11%",
+    "vsText": "",
+    "category": "Womenswear & Underwear",
+    "type": "campaign",
+    "image": "",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKMqqyuFICN8",
+    "rank": 1,
+    "sold": "13,075",
+    "isAI": false,
+    "score": 4,
+    "campaignId": "TABOOST046",
+    "campaignName": "GS Fashion / Accessories",
+    "campaignIds": [
+      "TABOOST046"
+    ]
+  },
+  {
+    "id": "1732570628431385047",
+    "name": "Men's Looney Tunes Hoodie Sweatshirt, Graphic Print, Kan...",
+    "creator": "Unknown Shop",
+    "price": "$19.58-$24.20",
+    "commission": "11%",
+    "vsText": "",
+    "category": "Womenswear & Underwear",
+    "type": "campaign",
+    "image": "",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKMqqyuFICN8",
+    "rank": 1,
+    "sold": "13,489",
+    "isAI": false,
+    "score": 4,
+    "campaignId": "TABOOST046",
+    "campaignName": "GS Fashion / Accessories",
+    "campaignIds": [
+      "TABOOST046"
+    ]
+  },
+  {
+    "id": "1732760758032896607",
+    "name": "Autumn Street Fashion Dark Leopard Print Two Piece Outfi...",
+    "creator": "Unknown Shop",
+    "price": "$17.97-$18.97",
+    "commission": "11%",
+    "vsText": "",
+    "category": "Other",
+    "type": "campaign",
+    "image": "",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKMqqyuFICN8",
+    "rank": 1,
+    "sold": "16,393",
+    "isAI": false,
+    "score": 4,
+    "campaignId": "TABOOST046",
+    "campaignName": "GS Fashion / Accessories",
+    "campaignIds": [
+      "TABOOST046"
+    ]
+  },
+  {
+    "id": "1732761936770535623",
+    "name": "Autumn and winter simple stylish letter knit tote bag wit...",
+    "creator": "Unknown Shop",
+    "price": "$18.14-$20.19",
+    "commission": "11%",
+    "vsText": "",
+    "category": "Fashion Accessories",
+    "type": "campaign",
+    "image": "",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKMqqyuFICN8",
+    "rank": 1,
+    "sold": "22,429",
+    "isAI": false,
+    "score": 4,
+    "campaignId": "TABOOST046",
+    "campaignName": "GS Fashion / Accessories",
+    "campaignIds": [
+      "TABOOST046"
+    ]
+  },
+  {
+    "id": "1729616627552523167",
+    "name": "2026 Fall Winter Fashion Simple Multi-Pocket Bag, Lar...",
+    "creator": "BaeBag",
+    "price": "$12.45-$21.10",
+    "commission": "11%",
+    "vsText": "",
+    "category": "Luggage & Bags",
+    "type": "campaign",
+    "image": "",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKMqsgxPq6dg",
+    "rank": 1,
+    "sold": "49,525",
+    "isAI": false,
+    "score": 4,
+    "campaignId": "TABOOST047",
+    "campaignName": "GS Accessories",
+    "campaignIds": [
+      "TABOOST047"
+    ]
+  },
+  {
+    "id": "1729631375911260567",
+    "name": "Women's Halloween Bat Pattern Canvas Crossbody Ba...",
+    "creator": "Unknown Shop",
+    "price": "$12.73-$16.95",
+    "commission": "11%",
+    "vsText": "",
+    "category": "Fashion Accessories",
+    "type": "campaign",
+    "image": "",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKMqsgxPq6dg",
+    "rank": 1,
+    "sold": "15,371",
+    "isAI": false,
+    "score": 4,
+    "campaignId": "TABOOST047",
+    "campaignName": "GS Accessories",
+    "campaignIds": [
+      "TABOOST047"
+    ]
+  },
+  {
+    "id": "1729633764608938607",
+    "name": "Men's Letter & Stars & Striped Print Drawstring Waist Graphi...",
+    "creator": "Unknown Shop",
+    "price": "$15.84-$16.58",
+    "commission": "11%",
+    "vsText": "",
+    "category": "Other",
+    "type": "campaign",
+    "image": "",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKMqsgxPq6dg",
+    "rank": 1,
+    "sold": "10,012",
+    "isAI": false,
+    "score": 4,
+    "campaignId": "TABOOST047",
+    "campaignName": "GS Accessories",
+    "campaignIds": [
+      "TABOOST047"
+    ]
+  },
+  {
+    "id": "1729696584978043287",
+    "name": "Fall/Winter Ladies' elegant flower bow pattern handbag, ...",
+    "creator": "Unknown Shop",
+    "price": "$14.64-$51.84",
+    "commission": "11%",
+    "vsText": "",
+    "category": "Fashion Accessories",
+    "type": "campaign",
+    "image": "",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKMqsgxPq6dg",
+    "rank": 1,
+    "sold": "13,141",
+    "isAI": false,
+    "score": 4,
+    "campaignId": "TABOOST047",
+    "campaignName": "GS Accessories",
+    "campaignIds": [
+      "TABOOST047"
+    ]
+  },
+  {
+    "id": "1731193380193669700",
+    "name": "Solid Color Jacquard Chenille Sofa Cover, Decorative Non-S...",
+    "creator": "Unknown Shop",
+    "price": "$10.83-$52.54",
+    "commission": "11%",
+    "vsText": "",
+    "category": "Toys & Hobbies",
+    "type": "campaign",
+    "image": "",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKMqsgxPq6dg",
+    "rank": 1,
+    "sold": "23,157",
+    "isAI": false,
+    "score": 4,
+    "campaignId": "TABOOST047",
+    "campaignName": "GS Accessories",
+    "campaignIds": [
+      "TABOOST047"
+    ]
+  },
+  {
+    "id": "1731268450240729528",
+    "name": "Women's One Shoulder Dress, Elegant Solid Color Dress for ...",
+    "creator": "Unknown Shop",
+    "price": "$26.38",
+    "commission": "11%",
+    "vsText": "",
+    "category": "Womenswear & Underwear",
+    "type": "campaign",
+    "image": "",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKMqsgxPq6dg",
+    "rank": 1,
+    "sold": "18,619",
+    "isAI": false,
+    "score": 4,
+    "campaignId": "TABOOST047",
+    "campaignName": "GS Accessories",
+    "campaignIds": [
+      "TABOOST047"
+    ]
+  },
+  {
+    "id": "1731394642879942964",
+    "name": "Men's Casual Side-Stripe Jogger Pants with Drawstring ...",
+    "creator": "Unknown Shop",
+    "price": "$6.08-$42.23",
+    "commission": "11%",
+    "vsText": "",
+    "category": "Womenswear & Underwear",
+    "type": "campaign",
+    "image": "",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKMqsgxPq6dg",
+    "rank": 1,
+    "sold": "16,160",
+    "isAI": false,
+    "score": 4,
+    "campaignId": "TABOOST047",
+    "campaignName": "GS Accessories",
+    "campaignIds": [
+      "TABOOST047"
+    ]
+  },
+  {
+    "id": "1731465768442368977",
+    "name": "New Rfid Anti-Theft Passport Holder, Multi-Passport Travel ...",
+    "creator": "Unknown Shop",
+    "price": "$13.41-$15.61",
+    "commission": "11%",
+    "vsText": "",
+    "category": "Home Supplies",
+    "type": "campaign",
+    "image": "",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKMqsgxPq6dg",
+    "rank": 1,
+    "sold": "15,541",
+    "isAI": false,
+    "score": 4,
+    "campaignId": "TABOOST047",
+    "campaignName": "GS Accessories",
+    "campaignIds": [
+      "TABOOST047"
+    ]
+  },
+  {
+    "id": "1731555540084757070",
+    "name": "Women's Fashion Chic Y2K Lace Bow Tie Flounce Sleeve ...",
+    "creator": "ChicVibe Fashion",
+    "price": "$12.63-$27.56",
+    "commission": "11%",
+    "vsText": "",
+    "category": "Womenswear & Underwear",
+    "type": "campaign",
+    "image": "",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKMqsgxPq6dg",
+    "rank": 1,
+    "sold": "27,245",
+    "isAI": false,
+    "score": 4,
+    "campaignId": "TABOOST047",
+    "campaignName": "GS Accessories",
+    "campaignIds": [
+      "TABOOST047"
+    ]
+  },
+  {
+    "id": "1731702201202086469",
+    "name": "2026 New Classic Anti-Slip Lightweight Low Top Sports S...",
+    "creator": "Unknown Shop",
+    "price": "$60.93",
+    "commission": "11%",
+    "vsText": "",
+    "category": "Sports & Outdoor",
+    "type": "campaign",
+    "image": "",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKMqsgxPq6dg",
+    "rank": 1,
+    "sold": "14,043",
+    "isAI": false,
+    "score": 4,
+    "campaignId": "TABOOST047",
+    "campaignName": "GS Accessories",
+    "campaignIds": [
+      "TABOOST047"
+    ]
+  },
+  {
+    "id": "1732020832816239345",
+    "name": "Plus Size Women's Tie Dye Top, Adjustable Straps, Comfortab...",
+    "creator": "Unknown Shop",
+    "price": "$7.62",
+    "commission": "11%",
+    "vsText": "",
+    "category": "Womenswear & Underwear",
+    "type": "campaign",
+    "image": "",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKMqsgxPq6dg",
+    "rank": 1,
+    "sold": "10,474",
+    "isAI": false,
+    "score": 4,
+    "campaignId": "TABOOST047",
+    "campaignName": "GS Accessories",
+    "campaignIds": [
+      "TABOOST047"
+    ]
+  },
+  {
+    "id": "1732042807702884986",
+    "name": "Dr Pepper Soda Can Bow Print Short Sleeve Pajama Set, Car...",
+    "creator": "Unknown Shop",
+    "price": "$10.59",
+    "commission": "11%",
+    "vsText": "",
+    "category": "Womenswear & Underwear",
+    "type": "campaign",
+    "image": "",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKMqsgxPq6dg",
+    "rank": 1,
+    "sold": "13,011",
+    "isAI": false,
+    "score": 4,
+    "campaignId": "TABOOST047",
+    "campaignName": "GS Accessories",
+    "campaignIds": [
+      "TABOOST047"
+    ]
+  },
+  {
+    "id": "1732126646267121792",
+    "name": "Men's Casual Non-Slip EVA Slides, Slippers for All Season...",
+    "creator": "Unknown Shop",
+    "price": "$6.33-$10.06",
+    "commission": "11%",
+    "vsText": "",
+    "category": "Other",
+    "type": "campaign",
+    "image": "",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKMqsgxPq6dg",
+    "rank": 1,
+    "sold": "20,353",
+    "isAI": false,
+    "score": 4,
+    "campaignId": "TABOOST047",
+    "campaignName": "GS Accessories",
+    "campaignIds": [
+      "TABOOST047"
+    ]
+  },
+  {
+    "id": "1732222624717901927",
+    "name": "Women's Loose Striped Two-Piece Set, Drop Shoulder Lon...",
+    "creator": "Unknown Shop",
+    "price": "$26.60",
+    "commission": "11%",
+    "vsText": "",
+    "category": "Womenswear & Underwear",
+    "type": "campaign",
+    "image": "",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKMqsgxPq6dg",
+    "rank": 1,
+    "sold": "24,216",
+    "isAI": false,
+    "score": 4,
+    "campaignId": "TABOOST047",
+    "campaignName": "GS Accessories",
+    "campaignIds": [
+      "TABOOST047"
+    ]
+  },
+  {
+    "id": "1732329447242765244",
+    "name": "Women's Classic Short Sleeve Denim Jacket, Casual Single ...",
+    "creator": "Unknown Shop",
+    "price": "$25.60-$30.88",
+    "commission": "11%",
+    "vsText": "",
+    "category": "Womenswear & Underwear",
+    "type": "campaign",
+    "image": "",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKMqsgxPq6dg",
+    "rank": 1,
+    "sold": "10,521",
+    "isAI": false,
+    "score": 4,
+    "campaignId": "TABOOST047",
+    "campaignName": "GS Accessories",
+    "campaignIds": [
+      "TABOOST047"
+    ]
+  },
+  {
+    "id": "1732346272332682202",
+    "name": "Jelly Bra Strapless Bandeau Push Up Bra, Seamless Invisib...",
+    "creator": "Unknown Shop",
+    "price": "$6.27",
+    "commission": "11%",
+    "vsText": "",
+    "category": "Womenswear & Underwear",
+    "type": "campaign",
+    "image": "",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKMqsgxPq6dg",
+    "rank": 1,
+    "sold": "13,709",
+    "isAI": false,
+    "score": 4,
+    "campaignId": "TABOOST047",
+    "campaignName": "GS Accessories",
+    "campaignIds": [
+      "TABOOST047"
+    ]
+  },
+  {
+    "id": "1732380342623245056",
+    "name": "Elegant Minimalist Women's Shawl Sleeve Midi Dress Slim ...",
+    "creator": "Unknown Shop",
+    "price": "$11.46-$14.20",
+    "commission": "11%",
+    "vsText": "",
+    "category": "Womenswear & Underwear",
+    "type": "campaign",
+    "image": "",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKMqsgxPq6dg",
+    "rank": 1,
+    "sold": "18,387",
+    "isAI": false,
+    "score": 4,
+    "campaignId": "TABOOST047",
+    "campaignName": "GS Accessories",
+    "campaignIds": [
+      "TABOOST047"
+    ]
+  },
+  {
+    "id": "1732445417716618084",
+    "name": "Fully Moldable Non-Rebound Cheese Squishy Soft Gel Stre...",
+    "creator": "Unknown Shop",
+    "price": "$4.64-$5.76",
+    "commission": "11%",
+    "vsText": "",
+    "category": "Other",
+    "type": "campaign",
+    "image": "",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKMqsgxPq6dg",
+    "rank": 1,
+    "sold": "16,286",
+    "isAI": false,
+    "score": 4,
+    "campaignId": "TABOOST047",
+    "campaignName": "GS Accessories",
+    "campaignIds": [
+      "TABOOST047"
+    ]
+  },
+  {
+    "id": "1732455396205957527",
+    "name": "\u3010Black Friday\u3011Compact, lightweight, and versatile han...",
+    "creator": "Unknown Shop",
+    "price": "$8.83-$14.07",
+    "commission": "11%",
+    "vsText": "",
+    "category": "Other",
+    "type": "campaign",
+    "image": "",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKMqsgxPq6dg",
+    "rank": 1,
+    "sold": "19,530",
+    "isAI": false,
+    "score": 4,
+    "campaignId": "TABOOST047",
+    "campaignName": "GS Accessories",
+    "campaignIds": [
+      "TABOOST047"
+    ]
+  },
+  {
     "id": "1732532959287677884",
     "name": "tarte SPOTTED icons best-sellers set - shape tape full coverage concealer + free tubing mascara",
     "creator": "Tarte Cosmetics",
@@ -62334,405 +66933,6 @@ window.PRODUCT_DATA_MONTHEND = [
     ]
   },
   {
-    "id": "1729490892152149019",
-    "name": "[Dr.Melaxin Official] Kojic Acid Turmeric Amber Face & Body Care Set, Dark Spot & Pigmentation Care for Uneven Skin Tone, Body Brightening Set, Face Care Products",
-    "creator": "Dr.Melaxin",
-    "price": "$31.50-$46.50",
-    "commission": "21%",
-    "vsText": "vs. open collab 15%",
-    "category": "Beauty & Personal Care",
-    "type": "campaign",
-    "image": "https://p19-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/43231833f1ed4c3c8dc7311287fd26a6~tplv-fhlh96nyum-origin-jpeg.jpeg?dr=12178&from=520841845&idc=useast5&ps=933b5bde&shcp=b3125ac7&shp=1f0b6a75&t=555f072d",
-    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKJLwWptkvOV",
-    "rank": 1,
-    "sold": "59,599",
-    "isAI": false,
-    "score": 0,
-    "campaignId": "7721568527869970189",
-    "campaignName": "Dr.Melaxin BFCM",
-    "campaignIds": [
-      "7721568527869970189"
-    ]
-  },
-  {
-    "id": "1729499157284099099",
-    "name": "[Dr.Melaxin Official] Kojic Acid Turmeric Serum Soap formulated for Dark Spot Removal, Hyperpigmentation, and Elastic Tone Care Cleanse",
-    "creator": "Dr.Melaxin",
-    "price": "$11.25-$33.00",
-    "commission": "21%",
-    "vsText": "vs. open collab 15%",
-    "category": "Beauty & Personal Care",
-    "type": "campaign",
-    "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/4a82b8b5cb384833b014e428c3d4341b~tplv-fhlh96nyum-origin-jpeg.jpeg?dr=12178&from=520841845&idc=useast5&ps=933b5bde&shcp=b3125ac7&shp=1f0b6a75&t=555f072d",
-    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKJLwWptkvOV",
-    "rank": 1,
-    "sold": "57,599",
-    "isAI": false,
-    "score": 0,
-    "campaignId": "7721568527869970189",
-    "campaignName": "Dr.Melaxin BFCM",
-    "campaignIds": [
-      "7721568527869970189"
-    ]
-  },
-  {
-    "id": "1729718097057910811",
-    "name": "[Dr.Melaxin Official] Calcium Dark Spot Eye Cream - Dark Circle Corrector, Anti-Aging, Sagging Reducer, Under-Eye Elasticity, Collagen + Elastin, Unscented with 2-Hexanediol, Korean Skincare Treatment",
-    "creator": "Dr.Melaxin",
-    "price": "$13.80-$24.00",
-    "commission": "21%",
-    "vsText": "vs. open collab 15%",
-    "category": "Beauty & Personal Care",
-    "type": "campaign",
-    "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/7551a5ae43554216b14295f8bce9d569~tplv-fhlh96nyum-origin-jpeg.jpeg?dr=12178&from=520841845&idc=useast5&ps=933b5bde&shcp=b3125ac7&shp=1f0b6a75&t=555f072d",
-    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKJLwWptkvOV",
-    "rank": 1,
-    "sold": "796,179",
-    "isAI": false,
-    "score": 0,
-    "campaignId": "7721568527869970189",
-    "campaignName": "Dr.Melaxin BFCM",
-    "campaignIds": [
-      "7721568527869970189"
-    ]
-  },
-  {
-    "id": "1730145325626134555",
-    "name": "[Dr.Melaxin Official] Calcium Intense Volume Eye Cream | Anti-aging, Elasticity, Volume | Korean Cosmetic | 1.7 fl oz (50 ml)",
-    "creator": "Dr.Melaxin",
-    "price": "$15.40-$26.00",
-    "commission": "21%",
-    "vsText": "vs. open collab 15%",
-    "category": "Beauty & Personal Care",
-    "type": "campaign",
-    "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/80f605702490480f90560d68c2d08a38~tplv-fhlh96nyum-origin-jpeg.jpeg?dr=12178&from=520841845&idc=useast5&ps=933b5bde&shcp=b3125ac7&shp=1f0b6a75&t=555f072d",
-    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKJLwWptkvOV",
-    "rank": 1,
-    "sold": "117,539",
-    "isAI": false,
-    "score": 0,
-    "campaignId": "7721568527869970189",
-    "campaignName": "Dr.Melaxin BFCM",
-    "campaignIds": [
-      "7721568527869970189"
-    ]
-  },
-  {
-    "id": "1730488432499724315",
-    "name": "[Dr.Melaxin Official] Tech Neck Firming Set, 3-Piece | Necksphalt ECM Neck Cream + ECM Neck Ampoule + Necklinephalt Neck Cream | Neck Cream for Firming & Tightening, Smooth-Looking Neck Lines | Korean Skincare",
-    "creator": "Dr.Melaxin",
-    "price": "$39.75",
-    "commission": "21%",
-    "vsText": "vs. open collab 15%",
-    "category": "Beauty & Personal Care",
-    "type": "campaign",
-    "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/804ff1b62832438085df4fe47118f08d~tplv-fhlh96nyum-origin-jpeg.jpeg?dr=12178&from=520841845&idc=useast5&ps=933b5bde&shcp=b3125ac7&shp=1f0b6a75&t=555f072d",
-    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKJLwWptkvOV",
-    "rank": 1,
-    "sold": "126,998",
-    "isAI": false,
-    "score": 0,
-    "campaignId": "7721568527869970189",
-    "campaignName": "Dr.Melaxin BFCM",
-    "campaignIds": [
-      "7721568527869970189"
-    ]
-  },
-  {
-    "id": "1730612955451985947",
-    "name": "[Dr.Melaxin Official] BP Spicule Plumping Lip Shot - Maxi, Non-Sticky Glossy Volumizing Lip Treatment, Korean Cosmetics",
-    "creator": "Dr.Melaxin",
-    "price": "$10.50-$11.25",
-    "commission": "21%",
-    "vsText": "vs. open collab 15%",
-    "category": "Beauty & Personal Care",
-    "type": "campaign",
-    "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/f22865986e8f453f81a14b911b9c4748~tplv-fhlh96nyum-origin-jpeg.jpeg?dr=12178&from=520841845&idc=useast5&ps=933b5bde&shcp=b3125ac7&shp=1f0b6a75&t=555f072d",
-    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKJLwWptkvOV",
-    "rank": 1,
-    "sold": "296,830",
-    "isAI": false,
-    "score": 0,
-    "campaignId": "7721568527869970189",
-    "campaignName": "Dr.Melaxin BFCM",
-    "campaignIds": [
-      "7721568527869970189"
-    ]
-  },
-  {
-    "id": "1732133297298182171",
-    "name": "[Dr.Melaxin Official] CACTOX V-LIFTING MEWING BAND with Cactus Cooling Reduce Puffiness & Pore Tightening for Visible Pore Care Skin Repair",
-    "creator": "Dr.Melaxin",
-    "price": "$12.75",
-    "commission": "21%",
-    "vsText": "vs. open collab 15%",
-    "category": "Beauty & Personal Care",
-    "type": "campaign",
-    "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/e210a74b73064321922ee8f3c9fcff43~tplv-fhlh96nyum-origin-jpeg.jpeg?dr=12178&from=520841845&idc=useast5&ps=933b5bde&shcp=b3125ac7&shp=1f0b6a75&t=555f072d",
-    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKJLwWptkvOV",
-    "rank": 1,
-    "sold": "162,037",
-    "isAI": false,
-    "score": 0,
-    "campaignId": "7721568527869970189",
-    "campaignName": "Dr.Melaxin BFCM",
-    "campaignIds": [
-      "7721568527869970189"
-    ]
-  },
-  {
-    "id": "1732184337828778011",
-    "name": "[Dr.Melaxin Official] Peel Shot TX Dark Spot Duo, 2-Piece | Exfoliating TX Serum + TX Cream | Tranexamic Acid & Niacinamide | Gentle Peeling for Dark Spots & Uneven Skin Tone | Korean Skincare",
-    "creator": "Dr.Melaxin",
-    "price": "$33.75",
-    "commission": "21%",
-    "vsText": "vs. open collab 15%",
-    "category": "Beauty & Personal Care",
-    "type": "campaign",
-    "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/2f89aada661e4bb0a9ae251da072c9fe~tplv-fhlh96nyum-origin-jpeg.jpeg?dr=12178&from=520841845&idc=useast5&ps=933b5bde&shcp=b3125ac7&shp=1f0b6a75&t=555f072d",
-    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKJLwWptkvOV",
-    "rank": 1,
-    "sold": "34,837",
-    "isAI": false,
-    "score": 0,
-    "campaignId": "7721568527869970189",
-    "campaignName": "Dr.Melaxin BFCM",
-    "campaignIds": [
-      "7721568527869970189"
-    ]
-  },
-  {
-    "id": "1732243946083160091",
-    "name": "[Dr.Melaxin Official] Kojic Acid Turmeric TX Toner Pad 70pads, Dark Spot & Pigmentation Care for Uneven Skin Tone",
-    "creator": "Dr.Melaxin",
-    "price": "$15.40",
-    "commission": "21%",
-    "vsText": "vs. open collab 15%",
-    "category": "Beauty & Personal Care",
-    "type": "campaign",
-    "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/48d38670da0449d0a7e5fc585edad937~tplv-fhlh96nyum-origin-jpeg.jpeg?dr=12178&from=520841845&idc=useast5&ps=933b5bde&shcp=b3125ac7&shp=1f0b6a75&t=555f072d",
-    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKJLwWptkvOV",
-    "rank": 1,
-    "sold": "108,505",
-    "isAI": false,
-    "score": 0,
-    "campaignId": "7721568527869970189",
-    "campaignName": "Dr.Melaxin BFCM",
-    "campaignIds": [
-      "7721568527869970189"
-    ]
-  },
-  {
-    "id": "1732268813241258011",
-    "name": "[Dr.Melaxin Official] Kojic Acid Turmeric Body Glow Duo, 2-Piece | Peel Shot Exfoliating Body Spray + Capsule Body Cream | Dark Spot & Uneven Tone Care for Smooth, Bright Body Skin | Korean Skincare",
-    "creator": "Dr.Melaxin",
-    "price": "$33.75",
-    "commission": "21%",
-    "vsText": "vs. open collab 15%",
-    "category": "Beauty & Personal Care",
-    "type": "campaign",
-    "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/86fdd0583c2142799acc7cff79bf837f~tplv-fhlh96nyum-origin-jpeg.jpeg?dr=12178&from=520841845&idc=useast5&ps=933b5bde&shcp=b3125ac7&shp=1f0b6a75&t=555f072d",
-    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKJLwWptkvOV",
-    "rank": 1,
-    "sold": "58,311",
-    "isAI": false,
-    "score": 0,
-    "campaignId": "7721568527869970189",
-    "campaignName": "Dr.Melaxin BFCM",
-    "campaignIds": [
-      "7721568527869970189"
-    ]
-  },
-  {
-    "id": "1732273382370938907",
-    "name": "[Dr.Melaxin Official] 8-Piece Glass Skin Glow & Firming Routine Set | Peel Shot Exfoliator, Calcium Volume Multi Balm & Cream, Spicule Serum, Cactox Hydrogel Mask | Korean Skin Care Set for Glowy, Bouncy Skin",
-    "creator": "Dr.Melaxin",
-    "price": "$60.00",
-    "commission": "21%",
-    "vsText": "vs. open collab 15%",
-    "category": "Beauty & Personal Care",
-    "type": "campaign",
-    "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/94acecabb1a245848475e5a11974631e~tplv-fhlh96nyum-origin-jpeg.jpeg?dr=12178&from=520841845&idc=useast5&ps=933b5bde&shcp=b3125ac7&shp=1f0b6a75&t=555f072d",
-    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKJLwWptkvOV",
-    "rank": 1,
-    "sold": "40,378",
-    "isAI": false,
-    "score": 0,
-    "campaignId": "7721568527869970189",
-    "campaignName": "Dr.Melaxin BFCM",
-    "campaignIds": [
-      "7721568527869970189"
-    ]
-  },
-  {
-    "id": "1732275087424393243",
-    "name": "[Dr.Melaxin Official] Peel Shot Exfoliating Cactox Serum with AHA & PHA for Blackhead & Whitehead Improvement and Pore Tightening",
-    "creator": "Dr.Melaxin",
-    "price": "$13.50",
-    "commission": "21%",
-    "vsText": "vs. open collab 15%",
-    "category": "Beauty & Personal Care",
-    "type": "campaign",
-    "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/ccd54903dac54e50b1b86f4feab7bb07~tplv-fhlh96nyum-origin-jpeg.jpeg?dr=12178&from=520841845&idc=useast5&ps=933b5bde&shcp=b3125ac7&shp=1f0b6a75&t=555f072d",
-    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKJLwWptkvOV",
-    "rank": 1,
-    "sold": "45,147",
-    "isAI": false,
-    "score": 0,
-    "campaignId": "7721568527869970189",
-    "campaignName": "Dr.Melaxin BFCM",
-    "campaignIds": [
-      "7721568527869970189"
-    ]
-  },
-  {
-    "id": "1732335755292348443",
-    "name": "[Dr.Melaxin Official] Face & Body Dark Spot Brightening Set, 6-Piece | Kojic Acid Turmeric Spray, Toner Pad, Soap & Body Cream + Peel Shot TX Serum & TX Cream | Tranexamic Acid & Niacinamide | Even Skin Tone Care | Korean Skincare",
-    "creator": "Dr.Melaxin",
-    "price": "$51.75",
-    "commission": "21%",
-    "vsText": "vs. open collab 15%",
-    "category": "Beauty & Personal Care",
-    "type": "campaign",
-    "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/9dc679768e1244c3830c665a0a14face~tplv-fhlh96nyum-origin-jpeg.jpeg?dr=12178&from=520841845&idc=useast5&ps=933b5bde&shcp=b3125ac7&shp=1f0b6a75&t=555f072d",
-    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKJLwWptkvOV",
-    "rank": 1,
-    "sold": "22,735",
-    "isAI": false,
-    "score": 0,
-    "campaignId": "7721568527869970189",
-    "campaignName": "Dr.Melaxin BFCM",
-    "campaignIds": [
-      "7721568527869970189"
-    ]
-  },
-  {
-    "id": "1732544791635398683",
-    "name": "[Dr.Melaxin Official] Zero-Fit Korean Pimple Patch Duo, 144 Patches (72 x 2) | S-ZINC Blemish Spot Patch + MELA-C\u00b7E Dark Spot Patch | Ultra-Thin Invisible Micro Patches, Pre-Makeup Fit | Korean Skincare, Dark Spot Remover, Acne Treatments",
-    "creator": "Dr.Melaxin",
-    "price": "$17.25-$32.25",
-    "commission": "21%",
-    "vsText": "vs. open collab 15%",
-    "category": "Beauty & Personal Care",
-    "type": "campaign",
-    "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/d053775026324607afa2ac012b2c524d~tplv-fhlh96nyum-crop-webp:600:600.webp?dr=12190&amp;t=555f072d&amp;ps=933b5bde&amp;shp=8dbd94bf&amp;shcp=607f11de&amp;idc=useast5&amp;from=2378011839",
-    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKJLwWptkvOV",
-    "rank": 1,
-    "sold": "58,560",
-    "isAI": false,
-    "score": 0,
-    "campaignId": "7721568527869970189",
-    "campaignName": "Dr.Melaxin BFCM",
-    "campaignIds": [
-      "7721568527869970189"
-    ]
-  },
-  {
-    "id": "1732624146236543003",
-    "name": "[Dr.Melaxin Official] MELA-C\u00b7E Vitamin C Glow Reset Set, 7-Piece | Bubble Toner, Ferulic Serum, Cream, Eye Cream, Multi Balm, Dark Spot Patch + Peel Shot | Vitamin C, E, Ferulic & Retinal | Dark Spot & Dullness Care | Korean Skincare",
-    "creator": "Dr.Melaxin",
-    "price": "$46.50-$60.00",
-    "commission": "21%",
-    "vsText": "vs. open collab 15%",
-    "category": "Beauty & Personal Care",
-    "type": "campaign",
-    "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/5b7395a044fd447f99350a2814b80042~tplv-fhlh96nyum-origin-jpeg.jpeg?dr=12178&from=520841845&idc=useast5&ps=933b5bde&shcp=b3125ac7&shp=1f0b6a75&t=555f072d",
-    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKJLwWptkvOV",
-    "rank": 1,
-    "sold": "327",
-    "isAI": false,
-    "score": 0,
-    "campaignId": "7721568527869970189",
-    "campaignName": "Dr.Melaxin BFCM",
-    "campaignIds": [
-      "7721568527869970189"
-    ]
-  },
-  {
-    "id": "1732630800732491803",
-    "name": "[Dr.Melaxin Official] Calcium Skin Longevity Routine Set, 5-Piece | Barrier Toner, Bonding Serum, Volume Cream, Multi Balm & Eye Patch | REBORNIC Calcium & Collagen | Firming, Plumping & Barrier Care | Korean Skincare Skin Repair",
-    "creator": "Dr.Melaxin",
-    "price": "$42.00",
-    "commission": "21%",
-    "vsText": "vs. open collab 15%",
-    "category": "Beauty & Personal Care",
-    "type": "campaign",
-    "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/0e69337061c04594afd6a276fbbc5e7b~tplv-fhlh96nyum-origin-jpeg.jpeg?dr=12178&from=520841845&idc=useast5&ps=933b5bde&shcp=b3125ac7&shp=1f0b6a75&t=555f072d",
-    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKJLwWptkvOV",
-    "rank": 1,
-    "sold": "18,180",
-    "isAI": false,
-    "score": 0,
-    "campaignId": "7721568527869970189",
-    "campaignName": "Dr.Melaxin BFCM",
-    "campaignIds": [
-      "7721568527869970189"
-    ]
-  },
-  {
-    "id": "1732630827059548187",
-    "name": "[Dr.Melaxin Official] Post-Blemish Dark Spot Glow Set, 5-Piece | Kojic Peel Shot, Kojic Toner Pad, MELA-C\u00b7E Vitamin C Serum & Cream + Tinted Eye Cream | Dark Spot & Uneven Tone Care | Korean Skincare Skin Repair",
-    "creator": "Dr.Melaxin",
-    "price": "$44.25",
-    "commission": "21%",
-    "vsText": "vs. open collab 15%",
-    "category": "Beauty & Personal Care",
-    "type": "campaign",
-    "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/1fe4e846bdb64839ac1ab225df28219c~tplv-fhlh96nyum-origin-jpeg.jpeg?dr=12178&from=520841845&idc=useast5&ps=933b5bde&shcp=b3125ac7&shp=1f0b6a75&t=555f072d",
-    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKJLwWptkvOV",
-    "rank": 1,
-    "sold": "204",
-    "isAI": false,
-    "score": 0,
-    "campaignId": "7721568527869970189",
-    "campaignName": "Dr.Melaxin BFCM",
-    "campaignIds": [
-      "7721568527869970189"
-    ]
-  },
-  {
-    "id": "1732630893397315611",
-    "name": "[Dr.Melaxin Official] TXA & Kojic Acid Dark Spot Reset Routine, 7-Piece | Kojic Toner Pad, Bubble Toner, Vitamin C Serum, Eye Cream, Multi Balm, TX Cream & Eye Patch | Brightening & Even Skin Tone Care | Korean Skincare",
-    "creator": "Dr.Melaxin",
-    "price": "$57.75",
-    "commission": "21%",
-    "vsText": "vs. open collab 15%",
-    "category": "Beauty & Personal Care",
-    "type": "campaign",
-    "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/422411eb35fb480f82ab37e4dbb3fb47~tplv-fhlh96nyum-origin-jpeg.jpeg?dr=12178&from=520841845&idc=useast5&ps=933b5bde&shcp=b3125ac7&shp=1f0b6a75&t=555f072d",
-    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKJLwWptkvOV",
-    "rank": 1,
-    "sold": "430",
-    "isAI": false,
-    "score": 0,
-    "campaignId": "7721568527869970189",
-    "campaignName": "Dr.Melaxin BFCM",
-    "campaignIds": [
-      "7721568527869970189"
-    ]
-  },
-  {
-    "id": "1732748601885954075",
-    "name": "[FREE GIFT_Dr.Melaxin Official] Top Shelf Face-to-Neck Set, 8-Piece | Tranexamic Acid, Niacinamide, Kojic Acid & Calcium | Eye Cream, Under Eye Patches & Neck Cream for Dark Spot & Firming Care | Korean Skincare",
-    "creator": "Dr.Melaxin",
-    "price": "$79.20",
-    "commission": "21%",
-    "vsText": "vs. open collab 15%",
-    "category": "Beauty & Personal Care",
-    "type": "campaign",
-    "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/c566a0a0c0a24b95a94ba51c20fb6bed~tplv-fhlh96nyum-origin-jpeg.jpeg?dr=12178&from=520841845&idc=useast5&ps=933b5bde&shcp=b3125ac7&shp=1f0b6a75&t=555f072d",
-    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKJLwWptkvOV",
-    "rank": 1,
-    "sold": "1,887",
-    "isAI": false,
-    "score": 0,
-    "campaignId": "7721568527869970189",
-    "campaignName": "Dr.Melaxin BFCM",
-    "campaignIds": [
-      "7721568527869970189"
-    ]
-  },
-  {
     "id": "1732748712063111195",
     "name": "[FREE GIFT_Dr.Melaxin Official] Kojic Glow & Calcium Bounce Set, 8-Piece | Turmeric Face Pads, Exfoliating Serum & Body Spray + Eye Cream, Under Eye Patches & Multi Balm | Dark Spot, Glow & Firming Care | Korean Skincare, Skin Products, Gift Sets",
     "creator": "Dr.Melaxin",
@@ -62748,408 +66948,9 @@ window.PRODUCT_DATA_MONTHEND = [
     "isAI": false,
     "score": 0,
     "campaignId": "7721568527869970189",
-    "campaignName": "Dr.Melaxin BFCM",
+    "campaignName": "DR.MELAXIN",
     "campaignIds": [
       "7721568527869970189"
-    ]
-  },
-  {
-    "id": "1729606769780232427",
-    "name": "[medicube] Affordable Glass Glow Skincare Set | Includes 8 products for Gentle Skin Glow Routine",
-    "creator": "medicube US Store",
-    "price": "$93.00-$94.00",
-    "commission": "18%",
-    "vsText": "vs. open collab 15%",
-    "category": "Beauty & Personal Care",
-    "type": "campaign",
-    "image": "https://p19-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/6c01ec0aede541e1a803d102c4ad953e~tplv-fhlh96nyum-crop-webp:1000:1000.webp?dr=12190&amp;t=555f072d&amp;ps=933b5bde&amp;shp=8dbd94bf&amp;shcp=607f11de&amp;idc=useast5&amp;from=2378011839",
-    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKJLyK0EqUyz",
-    "rank": 1,
-    "sold": "627,254",
-    "isAI": false,
-    "score": 0,
-    "campaignId": "7721567457782712077",
-    "campaignName": "medicube BFCM",
-    "campaignIds": [
-      "7721567457782712077"
-    ]
-  },
-  {
-    "id": "1730460271165542635",
-    "name": "[medicube] Pore-fect SET\u3163Deep Pore Cleansing, Gentle Exfoliating Foam Cleanser, Mud Clay Mask\u3163Excess Sebum,  Korean Skincare",
-    "creator": "medicube US Store",
-    "price": "$37.00-$57.00",
-    "commission": "18%",
-    "vsText": "vs. open collab 15%",
-    "category": "Beauty & Personal Care",
-    "type": "campaign",
-    "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/8ae7a960b35e41279f2d9348dc92920e~tplv-fhlh96nyum-crop-webp:1080:1080.webp?dr=12190&amp;t=555f072d&amp;ps=933b5bde&amp;shp=8dbd94bf&amp;shcp=607f11de&amp;idc=useast5&amp;from=2378011839",
-    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKJLyK0EqUyz",
-    "rank": 1,
-    "sold": "86,354",
-    "isAI": false,
-    "score": 0,
-    "campaignId": "7721567457782712077",
-    "campaignName": "medicube BFCM",
-    "campaignIds": [
-      "7721567457782712077"
-    ]
-  },
-  {
-    "id": "1731192157304754411",
-    "name": "[medicube] Mix & Match Toner Pads Set\u3163 Pore, Use After Spot, Brightening Care for Clear & Glass Glow Skin\u3163TikTok Viral Toner Pads",
-    "creator": "medicube US Store",
-    "price": "$36.90-$54.00",
-    "commission": "18%",
-    "vsText": "vs. open collab 15%",
-    "category": "Beauty & Personal Care",
-    "type": "campaign",
-    "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/888b71f6640b4b8fafdd44437e6ae6df~tplv-fhlh96nyum-crop-webp:600:600.webp?dr=12190&amp;t=555f072d&amp;ps=933b5bde&amp;shp=8dbd94bf&amp;shcp=607f11de&amp;idc=useast5&amp;from=2378011839",
-    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKJLyK0EqUyz",
-    "rank": 1,
-    "sold": "218,787",
-    "isAI": false,
-    "score": 0,
-    "campaignId": "7721567457782712077",
-    "campaignName": "medicube BFCM",
-    "campaignIds": [
-      "7721567457782712077"
-    ]
-  },
-  {
-    "id": "1731513004788453611",
-    "name": "[medicube] Mix & Match Boba Cream Set | Tiktok Viral Capsule Creams for Uneven Skin Tone, Glow Hydration, Korean Skincare, K-beauty Skin Repair",
-    "creator": "medicube US Store",
-    "price": "$38.00-$53.99",
-    "commission": "18%",
-    "vsText": "vs. open collab 15%",
-    "category": "Beauty & Personal Care",
-    "type": "campaign",
-    "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/9a838cd493b74fe184f5289e19bb4d90~tplv-fhlh96nyum-crop-webp:931:931.webp?dr=12190&amp;t=555f072d&amp;ps=933b5bde&amp;shp=8dbd94bf&amp;shcp=607f11de&amp;idc=useast5&amp;from=2378011839",
-    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKJLyK0EqUyz",
-    "rank": 1,
-    "sold": "182,400",
-    "isAI": false,
-    "score": 0,
-    "campaignId": "7721567457782712077",
-    "campaignName": "medicube BFCM",
-    "campaignIds": [
-      "7721567457782712077"
-    ]
-  },
-  {
-    "id": "1731761697513836779",
-    "name": "[medicube] Kojic Acid Turmeric Power Duo for Face & body | Ideal for Troubled Skin & Use After Spot Care | Soothing & Calming with Kojic Acid, Turmeric, Niacinamide",
-    "creator": "medicube US Store",
-    "price": "$36.00-$54.00",
-    "commission": "18%",
-    "vsText": "vs. open collab 15%",
-    "category": "Beauty & Personal Care",
-    "type": "campaign",
-    "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/bea72008c55c478b9a9b02dd27e239c8~tplv-fhlh96nyum-crop-webp:600:600.webp?dr=12190&amp;t=555f072d&amp;ps=933b5bde&amp;shp=8dbd94bf&amp;shcp=607f11de&amp;idc=useast5&amp;from=2378011839",
-    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKJLyK0EqUyz",
-    "rank": 1,
-    "sold": "164,655",
-    "isAI": false,
-    "score": 0,
-    "campaignId": "7721567457782712077",
-    "campaignName": "medicube BFCM",
-    "campaignIds": [
-      "7721567457782712077"
-    ]
-  },
-  {
-    "id": "1732052189676081387",
-    "name": "[medicube] Smooth & Clear Body Care Set | Hypochlorous Acid Body Peel Shot, Kojic Acid Turmeric Body Wash, Toner Pad, Toner, Mist | Exfoliating for Dead Skin Cells & Excess Sebum & Clearing for After Spots, Texture & Uneven Skin Tone | K-Beauty",
-    "creator": "medicube US Store",
-    "price": "$31.00-$85.00",
-    "commission": "18%",
-    "vsText": "vs. open collab 15%",
-    "category": "Beauty & Personal Care",
-    "type": "campaign",
-    "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/29510943b3664843abfd17e5371edd44~tplv-fhlh96nyum-crop-webp:2000:2000.webp?dr=12190&amp;t=555f072d&amp;ps=933b5bde&amp;shp=8dbd94bf&amp;shcp=607f11de&amp;idc=useast5&amp;from=2378011839",
-    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKJLyK0EqUyz",
-    "rank": 1,
-    "sold": "956,502",
-    "isAI": false,
-    "score": 0,
-    "campaignId": "7721567457782712077",
-    "campaignName": "medicube BFCM",
-    "campaignIds": [
-      "7721567457782712077"
-    ]
-  },
-  {
-    "id": "1732403887776764139",
-    "name": "[NEW] [medicube Official] Pilates for Your Face SET\u3163Pink Booster Pro X2 + Serum\u3163Intensive Delivery for Long-lasting Hydration, Skin Definition & Glow Boosting\u3163Visible Glow-Boosting Facial Dual Mode Device\u3163NAD+ or Kojic Acid or PDRN Serum\u3163Korean Skincare",
-    "creator": "medicube US Store",
-    "price": "$250.00",
-    "commission": "18%",
-    "vsText": "vs. open collab 15%",
-    "category": "Beauty & Personal Care",
-    "type": "campaign",
-    "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/af682ef74ed24f539fe9eaed1e2445d0~tplv-fhlh96nyum-origin-jpeg.jpeg?dr=12178&from=520841845&idc=useast5&ps=933b5bde&shcp=b3125ac7&shp=1f0b6a75&t=555f072d",
-    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKJLyK0EqUyz",
-    "rank": 1,
-    "sold": "6,489",
-    "isAI": false,
-    "score": 0,
-    "campaignId": "7721567457782712077",
-    "campaignName": "medicube BFCM",
-    "campaignIds": [
-      "7721567457782712077"
-    ]
-  },
-  {
-    "id": "1732463578397708523",
-    "name": "[medicube] Youth-Lock Gua Sha Routine Set l Firming, Sculpting, De-Puffing Care for Face & Body l Volufiline, PDRN, Retinol, NAD, Collagen, l  Fine Lines, Jawline, Neck, Dark Circles, Underarms, Chest, D\u00e9collet\u00e9, Legs, Shoulder l Korean Skincare",
-    "creator": "medicube US Store",
-    "price": "$74.00-$120.40",
-    "commission": "18%",
-    "vsText": "vs. open collab 15%",
-    "category": "Beauty & Personal Care",
-    "type": "campaign",
-    "image": "https://p19-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/6514832ba99a48a19a9587fe5b97cc0b~tplv-fhlh96nyum-origin-jpeg.jpeg?dr=12178&from=520841845&idc=useast5&ps=933b5bde&shcp=b3125ac7&shp=1f0b6a75&t=555f072d",
-    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKJLyK0EqUyz",
-    "rank": 1,
-    "sold": "18,778",
-    "isAI": false,
-    "score": 0,
-    "campaignId": "7721567457782712077",
-    "campaignName": "medicube BFCM",
-    "campaignIds": [
-      "7721567457782712077"
-    ]
-  },
-  {
-    "id": "1732507573713932523",
-    "name": "[medicube] NAD+ EGF Power Duo | NAD+, EGF, Collagen Extract, Anti-aging, Plumping, Radiance Boosting | Cares for Look of Fine Lines, Skin Elasticity & Firmness For Youthful-looking Skin | NAD+ EGF Firming Serum & Gel Mask | Korean Skincare, K-Beauty",
-    "creator": "medicube US Store",
-    "price": "$34.99",
-    "commission": "18%",
-    "vsText": "vs. open collab 15%",
-    "category": "Beauty & Personal Care",
-    "type": "campaign",
-    "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/62ad511a0c414209ab8a4eeb143b6f33~tplv-fhlh96nyum-origin-jpeg.jpeg?dr=12178&from=520841845&idc=useast5&ps=933b5bde&shcp=b3125ac7&shp=1f0b6a75&t=555f072d",
-    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKJLyK0EqUyz",
-    "rank": 1,
-    "sold": "40,081",
-    "isAI": false,
-    "score": 0,
-    "campaignId": "7721567457782712077",
-    "campaignName": "medicube BFCM",
-    "campaignIds": [
-      "7721567457782712077"
-    ]
-  },
-  {
-    "id": "1732621368377970923",
-    "name": "[medicube] Tangle-Free Silky Hair Set | Conditioner Spray & Hair Oil & Hair Brush | Rosemary PDRN, Biotin, Keratin | For Curly, Dry & Damaged Hair | Reduces Breakage, Heat Protection, Lightweight Anti-Frizz, Effortless Detangling | Korean Hair Care",
-    "creator": "medicube US Store",
-    "price": "$35.00-$47.00",
-    "commission": "18%",
-    "vsText": "vs. open collab 15%",
-    "category": "Beauty & Personal Care",
-    "type": "campaign",
-    "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/29c3bf5fdf4a4d41b15f086952c90d47~tplv-fhlh96nyum-origin-jpeg.jpeg?dr=12178&from=520841845&idc=useast5&ps=933b5bde&shcp=b3125ac7&shp=1f0b6a75&t=555f072d",
-    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKJLyK0EqUyz",
-    "rank": 1,
-    "sold": "11,310",
-    "isAI": false,
-    "score": 0,
-    "campaignId": "7721567457782712077",
-    "campaignName": "medicube BFCM",
-    "campaignIds": [
-      "7721567457782712077"
-    ]
-  },
-  {
-    "id": "1732682478459195627",
-    "name": "[medicube] Azelaic \u00d7 Retinal Power Duo I Retinal, Volufiline, Niacinamide, Pantothenic Acid, 4X-Retinoid, 4X Micro Boost I Anti-aging, After Spots & Pores &  Look of Fine Lines Care I Intensive Soothing, Excess Sebum & Texture Care | Korean Skincare",
-    "creator": "medicube US Store",
-    "price": "$35.00",
-    "commission": "18%",
-    "vsText": "vs. open collab 15%",
-    "category": "Beauty & Personal Care",
-    "type": "campaign",
-    "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/870b90bce2d944f99a85e27dcd0370ab~tplv-fhlh96nyum-origin-jpeg.jpeg?dr=12178&from=520841845&idc=useast5&ps=933b5bde&shcp=b3125ac7&shp=1f0b6a75&t=555f072d",
-    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKJLyK0EqUyz",
-    "rank": 1,
-    "sold": "2,677",
-    "isAI": false,
-    "score": 0,
-    "campaignId": "7721567457782712077",
-    "campaignName": "medicube BFCM",
-    "campaignIds": [
-      "7721567457782712077"
-    ]
-  },
-  {
-    "id": "1732702287607402731",
-    "name": "[medicube] [NEW] NAD+ EGF Firming Multi Balm | NAD+, EGF, Volufiline, Collagen | Anti-aging, Plumping, Radiance, Cares for Look of Fine Lines, Skin Elasticity, Firmness, Youthful-looking | For Under-Eyes, Forehead, Smile Lines, Lip Care | Korean Skincare",
-    "creator": "medicube US Store",
-    "price": "$19.99-$34.00",
-    "commission": "18%",
-    "vsText": "vs. open collab 15%",
-    "category": "Beauty & Personal Care",
-    "type": "campaign",
-    "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/f75eea728ae74899aa7ba7bfe56785d4~tplv-fhlh96nyum-origin-jpeg.jpeg?dr=12178&from=520841845&idc=useast5&ps=933b5bde&shcp=b3125ac7&shp=1f0b6a75&t=555f072d",
-    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKJLyK0EqUyz",
-    "rank": 1,
-    "sold": "174,411",
-    "isAI": false,
-    "score": 0,
-    "campaignId": "7721567457782712077",
-    "campaignName": "medicube BFCM",
-    "campaignIds": [
-      "7721567457782712077"
-    ]
-  },
-  {
-    "id": "1732750540154835179",
-    "name": "[NEW] [medicube] Affordable PDRN Pink Glow Edit | Ultimate 7-step Dewy Glow Routine | PDRN & Volufiline & Collagen & SPF 50 |  Anti-Aging, Firming, Puffiness, Glow, Hydration | For Dark Circles, After Spots, Rough, Hyperpigmentation | Korean Skincare",
-    "creator": "medicube US Store",
-    "price": "$69.99",
-    "commission": "18%",
-    "vsText": "vs. open collab 15%",
-    "category": "Beauty & Personal Care",
-    "type": "campaign",
-    "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/aef0267e69eb4f8c95580c551ea0afd9~tplv-fhlh96nyum-origin-jpeg.jpeg?dr=12178&from=520841845&idc=useast5&ps=933b5bde&shcp=b3125ac7&shp=1f0b6a75&t=555f072d",
-    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKJLyK0EqUyz",
-    "rank": 1,
-    "sold": "33,600",
-    "isAI": false,
-    "score": 0,
-    "campaignId": "7721567457782712077",
-    "campaignName": "medicube BFCM",
-    "campaignIds": [
-      "7721567457782712077"
-    ]
-  },
-  {
-    "id": "1732775254864072939",
-    "name": "[NEW][medicube] Deep Moisture Body Lotion, Creamy Vanilla, 16.9 fl.oz",
-    "creator": "medicube US Store",
-    "price": "$19.90-$66.00",
-    "commission": "18%",
-    "vsText": "vs. open collab 15%",
-    "category": "Beauty & Personal Care",
-    "type": "campaign",
-    "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/5ce91a602b4a4fb89aba97c0cf950798~tplv-fhlh96nyum-origin-jpeg.jpeg?dr=12178&from=520841845&idc=useast5&ps=933b5bde&shcp=b3125ac7&shp=1f0b6a75&t=555f072d",
-    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKJLyK0EqUyz",
-    "rank": 1,
-    "sold": "22,038",
-    "isAI": false,
-    "score": 0,
-    "campaignId": "7721567457782712077",
-    "campaignName": "medicube BFCM",
-    "campaignIds": [
-      "7721567457782712077"
-    ]
-  },
-  {
-    "id": "1732775258662080747",
-    "name": "[NEW] [medicube] Vita A Retinal Body Peel Shot Spray I Exfoliating Body Spray with Retinal & Vitamins I For Rough Texture, Uneven Tone & Smoothing, Fine Lines I Korean Body Care",
-    "creator": "medicube US Store",
-    "price": "$19.99",
-    "commission": "18%",
-    "vsText": "vs. open collab 15%",
-    "category": "Beauty & Personal Care",
-    "type": "campaign",
-    "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/2b42de21c19c49ce830c02944a895d6b~tplv-fhlh96nyum-origin-jpeg.jpeg?dr=12178&from=520841845&idc=useast5&ps=933b5bde&shcp=b3125ac7&shp=1f0b6a75&t=555f072d",
-    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKJLyK0EqUyz",
-    "rank": 1,
-    "sold": "1,987",
-    "isAI": false,
-    "score": 0,
-    "campaignId": "7721567457782712077",
-    "campaignName": "medicube BFCM",
-    "campaignIds": [
-      "7721567457782712077"
-    ]
-  },
-  {
-    "id": "1732775265460981995",
-    "name": "[NEW] [medicube] PDRN Peptide Glow Mist | Hydrating Face Mist with PDRN & Hyaluronic Acid | Hydrating Face Mist, Lightweight, Soothing, Makeup Prep & Midday Refresh | Travel Essentials | Korean Skincare, K-Beauty",
-    "creator": "medicube US Store",
-    "price": "$19.90",
-    "commission": "18%",
-    "vsText": "vs. open collab 15%",
-    "category": "Beauty & Personal Care",
-    "type": "campaign",
-    "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/04d28a00aa404b029c7e6b0ad8fb288b~tplv-fhlh96nyum-origin-jpeg.jpeg?dr=12178&from=520841845&idc=useast5&ps=933b5bde&shcp=b3125ac7&shp=1f0b6a75&t=555f072d",
-    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKJLyK0EqUyz",
-    "rank": 1,
-    "sold": "3,214",
-    "isAI": false,
-    "score": 0,
-    "campaignId": "7721567457782712077",
-    "campaignName": "medicube BFCM",
-    "campaignIds": [
-      "7721567457782712077"
-    ]
-  },
-  {
-    "id": "1732793362960453867",
-    "name": "[NEW] [medicube] AGE-R Glow Booster - Rose Pink / Grey | Glow-Boosting Facial Device | TikTok Shop Exclusive New Launch | Ultrasound Technology LDM for Hydration & Glow Boosting | Korean Skincare at Home Spa | Korean Skincare, K-Beauty, K-Pop Sars' Pick",
-    "creator": "medicube US Store",
-    "price": "$139.99",
-    "commission": "18%",
-    "vsText": "vs. open collab 15%",
-    "category": "Beauty & Personal Care",
-    "type": "campaign",
-    "image": "https://p19-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/02d4c1710b1d492fb31c40b51c776978~tplv-fhlh96nyum-origin-jpeg.jpeg?dr=12178&from=520841845&idc=useast5&ps=933b5bde&shcp=b3125ac7&shp=1f0b6a75&t=555f072d",
-    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKJLyK0EqUyz",
-    "rank": 1,
-    "sold": "8,834",
-    "isAI": false,
-    "score": 0,
-    "campaignId": "7721567457782712077",
-    "campaignName": "medicube BFCM",
-    "campaignIds": [
-      "7721567457782712077"
-    ]
-  },
-  {
-    "id": "1732835223317745899",
-    "name": "[NEW] [medicube] Smooth & Clear Body Care Set Ver.2-Hydration Care | Kojic Acid Body Peel Shot, Kojic Acid Turmeric Body Wash, Deep Moisture Body Lotion | Exfoliating for Dead Skin Cells & Excess Sebum & Clearing for After Spots,Texture &Uneven Skin Tone",
-    "creator": "medicube US Store",
-    "price": "$49.00-$66.00",
-    "commission": "18%",
-    "vsText": "vs. open collab 15%",
-    "category": "Beauty & Personal Care",
-    "type": "campaign",
-    "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/c009717c68104da2a303bc14cee4652d~tplv-fhlh96nyum-origin-jpeg.jpeg?dr=12178&from=520841845&idc=useast5&ps=933b5bde&shcp=b3125ac7&shp=1f0b6a75&t=555f072d",
-    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKJLyK0EqUyz",
-    "rank": 1,
-    "sold": "5,866",
-    "isAI": false,
-    "score": 0,
-    "campaignId": "7721567457782712077",
-    "campaignName": "medicube BFCM",
-    "campaignIds": [
-      "7721567457782712077"
-    ]
-  },
-  {
-    "id": "1732634500101214256",
-    "name": "TikTok Shop Exclusive - Soft Glam Essentials Matte Lip Velvet Trio",
-    "creator": "Anastasia Beverly Hills",
-    "price": "$42.00",
-    "commission": "11%",
-    "vsText": "vs. open collab 10%",
-    "category": "Beauty & Personal Care",
-    "type": "campaign",
-    "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/b06214b27ec143c7a8182c859168a18c~tplv-fhlh96nyum-origin-jpeg.jpeg?dr=12178&from=520841845&idc=useast5&ps=933b5bde&shcp=b3125ac7&shp=1f0b6a75&t=555f072d",
-    "link": "https://affiliate-us.tiktok.com/api/v1/share/AJmvZG265S4S",
-    "rank": 1,
-    "sold": "1,778",
-    "isAI": false,
-    "score": 0,
-    "campaignId": "7691470121210677006",
-    "campaignName": "Anastasia Beverly Hills",
-    "campaignIds": [
-      "7691470121210677006"
     ]
   }
 ];
@@ -86670,7 +90471,7 @@ window.CAMPAIGN_DATA_MONTHEND = [
     "isAI": false,
     "score": 5,
     "campaignId": "7558513652259014413",
-    "campaignName": "ColourPop 2026",
+    "campaignName": "ColourPop 2027",
     "campaignIds": [
       "7558513652259014413"
     ]
@@ -86691,7 +90492,7 @@ window.CAMPAIGN_DATA_MONTHEND = [
     "isAI": false,
     "score": 5,
     "campaignId": "7558513652259014413",
-    "campaignName": "ColourPop 2026",
+    "campaignName": "ColourPop 2027",
     "campaignIds": [
       "7558513652259014413"
     ]
@@ -86712,7 +90513,7 @@ window.CAMPAIGN_DATA_MONTHEND = [
     "isAI": false,
     "score": 5,
     "campaignId": "7558513652259014413",
-    "campaignName": "ColourPop 2026",
+    "campaignName": "ColourPop 2027",
     "campaignIds": [
       "7558513652259014413"
     ]
@@ -86733,7 +90534,7 @@ window.CAMPAIGN_DATA_MONTHEND = [
     "isAI": false,
     "score": 5,
     "campaignId": "7558513652259014413",
-    "campaignName": "ColourPop 2026",
+    "campaignName": "ColourPop 2027",
     "campaignIds": [
       "7558513652259014413"
     ]
@@ -86754,7 +90555,7 @@ window.CAMPAIGN_DATA_MONTHEND = [
     "isAI": false,
     "score": 4,
     "campaignId": "7558513652259014413",
-    "campaignName": "ColourPop 2026",
+    "campaignName": "ColourPop 2027",
     "campaignIds": [
       "7558513652259014413"
     ]
@@ -86775,7 +90576,7 @@ window.CAMPAIGN_DATA_MONTHEND = [
     "isAI": false,
     "score": 4,
     "campaignId": "7558513652259014413",
-    "campaignName": "ColourPop 2026",
+    "campaignName": "ColourPop 2027",
     "campaignIds": [
       "7558513652259014413"
     ]
@@ -86796,7 +90597,7 @@ window.CAMPAIGN_DATA_MONTHEND = [
     "isAI": false,
     "score": 4,
     "campaignId": "7558513652259014413",
-    "campaignName": "ColourPop 2026",
+    "campaignName": "ColourPop 2027",
     "campaignIds": [
       "7558513652259014413"
     ]
@@ -86817,7 +90618,7 @@ window.CAMPAIGN_DATA_MONTHEND = [
     "isAI": false,
     "score": 5,
     "campaignId": "7558513652259014413",
-    "campaignName": "ColourPop 2026",
+    "campaignName": "ColourPop 2027",
     "campaignIds": [
       "7558513652259014413"
     ]
@@ -86838,7 +90639,7 @@ window.CAMPAIGN_DATA_MONTHEND = [
     "isAI": false,
     "score": 5,
     "campaignId": "7558513652259014413",
-    "campaignName": "ColourPop 2026",
+    "campaignName": "ColourPop 2027",
     "campaignIds": [
       "7558513652259014413"
     ]
@@ -86859,7 +90660,7 @@ window.CAMPAIGN_DATA_MONTHEND = [
     "isAI": false,
     "score": 5,
     "campaignId": "7558513652259014413",
-    "campaignName": "ColourPop 2026",
+    "campaignName": "ColourPop 2027",
     "campaignIds": [
       "7558513652259014413"
     ]
@@ -86880,7 +90681,7 @@ window.CAMPAIGN_DATA_MONTHEND = [
     "isAI": false,
     "score": 5,
     "campaignId": "7558513652259014413",
-    "campaignName": "ColourPop 2026",
+    "campaignName": "ColourPop 2027",
     "campaignIds": [
       "7558513652259014413"
     ]
@@ -86901,7 +90702,7 @@ window.CAMPAIGN_DATA_MONTHEND = [
     "isAI": false,
     "score": 3,
     "campaignId": "7558513652259014413",
-    "campaignName": "ColourPop 2026",
+    "campaignName": "ColourPop 2027",
     "campaignIds": [
       "7558513652259014413"
     ]
@@ -86922,7 +90723,7 @@ window.CAMPAIGN_DATA_MONTHEND = [
     "isAI": false,
     "score": 4,
     "campaignId": "7558513652259014413",
-    "campaignName": "ColourPop 2026",
+    "campaignName": "ColourPop 2027",
     "campaignIds": [
       "7558513652259014413"
     ]
@@ -86943,7 +90744,7 @@ window.CAMPAIGN_DATA_MONTHEND = [
     "isAI": false,
     "score": 4,
     "campaignId": "7558513652259014413",
-    "campaignName": "ColourPop 2026",
+    "campaignName": "ColourPop 2027",
     "campaignIds": [
       "7558513652259014413"
     ]
@@ -86964,7 +90765,7 @@ window.CAMPAIGN_DATA_MONTHEND = [
     "isAI": false,
     "score": 3,
     "campaignId": "7558513652259014413",
-    "campaignName": "ColourPop 2026",
+    "campaignName": "ColourPop 2027",
     "campaignIds": [
       "7558513652259014413"
     ]
@@ -86985,7 +90786,7 @@ window.CAMPAIGN_DATA_MONTHEND = [
     "isAI": false,
     "score": 5,
     "campaignId": "7558513652259014413",
-    "campaignName": "ColourPop 2026",
+    "campaignName": "ColourPop 2027",
     "campaignIds": [
       "7558513652259014413"
     ]
@@ -87006,7 +90807,7 @@ window.CAMPAIGN_DATA_MONTHEND = [
     "isAI": false,
     "score": 4,
     "campaignId": "7558513652259014413",
-    "campaignName": "ColourPop 2026",
+    "campaignName": "ColourPop 2027",
     "campaignIds": [
       "7558513652259014413"
     ]
@@ -87027,7 +90828,7 @@ window.CAMPAIGN_DATA_MONTHEND = [
     "isAI": false,
     "score": 5,
     "campaignId": "7558513652259014413",
-    "campaignName": "ColourPop 2026",
+    "campaignName": "ColourPop 2027",
     "campaignIds": [
       "7558513652259014413"
     ]
@@ -87048,7 +90849,7 @@ window.CAMPAIGN_DATA_MONTHEND = [
     "isAI": false,
     "score": 4,
     "campaignId": "7558513652259014413",
-    "campaignName": "ColourPop 2026",
+    "campaignName": "ColourPop 2027",
     "campaignIds": [
       "7558513652259014413"
     ]
@@ -87069,7 +90870,7 @@ window.CAMPAIGN_DATA_MONTHEND = [
     "isAI": false,
     "score": 3,
     "campaignId": "7558513652259014413",
-    "campaignName": "ColourPop 2026",
+    "campaignName": "ColourPop 2027",
     "campaignIds": [
       "7558513652259014413"
     ]
@@ -87090,7 +90891,7 @@ window.CAMPAIGN_DATA_MONTHEND = [
     "isAI": false,
     "score": 4,
     "campaignId": "7558513652259014413",
-    "campaignName": "ColourPop 2026",
+    "campaignName": "ColourPop 2027",
     "campaignIds": [
       "7558513652259014413"
     ]
@@ -87111,7 +90912,7 @@ window.CAMPAIGN_DATA_MONTHEND = [
     "isAI": false,
     "score": 4,
     "campaignId": "7558513652259014413",
-    "campaignName": "ColourPop 2026",
+    "campaignName": "ColourPop 2027",
     "campaignIds": [
       "7558513652259014413"
     ]
@@ -87132,7 +90933,7 @@ window.CAMPAIGN_DATA_MONTHEND = [
     "isAI": false,
     "score": 3,
     "campaignId": "7558513652259014413",
-    "campaignName": "ColourPop 2026",
+    "campaignName": "ColourPop 2027",
     "campaignIds": [
       "7558513652259014413"
     ]
@@ -87153,7 +90954,7 @@ window.CAMPAIGN_DATA_MONTHEND = [
     "isAI": false,
     "score": 4,
     "campaignId": "7558513652259014413",
-    "campaignName": "ColourPop 2026",
+    "campaignName": "ColourPop 2027",
     "campaignIds": [
       "7558513652259014413"
     ]
@@ -87174,7 +90975,7 @@ window.CAMPAIGN_DATA_MONTHEND = [
     "isAI": false,
     "score": 3,
     "campaignId": "7558513652259014413",
-    "campaignName": "ColourPop 2026",
+    "campaignName": "ColourPop 2027",
     "campaignIds": [
       "7558513652259014413"
     ]
@@ -87195,7 +90996,7 @@ window.CAMPAIGN_DATA_MONTHEND = [
     "isAI": false,
     "score": 4,
     "campaignId": "7558513652259014413",
-    "campaignName": "ColourPop 2026",
+    "campaignName": "ColourPop 2027",
     "campaignIds": [
       "7558513652259014413"
     ]
@@ -87216,7 +91017,7 @@ window.CAMPAIGN_DATA_MONTHEND = [
     "isAI": false,
     "score": 4,
     "campaignId": "7558513652259014413",
-    "campaignName": "ColourPop 2026",
+    "campaignName": "ColourPop 2027",
     "campaignIds": [
       "7558513652259014413"
     ]
@@ -87237,7 +91038,7 @@ window.CAMPAIGN_DATA_MONTHEND = [
     "isAI": false,
     "score": 3,
     "campaignId": "7558513652259014413",
-    "campaignName": "ColourPop 2026",
+    "campaignName": "ColourPop 2027",
     "campaignIds": [
       "7558513652259014413"
     ]
@@ -87258,7 +91059,7 @@ window.CAMPAIGN_DATA_MONTHEND = [
     "isAI": false,
     "score": 3,
     "campaignId": "7558513652259014413",
-    "campaignName": "ColourPop 2026",
+    "campaignName": "ColourPop 2027",
     "campaignIds": [
       "7558513652259014413"
     ]
@@ -87279,7 +91080,7 @@ window.CAMPAIGN_DATA_MONTHEND = [
     "isAI": false,
     "score": 4,
     "campaignId": "7558513652259014413",
-    "campaignName": "ColourPop 2026",
+    "campaignName": "ColourPop 2027",
     "campaignIds": [
       "7558513652259014413"
     ]
@@ -87300,7 +91101,7 @@ window.CAMPAIGN_DATA_MONTHEND = [
     "isAI": false,
     "score": 4,
     "campaignId": "7558513652259014413",
-    "campaignName": "ColourPop 2026",
+    "campaignName": "ColourPop 2027",
     "campaignIds": [
       "7558513652259014413"
     ]
@@ -87321,7 +91122,7 @@ window.CAMPAIGN_DATA_MONTHEND = [
     "isAI": false,
     "score": 3,
     "campaignId": "7558513652259014413",
-    "campaignName": "ColourPop 2026",
+    "campaignName": "ColourPop 2027",
     "campaignIds": [
       "7558513652259014413"
     ]
@@ -87342,7 +91143,7 @@ window.CAMPAIGN_DATA_MONTHEND = [
     "isAI": false,
     "score": 3,
     "campaignId": "7558513652259014413",
-    "campaignName": "ColourPop 2026",
+    "campaignName": "ColourPop 2027",
     "campaignIds": [
       "7558513652259014413"
     ]
@@ -87363,7 +91164,7 @@ window.CAMPAIGN_DATA_MONTHEND = [
     "isAI": false,
     "score": 3,
     "campaignId": "7558513652259014413",
-    "campaignName": "ColourPop 2026",
+    "campaignName": "ColourPop 2027",
     "campaignIds": [
       "7558513652259014413"
     ]
@@ -87384,7 +91185,7 @@ window.CAMPAIGN_DATA_MONTHEND = [
     "isAI": false,
     "score": 3,
     "campaignId": "7558513652259014413",
-    "campaignName": "ColourPop 2026",
+    "campaignName": "ColourPop 2027",
     "campaignIds": [
       "7558513652259014413"
     ]
@@ -87405,7 +91206,7 @@ window.CAMPAIGN_DATA_MONTHEND = [
     "isAI": false,
     "score": 3,
     "campaignId": "7558513652259014413",
-    "campaignName": "ColourPop 2026",
+    "campaignName": "ColourPop 2027",
     "campaignIds": [
       "7558513652259014413"
     ]
@@ -87426,7 +91227,7 @@ window.CAMPAIGN_DATA_MONTHEND = [
     "isAI": false,
     "score": 3,
     "campaignId": "7558513652259014413",
-    "campaignName": "ColourPop 2026",
+    "campaignName": "ColourPop 2027",
     "campaignIds": [
       "7558513652259014413"
     ]
@@ -87447,7 +91248,7 @@ window.CAMPAIGN_DATA_MONTHEND = [
     "isAI": false,
     "score": 3,
     "campaignId": "7558513652259014413",
-    "campaignName": "ColourPop 2026",
+    "campaignName": "ColourPop 2027",
     "campaignIds": [
       "7558513652259014413"
     ]
@@ -87468,7 +91269,7 @@ window.CAMPAIGN_DATA_MONTHEND = [
     "isAI": false,
     "score": 3,
     "campaignId": "7558513652259014413",
-    "campaignName": "ColourPop 2026",
+    "campaignName": "ColourPop 2027",
     "campaignIds": [
       "7558513652259014413"
     ]
@@ -87489,7 +91290,7 @@ window.CAMPAIGN_DATA_MONTHEND = [
     "isAI": false,
     "score": 3,
     "campaignId": "7558513652259014413",
-    "campaignName": "ColourPop 2026",
+    "campaignName": "ColourPop 2027",
     "campaignIds": [
       "7558513652259014413"
     ]
@@ -87510,7 +91311,7 @@ window.CAMPAIGN_DATA_MONTHEND = [
     "isAI": false,
     "score": 3,
     "campaignId": "7558513652259014413",
-    "campaignName": "ColourPop 2026",
+    "campaignName": "ColourPop 2027",
     "campaignIds": [
       "7558513652259014413"
     ]
@@ -87531,7 +91332,7 @@ window.CAMPAIGN_DATA_MONTHEND = [
     "isAI": false,
     "score": 3,
     "campaignId": "7558513652259014413",
-    "campaignName": "ColourPop 2026",
+    "campaignName": "ColourPop 2027",
     "campaignIds": [
       "7558513652259014413"
     ]
@@ -88923,111 +92724,6 @@ window.CAMPAIGN_DATA_MONTHEND = [
     ]
   },
   {
-    "id": "1729386006127546919",
-    "name": "EVELLYHOOTD Winter Warm Flat Padded Ankle Snow Boots ...",
-    "creator": "EVELLYHOOTD US",
-    "price": "$33.99-$35.99",
-    "commission": "13%",
-    "vsText": "vs. open collab 10%",
-    "category": "Shoes",
-    "type": "campaign",
-    "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/15f8a738238946cab660730b39758a68~tplv-fhlh96nyum-crop-webp:1600:1600.webp?dr=12190&amp;t=555f072d&amp;ps=933b5bde&amp;shp=8dbd94bf&amp;shcp=607f11de&amp;idc=useast5&amp;from=2378011839",
-    "link": "https://affiliate-us.tiktok.com/api/v1/share/AJOuwhk045Qy",
-    "rank": 1,
-    "sold": "82,223",
-    "isAI": false,
-    "score": 5,
-    "campaignId": "7572694956437079863",
-    "campaignName": "EVELLYHOOTD",
-    "campaignIds": [
-      "7572694956437079863"
-    ]
-  },
-  {
-    "id": "1729435479694873127",
-    "name": "EVELLYHOOTD Women Men Genuine Suede Round Toe Cork ...",
-    "creator": "EVELLYHOOTD US",
-    "price": "$36.79-$38.99",
-    "commission": "13%",
-    "vsText": "vs. open collab 10%",
-    "category": "Shoes",
-    "type": "campaign",
-    "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/ba9957a503cf44d0b727c70b11663607~tplv-fhlh96nyum-crop-webp:1179:1179.webp?dr=12190&amp;t=555f072d&amp;ps=933b5bde&amp;shp=8dbd94bf&amp;shcp=607f11de&amp;idc=useast5&amp;from=2378011839",
-    "link": "https://affiliate-us.tiktok.com/api/v1/share/AJOuwhk045Qy",
-    "rank": 1,
-    "sold": "155,288",
-    "isAI": false,
-    "score": 5,
-    "campaignId": "7572694956437079863",
-    "campaignName": "EVELLYHOOTD",
-    "campaignIds": [
-      "7572694956437079863"
-    ]
-  },
-  {
-    "id": "1729551073277678119",
-    "name": "EVELLYHOOTD Women's Braided Leather Outdoor Suede Slip...",
-    "creator": "EVELLYHOOTD US",
-    "price": "$39.99-$42.99",
-    "commission": "13%",
-    "vsText": "vs. open collab 10%",
-    "category": "Shoes",
-    "type": "campaign",
-    "image": "https://p16-oec-general-useast8.ttcdn-us.com/tos-useast8-i-rt0ujvrtvp-tx2/ac171fb2abf04e8c9337648150501943~tplv-fhlh96nyum-crop-webp:1600:1600.webp?dr=12190&amp;t=555f072d&amp;ps=933b5bde&amp;shp=8dbd94bf&amp;shcp=607f11de&amp;idc=useast5&amp;from=2378011839",
-    "link": "https://affiliate-us.tiktok.com/api/v1/share/AJOuwhk045Qy",
-    "rank": 1,
-    "sold": "190,431",
-    "isAI": false,
-    "score": 5,
-    "campaignId": "7572694956437079863",
-    "campaignName": "EVELLYHOOTD",
-    "campaignIds": [
-      "7572694956437079863"
-    ]
-  },
-  {
-    "id": "1731565057708626471",
-    "name": "EVELLYHOOTD Women's Chestnut Genuine Leather Platform ...",
-    "creator": "EVELLYHOOTD US",
-    "price": "$29.99",
-    "commission": "13%",
-    "vsText": "vs. open collab 10%",
-    "category": "Shoes",
-    "type": "campaign",
-    "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/ecd9a2325f1544e5b7ff2526de1f7ca3~tplv-fhlh96nyum-crop-webp:1600:1600.webp?dr=12190&amp;t=555f072d&amp;ps=933b5bde&amp;shp=8dbd94bf&amp;shcp=607f11de&amp;idc=useast5&amp;from=2378011839",
-    "link": "https://affiliate-us.tiktok.com/api/v1/share/AJOuwhk045Qy",
-    "rank": 1,
-    "sold": "5,809",
-    "isAI": false,
-    "score": 4,
-    "campaignId": "7572694956437079863",
-    "campaignName": "EVELLYHOOTD",
-    "campaignIds": [
-      "7572694956437079863"
-    ]
-  },
-  {
-    "id": "1731840127871586855",
-    "name": "EVELLYHOOTD Women's Autumn Winter Warm Plush Sneak...",
-    "creator": "EVELLYHOOTD US",
-    "price": "$49.99",
-    "commission": "13%",
-    "vsText": "vs. open collab 10%",
-    "category": "Shoes",
-    "type": "campaign",
-    "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/3c538a3efd0c4b669c225a88d8f88d34~tplv-fhlh96nyum-crop-webp:1600:1600.webp?dr=12190&amp;t=555f072d&amp;ps=933b5bde&amp;shp=8dbd94bf&amp;shcp=607f11de&amp;idc=useast5&amp;from=2378011839",
-    "link": "https://affiliate-us.tiktok.com/api/v1/share/AJOuwhk045Qy",
-    "rank": 1,
-    "sold": "4,935",
-    "isAI": false,
-    "score": 4,
-    "campaignId": "7572694956437079863",
-    "campaignName": "EVELLYHOOTD",
-    "campaignIds": [
-      "7572694956437079863"
-    ]
-  },
-  {
     "id": "1729438841571218111",
     "name": "Merach Vibration Plate Exercise Machine with Lymphatic Drain...",
     "creator": "Merach fitness",
@@ -89193,6 +92889,825 @@ window.CAMPAIGN_DATA_MONTHEND = [
     "campaignName": "MERACH",
     "campaignIds": [
       "7574130666121463566"
+    ]
+  },
+  {
+    "id": "1729472361177518315",
+    "name": "[medicube] 310M Celebrity Glass Skin Duo\u3163Booster Pro Kore...",
+    "creator": "medicube US Store",
+    "price": "$219.99",
+    "commission": "18%",
+    "vsText": "vs. open collab 15%",
+    "category": "Beauty & Personal Care",
+    "type": "campaign",
+    "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/805ddeca08184d8a81dc40da7e23ad93~tplv-fhlh96nyum-crop-webp:1000:1000.webp?dr=12190&amp;t=555f072d&amp;ps=933b5bde&amp;shp=8dbd94bf&amp;shcp=607f11de&amp;idc=useast5&amp;from=2378011839",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AJOuztiA7MeH",
+    "rank": 1,
+    "sold": "24,359",
+    "isAI": false,
+    "score": 5,
+    "campaignId": "7584251740517304119",
+    "campaignName": "medicube",
+    "campaignIds": [
+      "7584251740517304119"
+    ]
+  },
+  {
+    "id": "1729472398099321067",
+    "name": "[medicube] Korean Home Aesthetic Duo l Experience Glass Gl...",
+    "creator": "medicube US Store",
+    "price": "$38.90-$40.90",
+    "commission": "18%",
+    "vsText": "vs. open collab 15%",
+    "category": "Beauty & Personal Care",
+    "type": "campaign",
+    "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/cb35e091223342f5b56ad4472e11aaaa~tplv-fhlh96nyum-crop-webp:1000:1000.webp?dr=12190&amp;t=555f072d&amp;ps=933b5bde&amp;shp=8dbd94bf&amp;shcp=607f11de&amp;idc=useast5&amp;from=2378011839",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AJOuztiA7MeH",
+    "rank": 1,
+    "sold": "132,097",
+    "isAI": false,
+    "score": 5,
+    "campaignId": "7584251740517304119",
+    "campaignName": "medicube",
+    "campaignIds": [
+      "7584251740517304119"
+    ]
+  },
+  {
+    "id": "1729602359581118699",
+    "name": "[medicube] 310M K-beauty PDRN Spot Care SET \u3163Booster ...",
+    "creator": "medicube US Store",
+    "price": "$219.99",
+    "commission": "18%",
+    "vsText": "vs. open collab 15%",
+    "category": "Beauty & Personal Care",
+    "type": "campaign",
+    "image": "https://p19-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/05f3ff8b30aa41239b095e7f9f192844~tplv-fhlh96nyum-crop-webp:1080:1080.webp?dr=12190&amp;t=555f072d&amp;ps=933b5bde&amp;shp=8dbd94bf&amp;shcp=607f11de&amp;idc=useast5&amp;from=2378011839",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AJOuztiA7MeH",
+    "rank": 1,
+    "sold": "9,458",
+    "isAI": false,
+    "score": 4,
+    "campaignId": "7584251740517304119",
+    "campaignName": "medicube",
+    "campaignIds": [
+      "7584251740517304119"
+    ]
+  },
+  {
+    "id": "1729602580835045611",
+    "name": "[medicube] Home Aesthetic Spot & Pore Duo l Experience Gl...",
+    "creator": "medicube US Store",
+    "price": "$37.90-$39.90",
+    "commission": "18%",
+    "vsText": "vs. open collab 15%",
+    "category": "Beauty & Personal Care",
+    "type": "campaign",
+    "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/0920ceb95bb3432289536994c6a87023~tplv-fhlh96nyum-crop-webp:1000:1000.webp?dr=12190&amp;t=555f072d&amp;ps=933b5bde&amp;shp=8dbd94bf&amp;shcp=607f11de&amp;idc=useast5&amp;from=2378011839",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AJOuztiA7MeH",
+    "rank": 1,
+    "sold": "6,913",
+    "isAI": false,
+    "score": 4,
+    "campaignId": "7584251740517304119",
+    "campaignName": "medicube",
+    "campaignIds": [
+      "7584251740517304119"
+    ]
+  },
+  {
+    "id": "1729606769780232427",
+    "name": "[medicube] Affordable Glass Glow Skincare Set | Includes 8 p...",
+    "creator": "medicube US Store",
+    "price": "$93.00-$94.00",
+    "commission": "18%",
+    "vsText": "vs. open collab 15%",
+    "category": "Beauty & Personal Care",
+    "type": "campaign",
+    "image": "https://p19-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/6c01ec0aede541e1a803d102c4ad953e~tplv-fhlh96nyum-crop-webp:1000:1000.webp?dr=12190&amp;t=555f072d&amp;ps=933b5bde&amp;shp=8dbd94bf&amp;shcp=607f11de&amp;idc=useast5&amp;from=2378011839",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AJOuztiA7MeH",
+    "rank": 1,
+    "sold": "497,332",
+    "isAI": false,
+    "score": 5,
+    "campaignId": "7584251740517304119",
+    "campaignName": "medicube",
+    "campaignIds": [
+      "7584251740517304119"
+    ]
+  },
+  {
+    "id": "1729837028530163947",
+    "name": "[medicube] Ultimate Dry Skin Saviour Routine\u3163Hydrating Kor...",
+    "creator": "medicube US Store",
+    "price": "$98.00",
+    "commission": "18%",
+    "vsText": "vs. open collab 15%",
+    "category": "Beauty & Personal Care",
+    "type": "campaign",
+    "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/75cc10f81fde41e999ffce0fdbbbc783~tplv-fhlh96nyum-crop-webp:2000:2000.webp?dr=12190&amp;t=555f072d&amp;ps=933b5bde&amp;shp=8dbd94bf&amp;shcp=607f11de&amp;idc=useast5&amp;from=2378011839",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AJOuztiA7MeH",
+    "rank": 1,
+    "sold": "2,012",
+    "isAI": false,
+    "score": 4,
+    "campaignId": "7584251740517304119",
+    "campaignName": "medicube",
+    "campaignIds": [
+      "7584251740517304119"
+    ]
+  },
+  {
+    "id": "1729844840615022827",
+    "name": "[medicube] Pink Glass Glow Routine SET\u3163K-beauty Viral Gla...",
+    "creator": "medicube US Store",
+    "price": "$299.00",
+    "commission": "18%",
+    "vsText": "vs. open collab 15%",
+    "category": "Beauty & Personal Care",
+    "type": "campaign",
+    "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/54f2bc2cece2491a9232eb3729cba5b8~tplv-fhlh96nyum-crop-webp:1080:1080.webp?dr=12190&amp;t=555f072d&amp;ps=933b5bde&amp;shp=8dbd94bf&amp;shcp=607f11de&amp;idc=useast5&amp;from=2378011839",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AJOuztiA7MeH",
+    "rank": 1,
+    "sold": "4,946",
+    "isAI": false,
+    "score": 4,
+    "campaignId": "7584251740517304119",
+    "campaignName": "medicube",
+    "campaignIds": [
+      "7584251740517304119"
+    ]
+  },
+  {
+    "id": "1729939247737966827",
+    "name": "[medicube] PINK Salmon DNA SET | PDRN Pink Toner + PDRN...",
+    "creator": "medicube US Store",
+    "price": "$80.99",
+    "commission": "18%",
+    "vsText": "vs. open collab 15%",
+    "category": "Beauty & Personal Care",
+    "type": "campaign",
+    "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/09bf51ddeb1a4c7ab63c1b29b2427588~tplv-fhlh96nyum-crop-webp:2000:2000.webp?dr=12190&amp;t=555f072d&amp;ps=933b5bde&amp;shp=8dbd94bf&amp;shcp=607f11de&amp;idc=useast5&amp;from=2378011839",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AJOuztiA7MeH",
+    "rank": 1,
+    "sold": "10,182",
+    "isAI": false,
+    "score": 5,
+    "campaignId": "7584251740517304119",
+    "campaignName": "medicube",
+    "campaignIds": [
+      "7584251740517304119"
+    ]
+  },
+  {
+    "id": "1730276862207693035",
+    "name": "[medicube] Clear & Glow on a Budget SET | Glutathione Glow ...",
+    "creator": "medicube US Store",
+    "price": "$53.00",
+    "commission": "18%",
+    "vsText": "vs. open collab 15%",
+    "category": "Beauty & Personal Care",
+    "type": "campaign",
+    "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/96c1870a68d54858ba43691f04e9b1ff~tplv-fhlh96nyum-crop-webp:1080:1080.webp?dr=12190&amp;t=555f072d&amp;ps=933b5bde&amp;shp=8dbd94bf&amp;shcp=607f11de&amp;idc=useast5&amp;from=2378011839",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AJOuztiA7MeH",
+    "rank": 1,
+    "sold": "65,399",
+    "isAI": false,
+    "score": 5,
+    "campaignId": "7584251740517304119",
+    "campaignName": "medicube",
+    "campaignIds": [
+      "7584251740517304119"
+    ]
+  },
+  {
+    "id": "1730357708169449707",
+    "name": "[medicube] Double Cleansing Duo for Deep Pore Cleansing\u3163...",
+    "creator": "medicube US Store",
+    "price": "$29.99",
+    "commission": "18%",
+    "vsText": "vs. open collab 15%",
+    "category": "Beauty & Personal Care",
+    "type": "campaign",
+    "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/085bd51f4a334d2681d0e2d5f353af33~tplv-fhlh96nyum-crop-webp:1080:1080.webp?dr=12190&amp;t=555f072d&amp;ps=933b5bde&amp;shp=8dbd94bf&amp;shcp=607f11de&amp;idc=useast5&amp;from=2378011839",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AJOuztiA7MeH",
+    "rank": 1,
+    "sold": "44,016",
+    "isAI": false,
+    "score": 5,
+    "campaignId": "7584251740517304119",
+    "campaignName": "medicube",
+    "campaignIds": [
+      "7584251740517304119"
+    ]
+  },
+  {
+    "id": "1730460271165542635",
+    "name": "[medicube] Pore-fect SET\u3163Deep Pore Cleansing, Mud Clay M...",
+    "creator": "medicube US Store",
+    "price": "$37.00-$57.00",
+    "commission": "18%",
+    "vsText": "vs. open collab 15%",
+    "category": "Beauty & Personal Care",
+    "type": "campaign",
+    "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/8ae7a960b35e41279f2d9348dc92920e~tplv-fhlh96nyum-crop-webp:1080:1080.webp?dr=12190&amp;t=555f072d&amp;ps=933b5bde&amp;shp=8dbd94bf&amp;shcp=607f11de&amp;idc=useast5&amp;from=2378011839",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AJOuztiA7MeH",
+    "rank": 1,
+    "sold": "5,856",
+    "isAI": false,
+    "score": 4,
+    "campaignId": "7584251740517304119",
+    "campaignName": "medicube",
+    "campaignIds": [
+      "7584251740517304119"
+    ]
+  },
+  {
+    "id": "1730651564489543915",
+    "name": "[LIVE Exclusive] [medicube] Pocket-friendly At Home Facial S...",
+    "creator": "medicube US Store",
+    "price": "$105.00-$185.00",
+    "commission": "18%",
+    "vsText": "vs. open collab 15%",
+    "category": "Beauty & Personal Care",
+    "type": "campaign",
+    "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/cc7ce4d41b454bc98c335a2f301ac28f~tplv-fhlh96nyum-crop-webp:2000:2000.webp?dr=12190&amp;t=555f072d&amp;ps=933b5bde&amp;shp=8dbd94bf&amp;shcp=607f11de&amp;idc=useast5&amp;from=2378011839",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AJOuztiA7MeH",
+    "rank": 1,
+    "sold": "18,497",
+    "isAI": false,
+    "score": 5,
+    "campaignId": "7584251740517304119",
+    "campaignName": "medicube",
+    "campaignIds": [
+      "7584251740517304119"
+    ]
+  },
+  {
+    "id": "1730875175118606571",
+    "name": "[medicube] The Power Couple l TXA Niacinamide 15% Glow S...",
+    "creator": "medicube US Store",
+    "price": "$39.90",
+    "commission": "18%",
+    "vsText": "vs. open collab 15%",
+    "category": "Beauty & Personal Care",
+    "type": "campaign",
+    "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/56f3e804816d4f06afacd729247aeb85~tplv-fhlh96nyum-crop-webp:1080:1080.webp?dr=12190&amp;t=555f072d&amp;ps=933b5bde&amp;shp=8dbd94bf&amp;shcp=607f11de&amp;idc=useast5&amp;from=2378011839",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AJOuztiA7MeH",
+    "rank": 1,
+    "sold": "6,656",
+    "isAI": false,
+    "score": 4,
+    "campaignId": "7584251740517304119",
+    "campaignName": "medicube",
+    "campaignIds": [
+      "7584251740517304119"
+    ]
+  },
+  {
+    "id": "1731166319792460011",
+    "name": "[medicube] TXA + Niacinamide Glow Duo | Tranexamic Acid, ...",
+    "creator": "medicube US Store",
+    "price": "$31.50",
+    "commission": "18%",
+    "vsText": "vs. open collab 15%",
+    "category": "Beauty & Personal Care",
+    "type": "campaign",
+    "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/36ed11ce23634f6ea587a5ca4ca8c89b~tplv-fhlh96nyum-crop-webp:1080:1080.webp?dr=12190&amp;t=555f072d&amp;ps=933b5bde&amp;shp=8dbd94bf&amp;shcp=607f11de&amp;idc=useast5&amp;from=2378011839",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AJOuztiA7MeH",
+    "rank": 1,
+    "sold": "11,767",
+    "isAI": false,
+    "score": 5,
+    "campaignId": "7584251740517304119",
+    "campaignName": "medicube",
+    "campaignIds": [
+      "7584251740517304119"
+    ]
+  },
+  {
+    "id": "1731174836359172331",
+    "name": "[medicube] Salmon DNA Home Aesthetic Duo \u3163 Glass Glow ...",
+    "creator": "Unknown Shop",
+    "price": "$37.90-$39.90",
+    "commission": "18%",
+    "vsText": "vs. open collab 15%",
+    "category": "Beauty & Personal Care",
+    "type": "campaign",
+    "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/87e5794bafea4696893e1f2b99cfc1c8~tplv-fhlh96nyum-crop-webp:4500:4500.webp?dr=12190&amp;t=555f072d&amp;ps=933b5bde&amp;shp=8dbd94bf&amp;shcp=607f11de&amp;idc=useast5&amp;from=2378011839",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AJOuztiA7MeH",
+    "rank": 1,
+    "sold": "51,118",
+    "isAI": false,
+    "score": 5,
+    "campaignId": "7584251740517304119",
+    "campaignName": "medicube",
+    "campaignIds": [
+      "7584251740517304119"
+    ]
+  },
+  {
+    "id": "1731175871658496235",
+    "name": "[medicube] 99% Salmon DNA Miracle Duo \u3163 99% Salmon P...",
+    "creator": "medicube US Store",
+    "price": "$34.00",
+    "commission": "18%",
+    "vsText": "vs. open collab 15%",
+    "category": "Beauty & Personal Care",
+    "type": "campaign",
+    "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/05f2cc65ee024b5fb5e20c9443874a15~tplv-fhlh96nyum-crop-webp:4500:4500.webp?dr=12190&amp;t=555f072d&amp;ps=933b5bde&amp;shp=8dbd94bf&amp;shcp=607f11de&amp;idc=useast5&amp;from=2378011839",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AJOuztiA7MeH",
+    "rank": 1,
+    "sold": "12,191",
+    "isAI": false,
+    "score": 5,
+    "campaignId": "7584251740517304119",
+    "campaignName": "medicube",
+    "campaignIds": [
+      "7584251740517304119"
+    ]
+  },
+  {
+    "id": "1731192157304754411",
+    "name": "[medicube] Mix & Match Toner Pad Set\u3163 Pore, Use After Spo...",
+    "creator": "medicube US Store",
+    "price": "$36.90-$54.00",
+    "commission": "18%",
+    "vsText": "vs. open collab 15%",
+    "category": "Beauty & Personal Care",
+    "type": "campaign",
+    "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/888b71f6640b4b8fafdd44437e6ae6df~tplv-fhlh96nyum-crop-webp:600:600.webp?dr=12190&amp;t=555f072d&amp;ps=933b5bde&amp;shp=8dbd94bf&amp;shcp=607f11de&amp;idc=useast5&amp;from=2378011839",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AJOuztiA7MeH",
+    "rank": 1,
+    "sold": "113,167",
+    "isAI": false,
+    "score": 5,
+    "campaignId": "7584251740517304119",
+    "campaignName": "medicube",
+    "campaignIds": [
+      "7584251740517304119"
+    ]
+  },
+  {
+    "id": "1731201696187912427",
+    "name": "[medicube] Retinol Solution Youth Boosting Duo \u3163 Intensive ...",
+    "creator": "medicube US Store",
+    "price": "$35.90",
+    "commission": "18%",
+    "vsText": "vs. open collab 15%",
+    "category": "Beauty & Personal Care",
+    "type": "campaign",
+    "image": "https://p19-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/9406bfa1263248acb1c80e8707944fa5~tplv-fhlh96nyum-crop-webp:4500:4500.webp?dr=12190&amp;t=555f072d&amp;ps=933b5bde&amp;shp=8dbd94bf&amp;shcp=607f11de&amp;idc=useast5&amp;from=2378011839",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AJOuztiA7MeH",
+    "rank": 1,
+    "sold": "12,910",
+    "isAI": false,
+    "score": 5,
+    "campaignId": "7584251740517304119",
+    "campaignName": "medicube",
+    "campaignIds": [
+      "7584251740517304119"
+    ]
+  },
+  {
+    "id": "1731233952622809323",
+    "name": "[medicube] Hypochlorous Power Relief SOS Spray Designed f...",
+    "creator": "medicube US Store",
+    "price": "$19.90-$49.99",
+    "commission": "18%",
+    "vsText": "vs. open collab 15%",
+    "category": "Beauty & Personal Care",
+    "type": "campaign",
+    "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/9d0881bd1cf044bbadf37a08d410aa59~tplv-fhlh96nyum-crop-webp:2000:2000.webp?dr=12190&amp;t=555f072d&amp;ps=933b5bde&amp;shp=8dbd94bf&amp;shcp=607f11de&amp;idc=useast5&amp;from=2378011839",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AJOuztiA7MeH",
+    "rank": 1,
+    "sold": "9,438",
+    "isAI": false,
+    "score": 4,
+    "campaignId": "7584251740517304119",
+    "campaignName": "medicube",
+    "campaignIds": [
+      "7584251740517304119"
+    ]
+  },
+  {
+    "id": "1731332437628129515",
+    "name": "[medicube] Kojic Acid Golden Glow & Radiance Full SET | Tur...",
+    "creator": "medicube US Store",
+    "price": "$99.99",
+    "commission": "18%",
+    "vsText": "vs. open collab 15%",
+    "category": "Beauty & Personal Care",
+    "type": "campaign",
+    "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/0cadf2a98d0c4f1fa5833fe720971662~tplv-fhlh96nyum-crop-webp:600:600.webp?dr=12190&amp;t=555f072d&amp;ps=933b5bde&amp;shp=8dbd94bf&amp;shcp=607f11de&amp;idc=useast5&amp;from=2378011839",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AJOuztiA7MeH",
+    "rank": 1,
+    "sold": "23,889",
+    "isAI": false,
+    "score": 5,
+    "campaignId": "7584251740517304119",
+    "campaignName": "medicube",
+    "campaignIds": [
+      "7584251740517304119"
+    ]
+  },
+  {
+    "id": "1731333050791203051",
+    "name": "[medicube] Affordable Glow in a WEEK Set | Includes 8 NEW ...",
+    "creator": "medicube US Store",
+    "price": "$79.99",
+    "commission": "18%",
+    "vsText": "vs. open collab 15%",
+    "category": "Beauty & Personal Care",
+    "type": "campaign",
+    "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/df679047dbfb4291b2846a28840e82d2~tplv-fhlh96nyum-crop-webp:2000:2000.webp?dr=12190&amp;t=555f072d&amp;ps=933b5bde&amp;shp=8dbd94bf&amp;shcp=607f11de&amp;idc=useast5&amp;from=2378011839",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AJOuztiA7MeH",
+    "rank": 1,
+    "sold": "180,922",
+    "isAI": false,
+    "score": 5,
+    "campaignId": "7584251740517304119",
+    "campaignName": "medicube",
+    "campaignIds": [
+      "7584251740517304119"
+    ]
+  },
+  {
+    "id": "1731390372797780203",
+    "name": "[medicube] Wrapped in Glow Trio : Viral Morning Shed Wrapp...",
+    "creator": "medicube US Store",
+    "price": "$59.00",
+    "commission": "18%",
+    "vsText": "vs. open collab 15%",
+    "category": "Beauty & Personal Care",
+    "type": "campaign",
+    "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/8f3bd7f2f9c34323bdd934a11faa05c3~tplv-fhlh96nyum-crop-webp:600:600.webp?dr=12190&amp;t=555f072d&amp;ps=933b5bde&amp;shp=8dbd94bf&amp;shcp=607f11de&amp;idc=useast5&amp;from=2378011839",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AJOuztiA7MeH",
+    "rank": 1,
+    "sold": "10,363",
+    "isAI": false,
+    "score": 5,
+    "campaignId": "7584251740517304119",
+    "campaignName": "medicube",
+    "campaignIds": [
+      "7584251740517304119"
+    ]
+  },
+  {
+    "id": "1731512380549009643",
+    "name": "[medicube] 99% Salmon DNA Home Aesthetic Duo | Liquid ...",
+    "creator": "Unknown Shop",
+    "price": "$35.99-$37.99",
+    "commission": "18%",
+    "vsText": "vs. open collab 15%",
+    "category": "Beauty & Personal Care",
+    "type": "campaign",
+    "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/50c47e7613854402935beb5e839a3f94~tplv-fhlh96nyum-crop-webp:1000:1000.webp?dr=12190&amp;t=555f072d&amp;ps=933b5bde&amp;shp=8dbd94bf&amp;shcp=607f11de&amp;idc=useast5&amp;from=2378011839",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AJOuztiA7MeH",
+    "rank": 1,
+    "sold": "1,803",
+    "isAI": false,
+    "score": 4,
+    "campaignId": "7584251740517304119",
+    "campaignName": "medicube",
+    "campaignIds": [
+      "7584251740517304119"
+    ]
+  },
+  {
+    "id": "1731513004788453611",
+    "name": "[medicube] Mix & Match Boba Cream Set | Tiktok Viral Caps...",
+    "creator": "medicube US Store",
+    "price": "$38.00-$53.99",
+    "commission": "18%",
+    "vsText": "vs. open collab 15%",
+    "category": "Beauty & Personal Care",
+    "type": "campaign",
+    "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/9a838cd493b74fe184f5289e19bb4d90~tplv-fhlh96nyum-crop-webp:931:931.webp?dr=12190&amp;t=555f072d&amp;ps=933b5bde&amp;shp=8dbd94bf&amp;shcp=607f11de&amp;idc=useast5&amp;from=2378011839",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AJOuztiA7MeH",
+    "rank": 1,
+    "sold": "127,456",
+    "isAI": false,
+    "score": 5,
+    "campaignId": "7584251740517304119",
+    "campaignName": "medicube",
+    "campaignIds": [
+      "7584251740517304119"
+    ]
+  },
+  {
+    "id": "1731636104152912107",
+    "name": "[medicube] Milky Glow Lock Collagen Duo l Collagen Glazed ...",
+    "creator": "medicube US Store",
+    "price": "$35.00",
+    "commission": "18%",
+    "vsText": "vs. open collab 15%",
+    "category": "Beauty & Personal Care",
+    "type": "campaign",
+    "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/2c9ef355f7a94655b81b1b60e91cb4e8~tplv-fhlh96nyum-crop-webp:600:600.webp?dr=12190&amp;t=555f072d&amp;ps=933b5bde&amp;shp=8dbd94bf&amp;shcp=607f11de&amp;idc=useast5&amp;from=2378011839",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AJOuztiA7MeH",
+    "rank": 1,
+    "sold": "110,494",
+    "isAI": false,
+    "score": 5,
+    "campaignId": "7584251740517304119",
+    "campaignName": "medicube",
+    "campaignIds": [
+      "7584251740517304119"
+    ]
+  },
+  {
+    "id": "1731712863879991531",
+    "name": "[medicube] Double Cleanse to Glow Duo | Zero Pore Blackhe...",
+    "creator": "medicube US Store",
+    "price": "$29.99",
+    "commission": "18%",
+    "vsText": "vs. open collab 15%",
+    "category": "Beauty & Personal Care",
+    "type": "campaign",
+    "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/433dd7b4367d466ba596158dbb5b9349~tplv-fhlh96nyum-crop-webp:1080:1080.webp?dr=12190&amp;t=555f072d&amp;ps=933b5bde&amp;shp=8dbd94bf&amp;shcp=607f11de&amp;idc=useast5&amp;from=2378011839",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AJOuztiA7MeH",
+    "rank": 1,
+    "sold": "17,826",
+    "isAI": false,
+    "score": 5,
+    "campaignId": "7584251740517304119",
+    "campaignName": "medicube",
+    "campaignIds": [
+      "7584251740517304119"
+    ]
+  },
+  {
+    "id": "1731738460512030955",
+    "name": "[medicube] Hypochlorous Acid Rice Peel Shot Duo For Face ...",
+    "creator": "medicube US Store",
+    "price": "$35.00",
+    "commission": "18%",
+    "vsText": "vs. open collab 15%",
+    "category": "Beauty & Personal Care",
+    "type": "campaign",
+    "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/f70704bdbe924564ab726a9833ef21f7~tplv-fhlh96nyum-crop-webp:1000:1000.webp?dr=12190&amp;t=555f072d&amp;ps=933b5bde&amp;shp=8dbd94bf&amp;shcp=607f11de&amp;idc=useast5&amp;from=2378011839",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AJOuztiA7MeH",
+    "rank": 1,
+    "sold": "143,779",
+    "isAI": false,
+    "score": 5,
+    "campaignId": "7584251740517304119",
+    "campaignName": "medicube",
+    "campaignIds": [
+      "7584251740517304119"
+    ]
+  },
+  {
+    "id": "1731751233539182827",
+    "name": "[medicube] Mix & Match Exosome Spicule Shot 7500 Set | Li...",
+    "creator": "medicube US Store",
+    "price": "$39.99-$56.00",
+    "commission": "18%",
+    "vsText": "vs. open collab 15%",
+    "category": "Beauty & Personal Care",
+    "type": "campaign",
+    "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/e4595285af1e43b3b36d98b2159226da~tplv-fhlh96nyum-crop-webp:1000:1000.webp?dr=12190&amp;t=555f072d&amp;ps=933b5bde&amp;shp=8dbd94bf&amp;shcp=607f11de&amp;idc=useast5&amp;from=2378011839",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AJOuztiA7MeH",
+    "rank": 1,
+    "sold": "3,093",
+    "isAI": false,
+    "score": 4,
+    "campaignId": "7584251740517304119",
+    "campaignName": "medicube",
+    "campaignIds": [
+      "7584251740517304119"
+    ]
+  },
+  {
+    "id": "1731761697513836779",
+    "name": "Kojic Acid Turmeric Power Duo for Face & body | Ideal for Tro...",
+    "creator": "Unknown Shop",
+    "price": "$36.99",
+    "commission": "18%",
+    "vsText": "vs. open collab 15%",
+    "category": "Health",
+    "type": "campaign",
+    "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/bea72008c55c478b9a9b02dd27e239c8~tplv-fhlh96nyum-crop-webp:600:600.webp?dr=12190&amp;t=555f072d&amp;ps=933b5bde&amp;shp=8dbd94bf&amp;shcp=607f11de&amp;idc=useast5&amp;from=2378011839",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AJOuztiA7MeH",
+    "rank": 1,
+    "sold": "46,100",
+    "isAI": false,
+    "score": 5,
+    "campaignId": "7584251740517304119",
+    "campaignName": "medicube",
+    "campaignIds": [
+      "7584251740517304119"
+    ]
+  },
+  {
+    "id": "1731761714593894635",
+    "name": "[medicube] Mix & Match Serum Set | For Uneven Skin Tone, Tr...",
+    "creator": "medicube US Store",
+    "price": "$33.00-$57.00",
+    "commission": "18%",
+    "vsText": "vs. open collab 15%",
+    "category": "Beauty & Personal Care",
+    "type": "campaign",
+    "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/6a3ee89a9f034a6198b634f090a07c15~tplv-fhlh96nyum-crop-webp:1000:1000.webp?dr=12190&amp;t=555f072d&amp;ps=933b5bde&amp;shp=8dbd94bf&amp;shcp=607f11de&amp;idc=useast5&amp;from=2378011839",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AJOuztiA7MeH",
+    "rank": 1,
+    "sold": "7,911",
+    "isAI": false,
+    "score": 4,
+    "campaignId": "7584251740517304119",
+    "campaignName": "medicube",
+    "campaignIds": [
+      "7584251740517304119"
+    ]
+  },
+  {
+    "id": "1731786049143804139",
+    "name": "[medicube] Hyaluronic Acid Capsule Cream | Daily Facial Moi...",
+    "creator": "Unknown Shop",
+    "price": "$25.00",
+    "commission": "18%",
+    "vsText": "vs. open collab 15%",
+    "category": "Beauty & Personal Care",
+    "type": "campaign",
+    "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/3c05bc02d75c4c00ad458f6c7f0b71a5~tplv-fhlh96nyum-crop-webp:1080:1080.webp?dr=12190&amp;t=555f072d&amp;ps=933b5bde&amp;shp=8dbd94bf&amp;shcp=607f11de&amp;idc=useast5&amp;from=2378011839",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AJOuztiA7MeH",
+    "rank": 1,
+    "sold": "9,899",
+    "isAI": false,
+    "score": 4,
+    "campaignId": "7584251740517304119",
+    "campaignName": "medicube",
+    "campaignIds": [
+      "7584251740517304119"
+    ]
+  },
+  {
+    "id": "1731786162059317483",
+    "name": "[medicube] Hyaluronic Acid Moisturizing Jelly Cream | Daily M...",
+    "creator": "Unknown Shop",
+    "price": "$23.00",
+    "commission": "18%",
+    "vsText": "vs. open collab 15%",
+    "category": "Beauty & Personal Care",
+    "type": "campaign",
+    "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/588065488ced40be866bd67137c2a6fb~tplv-fhlh96nyum-crop-webp:3188:3188.webp?dr=12190&amp;t=555f072d&amp;ps=933b5bde&amp;shp=8dbd94bf&amp;shcp=607f11de&amp;idc=useast5&amp;from=2378011839",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AJOuztiA7MeH",
+    "rank": 1,
+    "sold": "5,550",
+    "isAI": false,
+    "score": 4,
+    "campaignId": "7584251740517304119",
+    "campaignName": "medicube",
+    "campaignIds": [
+      "7584251740517304119"
+    ]
+  },
+  {
+    "id": "1731893022493348075",
+    "name": "[NEW] [medicube] No Cast Just Glow Collagen Sunscreen | SP...",
+    "creator": "medicube US Store",
+    "price": "$23.00",
+    "commission": "18%",
+    "vsText": "vs. open collab 15%",
+    "category": "Beauty & Personal Care",
+    "type": "campaign",
+    "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/56fd4a864db24d529bde46a0cf973ed7~tplv-fhlh96nyum-crop-webp:2000:2000.webp?dr=12190&amp;t=555f072d&amp;ps=933b5bde&amp;shp=8dbd94bf&amp;shcp=607f11de&amp;idc=useast5&amp;from=2378011839",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AJOuztiA7MeH",
+    "rank": 1,
+    "sold": "84,532",
+    "isAI": false,
+    "score": 5,
+    "campaignId": "7584251740517304119",
+    "campaignName": "medicube",
+    "campaignIds": [
+      "7584251740517304119"
+    ]
+  },
+  {
+    "id": "1731893073105162475",
+    "name": "[NEW] [medicube] PDRN Pink Collagen Bubble Serum | Dual-...",
+    "creator": "medicube US Store",
+    "price": "$23.00",
+    "commission": "18%",
+    "vsText": "vs. open collab 15%",
+    "category": "Beauty & Personal Care",
+    "type": "campaign",
+    "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/a62e346f985d48c0b9fc903ae5adbcde~tplv-fhlh96nyum-crop-webp:3244:3244.webp?dr=12190&amp;t=555f072d&amp;ps=933b5bde&amp;shp=8dbd94bf&amp;shcp=607f11de&amp;idc=useast5&amp;from=2378011839",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AJOuztiA7MeH",
+    "rank": 1,
+    "sold": "7,261",
+    "isAI": false,
+    "score": 4,
+    "campaignId": "7584251740517304119",
+    "campaignName": "medicube",
+    "campaignIds": [
+      "7584251740517304119"
+    ]
+  },
+  {
+    "id": "1731893076820267243",
+    "name": "[NEW] [medicube] Pink & Gold PDRN Kojic Acid Jelly Mist Se...",
+    "creator": "medicube US Store",
+    "price": "$45.00",
+    "commission": "18%",
+    "vsText": "vs. open collab 15%",
+    "category": "Beauty & Personal Care",
+    "type": "campaign",
+    "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/a30db56e909a46ffb740d2922bf5c3c0~tplv-fhlh96nyum-crop-webp:1000:1000.webp?dr=12190&amp;t=555f072d&amp;ps=933b5bde&amp;shp=8dbd94bf&amp;shcp=607f11de&amp;idc=useast5&amp;from=2378011839",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AJOuztiA7MeH",
+    "rank": 1,
+    "sold": "9,901",
+    "isAI": false,
+    "score": 4,
+    "campaignId": "7584251740517304119",
+    "campaignName": "medicube",
+    "campaignIds": [
+      "7584251740517304119"
+    ]
+  },
+  {
+    "id": "1731893082802589931",
+    "name": "[NEW] [medicube] Kojic Acid Turmeric Vita Brightening Body ...",
+    "creator": "medicube US Store",
+    "price": "$23.00",
+    "commission": "18%",
+    "vsText": "vs. open collab 15%",
+    "category": "Beauty & Personal Care",
+    "type": "campaign",
+    "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/79bfd10458a64a8dbdd8b6281de1058c~tplv-fhlh96nyum-crop-webp:4582:4583.webp?dr=12190&amp;t=555f072d&amp;ps=933b5bde&amp;shp=8dbd94bf&amp;shcp=607f11de&amp;idc=useast5&amp;from=2378011839",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AJOuztiA7MeH",
+    "rank": 1,
+    "sold": "51,012",
+    "isAI": false,
+    "score": 5,
+    "campaignId": "7584251740517304119",
+    "campaignName": "medicube",
+    "campaignIds": [
+      "7584251740517304119"
+    ]
+  },
+  {
+    "id": "1732052189676081387",
+    "name": "[NEW] [medicube] Smooth & Clear Body Care Set | Hypochlo...",
+    "creator": "medicube US Store",
+    "price": "$31.00-$85.00",
+    "commission": "18%",
+    "vsText": "vs. open collab 15%",
+    "category": "Beauty & Personal Care",
+    "type": "campaign",
+    "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/29510943b3664843abfd17e5371edd44~tplv-fhlh96nyum-crop-webp:2000:2000.webp?dr=12190&amp;t=555f072d&amp;ps=933b5bde&amp;shp=8dbd94bf&amp;shcp=607f11de&amp;idc=useast5&amp;from=2378011839",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AJOuztiA7MeH",
+    "rank": 1,
+    "sold": "76,458",
+    "isAI": false,
+    "score": 5,
+    "campaignId": "7584251740517304119",
+    "campaignName": "medicube",
+    "campaignIds": [
+      "7584251740517304119"
+    ]
+  },
+  {
+    "id": "1732109677179474155",
+    "name": "[medicube] PDRN Collagen Dissolving Strips | Salmon DNA, Ul...",
+    "creator": "Unknown Shop",
+    "price": "$15.00-$51.00",
+    "commission": "18%",
+    "vsText": "vs. open collab 15%",
+    "category": "Beauty & Personal Care",
+    "type": "campaign",
+    "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/33a2b2c32f1648fd8b792b2b0c4eb359~tplv-fhlh96nyum-crop-webp:2000:2000.webp?dr=12190&amp;t=555f072d&amp;ps=933b5bde&amp;shp=8dbd94bf&amp;shcp=607f11de&amp;idc=useast5&amp;from=2378011839",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AJOuztiA7MeH",
+    "rank": 1,
+    "sold": "3,803",
+    "isAI": false,
+    "score": 4,
+    "campaignId": "7584251740517304119",
+    "campaignName": "medicube",
+    "campaignIds": [
+      "7584251740517304119"
+    ]
+  },
+  {
+    "id": "1732133829067772139",
+    "name": "[NEW] [medicube] Mix & Match Eye Serum Set | Brightening, ...",
+    "creator": "Unknown Shop",
+    "price": "$41.00-$49.00",
+    "commission": "18%",
+    "vsText": "vs. open collab 15%",
+    "category": "Beauty & Personal Care",
+    "type": "campaign",
+    "image": "https://p16-oec-general-useast8.ttcdn-us.com/tos-useast8-i-rt0ujvrtvp-tx2/98aa57a1895f4d6a94e4ae69e763c05c~tplv-fhlh96nyum-crop-webp:2000:2000.webp?dr=12190&amp;t=555f072d&amp;ps=933b5bde&amp;shp=8dbd94bf&amp;shcp=607f11de&amp;idc=useast5&amp;from=2378011839",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AJOuztiA7MeH",
+    "rank": 1,
+    "sold": "74,249",
+    "isAI": false,
+    "score": 5,
+    "campaignId": "7584251740517304119",
+    "campaignName": "medicube",
+    "campaignIds": [
+      "7584251740517304119"
     ]
   },
   {
@@ -108705,27 +113220,6 @@ window.CAMPAIGN_DATA_MONTHEND = [
     ]
   },
   {
-    "id": "1729478100393758840",
-    "name": "Steel Nails Nail Hardener 12ml with Hyaluronic Acid Calcium ...",
-    "creator": "Unknown Shop",
-    "price": "$13.98",
-    "commission": "13%",
-    "vsText": "vs. open collab 12%-15%",
-    "category": "Beauty & Personal Care",
-    "type": "campaign",
-    "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/c54c829a87c24ed787252a0c043a617f~tplv-fhlh96nyum-crop-webp:679:679.webp?dr=12190&amp;t=555f072d&amp;ps=933b5bde&amp;shp=8dbd94bf&amp;shcp=607f11de&amp;idc=useast5&amp;from=2378011839",
-    "link": "https://affiliate-us.tiktok.com/api/v1/share/AJWoUpCZiwDk",
-    "rank": 1,
-    "sold": "75,732",
-    "isAI": false,
-    "score": 4,
-    "campaignId": "TABOOST026",
-    "campaignName": "Beauty / Personal Care",
-    "campaignIds": [
-      "TABOOST026"
-    ]
-  },
-  {
     "id": "1729482490192630949",
     "name": "\u3010New Arrivals\u3011DREAME AirStyle Pro 7-in-1 Hair Styler with ...",
     "creator": "Unknown Shop",
@@ -108999,27 +113493,6 @@ window.CAMPAIGN_DATA_MONTHEND = [
     ]
   },
   {
-    "id": "1731114039936193022",
-    "name": "NEW Pick a Scent: Ultra-Concentrated Perfume Mist",
-    "creator": "Scentual Fragrances",
-    "price": "$17.41-$24.95",
-    "commission": "16%",
-    "vsText": "vs. open collab 15%-20%",
-    "category": "Beauty & Personal Care",
-    "type": "campaign",
-    "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/6f3c5db7898f4cb4a29555d797d0c62b~tplv-fhlh96nyum-crop-webp:2000:2000.webp?dr=12190&amp;t=555f072d&amp;ps=933b5bde&amp;shp=8dbd94bf&amp;shcp=607f11de&amp;idc=useast5&amp;from=2378011839",
-    "link": "https://affiliate-us.tiktok.com/api/v1/share/AJWoUpCZiwDk",
-    "rank": 1,
-    "sold": "69,611",
-    "isAI": false,
-    "score": 4,
-    "campaignId": "TABOOST026",
-    "campaignName": "Beauty / Personal Care",
-    "campaignIds": [
-      "TABOOST026"
-    ]
-  },
-  {
     "id": "1731124750552503067",
     "name": "Plume | Kisslily Brown Lash Clusters Invisible Band Natural Las...",
     "creator": "Unknown Shop",
@@ -109076,27 +113549,6 @@ window.CAMPAIGN_DATA_MONTHEND = [
     "sold": "8,301",
     "isAI": false,
     "score": 3,
-    "campaignId": "TABOOST026",
-    "campaignName": "Beauty / Personal Care",
-    "campaignIds": [
-      "TABOOST026"
-    ]
-  },
-  {
-    "id": "1731292043696378329",
-    "name": "Professional Body Sculpting & Lymphatic Drainage Massage ...",
-    "creator": "Unknown Shop",
-    "price": "$35.88",
-    "commission": "16%",
-    "vsText": "vs. open collab 15%-18%",
-    "category": "Other",
-    "type": "campaign",
-    "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/901e12b4a37343b58c122a5f2895b0e1~tplv-fhlh96nyum-crop-webp:1600:1600.webp?dr=12190&amp;t=555f072d&amp;ps=933b5bde&amp;shp=8dbd94bf&amp;shcp=607f11de&amp;idc=useast5&amp;from=2378011839",
-    "link": "https://affiliate-us.tiktok.com/api/v1/share/AJWoUpCZiwDk",
-    "rank": 1,
-    "sold": "71,427",
-    "isAI": false,
-    "score": 4,
     "campaignId": "TABOOST026",
     "campaignName": "Beauty / Personal Care",
     "campaignIds": [
@@ -111372,27 +115824,6 @@ window.CAMPAIGN_DATA_MONTHEND = [
     ]
   },
   {
-    "id": "1729498782831383032",
-    "name": "\u3010Back to School\u3011molilito Premium Silk Ranunculus & Peon...",
-    "creator": "Unknown Shop",
-    "price": "$29.99-$65.99",
-    "commission": "11%",
-    "vsText": "vs. open collab 10%",
-    "category": "Other",
-    "type": "campaign",
-    "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/93352bc80d3f4e5086608c04356ba920~tplv-fhlh96nyum-crop-webp:800:800.webp?dr=12190&amp;t=555f072d&amp;ps=933b5bde&amp;shp=8dbd94bf&amp;shcp=607f11de&amp;idc=useast5&amp;from=2378011839",
-    "link": "https://affiliate-us.tiktok.com/api/v1/share/AJWoYWaKJWkK",
-    "rank": 1,
-    "sold": "13,731",
-    "isAI": false,
-    "score": 4,
-    "campaignId": "TABOOST028",
-    "campaignName": "Home / Furniture",
-    "campaignIds": [
-      "TABOOST028"
-    ]
-  },
-  {
     "id": "1729502091934537285",
     "name": "UFORU 360\u00b0 rotating cosmetic organizer, large capacity trans...",
     "creator": "Unknown Shop",
@@ -111624,27 +116055,6 @@ window.CAMPAIGN_DATA_MONTHEND = [
     ]
   },
   {
-    "id": "1730911760401470021",
-    "name": "UFORU four-layer tall and narrow storage cabinet, made of pl...",
-    "creator": "UFORU NEST",
-    "price": "$14.99-$39.99",
-    "commission": "11%",
-    "vsText": "vs. open collab 10%-11%",
-    "category": "Home Supplies",
-    "type": "campaign",
-    "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/eef25a6333dd4c1bb36cb7f1b897c44a~tplv-fhlh96nyum-crop-webp:1254:1254.webp?dr=12190&amp;t=555f072d&amp;ps=933b5bde&amp;shp=8dbd94bf&amp;shcp=607f11de&amp;idc=useast5&amp;from=2378011839",
-    "link": "https://affiliate-us.tiktok.com/api/v1/share/AJWoYWaKJWkK",
-    "rank": 1,
-    "sold": "68,753",
-    "isAI": false,
-    "score": 4,
-    "campaignId": "TABOOST028",
-    "campaignName": "Home / Furniture",
-    "campaignIds": [
-      "TABOOST028"
-    ]
-  },
-  {
     "id": "1730964868983985036",
     "name": "Diivoo Brass WiFi Water Timer, 2.4GHz Only Smart Hose Spri...",
     "creator": "Unknown Shop",
@@ -111741,48 +116151,6 @@ window.CAMPAIGN_DATA_MONTHEND = [
     "link": "https://affiliate-us.tiktok.com/api/v1/share/AJWoYWaKJWkK",
     "rank": 1,
     "sold": "11,294",
-    "isAI": false,
-    "score": 4,
-    "campaignId": "TABOOST028",
-    "campaignName": "Home / Furniture",
-    "campaignIds": [
-      "TABOOST028"
-    ]
-  },
-  {
-    "id": "1731091847735513669",
-    "name": "UFORU insect-proof airtight Rice Dispenser with Measuring C...",
-    "creator": "Unknown Shop",
-    "price": "$15.66-$27.99",
-    "commission": "11%",
-    "vsText": "vs. open collab 10%-11%",
-    "category": "Home Supplies",
-    "type": "campaign",
-    "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/17ba8c5a86304f91ac8a2b3260812512~tplv-fhlh96nyum-crop-webp:1600:1600.webp?dr=12190&amp;t=555f072d&amp;ps=933b5bde&amp;shp=8dbd94bf&amp;shcp=607f11de&amp;idc=useast5&amp;from=2378011839",
-    "link": "https://affiliate-us.tiktok.com/api/v1/share/AJWoYWaKJWkK",
-    "rank": 1,
-    "sold": "53,401",
-    "isAI": false,
-    "score": 4,
-    "campaignId": "TABOOST028",
-    "campaignName": "Home / Furniture",
-    "campaignIds": [
-      "TABOOST028"
-    ]
-  },
-  {
-    "id": "1731093726010380869",
-    "name": "UFORU folding shoe rack, magnetic transparent door shoe c...",
-    "creator": "Unknown Shop",
-    "price": "$45.99-$58.99",
-    "commission": "11%",
-    "vsText": "vs. open collab 10%-11%",
-    "category": "Furniture",
-    "type": "campaign",
-    "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/3e34448d86c54247bf85a79199137a04~tplv-fhlh96nyum-crop-webp:1254:1254.webp?dr=12190&amp;t=555f072d&amp;ps=933b5bde&amp;shp=8dbd94bf&amp;shcp=607f11de&amp;idc=useast5&amp;from=2378011839",
-    "link": "https://affiliate-us.tiktok.com/api/v1/share/AJWoYWaKJWkK",
-    "rank": 1,
-    "sold": "21,779",
     "isAI": false,
     "score": 4,
     "campaignId": "TABOOST028",
@@ -112121,27 +116489,6 @@ window.CAMPAIGN_DATA_MONTHEND = [
     "sold": "35,959",
     "isAI": false,
     "score": 4,
-    "campaignId": "TABOOST028",
-    "campaignName": "Home / Furniture",
-    "campaignIds": [
-      "TABOOST028"
-    ]
-  },
-  {
-    "id": "1731334600618906154",
-    "name": "Lifewit Portable Shampoo Basin & Bowl for Elderly, Kids & Pr...",
-    "creator": "Unknown Shop",
-    "price": "$32.99-$999.00",
-    "commission": "8%",
-    "vsText": "vs. open collab 7%",
-    "category": "Beauty & Personal Care",
-    "type": "campaign",
-    "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/ddb830b44b8e47acb749880ea4ec1537~tplv-fhlh96nyum-crop-webp:1657:1657.webp?dr=12190&amp;t=555f072d&amp;ps=933b5bde&amp;shp=8dbd94bf&amp;shcp=607f11de&amp;idc=useast5&amp;from=2378011839",
-    "link": "https://affiliate-us.tiktok.com/api/v1/share/AJWoYWaKJWkK",
-    "rank": 1,
-    "sold": "8,939",
-    "isAI": false,
-    "score": 3,
     "campaignId": "TABOOST028",
     "campaignName": "Home / Furniture",
     "campaignIds": [
@@ -112947,7 +117294,7 @@ window.CAMPAIGN_DATA_MONTHEND = [
     ]
   },
   {
-    "id": "1732321324337959493",
+    "id": "1732321525474628165",
     "name": "UFORU Laundry Basket with Wheels, Ventilated& Odor-Resis...",
     "creator": "Unknown Shop",
     "price": "$31.99-$59.99",
@@ -112955,33 +117302,12 @@ window.CAMPAIGN_DATA_MONTHEND = [
     "vsText": "vs. open collab 10%-11%",
     "category": "Home Supplies",
     "type": "campaign",
-    "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/ed0807a4c0a44b34b32d6b9a0c1840ee~tplv-fhlh96nyum-crop-webp:1600:1600.webp?dr=12190&amp;t=555f072d&amp;ps=933b5bde&amp;shp=8dbd94bf&amp;shcp=607f11de&amp;idc=useast5&amp;from=2378011839",
+    "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/b5e6c80d6fbb4ee58778f337f983385f~tplv-fhlh96nyum-crop-webp:1600:1600.webp?dr=12190&amp;t=555f072d&amp;ps=933b5bde&amp;shp=8dbd94bf&amp;shcp=607f11de&amp;idc=useast5&amp;from=2378011839",
     "link": "https://affiliate-us.tiktok.com/api/v1/share/AJWoYWaKJWkK",
     "rank": 1,
-    "sold": "8,762",
+    "sold": "1,478",
     "isAI": false,
     "score": 3,
-    "campaignId": "TABOOST028",
-    "campaignName": "Home / Furniture",
-    "campaignIds": [
-      "TABOOST028"
-    ]
-  },
-  {
-    "id": "1732356672501813829",
-    "name": "UFORU Upgraded Foldable Microwave Splatter Cover with Du...",
-    "creator": "Unknown Shop",
-    "price": "$13.99-$16.99",
-    "commission": "11%",
-    "vsText": "vs. open collab 10%-11%",
-    "category": "Kitchenware",
-    "type": "campaign",
-    "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/f61ef2a0487c46d98b9f7549df6f8980~tplv-fhlh96nyum-crop-webp:1600:1600.webp?dr=12190&amp;t=555f072d&amp;ps=933b5bde&amp;shp=8dbd94bf&amp;shcp=607f11de&amp;idc=useast5&amp;from=2378011839",
-    "link": "https://affiliate-us.tiktok.com/api/v1/share/AJWoYWaKJWkK",
-    "rank": 1,
-    "sold": "20,746",
-    "isAI": false,
-    "score": 4,
     "campaignId": "TABOOST028",
     "campaignName": "Home / Furniture",
     "campaignIds": [
@@ -113136,6 +117462,48 @@ window.CAMPAIGN_DATA_MONTHEND = [
     ]
   },
   {
+    "id": "1729439055643579230",
+    "name": "\u3010Summer Survivals\u3011Joytutus Universal Anti-Glare Polarized...",
+    "creator": "JOYTUTUS",
+    "price": "$13.99-$30.99",
+    "commission": "11%",
+    "vsText": "vs. open collab 10%",
+    "category": "Automotive & Motorcycle",
+    "type": "campaign",
+    "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/7f18f494207543f59270f80d02d5be35~tplv-fhlh96nyum-crop-webp:800:800.webp?dr=12190&amp;t=555f072d&amp;ps=933b5bde&amp;shp=8dbd94bf&amp;shcp=607f11de&amp;idc=useast5&amp;from=2378011839",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AJWoZ6fuIk28",
+    "rank": 1,
+    "sold": "68,658",
+    "isAI": false,
+    "score": 4,
+    "campaignId": "TABOOST029",
+    "campaignName": "Tech / Tools",
+    "campaignIds": [
+      "TABOOST029"
+    ]
+  },
+  {
+    "id": "1729449398014350174",
+    "name": "JOYTUTUS Multifunctional Car LED Sun Visor Vanity Mirror, V...",
+    "creator": "Unknown Shop",
+    "price": "$19.99",
+    "commission": "11%",
+    "vsText": "vs. open collab 10%",
+    "category": "Automotive & Motorcycle",
+    "type": "campaign",
+    "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/8ec0284d90d94d308b71af5c6afdd005~tplv-fhlh96nyum-crop-webp:800:800.webp?dr=12190&amp;t=555f072d&amp;ps=933b5bde&amp;shp=8dbd94bf&amp;shcp=607f11de&amp;idc=useast5&amp;from=2378011839",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AJWoZ6fuIk28",
+    "rank": 1,
+    "sold": "60,712",
+    "isAI": false,
+    "score": 4,
+    "campaignId": "TABOOST029",
+    "campaignName": "Tech / Tools",
+    "campaignIds": [
+      "TABOOST029"
+    ]
+  },
+  {
     "id": "1729479347343496958",
     "name": "\u3010SummerSurvivals\u3011Joytutus Car Truck Inverter 12V-24V to ...",
     "creator": "Unknown Shop",
@@ -113169,6 +117537,27 @@ window.CAMPAIGN_DATA_MONTHEND = [
     "link": "https://affiliate-us.tiktok.com/api/v1/share/AJWoZ6fuIk28",
     "rank": 1,
     "sold": "44,273",
+    "isAI": false,
+    "score": 4,
+    "campaignId": "TABOOST029",
+    "campaignName": "Tech / Tools",
+    "campaignIds": [
+      "TABOOST029"
+    ]
+  },
+  {
+    "id": "1729485230716654430",
+    "name": "11.81in Universal Panoramic Convex Extended Re...",
+    "creator": "JOYTUTUS",
+    "price": "$12.73-$15.28",
+    "commission": "11%",
+    "vsText": "vs. open collab 10%",
+    "category": "Automotive & Motorcycle",
+    "type": "campaign",
+    "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/47a28981ea704a4ead9d067dd900f943~tplv-fhlh96nyum-crop-webp:800:800.webp?dr=12190&amp;t=555f072d&amp;ps=933b5bde&amp;shp=8dbd94bf&amp;shcp=607f11de&amp;idc=useast5&amp;from=2378011839",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AJWoZ6fuIk28",
+    "rank": 1,
+    "sold": "124,039",
     "isAI": false,
     "score": 4,
     "campaignId": "TABOOST029",
@@ -113400,6 +117789,27 @@ window.CAMPAIGN_DATA_MONTHEND = [
     "link": "https://affiliate-us.tiktok.com/api/v1/share/AJWoZ6fuIk28",
     "rank": 1,
     "sold": "14,605",
+    "isAI": false,
+    "score": 4,
+    "campaignId": "TABOOST029",
+    "campaignName": "Tech / Tools",
+    "campaignIds": [
+      "TABOOST029"
+    ]
+  },
+  {
+    "id": "1730848184358835038",
+    "name": "JOYTUTUS Summervibes Steering Wheel Lock with 3 Keys - ...",
+    "creator": "Unknown Shop",
+    "price": "$18.99",
+    "commission": "11%",
+    "vsText": "vs. open collab 10%",
+    "category": "Automotive & Motorcycle",
+    "type": "campaign",
+    "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/6bff1bffd7b5400992332719dd15f239~tplv-fhlh96nyum-crop-webp:800:800.webp?dr=12190&amp;t=555f072d&amp;ps=933b5bde&amp;shp=8dbd94bf&amp;shcp=607f11de&amp;idc=useast5&amp;from=2378011839",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AJWoZ6fuIk28",
+    "rank": 1,
+    "sold": "17,795",
     "isAI": false,
     "score": 4,
     "campaignId": "TABOOST029",
@@ -113829,6 +118239,27 @@ window.CAMPAIGN_DATA_MONTHEND = [
     ]
   },
   {
+    "id": "1731635972063400798",
+    "name": "\u3010Summer Survivals\u3011Joytutus 15W Super Fast Wireless Char...",
+    "creator": "Unknown Shop",
+    "price": "$15.99",
+    "commission": "11%",
+    "vsText": "vs. open collab 10%",
+    "category": "Phones & Electronics",
+    "type": "campaign",
+    "image": "https://p19-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/c21fc31c2a1b41a182fe5a30915838db~tplv-fhlh96nyum-crop-webp:800:800.webp?dr=12190&amp;t=555f072d&amp;ps=933b5bde&amp;shp=8dbd94bf&amp;shcp=607f11de&amp;idc=useast5&amp;from=2378011839",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AJWoZ6fuIk28",
+    "rank": 1,
+    "sold": "11,175",
+    "isAI": false,
+    "score": 4,
+    "campaignId": "TABOOST029",
+    "campaignName": "Tech / Tools",
+    "campaignIds": [
+      "TABOOST029"
+    ]
+  },
+  {
     "id": "1731656660507923347",
     "name": "4 USB-C & 4 USB-A Fast Charging USB Hub PortableSmart 8...",
     "creator": "Unknown Shop",
@@ -113906,6 +118337,27 @@ window.CAMPAIGN_DATA_MONTHEND = [
     "sold": "15",
     "isAI": false,
     "score": 2,
+    "campaignId": "TABOOST029",
+    "campaignName": "Tech / Tools",
+    "campaignIds": [
+      "TABOOST029"
+    ]
+  },
+  {
+    "id": "1731761618854974302",
+    "name": "JOYTUTUS 2-Pack Magnetic Car Sun Visor Photo Clips Clear...",
+    "creator": "Unknown Shop",
+    "price": "$8.99-$17.99",
+    "commission": "11%",
+    "vsText": "vs. open collab 10%",
+    "category": "Automotive & Motorcycle",
+    "type": "campaign",
+    "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/923e0308a5d449e1bb7e1fa04fc4204b~tplv-fhlh96nyum-crop-webp:800:792.webp?dr=12190&amp;t=555f072d&amp;ps=933b5bde&amp;shp=8dbd94bf&amp;shcp=607f11de&amp;idc=useast5&amp;from=2378011839",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AJWoZ6fuIk28",
+    "rank": 1,
+    "sold": "26,951",
+    "isAI": false,
+    "score": 4,
     "campaignId": "TABOOST029",
     "campaignName": "Tech / Tools",
     "campaignIds": [
@@ -116013,27 +120465,6 @@ window.CAMPAIGN_DATA_MONTHEND = [
     ]
   },
   {
-    "id": "1732071803240878381",
-    "name": "Gynable Myo & D-Chiro Inositol Supplement 40:1 Natural Diet...",
-    "creator": "Unknown Shop",
-    "price": "$24.99-$126.50",
-    "commission": "16%",
-    "vsText": "vs. open collab 15%",
-    "category": "Health",
-    "type": "campaign",
-    "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/8fdb78c7220c43afbf5e5e26c863a6c7~tplv-fhlh96nyum-crop-webp:1500:1500.webp?dr=12190&amp;t=555f072d&amp;ps=933b5bde&amp;shp=8dbd94bf&amp;shcp=607f11de&amp;idc=useast5&amp;from=2378011839",
-    "link": "https://affiliate-us.tiktok.com/api/v1/share/AJWoaZSxbhVN",
-    "rank": 1,
-    "sold": "12,268",
-    "isAI": false,
-    "score": 4,
-    "campaignId": "TABOOST031",
-    "campaignName": "Health / Food & Bev",
-    "campaignIds": [
-      "TABOOST031"
-    ]
-  },
-  {
     "id": "1732123477195658135",
     "name": "Magnesium Complex 10 Essential Magnesium Supplement 12...",
     "creator": "Unknown Shop",
@@ -116340,27 +120771,6 @@ window.CAMPAIGN_DATA_MONTHEND = [
     "link": "https://affiliate-us.tiktok.com/api/v1/share/AJWoXmGK1mhm",
     "rank": 1,
     "sold": "6,786",
-    "isAI": false,
-    "score": 3,
-    "campaignId": "TABOOST032",
-    "campaignName": "Sports / Pets",
-    "campaignIds": [
-      "TABOOST032"
-    ]
-  },
-  {
-    "id": "1731764942359532080",
-    "name": "SkyBound 600 LBS Tested Foldable Mini Trampoline, 40'' Fitn...",
-    "creator": "Unknown Shop",
-    "price": "$69.99-$86.99",
-    "commission": "7%",
-    "vsText": "vs. open collab 6%",
-    "category": "Womenswear & Underwear",
-    "type": "campaign",
-    "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/9926cc82de3f4fc0b8a43c1bf8bf2327~tplv-fhlh96nyum-crop-webp:1000:1000.webp?dr=12190&amp;t=555f072d&amp;ps=933b5bde&amp;shp=8dbd94bf&amp;shcp=607f11de&amp;idc=useast5&amp;from=2378011839",
-    "link": "https://affiliate-us.tiktok.com/api/v1/share/AJWoXmGK1mhm",
-    "rank": 1,
-    "sold": "7,726",
     "isAI": false,
     "score": 3,
     "campaignId": "TABOOST032",
@@ -116685,27 +121095,6 @@ window.CAMPAIGN_DATA_MONTHEND = [
     ]
   },
   {
-    "id": "1731362299346325726",
-    "name": "hahaland Surprise Barn with Stuffed Farm Animals with Real ...",
-    "creator": "Unknown Shop",
-    "price": "$29.99",
-    "commission": "10%",
-    "vsText": "vs. open collab 9%",
-    "category": "Toys & Hobbies",
-    "type": "campaign",
-    "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/74bdda11b503464e92c760243fb2bc9e~tplv-fhlh96nyum-crop-webp:1601:1601.webp?dr=12190&amp;t=555f072d&amp;ps=933b5bde&amp;shp=8dbd94bf&amp;shcp=607f11de&amp;idc=useast5&amp;from=2378011839",
-    "link": "https://affiliate-us.tiktok.com/api/v1/share/AJWoe67O5s19",
-    "rank": 1,
-    "sold": "14,986",
-    "isAI": false,
-    "score": 4,
-    "campaignId": "TABOOST033",
-    "campaignName": "Toys / Books",
-    "campaignIds": [
-      "TABOOST033"
-    ]
-  },
-  {
     "id": "1731591215730102310",
     "name": "The Dry Mix Pantry",
     "creator": "Unknown Shop",
@@ -116741,27 +121130,6 @@ window.CAMPAIGN_DATA_MONTHEND = [
     "sold": "20",
     "isAI": false,
     "score": 2,
-    "campaignId": "TABOOST033",
-    "campaignName": "Toys / Books",
-    "campaignIds": [
-      "TABOOST033"
-    ]
-  },
-  {
-    "id": "1731937908436078949",
-    "name": "Scrambled Dice Word Game for 1-5 Players Brain Exercise Part...",
-    "creator": "Unknown Shop",
-    "price": "$23.99",
-    "commission": "16%",
-    "vsText": "vs. open collab 15%",
-    "category": "Sports & Outdoor",
-    "type": "campaign",
-    "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/3e9fae8557d248c1a82115b7a1ce7753~tplv-fhlh96nyum-crop-webp:1080:1080.webp?dr=12190&amp;t=555f072d&amp;ps=933b5bde&amp;shp=8dbd94bf&amp;shcp=607f11de&amp;idc=useast5&amp;from=2378011839",
-    "link": "https://affiliate-us.tiktok.com/api/v1/share/AJWoe67O5s19",
-    "rank": 1,
-    "sold": "5,927",
-    "isAI": false,
-    "score": 3,
     "campaignId": "TABOOST033",
     "campaignName": "Toys / Books",
     "campaignIds": [
@@ -122885,7 +127253,7 @@ window.CAMPAIGN_DATA_MONTHEND = [
     "creator": "Unknown Shop",
     "price": "$15.28",
     "commission": "11%",
-    "vsText": "vs. open collab 8%",
+    "vsText": "",
     "category": "Womenswear & Underwear",
     "type": "campaign",
     "image": "https://p19-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/f315f3f4073a44738c089a5b3d175b3c~tplv-fhlh96nyum-crop-webp:1350:1800.webp?dr=12190&amp;t=555f072d&amp;ps=933b5bde&amp;shp=8dbd94bf&amp;shcp=607f11de&amp;idc=useast5&amp;from=2378011839",
@@ -122906,7 +127274,7 @@ window.CAMPAIGN_DATA_MONTHEND = [
     "creator": "Unknown Shop",
     "price": "$7.55",
     "commission": "11%",
-    "vsText": "vs. open collab 8%",
+    "vsText": "",
     "category": "Womenswear & Underwear",
     "type": "campaign",
     "image": "https://p16-oec-general.ttcdn-us.com/tos-maliva-i-o3syd03w52-us/72817e44cd0d4c68a96f65fdd4d1cc18~tplv-fhlh96nyum-crop-webp:1350:1800.webp?dr=12190&amp;t=555f072d&amp;ps=933b5bde&amp;shp=8dbd94bf&amp;shcp=607f11de&amp;idc=useast5&amp;from=2378011839",
@@ -122927,7 +127295,7 @@ window.CAMPAIGN_DATA_MONTHEND = [
     "creator": "Unknown Shop",
     "price": "$8.37-$8.51",
     "commission": "11%",
-    "vsText": "vs. open collab 8%",
+    "vsText": "",
     "category": "Womenswear & Underwear",
     "type": "campaign",
     "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/7dd1497115e04774a45618c73a2c73b2~tplv-fhlh96nyum-crop-webp:1350:1800.webp?dr=12190&amp;t=555f072d&amp;ps=933b5bde&amp;shp=8dbd94bf&amp;shcp=607f11de&amp;idc=useast5&amp;from=2378011839",
@@ -122948,7 +127316,7 @@ window.CAMPAIGN_DATA_MONTHEND = [
     "creator": "Unknown Shop",
     "price": "$9.02",
     "commission": "11%",
-    "vsText": "vs. open collab 8%",
+    "vsText": "",
     "category": "Womenswear & Underwear",
     "type": "campaign",
     "image": "https://p19-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/604b6d9b60e3486db4486fdbc30d59fe~tplv-fhlh96nyum-crop-webp:1350:1800.webp?dr=12190&amp;t=555f072d&amp;ps=933b5bde&amp;shp=8dbd94bf&amp;shcp=607f11de&amp;idc=useast5&amp;from=2378011839",
@@ -122969,7 +127337,7 @@ window.CAMPAIGN_DATA_MONTHEND = [
     "creator": "Unknown Shop",
     "price": "$7.64",
     "commission": "11%",
-    "vsText": "vs. open collab 8%",
+    "vsText": "",
     "category": "Womenswear & Underwear",
     "type": "campaign",
     "image": "https://p16-oec-general.ttcdn-us.com/tos-maliva-i-o3syd03w52-us/d9e069f2e9ed4b2f8ee38a9bad1b8b6b~tplv-fhlh96nyum-crop-webp:1350:1800.webp?dr=12190&amp;t=555f072d&amp;ps=933b5bde&amp;shp=8dbd94bf&amp;shcp=607f11de&amp;idc=useast5&amp;from=2378011839",
@@ -122990,7 +127358,7 @@ window.CAMPAIGN_DATA_MONTHEND = [
     "creator": "Unknown Shop",
     "price": "$15.50-$22.60",
     "commission": "11%",
-    "vsText": "vs. open collab 8%",
+    "vsText": "",
     "category": "Womenswear & Underwear",
     "type": "campaign",
     "image": "https://p16-oec-general.ttcdn-us.com/tos-alisg-i-aphluv4xwc-sg/a562a248d63844d488c0582f48d72465~tplv-fhlh96nyum-crop-webp:1350:1800.webp?dr=12190&amp;t=555f072d&amp;ps=933b5bde&amp;shp=8dbd94bf&amp;shcp=607f11de&amp;idc=useast5&amp;from=2378011839",
@@ -123011,7 +127379,7 @@ window.CAMPAIGN_DATA_MONTHEND = [
     "creator": "Unknown Shop",
     "price": "$15.74",
     "commission": "11%",
-    "vsText": "vs. open collab 8%",
+    "vsText": "",
     "category": "Womenswear & Underwear",
     "type": "campaign",
     "image": "https://p19-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/6fb4c874e1914176ab5199b025bc0b84~tplv-fhlh96nyum-crop-webp:1350:1800.webp?dr=12190&amp;t=555f072d&amp;ps=933b5bde&amp;shp=8dbd94bf&amp;shcp=607f11de&amp;idc=useast5&amp;from=2378011839",
@@ -123032,7 +127400,7 @@ window.CAMPAIGN_DATA_MONTHEND = [
     "creator": "Unknown Shop",
     "price": "$9.21-$10.94",
     "commission": "11%",
-    "vsText": "vs. open collab 8%",
+    "vsText": "",
     "category": "Womenswear & Underwear",
     "type": "campaign",
     "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/fc05948a600b46f1980e1cff73ee5f39~tplv-fhlh96nyum-crop-webp:1350:1800.webp?dr=12190&amp;t=555f072d&amp;ps=933b5bde&amp;shp=8dbd94bf&amp;shcp=607f11de&amp;idc=useast5&amp;from=2378011839",
@@ -123053,7 +127421,7 @@ window.CAMPAIGN_DATA_MONTHEND = [
     "creator": "Unknown Shop",
     "price": "$22.89",
     "commission": "11%",
-    "vsText": "vs. open collab 8%",
+    "vsText": "",
     "category": "Womenswear & Underwear",
     "type": "campaign",
     "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/4b5e56fef292416f9fc4dfccb54ba9d1~tplv-fhlh96nyum-crop-webp:1350:1800.webp?dr=12190&amp;t=555f072d&amp;ps=933b5bde&amp;shp=8dbd94bf&amp;shcp=607f11de&amp;idc=useast5&amp;from=2378011839",
@@ -123074,7 +127442,7 @@ window.CAMPAIGN_DATA_MONTHEND = [
     "creator": "Unknown Shop",
     "price": "$8.91",
     "commission": "11%",
-    "vsText": "vs. open collab 8%",
+    "vsText": "",
     "category": "Womenswear & Underwear",
     "type": "campaign",
     "image": "https://p16-oec-general.ttcdn-us.com/tos-maliva-i-o3syd03w52-us/7a2634a995774c43979e4a6cce34e5bf~tplv-fhlh96nyum-crop-webp:1350:1800.webp?dr=12190&amp;t=555f072d&amp;ps=933b5bde&amp;shp=8dbd94bf&amp;shcp=607f11de&amp;idc=useast5&amp;from=2378011839",
@@ -123095,7 +127463,7 @@ window.CAMPAIGN_DATA_MONTHEND = [
     "creator": "Unknown Shop",
     "price": "$12.34",
     "commission": "11%",
-    "vsText": "vs. open collab 8%",
+    "vsText": "",
     "category": "Womenswear & Underwear",
     "type": "campaign",
     "image": "https://p19-oec-general.ttcdn-us.com/tos-maliva-i-o3syd03w52-us/538335fd41264aeabc39769a11a4d17b~tplv-fhlh96nyum-crop-webp:1350:1800.webp?dr=12190&amp;t=555f072d&amp;ps=933b5bde&amp;shp=8dbd94bf&amp;shcp=607f11de&amp;idc=useast5&amp;from=2378011839",
@@ -123116,7 +127484,7 @@ window.CAMPAIGN_DATA_MONTHEND = [
     "creator": "Unknown Shop",
     "price": "$20.69",
     "commission": "11%",
-    "vsText": "vs. open collab 8%",
+    "vsText": "",
     "category": "Womenswear & Underwear",
     "type": "campaign",
     "image": "https://p16-oec-general.ttcdn-us.com/tos-maliva-i-o3syd03w52-us/daffe2d7d38a4a2fb582b278659edf82~tplv-fhlh96nyum-crop-webp:1350:1800.webp?dr=12190&amp;t=555f072d&amp;ps=933b5bde&amp;shp=8dbd94bf&amp;shcp=607f11de&amp;idc=useast5&amp;from=2378011839",
@@ -123137,7 +127505,7 @@ window.CAMPAIGN_DATA_MONTHEND = [
     "creator": "Unknown Shop",
     "price": "$45.28-$45.93",
     "commission": "11%",
-    "vsText": "vs. open collab 8%",
+    "vsText": "",
     "category": "Womenswear & Underwear",
     "type": "campaign",
     "image": "https://p16-oec-general.ttcdn-us.com/tos-maliva-i-o3syd03w52-us/4c0b3e1ca3494a8799928ee53aa976d9~tplv-fhlh96nyum-crop-webp:1350:1800.webp?dr=12190&amp;t=555f072d&amp;ps=933b5bde&amp;shp=8dbd94bf&amp;shcp=607f11de&amp;idc=useast5&amp;from=2378011839",
@@ -123158,7 +127526,7 @@ window.CAMPAIGN_DATA_MONTHEND = [
     "creator": "Unknown Shop",
     "price": "$5.80",
     "commission": "11%",
-    "vsText": "vs. open collab 8%",
+    "vsText": "",
     "category": "Womenswear & Underwear",
     "type": "campaign",
     "image": "https://p16-oec-general.ttcdn-us.com/tos-maliva-i-o3syd03w52-us/40b0923ab13e4efebb68298e2644217f~tplv-fhlh96nyum-crop-webp:1350:1800.webp?dr=12190&amp;t=555f072d&amp;ps=933b5bde&amp;shp=8dbd94bf&amp;shcp=607f11de&amp;idc=useast5&amp;from=2378011839",
@@ -123179,7 +127547,7 @@ window.CAMPAIGN_DATA_MONTHEND = [
     "creator": "Unknown Shop",
     "price": "$11.46",
     "commission": "11%",
-    "vsText": "vs. open collab 8%",
+    "vsText": "",
     "category": "Womenswear & Underwear",
     "type": "campaign",
     "image": "https://p16-oec-general.ttcdn-us.com/tos-maliva-i-o3syd03w52-us/b2cd34ce1806424484997e452910f76e~tplv-fhlh96nyum-crop-webp:1350:1800.webp?dr=12190&amp;t=555f072d&amp;ps=933b5bde&amp;shp=8dbd94bf&amp;shcp=607f11de&amp;idc=useast5&amp;from=2378011839",
@@ -123200,7 +127568,7 @@ window.CAMPAIGN_DATA_MONTHEND = [
     "creator": "Unknown Shop",
     "price": "$9.34",
     "commission": "11%",
-    "vsText": "vs. open collab 8%",
+    "vsText": "",
     "category": "Sports & Outdoor",
     "type": "campaign",
     "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/a819d314036a4541a132d90bc20d710b~tplv-fhlh96nyum-crop-webp:1350:1800.webp?dr=12190&amp;t=555f072d&amp;ps=933b5bde&amp;shp=8dbd94bf&amp;shcp=607f11de&amp;idc=useast5&amp;from=2378011839",
@@ -123221,7 +127589,7 @@ window.CAMPAIGN_DATA_MONTHEND = [
     "creator": "Unknown Shop",
     "price": "$18.14",
     "commission": "11%",
-    "vsText": "vs. open collab 8%",
+    "vsText": "",
     "category": "Womenswear & Underwear",
     "type": "campaign",
     "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/5bf0be01c2df48a6950b6dfb421cfb9f~tplv-fhlh96nyum-crop-webp:1350:1800.webp?dr=12190&amp;t=555f072d&amp;ps=933b5bde&amp;shp=8dbd94bf&amp;shcp=607f11de&amp;idc=useast5&amp;from=2378011839",
@@ -123242,7 +127610,7 @@ window.CAMPAIGN_DATA_MONTHEND = [
     "creator": "Unknown Shop",
     "price": "$9.25",
     "commission": "11%",
-    "vsText": "vs. open collab 8%",
+    "vsText": "",
     "category": "Womenswear & Underwear",
     "type": "campaign",
     "image": "https://p19-oec-general.ttcdn-us.com/tos-maliva-i-o3syd03w52-us/2ea6091932ed408aadf18cab576a3a49~tplv-fhlh96nyum-crop-webp:1350:1800.webp?dr=12190&amp;t=555f072d&amp;ps=933b5bde&amp;shp=8dbd94bf&amp;shcp=607f11de&amp;idc=useast5&amp;from=2378011839",
@@ -123263,7 +127631,7 @@ window.CAMPAIGN_DATA_MONTHEND = [
     "creator": "Unknown Shop",
     "price": "$6.00-$7.97",
     "commission": "11%",
-    "vsText": "vs. open collab 8%",
+    "vsText": "",
     "category": "Womenswear & Underwear",
     "type": "campaign",
     "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/e223be62cae04110a712f981e767e1e7~tplv-fhlh96nyum-crop-webp:1350:1800.webp?dr=12190&amp;t=555f072d&amp;ps=933b5bde&amp;shp=8dbd94bf&amp;shcp=607f11de&amp;idc=useast5&amp;from=2378011839",
@@ -123284,7 +127652,7 @@ window.CAMPAIGN_DATA_MONTHEND = [
     "creator": "Unknown Shop",
     "price": "$17.97",
     "commission": "11%",
-    "vsText": "vs. open collab 8%",
+    "vsText": "",
     "category": "Womenswear & Underwear",
     "type": "campaign",
     "image": "https://p16-oec-general.ttcdn-us.com/tos-maliva-i-o3syd03w52-us/30d0314e043c4f96b5fd992c7ba670f7~tplv-fhlh96nyum-crop-webp:1350:1800.webp?dr=12190&amp;t=555f072d&amp;ps=933b5bde&amp;shp=8dbd94bf&amp;shcp=607f11de&amp;idc=useast5&amp;from=2378011839",
@@ -123305,7 +127673,7 @@ window.CAMPAIGN_DATA_MONTHEND = [
     "creator": "Unknown Shop",
     "price": "$10.95",
     "commission": "11%",
-    "vsText": "vs. open collab 8%",
+    "vsText": "",
     "category": "Womenswear & Underwear",
     "type": "campaign",
     "image": "https://p16-oec-general.ttcdn-us.com/tos-maliva-i-o3syd03w52-us/843f4ffa0a66481eaf354e449507379c~tplv-fhlh96nyum-crop-webp:1350:1800.webp?dr=12190&amp;t=555f072d&amp;ps=933b5bde&amp;shp=8dbd94bf&amp;shcp=607f11de&amp;idc=useast5&amp;from=2378011839",
@@ -123326,7 +127694,7 @@ window.CAMPAIGN_DATA_MONTHEND = [
     "creator": "Unknown Shop",
     "price": "$16.51-$17.89",
     "commission": "11%",
-    "vsText": "vs. open collab 8%",
+    "vsText": "",
     "category": "Womenswear & Underwear",
     "type": "campaign",
     "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/d2fbb8fa22ae4c2fa758b3e66a71efd7~tplv-fhlh96nyum-crop-webp:1350:1800.webp?dr=12190&amp;t=555f072d&amp;ps=933b5bde&amp;shp=8dbd94bf&amp;shcp=607f11de&amp;idc=useast5&amp;from=2378011839",
@@ -123347,7 +127715,7 @@ window.CAMPAIGN_DATA_MONTHEND = [
     "creator": "Unknown Shop",
     "price": "$10.97",
     "commission": "11%",
-    "vsText": "vs. open collab 8%",
+    "vsText": "",
     "category": "Womenswear & Underwear",
     "type": "campaign",
     "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/cd8385bbf56d4ed581fb058de450a79b~tplv-fhlh96nyum-crop-webp:1350:1800.webp?dr=12190&amp;t=555f072d&amp;ps=933b5bde&amp;shp=8dbd94bf&amp;shcp=607f11de&amp;idc=useast5&amp;from=2378011839",
@@ -123368,7 +127736,7 @@ window.CAMPAIGN_DATA_MONTHEND = [
     "creator": "Unknown Shop",
     "price": "$4.83-$16.03",
     "commission": "11%",
-    "vsText": "vs. open collab 8%",
+    "vsText": "",
     "category": "Womenswear & Underwear",
     "type": "campaign",
     "image": "https://p16-oec-general.ttcdn-us.com/tos-maliva-i-o3syd03w52-us/89559d4ca1814d2f85ff4c9616ee9155~tplv-fhlh96nyum-crop-webp:1350:1800.webp?dr=12190&amp;t=555f072d&amp;ps=933b5bde&amp;shp=8dbd94bf&amp;shcp=607f11de&amp;idc=useast5&amp;from=2378011839",
@@ -123389,7 +127757,7 @@ window.CAMPAIGN_DATA_MONTHEND = [
     "creator": "Unknown Shop",
     "price": "$18.33",
     "commission": "11%",
-    "vsText": "vs. open collab 8%",
+    "vsText": "",
     "category": "Womenswear & Underwear",
     "type": "campaign",
     "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/b9cffc840ab84565b23f62877d940013~tplv-fhlh96nyum-crop-webp:1350:1800.webp?dr=12190&amp;t=555f072d&amp;ps=933b5bde&amp;shp=8dbd94bf&amp;shcp=607f11de&amp;idc=useast5&amp;from=2378011839",
@@ -125274,6 +129642,4038 @@ window.CAMPAIGN_DATA_MONTHEND = [
     ]
   },
   {
+    "id": "1729401438540697648",
+    "name": "Brow Wiz - Portable Blendable Angle Tip Eyebrow Pencil, Bro...",
+    "creator": "Unknown Shop",
+    "price": "$26.00",
+    "commission": "16%",
+    "vsText": "",
+    "category": "Beauty & Personal Care",
+    "type": "campaign",
+    "image": "",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AJmvZG265S4S",
+    "rank": 1,
+    "sold": "5,489",
+    "isAI": false,
+    "score": 3,
+    "campaignId": "7691470121210677006",
+    "campaignName": "Anastasia Beverly Hills",
+    "campaignIds": [
+      "7691470121210677006"
+    ]
+  },
+  {
+    "id": "1729430884357345328",
+    "name": "Lip Velvet - Smoothing Lip Mousse for True-Matte Comf...",
+    "creator": "Unknown Shop",
+    "price": "$28.00",
+    "commission": "16%",
+    "vsText": "",
+    "category": "Beauty & Personal Care",
+    "type": "campaign",
+    "image": "",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AJmvZG265S4S",
+    "rank": 1,
+    "sold": "80,225",
+    "isAI": false,
+    "score": 4,
+    "campaignId": "7691470121210677006",
+    "campaignName": "Anastasia Beverly Hills",
+    "campaignIds": [
+      "7691470121210677006"
+    ]
+  },
+  {
+    "id": "1729430884378578992",
+    "name": "Brow Freeze Gel For Precisely Sculpted Brows",
+    "creator": "Unknown Shop",
+    "price": "$26.00",
+    "commission": "16%",
+    "vsText": "",
+    "category": "Beauty & Personal Care",
+    "type": "campaign",
+    "image": "",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AJmvZG265S4S",
+    "rank": 1,
+    "sold": "1,534",
+    "isAI": false,
+    "score": 3,
+    "campaignId": "7691470121210677006",
+    "campaignName": "Anastasia Beverly Hills",
+    "campaignIds": [
+      "7691470121210677006"
+    ]
+  },
+  {
+    "id": "1730465044995936304",
+    "name": "Impeccable Blurring Second-Skin Matte Foundation",
+    "creator": "Unknown Shop",
+    "price": "$49.00",
+    "commission": "14%",
+    "vsText": "",
+    "category": "Beauty & Personal Care",
+    "type": "campaign",
+    "image": "",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AJmvZG265S4S",
+    "rank": 1,
+    "sold": "12,195",
+    "isAI": false,
+    "score": 6,
+    "campaignId": "7691470121210677006",
+    "campaignName": "Anastasia Beverly Hills",
+    "campaignIds": [
+      "7691470121210677006"
+    ]
+  },
+  {
+    "id": "1730820363052355632",
+    "name": "Smooth Blur Contour Stick",
+    "creator": "Unknown Shop",
+    "price": "$34.00",
+    "commission": "16%",
+    "vsText": "",
+    "category": "Beauty & Personal Care",
+    "type": "campaign",
+    "image": "",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AJmvZG265S4S",
+    "rank": 1,
+    "sold": "16,666",
+    "isAI": false,
+    "score": 4,
+    "campaignId": "7691470121210677006",
+    "campaignName": "Anastasia Beverly Hills",
+    "campaignIds": [
+      "7691470121210677006"
+    ]
+  },
+  {
+    "id": "1731867037977382960",
+    "name": "MicroStroke Brow Pen Eyebrow Shape Eyebrow Filler Pens Na...",
+    "creator": "Unknown Shop",
+    "price": "$28.00",
+    "commission": "16%",
+    "vsText": "",
+    "category": "Beauty & Personal Care",
+    "type": "campaign",
+    "image": "",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AJmvZG265S4S",
+    "rank": 1,
+    "sold": "1,316",
+    "isAI": false,
+    "score": 3,
+    "campaignId": "7691470121210677006",
+    "campaignName": "Anastasia Beverly Hills",
+    "campaignIds": [
+      "7691470121210677006"
+    ]
+  },
+  {
+    "id": "1732634500101214256",
+    "name": "TikTok Shop Exclusive - Soft Glam Essentials Matte Lip Vel...",
+    "creator": "Unknown Shop",
+    "price": "$42.00",
+    "commission": "11%",
+    "vsText": "",
+    "category": "Beauty & Personal Care",
+    "type": "campaign",
+    "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/b06214b27ec143c7a8182c859168a18c~tplv-fhlh96nyum-origin-jpeg.jpeg?dr=12178&from=520841845&idc=useast5&ps=933b5bde&shcp=b3125ac7&shp=1f0b6a75&t=555f072d",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AJmvZG265S4S",
+    "rank": 1,
+    "sold": "1,781",
+    "isAI": false,
+    "score": 3,
+    "campaignId": "7691470121210677006",
+    "campaignName": "Anastasia Beverly Hills",
+    "campaignIds": [
+      "7691470121210677006"
+    ]
+  },
+  {
+    "id": "1729490892152149019",
+    "name": "[Dr.Melaxin Official] Kojic Acid Turmeric Amber Face & Body ...",
+    "creator": "Unknown Shop",
+    "price": "$31.50-$46.50",
+    "commission": "21%",
+    "vsText": "",
+    "category": "Health",
+    "type": "campaign",
+    "image": "https://p19-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/43231833f1ed4c3c8dc7311287fd26a6~tplv-fhlh96nyum-origin-jpeg.jpeg?dr=12178&from=520841845&idc=useast5&ps=933b5bde&shcp=b3125ac7&shp=1f0b6a75&t=555f072d",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKJLwWptkvOV",
+    "rank": 1,
+    "sold": "59,622",
+    "isAI": false,
+    "score": 6,
+    "campaignId": "7721568527869970189",
+    "campaignName": "DR.MELAXIN",
+    "campaignIds": [
+      "7721568527869970189"
+    ]
+  },
+  {
+    "id": "1729499157284099099",
+    "name": "[Dr.Melaxin Official] Kojic Acid Turmeric Serum Soap formula...",
+    "creator": "Unknown Shop",
+    "price": "$11.25-$33.00",
+    "commission": "21%",
+    "vsText": "",
+    "category": "Health",
+    "type": "campaign",
+    "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/4a82b8b5cb384833b014e428c3d4341b~tplv-fhlh96nyum-origin-jpeg.jpeg?dr=12178&from=520841845&idc=useast5&ps=933b5bde&shcp=b3125ac7&shp=1f0b6a75&t=555f072d",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKJLwWptkvOV",
+    "rank": 1,
+    "sold": "57,683",
+    "isAI": false,
+    "score": 6,
+    "campaignId": "7721568527869970189",
+    "campaignName": "DR.MELAXIN",
+    "campaignIds": [
+      "7721568527869970189"
+    ]
+  },
+  {
+    "id": "1729718097057910811",
+    "name": "[Dr.Melaxin Official] Calcium Dark Spot Eye Cream - Dark C...",
+    "creator": "Unknown Shop",
+    "price": "$13.80-$24.00",
+    "commission": "21%",
+    "vsText": "",
+    "category": "Beauty & Personal Care",
+    "type": "campaign",
+    "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/7551a5ae43554216b14295f8bce9d569~tplv-fhlh96nyum-origin-jpeg.jpeg?dr=12178&from=520841845&idc=useast5&ps=933b5bde&shcp=b3125ac7&shp=1f0b6a75&t=555f072d",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKJLwWptkvOV",
+    "rank": 1,
+    "sold": "796,870",
+    "isAI": false,
+    "score": 6,
+    "campaignId": "7721568527869970189",
+    "campaignName": "DR.MELAXIN",
+    "campaignIds": [
+      "7721568527869970189"
+    ]
+  },
+  {
+    "id": "1730145325626134555",
+    "name": "[Dr.Melaxin Official] Calcium Intense Volume Eye Cream | A...",
+    "creator": "Unknown Shop",
+    "price": "$15.40-$26.00",
+    "commission": "21%",
+    "vsText": "",
+    "category": "Beauty & Personal Care",
+    "type": "campaign",
+    "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/80f605702490480f90560d68c2d08a38~tplv-fhlh96nyum-origin-jpeg.jpeg?dr=12178&from=520841845&idc=useast5&ps=933b5bde&shcp=b3125ac7&shp=1f0b6a75&t=555f072d",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKJLwWptkvOV",
+    "rank": 1,
+    "sold": "117,630",
+    "isAI": false,
+    "score": 6,
+    "campaignId": "7721568527869970189",
+    "campaignName": "DR.MELAXIN",
+    "campaignIds": [
+      "7721568527869970189"
+    ]
+  },
+  {
+    "id": "1730488432499724315",
+    "name": "[Dr.Melaxin Official] Tech Neck Firming Set, 3-Piece | Necksp...",
+    "creator": "Unknown Shop",
+    "price": "$39.75",
+    "commission": "21%",
+    "vsText": "",
+    "category": "Other",
+    "type": "campaign",
+    "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/804ff1b62832438085df4fe47118f08d~tplv-fhlh96nyum-origin-jpeg.jpeg?dr=12178&from=520841845&idc=useast5&ps=933b5bde&shcp=b3125ac7&shp=1f0b6a75&t=555f072d",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKJLwWptkvOV",
+    "rank": 1,
+    "sold": "127,070",
+    "isAI": false,
+    "score": 6,
+    "campaignId": "7721568527869970189",
+    "campaignName": "DR.MELAXIN",
+    "campaignIds": [
+      "7721568527869970189"
+    ]
+  },
+  {
+    "id": "1730612955451985947",
+    "name": "[Dr.Melaxin Official] BP Spicule Plumping Lip Shot - Maxi, No...",
+    "creator": "Dr.Melaxin Global",
+    "price": "$10.50-$11.25",
+    "commission": "21%",
+    "vsText": "",
+    "category": "Beauty & Personal Care",
+    "type": "campaign",
+    "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/f22865986e8f453f81a14b911b9c4748~tplv-fhlh96nyum-origin-jpeg.jpeg?dr=12178&from=520841845&idc=useast5&ps=933b5bde&shcp=b3125ac7&shp=1f0b6a75&t=555f072d",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKJLwWptkvOV",
+    "rank": 1,
+    "sold": "297,151",
+    "isAI": false,
+    "score": 6,
+    "campaignId": "7721568527869970189",
+    "campaignName": "DR.MELAXIN",
+    "campaignIds": [
+      "7721568527869970189"
+    ]
+  },
+  {
+    "id": "1732133297298182171",
+    "name": "[Dr.Melaxin Official] CACTOX V-LIFTING MEWING BAND with ...",
+    "creator": "Unknown Shop",
+    "price": "$12.75",
+    "commission": "21%",
+    "vsText": "",
+    "category": "Other",
+    "type": "campaign",
+    "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/e210a74b73064321922ee8f3c9fcff43~tplv-fhlh96nyum-origin-jpeg.jpeg?dr=12178&from=520841845&idc=useast5&ps=933b5bde&shcp=b3125ac7&shp=1f0b6a75&t=555f072d",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKJLwWptkvOV",
+    "rank": 1,
+    "sold": "162,289",
+    "isAI": false,
+    "score": 6,
+    "campaignId": "7721568527869970189",
+    "campaignName": "DR.MELAXIN",
+    "campaignIds": [
+      "7721568527869970189"
+    ]
+  },
+  {
+    "id": "1732184337828778011",
+    "name": "[Dr.Melaxin Official] Peel Shot TX Dark Spot Duo, 2-Piece | E...",
+    "creator": "Unknown Shop",
+    "price": "$33.75",
+    "commission": "21%",
+    "vsText": "",
+    "category": "Beauty & Personal Care",
+    "type": "campaign",
+    "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/2f89aada661e4bb0a9ae251da072c9fe~tplv-fhlh96nyum-origin-jpeg.jpeg?dr=12178&from=520841845&idc=useast5&ps=933b5bde&shcp=b3125ac7&shp=1f0b6a75&t=555f072d",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKJLwWptkvOV",
+    "rank": 1,
+    "sold": "34,848",
+    "isAI": false,
+    "score": 6,
+    "campaignId": "7721568527869970189",
+    "campaignName": "DR.MELAXIN",
+    "campaignIds": [
+      "7721568527869970189"
+    ]
+  },
+  {
+    "id": "1732243946083160091",
+    "name": "[Dr.Melaxin Official] Kojic Acid Turmeric TX Toner Pad 70pad...",
+    "creator": "Unknown Shop",
+    "price": "$15.40",
+    "commission": "21%",
+    "vsText": "",
+    "category": "Health",
+    "type": "campaign",
+    "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/48d38670da0449d0a7e5fc585edad937~tplv-fhlh96nyum-origin-jpeg.jpeg?dr=12178&from=520841845&idc=useast5&ps=933b5bde&shcp=b3125ac7&shp=1f0b6a75&t=555f072d",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKJLwWptkvOV",
+    "rank": 1,
+    "sold": "108,613",
+    "isAI": false,
+    "score": 6,
+    "campaignId": "7721568527869970189",
+    "campaignName": "DR.MELAXIN",
+    "campaignIds": [
+      "7721568527869970189"
+    ]
+  },
+  {
+    "id": "1732268813241258011",
+    "name": "[Dr.Melaxin Official] Kojic Acid Turmeric Body Glow Duo, 2-Pi...",
+    "creator": "Unknown Shop",
+    "price": "$33.75",
+    "commission": "21%",
+    "vsText": "",
+    "category": "Health",
+    "type": "campaign",
+    "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/86fdd0583c2142799acc7cff79bf837f~tplv-fhlh96nyum-origin-jpeg.jpeg?dr=12178&from=520841845&idc=useast5&ps=933b5bde&shcp=b3125ac7&shp=1f0b6a75&t=555f072d",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKJLwWptkvOV",
+    "rank": 1,
+    "sold": "58,340",
+    "isAI": false,
+    "score": 6,
+    "campaignId": "7721568527869970189",
+    "campaignName": "DR.MELAXIN",
+    "campaignIds": [
+      "7721568527869970189"
+    ]
+  },
+  {
+    "id": "1732273382370938907",
+    "name": "[Dr.Melaxin Official] 8-Piece Glass Skin Glow & Firming Ro...",
+    "creator": "Unknown Shop",
+    "price": "$60.00",
+    "commission": "21%",
+    "vsText": "",
+    "category": "Beauty & Personal Care",
+    "type": "campaign",
+    "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/94acecabb1a245848475e5a11974631e~tplv-fhlh96nyum-origin-jpeg.jpeg?dr=12178&from=520841845&idc=useast5&ps=933b5bde&shcp=b3125ac7&shp=1f0b6a75&t=555f072d",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKJLwWptkvOV",
+    "rank": 1,
+    "sold": "40,413",
+    "isAI": false,
+    "score": 6,
+    "campaignId": "7721568527869970189",
+    "campaignName": "DR.MELAXIN",
+    "campaignIds": [
+      "7721568527869970189"
+    ]
+  },
+  {
+    "id": "1732275087424393243",
+    "name": "[Dr.Melaxin Official] Peel Shot Exfoliating Cactox Serum with...",
+    "creator": "Unknown Shop",
+    "price": "$13.50",
+    "commission": "21%",
+    "vsText": "",
+    "category": "Beauty & Personal Care",
+    "type": "campaign",
+    "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/ccd54903dac54e50b1b86f4feab7bb07~tplv-fhlh96nyum-origin-jpeg.jpeg?dr=12178&from=520841845&idc=useast5&ps=933b5bde&shcp=b3125ac7&shp=1f0b6a75&t=555f072d",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKJLwWptkvOV",
+    "rank": 1,
+    "sold": "45,409",
+    "isAI": false,
+    "score": 6,
+    "campaignId": "7721568527869970189",
+    "campaignName": "DR.MELAXIN",
+    "campaignIds": [
+      "7721568527869970189"
+    ]
+  },
+  {
+    "id": "1732335755292348443",
+    "name": "[Dr.Melaxin Official] Face & Body Dark Spot Brightening S...",
+    "creator": "Unknown Shop",
+    "price": "$51.75",
+    "commission": "21%",
+    "vsText": "",
+    "category": "Other",
+    "type": "campaign",
+    "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/9dc679768e1244c3830c665a0a14face~tplv-fhlh96nyum-origin-jpeg.jpeg?dr=12178&from=520841845&idc=useast5&ps=933b5bde&shcp=b3125ac7&shp=1f0b6a75&t=555f072d",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKJLwWptkvOV",
+    "rank": 1,
+    "sold": "22,757",
+    "isAI": false,
+    "score": 6,
+    "campaignId": "7721568527869970189",
+    "campaignName": "DR.MELAXIN",
+    "campaignIds": [
+      "7721568527869970189"
+    ]
+  },
+  {
+    "id": "1732544791635398683",
+    "name": "[Dr.Melaxin Official] Zero-Fit Korean Pimple Patch Duo, 14...",
+    "creator": "Unknown Shop",
+    "price": "$17.25-$32.25",
+    "commission": "21%",
+    "vsText": "",
+    "category": "Beauty & Personal Care",
+    "type": "campaign",
+    "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/d053775026324607afa2ac012b2c524d~tplv-fhlh96nyum-crop-webp:600:600.webp?dr=12190&amp;t=555f072d&amp;ps=933b5bde&amp;shp=8dbd94bf&amp;shcp=607f11de&amp;idc=useast5&amp;from=2378011839",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKJLwWptkvOV",
+    "rank": 1,
+    "sold": "58,608",
+    "isAI": false,
+    "score": 6,
+    "campaignId": "7721568527869970189",
+    "campaignName": "DR.MELAXIN",
+    "campaignIds": [
+      "7721568527869970189"
+    ]
+  },
+  {
+    "id": "1732624146236543003",
+    "name": "[Dr.Melaxin Official] MELA-C\u00b7E Vitamin C Glow Reset Set, 7-P...",
+    "creator": "Unknown Shop",
+    "price": "$46.50-$60.00",
+    "commission": "21%",
+    "vsText": "",
+    "category": "Beauty & Personal Care",
+    "type": "campaign",
+    "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/5b7395a044fd447f99350a2814b80042~tplv-fhlh96nyum-origin-jpeg.jpeg?dr=12178&from=520841845&idc=useast5&ps=933b5bde&shcp=b3125ac7&shp=1f0b6a75&t=555f072d",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKJLwWptkvOV",
+    "rank": 1,
+    "sold": "328",
+    "isAI": false,
+    "score": 4,
+    "campaignId": "7721568527869970189",
+    "campaignName": "DR.MELAXIN",
+    "campaignIds": [
+      "7721568527869970189"
+    ]
+  },
+  {
+    "id": "1732630800732491803",
+    "name": "[Dr.Melaxin Official] Calcium Skin Longevity Routine Set, 5...",
+    "creator": "Unknown Shop",
+    "price": "$42.00",
+    "commission": "21%",
+    "vsText": "",
+    "category": "Beauty & Personal Care",
+    "type": "campaign",
+    "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/0e69337061c04594afd6a276fbbc5e7b~tplv-fhlh96nyum-origin-jpeg.jpeg?dr=12178&from=520841845&idc=useast5&ps=933b5bde&shcp=b3125ac7&shp=1f0b6a75&t=555f072d",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKJLwWptkvOV",
+    "rank": 1,
+    "sold": "18,240",
+    "isAI": false,
+    "score": 6,
+    "campaignId": "7721568527869970189",
+    "campaignName": "DR.MELAXIN",
+    "campaignIds": [
+      "7721568527869970189"
+    ]
+  },
+  {
+    "id": "1732630827059548187",
+    "name": "[Dr.Melaxin Official] Post-Blemish Dark Spot Glow Set, ...",
+    "creator": "Unknown Shop",
+    "price": "$44.25",
+    "commission": "21%",
+    "vsText": "",
+    "category": "Other",
+    "type": "campaign",
+    "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/1fe4e846bdb64839ac1ab225df28219c~tplv-fhlh96nyum-origin-jpeg.jpeg?dr=12178&from=520841845&idc=useast5&ps=933b5bde&shcp=b3125ac7&shp=1f0b6a75&t=555f072d",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKJLwWptkvOV",
+    "rank": 1,
+    "sold": "206",
+    "isAI": false,
+    "score": 4,
+    "campaignId": "7721568527869970189",
+    "campaignName": "DR.MELAXIN",
+    "campaignIds": [
+      "7721568527869970189"
+    ]
+  },
+  {
+    "id": "1732630893397315611",
+    "name": "[Dr.Melaxin Official] TXA & Kojic Acid Dark Spot Reset Ro...",
+    "creator": "Unknown Shop",
+    "price": "$57.75",
+    "commission": "21%",
+    "vsText": "",
+    "category": "Other",
+    "type": "campaign",
+    "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/422411eb35fb480f82ab37e4dbb3fb47~tplv-fhlh96nyum-origin-jpeg.jpeg?dr=12178&from=520841845&idc=useast5&ps=933b5bde&shcp=b3125ac7&shp=1f0b6a75&t=555f072d",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKJLwWptkvOV",
+    "rank": 1,
+    "sold": "430",
+    "isAI": false,
+    "score": 4,
+    "campaignId": "7721568527869970189",
+    "campaignName": "DR.MELAXIN",
+    "campaignIds": [
+      "7721568527869970189"
+    ]
+  },
+  {
+    "id": "1732748601885954075",
+    "name": "[FREE GIFT_Dr.Melaxin Official] Top Shelf Face-to-Neck Set, ...",
+    "creator": "Unknown Shop",
+    "price": "$79.20",
+    "commission": "21%",
+    "vsText": "",
+    "category": "Home Supplies",
+    "type": "campaign",
+    "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/c566a0a0c0a24b95a94ba51c20fb6bed~tplv-fhlh96nyum-origin-jpeg.jpeg?dr=12178&from=520841845&idc=useast5&ps=933b5bde&shcp=b3125ac7&shp=1f0b6a75&t=555f072d",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKJLwWptkvOV",
+    "rank": 1,
+    "sold": "1,891",
+    "isAI": false,
+    "score": 5,
+    "campaignId": "7721568527869970189",
+    "campaignName": "DR.MELAXIN",
+    "campaignIds": [
+      "7721568527869970189"
+    ]
+  },
+  {
+    "id": "1732403887776764139",
+    "name": "[NEW] [medicube Official] Pilates for Your Face SET\u3163Pin...",
+    "creator": "Unknown Shop",
+    "price": "$250.00",
+    "commission": "18%",
+    "vsText": "",
+    "category": "Beauty & Personal Care",
+    "type": "campaign",
+    "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/af682ef74ed24f539fe9eaed1e2445d0~tplv-fhlh96nyum-origin-jpeg.jpeg?dr=12178&from=520841845&idc=useast5&ps=933b5bde&shcp=b3125ac7&shp=1f0b6a75&t=555f072d",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKJLyK0EqUyz",
+    "rank": 1,
+    "sold": "6,493",
+    "isAI": false,
+    "score": 4,
+    "campaignId": "7721567457782712077",
+    "campaignName": "medicube 2027",
+    "campaignIds": [
+      "7721567457782712077"
+    ]
+  },
+  {
+    "id": "1732463578397708523",
+    "name": "[medicube] Youth-Lock Gua Sha Routine Set l Firming, Scu...",
+    "creator": "Unknown Shop",
+    "price": "$74.00-$120.40",
+    "commission": "18%",
+    "vsText": "",
+    "category": "Beauty & Personal Care",
+    "type": "campaign",
+    "image": "https://p19-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/6514832ba99a48a19a9587fe5b97cc0b~tplv-fhlh96nyum-origin-jpeg.jpeg?dr=12178&from=520841845&idc=useast5&ps=933b5bde&shcp=b3125ac7&shp=1f0b6a75&t=555f072d",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKJLyK0EqUyz",
+    "rank": 1,
+    "sold": "18,789",
+    "isAI": false,
+    "score": 5,
+    "campaignId": "7721567457782712077",
+    "campaignName": "medicube 2027",
+    "campaignIds": [
+      "7721567457782712077"
+    ]
+  },
+  {
+    "id": "1732507573713932523",
+    "name": "[medicube] NAD+ EGF Power Duo | NAD+, EGF, Collagen Ex...",
+    "creator": "Unknown Shop",
+    "price": "$34.99",
+    "commission": "18%",
+    "vsText": "",
+    "category": "Beauty & Personal Care",
+    "type": "campaign",
+    "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/62ad511a0c414209ab8a4eeb143b6f33~tplv-fhlh96nyum-origin-jpeg.jpeg?dr=12178&from=520841845&idc=useast5&ps=933b5bde&shcp=b3125ac7&shp=1f0b6a75&t=555f072d",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKJLyK0EqUyz",
+    "rank": 1,
+    "sold": "40,110",
+    "isAI": false,
+    "score": 5,
+    "campaignId": "7721567457782712077",
+    "campaignName": "medicube 2027",
+    "campaignIds": [
+      "7721567457782712077"
+    ]
+  },
+  {
+    "id": "1732621368377970923",
+    "name": "[medicube] Tangle-Free Silky Hair Set | Conditioner Spray &...",
+    "creator": "Unknown Shop",
+    "price": "$35.00-$47.00",
+    "commission": "18%",
+    "vsText": "",
+    "category": "Beauty & Personal Care",
+    "type": "campaign",
+    "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/29c3bf5fdf4a4d41b15f086952c90d47~tplv-fhlh96nyum-origin-jpeg.jpeg?dr=12178&from=520841845&idc=useast5&ps=933b5bde&shcp=b3125ac7&shp=1f0b6a75&t=555f072d",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKJLyK0EqUyz",
+    "rank": 1,
+    "sold": "11,328",
+    "isAI": false,
+    "score": 5,
+    "campaignId": "7721567457782712077",
+    "campaignName": "medicube 2027",
+    "campaignIds": [
+      "7721567457782712077"
+    ]
+  },
+  {
+    "id": "1732682478459195627",
+    "name": "[medicube] Azelaic \u00d7 Retinal Power Duo I Retinal, Volufiline...",
+    "creator": "Unknown Shop",
+    "price": "$35.00",
+    "commission": "18%",
+    "vsText": "",
+    "category": "Beauty & Personal Care",
+    "type": "campaign",
+    "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/870b90bce2d944f99a85e27dcd0370ab~tplv-fhlh96nyum-origin-jpeg.jpeg?dr=12178&from=520841845&idc=useast5&ps=933b5bde&shcp=b3125ac7&shp=1f0b6a75&t=555f072d",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKJLyK0EqUyz",
+    "rank": 1,
+    "sold": "2,681",
+    "isAI": false,
+    "score": 4,
+    "campaignId": "7721567457782712077",
+    "campaignName": "medicube 2027",
+    "campaignIds": [
+      "7721567457782712077"
+    ]
+  },
+  {
+    "id": "1732702287607402731",
+    "name": "[medicube] [NEW] NAD+ EGF Firming Multi Balm | NAD+, EG...",
+    "creator": "Unknown Shop",
+    "price": "$19.99-$34.00",
+    "commission": "18%",
+    "vsText": "",
+    "category": "Beauty & Personal Care",
+    "type": "campaign",
+    "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/f75eea728ae74899aa7ba7bfe56785d4~tplv-fhlh96nyum-origin-jpeg.jpeg?dr=12178&from=520841845&idc=useast5&ps=933b5bde&shcp=b3125ac7&shp=1f0b6a75&t=555f072d",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKJLyK0EqUyz",
+    "rank": 1,
+    "sold": "175,026",
+    "isAI": false,
+    "score": 5,
+    "campaignId": "7721567457782712077",
+    "campaignName": "medicube 2027",
+    "campaignIds": [
+      "7721567457782712077"
+    ]
+  },
+  {
+    "id": "1732750540154835179",
+    "name": "[NEW] [medicube] Affordable PDRN Pink Glow Edit | Ultimat...",
+    "creator": "Unknown Shop",
+    "price": "$69.99",
+    "commission": "18%",
+    "vsText": "",
+    "category": "Beauty & Personal Care",
+    "type": "campaign",
+    "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/aef0267e69eb4f8c95580c551ea0afd9~tplv-fhlh96nyum-origin-jpeg.jpeg?dr=12178&from=520841845&idc=useast5&ps=933b5bde&shcp=b3125ac7&shp=1f0b6a75&t=555f072d",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKJLyK0EqUyz",
+    "rank": 1,
+    "sold": "33,744",
+    "isAI": false,
+    "score": 5,
+    "campaignId": "7721567457782712077",
+    "campaignName": "medicube 2027",
+    "campaignIds": [
+      "7721567457782712077"
+    ]
+  },
+  {
+    "id": "1732775254864072939",
+    "name": "[NEW][medicube] Deep Moisture Body Lotion, Creamy...",
+    "creator": "Unknown Shop",
+    "price": "$19.90-$66.00",
+    "commission": "18%",
+    "vsText": "",
+    "category": "Beauty & Personal Care",
+    "type": "campaign",
+    "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/5ce91a602b4a4fb89aba97c0cf950798~tplv-fhlh96nyum-origin-jpeg.jpeg?dr=12178&from=520841845&idc=useast5&ps=933b5bde&shcp=b3125ac7&shp=1f0b6a75&t=555f072d",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKJLyK0EqUyz",
+    "rank": 1,
+    "sold": "22,140",
+    "isAI": false,
+    "score": 5,
+    "campaignId": "7721567457782712077",
+    "campaignName": "medicube 2027",
+    "campaignIds": [
+      "7721567457782712077"
+    ]
+  },
+  {
+    "id": "1732775258662080747",
+    "name": "[NEW] [medicube] Vita A Retinal Body Peel Shot Spray ...",
+    "creator": "Unknown Shop",
+    "price": "$19.99",
+    "commission": "18%",
+    "vsText": "",
+    "category": "Beauty & Personal Care",
+    "type": "campaign",
+    "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/2b42de21c19c49ce830c02944a895d6b~tplv-fhlh96nyum-origin-jpeg.jpeg?dr=12178&from=520841845&idc=useast5&ps=933b5bde&shcp=b3125ac7&shp=1f0b6a75&t=555f072d",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKJLyK0EqUyz",
+    "rank": 1,
+    "sold": "1,991",
+    "isAI": false,
+    "score": 4,
+    "campaignId": "7721567457782712077",
+    "campaignName": "medicube 2027",
+    "campaignIds": [
+      "7721567457782712077"
+    ]
+  },
+  {
+    "id": "1732775265460981995",
+    "name": "[NEW] [medicube] PDRN Peptide Glow Mist | Hydrating...",
+    "creator": "Unknown Shop",
+    "price": "$19.90",
+    "commission": "18%",
+    "vsText": "",
+    "category": "Beauty & Personal Care",
+    "type": "campaign",
+    "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/04d28a00aa404b029c7e6b0ad8fb288b~tplv-fhlh96nyum-origin-jpeg.jpeg?dr=12178&from=520841845&idc=useast5&ps=933b5bde&shcp=b3125ac7&shp=1f0b6a75&t=555f072d",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKJLyK0EqUyz",
+    "rank": 1,
+    "sold": "3,227",
+    "isAI": false,
+    "score": 4,
+    "campaignId": "7721567457782712077",
+    "campaignName": "medicube 2027",
+    "campaignIds": [
+      "7721567457782712077"
+    ]
+  },
+  {
+    "id": "1732793362960453867",
+    "name": "[NEW] [medicube] AGE-R Glow Booster - Rose Pink / Grey | G...",
+    "creator": "Unknown Shop",
+    "price": "$139.99",
+    "commission": "18%",
+    "vsText": "",
+    "category": "Beauty & Personal Care",
+    "type": "campaign",
+    "image": "https://p19-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/02d4c1710b1d492fb31c40b51c776978~tplv-fhlh96nyum-origin-jpeg.jpeg?dr=12178&from=520841845&idc=useast5&ps=933b5bde&shcp=b3125ac7&shp=1f0b6a75&t=555f072d",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKJLyK0EqUyz",
+    "rank": 1,
+    "sold": "8,844",
+    "isAI": false,
+    "score": 4,
+    "campaignId": "7721567457782712077",
+    "campaignName": "medicube 2027",
+    "campaignIds": [
+      "7721567457782712077"
+    ]
+  },
+  {
+    "id": "1732835223317745899",
+    "name": "[NEW] [medicube] Smooth & Clear Body Care Set Ver.2-Hy...",
+    "creator": "Unknown Shop",
+    "price": "$49.00-$66.00",
+    "commission": "18%",
+    "vsText": "",
+    "category": "Beauty & Personal Care",
+    "type": "campaign",
+    "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/c009717c68104da2a303bc14cee4652d~tplv-fhlh96nyum-origin-jpeg.jpeg?dr=12178&from=520841845&idc=useast5&ps=933b5bde&shcp=b3125ac7&shp=1f0b6a75&t=555f072d",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKJLyK0EqUyz",
+    "rank": 1,
+    "sold": "5,898",
+    "isAI": false,
+    "score": 4,
+    "campaignId": "7721567457782712077",
+    "campaignName": "medicube 2027",
+    "campaignIds": [
+      "7721567457782712077"
+    ]
+  },
+  {
+    "id": "1732167572901433579",
+    "name": "[medicube] 3H Relief Cream | Daily Soothing Moisturizer for...",
+    "creator": "Unknown Shop",
+    "price": "$19.90-$59.00",
+    "commission": "18%",
+    "vsText": "",
+    "category": "Beauty & Personal Care",
+    "type": "campaign",
+    "image": "",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKJM2aEtWf3J",
+    "rank": 1,
+    "sold": "29,893",
+    "isAI": false,
+    "score": 5,
+    "campaignId": "7721570225212524301",
+    "campaignName": "medicube Q1",
+    "campaignIds": [
+      "7721570225212524301"
+    ]
+  },
+  {
+    "id": "1729386870588608685",
+    "name": "MontVoo Vintage Medallion Rustic Soft Flat Weave Area R...",
+    "creator": "MontVoo Rugs",
+    "price": "$35.76-$199.99",
+    "commission": "10%",
+    "vsText": "",
+    "category": "Textiles & Soft Furnishings",
+    "type": "campaign",
+    "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/fdd35f90a43842faa49def95b5aac66a~tplv-fhlh96nyum-crop-webp:2000:2000.webp?dr=12190&amp;t=555f072d&amp;ps=933b5bde&amp;shp=8dbd94bf&amp;shcp=607f11de&amp;idc=useast5&amp;from=2378011839",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKJLoqxBoSwX",
+    "rank": 1,
+    "sold": "35,265",
+    "isAI": false,
+    "score": 4,
+    "campaignId": "TABOOST045",
+    "campaignName": "Holiday Haul",
+    "campaignIds": [
+      "TABOOST045"
+    ]
+  },
+  {
+    "id": "1729388899586183382",
+    "name": "Artist Quality Pencils Kit, 103/116/124-Pack ...",
+    "creator": "Shuttle Art",
+    "price": "$26.31-$34.99",
+    "commission": "7%",
+    "vsText": "",
+    "category": "Computers & Office Equipment",
+    "type": "campaign",
+    "image": "",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKJLoqxBoSwX",
+    "rank": 1,
+    "sold": "37,556",
+    "isAI": false,
+    "score": 4,
+    "campaignId": "TABOOST045",
+    "campaignName": "Holiday Haul",
+    "campaignIds": [
+      "TABOOST045"
+    ]
+  },
+  {
+    "id": "1729389453329862915",
+    "name": "Sirena Twister Black Original Aromatizer, Household Home ...",
+    "creator": "Sirena Inc",
+    "price": "$39.88",
+    "commission": "17%",
+    "vsText": "",
+    "category": "Household Appliances",
+    "type": "campaign",
+    "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/0cca29804fed46fa884bd89de043d768~tplv-fhlh96nyum-crop-webp:1200:1200.webp?dr=12190&amp;t=555f072d&amp;ps=933b5bde&amp;shp=8dbd94bf&amp;shcp=607f11de&amp;idc=useast5&amp;from=2378011839",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKJLoqxBoSwX",
+    "rank": 1,
+    "sold": "200,298",
+    "isAI": false,
+    "score": 4,
+    "campaignId": "TABOOST045",
+    "campaignName": "Holiday Haul",
+    "campaignIds": [
+      "TABOOST045"
+    ]
+  },
+  {
+    "id": "1729401988159869378",
+    "name": "[SKIN1004 Official Shop] ZOMBIE BEAUTY Zombie Pac...",
+    "creator": "SKIN1004 US",
+    "price": "$13.80",
+    "commission": "18%",
+    "vsText": "",
+    "category": "Beauty & Personal Care",
+    "type": "campaign",
+    "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/1673e9365e924036a270f4b8091a6b2b~tplv-fhlh96nyum-crop-webp:1000:1000.webp?dr=12190&amp;t=555f072d&amp;ps=933b5bde&amp;shp=8dbd94bf&amp;shcp=607f11de&amp;idc=useast5&amp;from=2378011839",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKJLoqxBoSwX",
+    "rank": 1,
+    "sold": "79,542",
+    "isAI": false,
+    "score": 4,
+    "campaignId": "TABOOST045",
+    "campaignName": "Holiday Haul",
+    "campaignIds": [
+      "TABOOST045"
+    ]
+  },
+  {
+    "id": "1729402018486259926",
+    "name": "Dual-Tip Alcohol-Based Art Materials - 24/89/1...",
+    "creator": "Shuttle Art",
+    "price": "$17.45-$56.99",
+    "commission": "7%",
+    "vsText": "",
+    "category": "Computers & Office Equipment",
+    "type": "campaign",
+    "image": "",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKJLoqxBoSwX",
+    "rank": 1,
+    "sold": "15,233",
+    "isAI": false,
+    "score": 4,
+    "campaignId": "TABOOST045",
+    "campaignName": "Holiday Haul",
+    "campaignIds": [
+      "TABOOST045"
+    ]
+  },
+  {
+    "id": "1729408816995078528",
+    "name": "Collagen Supplement - Type I, II, III, V and X - with Bi...",
+    "creator": "Zoyava",
+    "price": "$23.97-$65.25",
+    "commission": "22%",
+    "vsText": "",
+    "category": "Health",
+    "type": "campaign",
+    "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/a708994dcc424c908db3f81d9109c678~tplv-fhlh96nyum-crop-webp:2000:2000.webp?dr=12190&amp;t=555f072d&amp;ps=933b5bde&amp;shp=8dbd94bf&amp;shcp=607f11de&amp;idc=useast5&amp;from=2378011839",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKJLoqxBoSwX",
+    "rank": 1,
+    "sold": "169,099",
+    "isAI": false,
+    "score": 4,
+    "campaignId": "TABOOST045",
+    "campaignName": "Holiday Haul",
+    "campaignIds": [
+      "TABOOST045"
+    ]
+  },
+  {
+    "id": "1729415041173000751",
+    "name": "BUXOM Full-On Plumping Lip Polish Gloss - Hydrating, Mois...",
+    "creator": "Buxom Cosmetics",
+    "price": "$17.50-$23.40",
+    "commission": "20%",
+    "vsText": "",
+    "category": "Beauty & Personal Care",
+    "type": "campaign",
+    "image": "",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKJLoqxBoSwX",
+    "rank": 1,
+    "sold": "8,600",
+    "isAI": false,
+    "score": 3,
+    "campaignId": "TABOOST045",
+    "campaignName": "Holiday Haul",
+    "campaignIds": [
+      "TABOOST045"
+    ]
+  },
+  {
+    "id": "1729474950811588521",
+    "name": "LAURA MERCIER Tinted Blur Balm - Flexible Shade Range -...",
+    "creator": "Unknown Shop",
+    "price": "$39.60",
+    "commission": "20%",
+    "vsText": "",
+    "category": "Beauty & Personal Care",
+    "type": "campaign",
+    "image": "",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKJLoqxBoSwX",
+    "rank": 1,
+    "sold": "9,656",
+    "isAI": false,
+    "score": 3,
+    "campaignId": "TABOOST045",
+    "campaignName": "Holiday Haul",
+    "campaignIds": [
+      "TABOOST045"
+    ]
+  },
+  {
+    "id": "1729478100393758840",
+    "name": "Sohochic 12ml Steel Hardener Nail Care Liquid - Youth-Focu...",
+    "creator": "Unknown Shop",
+    "price": "$14.98",
+    "commission": "14%",
+    "vsText": "",
+    "category": "Beauty & Personal Care",
+    "type": "campaign",
+    "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/c54c829a87c24ed787252a0c043a617f~tplv-fhlh96nyum-crop-webp:679:679.webp?dr=12190&amp;t=555f072d&amp;ps=933b5bde&amp;shp=8dbd94bf&amp;shcp=607f11de&amp;idc=useast5&amp;from=2378011839",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKJLoqxBoSwX",
+    "rank": 1,
+    "sold": "99,657",
+    "isAI": false,
+    "score": 4,
+    "campaignId": "TABOOST045",
+    "campaignName": "Holiday Haul",
+    "campaignIds": [
+      "TABOOST045"
+    ]
+  },
+  {
+    "id": "1729487294558279106",
+    "name": "[SKIN1004 Official Shop] Centella Daily-Rescue Jumbo ...",
+    "creator": "Unknown Shop",
+    "price": "$72.00",
+    "commission": "23%",
+    "vsText": "",
+    "category": "Other",
+    "type": "campaign",
+    "image": "",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKJLoqxBoSwX",
+    "rank": 1,
+    "sold": "2,431",
+    "isAI": false,
+    "score": 3,
+    "campaignId": "TABOOST045",
+    "campaignName": "Holiday Haul",
+    "campaignIds": [
+      "TABOOST045"
+    ]
+  },
+  {
+    "id": "1729487303134582210",
+    "name": "[SKIN1004 Official Shop] Hyalu-Cica 24H UV-Glass Ski...",
+    "creator": "Unknown Shop",
+    "price": "$64.80",
+    "commission": "23%",
+    "vsText": "",
+    "category": "Other",
+    "type": "campaign",
+    "image": "",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKJLoqxBoSwX",
+    "rank": 1,
+    "sold": "4,863",
+    "isAI": false,
+    "score": 3,
+    "campaignId": "TABOOST045",
+    "campaignName": "Holiday Haul",
+    "campaignIds": [
+      "TABOOST045"
+    ]
+  },
+  {
+    "id": "1729487349399000514",
+    "name": "[SKIN1004 Official Shop] Tea-Trica SOS Acne Care Set | SO...",
+    "creator": "Unknown Shop",
+    "price": "$51.60",
+    "commission": "23%",
+    "vsText": "",
+    "category": "Beauty & Personal Care",
+    "type": "campaign",
+    "image": "",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKJLoqxBoSwX",
+    "rank": 1,
+    "sold": "5,068",
+    "isAI": false,
+    "score": 3,
+    "campaignId": "TABOOST045",
+    "campaignName": "Holiday Haul",
+    "campaignIds": [
+      "TABOOST045"
+    ]
+  },
+  {
+    "id": "1729498653224243650",
+    "name": "[SKIN1004 Official Shop] Madagascar Centella Travel Ki...",
+    "creator": "SKIN1004 US",
+    "price": "$18.20",
+    "commission": "18%",
+    "vsText": "",
+    "category": "Beauty & Personal Care",
+    "type": "campaign",
+    "image": "https://p19-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/36db5a5eb93f41bcae170b557b4a4332~tplv-fhlh96nyum-crop-webp:1000:1000.webp?dr=12190&amp;t=555f072d&amp;ps=933b5bde&amp;shp=8dbd94bf&amp;shcp=607f11de&amp;idc=useast5&amp;from=2378011839",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKJLoqxBoSwX",
+    "rank": 1,
+    "sold": "128,168",
+    "isAI": false,
+    "score": 4,
+    "campaignId": "TABOOST045",
+    "campaignName": "Holiday Haul",
+    "campaignIds": [
+      "TABOOST045"
+    ]
+  },
+  {
+    "id": "1729498782831383032",
+    "name": "ValentinesDayGift,Molilito Lifelike Artificial Peony Flower...",
+    "creator": "Unknown Shop",
+    "price": "$29.99-$59.99",
+    "commission": "12%",
+    "vsText": "",
+    "category": "Other",
+    "type": "campaign",
+    "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/93352bc80d3f4e5086608c04356ba920~tplv-fhlh96nyum-crop-webp:800:800.webp?dr=12190&amp;t=555f072d&amp;ps=933b5bde&amp;shp=8dbd94bf&amp;shcp=607f11de&amp;idc=useast5&amp;from=2378011839",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKJLoqxBoSwX",
+    "rank": 1,
+    "sold": "17,343",
+    "isAI": false,
+    "score": 4,
+    "campaignId": "TABOOST045",
+    "campaignName": "Holiday Haul",
+    "campaignIds": [
+      "TABOOST045"
+    ]
+  },
+  {
+    "id": "1729502669946328445",
+    "name": "Olayks Multifunctional Hot Pot Kitchen Appliances, 2L/3L Co...",
+    "creator": "Unknown Shop",
+    "price": "$34.19-$71.99",
+    "commission": "8%",
+    "vsText": "",
+    "category": "Kitchenware",
+    "type": "campaign",
+    "image": "",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKJLoqxBoSwX",
+    "rank": 1,
+    "sold": "5,128",
+    "isAI": false,
+    "score": 3,
+    "campaignId": "TABOOST045",
+    "campaignName": "Holiday Haul",
+    "campaignIds": [
+      "TABOOST045"
+    ]
+  },
+  {
+    "id": "1729687745063391517",
+    "name": "Gloveleya Plush Dolls for Girls, Soft plush baby doll, Cute Val...",
+    "creator": "Unknown Shop",
+    "price": "$9.39-$19.73",
+    "commission": "22%",
+    "vsText": "",
+    "category": "Toys & Hobbies",
+    "type": "campaign",
+    "image": "",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKJLoqxBoSwX",
+    "rank": 1,
+    "sold": "23,011",
+    "isAI": false,
+    "score": 4,
+    "campaignId": "TABOOST045",
+    "campaignName": "Holiday Haul",
+    "campaignIds": [
+      "TABOOST045"
+    ]
+  },
+  {
+    "id": "1730393745372124078",
+    "name": "YEOREO CoreFlex Women's High Waisted Leggings - Hidd...",
+    "creator": "Unknown Shop",
+    "price": "$22.13-$29.43",
+    "commission": "12%",
+    "vsText": "",
+    "category": "Womenswear & Underwear",
+    "type": "campaign",
+    "image": "",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKJLoqxBoSwX",
+    "rank": 1,
+    "sold": "241,232",
+    "isAI": false,
+    "score": 4,
+    "campaignId": "TABOOST045",
+    "campaignName": "Holiday Haul",
+    "campaignIds": [
+      "TABOOST045"
+    ]
+  },
+  {
+    "id": "1730522943029285165",
+    "name": "Gynable Women's Probiotics for HPV,BV,UTIs,Yeast,pH Bal...",
+    "creator": "Unknown Shop",
+    "price": "$24.99-$126.50",
+    "commission": "17%",
+    "vsText": "",
+    "category": "Health",
+    "type": "campaign",
+    "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/283395be3c62418789e58f63b51c125b~tplv-fhlh96nyum-crop-webp:1500:1500.webp?dr=12190&amp;t=555f072d&amp;ps=933b5bde&amp;shp=8dbd94bf&amp;shcp=607f11de&amp;idc=useast5&amp;from=2378011839",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKJLoqxBoSwX",
+    "rank": 1,
+    "sold": "55,908",
+    "isAI": false,
+    "score": 4,
+    "campaignId": "TABOOST045",
+    "campaignName": "Holiday Haul",
+    "campaignIds": [
+      "TABOOST045"
+    ]
+  },
+  {
+    "id": "1730911760401470021",
+    "name": "UFORU Narrow Bathroom Cabinet Organizer - 8.3\" Narr...",
+    "creator": "UFORU NEST",
+    "price": "$16.99-$42.99",
+    "commission": "12%",
+    "vsText": "",
+    "category": "Home Supplies",
+    "type": "campaign",
+    "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/eef25a6333dd4c1bb36cb7f1b897c44a~tplv-fhlh96nyum-crop-webp:1254:1254.webp?dr=12190&amp;t=555f072d&amp;ps=933b5bde&amp;shp=8dbd94bf&amp;shcp=607f11de&amp;idc=useast5&amp;from=2378011839",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKJLoqxBoSwX",
+    "rank": 1,
+    "sold": "94,793",
+    "isAI": false,
+    "score": 4,
+    "campaignId": "TABOOST045",
+    "campaignName": "Holiday Haul",
+    "campaignIds": [
+      "TABOOST045"
+    ]
+  },
+  {
+    "id": "1730930924147675358",
+    "name": "Hahaland Automatic Musical Crab Plush Toy - 20 Songs, R...",
+    "creator": "Unknown Shop",
+    "price": "$17.09-$47.68",
+    "commission": "11%",
+    "vsText": "",
+    "category": "Toys & Hobbies",
+    "type": "campaign",
+    "image": "",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKJLoqxBoSwX",
+    "rank": 1,
+    "sold": "57,560",
+    "isAI": false,
+    "score": 4,
+    "campaignId": "TABOOST045",
+    "campaignName": "Holiday Haul",
+    "campaignIds": [
+      "TABOOST045"
+    ]
+  },
+  {
+    "id": "1730936042118549726",
+    "name": "hahaland Toddler Cloth Fishing Set - 10-in-1 Fishing Game wi...",
+    "creator": "Unknown Shop",
+    "price": "$18.05-$18.80",
+    "commission": "11%",
+    "vsText": "",
+    "category": "Sports & Outdoor",
+    "type": "campaign",
+    "image": "",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKJLoqxBoSwX",
+    "rank": 1,
+    "sold": "27,719",
+    "isAI": false,
+    "score": 4,
+    "campaignId": "TABOOST045",
+    "campaignName": "Holiday Haul",
+    "campaignIds": [
+      "TABOOST045"
+    ]
+  },
+  {
+    "id": "1730936638389129438",
+    "name": "hahaland Unicorn Ballerina Dress-Up Doll with Rainbow C...",
+    "creator": "Unknown Shop",
+    "price": "$16.24-$39.32",
+    "commission": "12%",
+    "vsText": "",
+    "category": "Womenswear & Underwear",
+    "type": "campaign",
+    "image": "",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKJLoqxBoSwX",
+    "rank": 1,
+    "sold": "26,805",
+    "isAI": false,
+    "score": 4,
+    "campaignId": "TABOOST045",
+    "campaignName": "Holiday Haul",
+    "campaignIds": [
+      "TABOOST045"
+    ]
+  },
+  {
+    "id": "1730964478199763166",
+    "name": "Hahaland 16Pcs Colorful Play Food Set - Crinkle, Rattle Feat...",
+    "creator": "Unknown Shop",
+    "price": "$22.22-$38.69",
+    "commission": "11%",
+    "vsText": "",
+    "category": "Toys & Hobbies",
+    "type": "campaign",
+    "image": "",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKJLoqxBoSwX",
+    "rank": 1,
+    "sold": "27,811",
+    "isAI": false,
+    "score": 4,
+    "campaignId": "TABOOST045",
+    "campaignName": "Holiday Haul",
+    "campaignIds": [
+      "TABOOST045"
+    ]
+  },
+  {
+    "id": "1731046330118541688",
+    "name": "Women's Bodysuits Sexy Piece Long Sleeve Crew Neck Curve...",
+    "creator": "Unknown Shop",
+    "price": "$22.57-$24.24",
+    "commission": "10%",
+    "vsText": "",
+    "category": "Womenswear & Underwear",
+    "type": "campaign",
+    "image": "",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKJLoqxBoSwX",
+    "rank": 1,
+    "sold": "4,890",
+    "isAI": false,
+    "score": 3,
+    "campaignId": "TABOOST045",
+    "campaignName": "Holiday Haul",
+    "campaignIds": [
+      "TABOOST045"
+    ]
+  },
+  {
+    "id": "1731091847735513669",
+    "name": "UFORU Airtight Pest-Block 22lb Rice Dispenser & Food Storag...",
+    "creator": "Unknown Shop",
+    "price": "$18.99-$29.99",
+    "commission": "12%",
+    "vsText": "",
+    "category": "Home Supplies",
+    "type": "campaign",
+    "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/17ba8c5a86304f91ac8a2b3260812512~tplv-fhlh96nyum-crop-webp:1600:1600.webp?dr=12190&amp;t=555f072d&amp;ps=933b5bde&amp;shp=8dbd94bf&amp;shcp=607f11de&amp;idc=useast5&amp;from=2378011839",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKJLoqxBoSwX",
+    "rank": 1,
+    "sold": "67,597",
+    "isAI": false,
+    "score": 4,
+    "campaignId": "TABOOST045",
+    "campaignName": "Holiday Haul",
+    "campaignIds": [
+      "TABOOST045"
+    ]
+  },
+  {
+    "id": "1731093726010380869",
+    "name": "UFORU folding shoe rack, magnetic transparent door sh...",
+    "creator": "Unknown Shop",
+    "price": "$38.99-$69.99",
+    "commission": "12%",
+    "vsText": "",
+    "category": "Furniture",
+    "type": "campaign",
+    "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/3e34448d86c54247bf85a79199137a04~tplv-fhlh96nyum-crop-webp:1254:1254.webp?dr=12190&amp;t=555f072d&amp;ps=933b5bde&amp;shp=8dbd94bf&amp;shcp=607f11de&amp;idc=useast5&amp;from=2378011839",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKJLoqxBoSwX",
+    "rank": 1,
+    "sold": "51,152",
+    "isAI": false,
+    "score": 4,
+    "campaignId": "TABOOST045",
+    "campaignName": "Holiday Haul",
+    "campaignIds": [
+      "TABOOST045"
+    ]
+  },
+  {
+    "id": "1731114039936193022",
+    "name": "NEW Pick a Scent: Ultra-Concentrated Perfume Mist",
+    "creator": "Scentual Fragrances",
+    "price": "$17.70-$24.65",
+    "commission": "17%",
+    "vsText": "",
+    "category": "Beauty & Personal Care",
+    "type": "campaign",
+    "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/6f3c5db7898f4cb4a29555d797d0c62b~tplv-fhlh96nyum-crop-webp:2000:2000.webp?dr=12190&amp;t=555f072d&amp;ps=933b5bde&amp;shp=8dbd94bf&amp;shcp=607f11de&amp;idc=useast5&amp;from=2378011839",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKJLoqxBoSwX",
+    "rank": 1,
+    "sold": "100,275",
+    "isAI": false,
+    "score": 4,
+    "campaignId": "TABOOST045",
+    "campaignName": "Holiday Haul",
+    "campaignIds": [
+      "TABOOST045"
+    ]
+  },
+  {
+    "id": "1731154088031588802",
+    "name": "[SKIN1004 Official Shop] Must-Have Sensitive Skin Set | Cen...",
+    "creator": "Unknown Shop",
+    "price": "$52.20",
+    "commission": "23%",
+    "vsText": "",
+    "category": "Beauty & Personal Care",
+    "type": "campaign",
+    "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/15b90d5c964a408bb20477d99458e9d3~tplv-fhlh96nyum-crop-webp:1000:1000.webp?dr=12190&amp;t=555f072d&amp;ps=933b5bde&amp;shp=8dbd94bf&amp;shcp=607f11de&amp;idc=useast5&amp;from=2378011839",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKJLoqxBoSwX",
+    "rank": 1,
+    "sold": "31,620",
+    "isAI": false,
+    "score": 4,
+    "campaignId": "TABOOST045",
+    "campaignName": "Holiday Haul",
+    "campaignIds": [
+      "TABOOST045"
+    ]
+  },
+  {
+    "id": "1731155129152213442",
+    "name": "[SKIN1004 Official Shop] Essential Skincare Ritual Set | ...",
+    "creator": "SKIN1004 US",
+    "price": "$49.60",
+    "commission": "23%",
+    "vsText": "",
+    "category": "Beauty & Personal Care",
+    "type": "campaign",
+    "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/6a0e1f062b1f4d5795835073111bd34f~tplv-fhlh96nyum-crop-webp:1000:1000.webp?dr=12190&amp;t=555f072d&amp;ps=933b5bde&amp;shp=8dbd94bf&amp;shcp=607f11de&amp;idc=useast5&amp;from=2378011839",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKJLoqxBoSwX",
+    "rank": 1,
+    "sold": "18,538",
+    "isAI": false,
+    "score": 4,
+    "campaignId": "TABOOST045",
+    "campaignName": "Holiday Haul",
+    "campaignIds": [
+      "TABOOST045"
+    ]
+  },
+  {
+    "id": "1731219770220777953",
+    "name": "2027 Upgraded RORRY CharmGo 5000mAh Power Ba...",
+    "creator": "Unknown Shop",
+    "price": "$24.43-$32.89",
+    "commission": "11%",
+    "vsText": "",
+    "category": "Fashion Accessories",
+    "type": "campaign",
+    "image": "",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKJLoqxBoSwX",
+    "rank": 1,
+    "sold": "131,649",
+    "isAI": false,
+    "score": 4,
+    "campaignId": "TABOOST045",
+    "campaignName": "Holiday Haul",
+    "campaignIds": [
+      "TABOOST045"
+    ]
+  },
+  {
+    "id": "1731244906762572035",
+    "name": "SASPOO 12 Colors Metallic Vibrant Sparkle Glitter Gel Pe...",
+    "creator": "Unknown Shop",
+    "price": "$10.37-$95.86",
+    "commission": "14%",
+    "vsText": "",
+    "category": "Toys & Hobbies",
+    "type": "campaign",
+    "image": "",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKJLoqxBoSwX",
+    "rank": 1,
+    "sold": "51,291",
+    "isAI": false,
+    "score": 4,
+    "campaignId": "TABOOST045",
+    "campaignName": "Holiday Haul",
+    "campaignIds": [
+      "TABOOST045"
+    ]
+  },
+  {
+    "id": "1731292043696378329",
+    "name": "\u3010Black Friday\u3011YUONRY Handheld Massage Device wi...",
+    "creator": "Unknown Shop",
+    "price": "$34.80",
+    "commission": "17%",
+    "vsText": "",
+    "category": "Other",
+    "type": "campaign",
+    "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/901e12b4a37343b58c122a5f2895b0e1~tplv-fhlh96nyum-crop-webp:1600:1600.webp?dr=12190&amp;t=555f072d&amp;ps=933b5bde&amp;shp=8dbd94bf&amp;shcp=607f11de&amp;idc=useast5&amp;from=2378011839",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKJLoqxBoSwX",
+    "rank": 1,
+    "sold": "82,450",
+    "isAI": false,
+    "score": 4,
+    "campaignId": "TABOOST045",
+    "campaignName": "Holiday Haul",
+    "campaignIds": [
+      "TABOOST045"
+    ]
+  },
+  {
+    "id": "1731322479449969090",
+    "name": "[SKIN1004 Official Shop] Complete Skin Barrier Care S...",
+    "creator": "SKIN1004 US",
+    "price": "$38.40",
+    "commission": "23%",
+    "vsText": "",
+    "category": "Beauty & Personal Care",
+    "type": "campaign",
+    "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/d60e8a1652014fffbb2b6ec1f8000939~tplv-fhlh96nyum-crop-webp:1000:1000.webp?dr=12190&amp;t=555f072d&amp;ps=933b5bde&amp;shp=8dbd94bf&amp;shcp=607f11de&amp;idc=useast5&amp;from=2378011839",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKJLoqxBoSwX",
+    "rank": 1,
+    "sold": "14,012",
+    "isAI": false,
+    "score": 4,
+    "campaignId": "TABOOST045",
+    "campaignName": "Holiday Haul",
+    "campaignIds": [
+      "TABOOST045"
+    ]
+  },
+  {
+    "id": "1731322512937947586",
+    "name": "[SKIN1004 Official Shop] Tone Brightening Set | Gel Foam + ...",
+    "creator": "Unknown Shop",
+    "price": "$35.55",
+    "commission": "23%",
+    "vsText": "",
+    "category": "Other",
+    "type": "campaign",
+    "image": "",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKJLoqxBoSwX",
+    "rank": 1,
+    "sold": "14,835",
+    "isAI": false,
+    "score": 4,
+    "campaignId": "TABOOST045",
+    "campaignName": "Holiday Haul",
+    "campaignIds": [
+      "TABOOST045"
+    ]
+  },
+  {
+    "id": "1731322559537320386",
+    "name": "[SKIN1004 Official Shop] Perfect Pore Set | Deep Clean...",
+    "creator": "SKIN1004 US",
+    "price": "$39.60",
+    "commission": "23%",
+    "vsText": "",
+    "category": "Beauty & Personal Care",
+    "type": "campaign",
+    "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/e35682a61709424b8b82735b768034d8~tplv-fhlh96nyum-crop-webp:1000:1000.webp?dr=12190&amp;t=555f072d&amp;ps=933b5bde&amp;shp=8dbd94bf&amp;shcp=607f11de&amp;idc=useast5&amp;from=2378011839",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKJLoqxBoSwX",
+    "rank": 1,
+    "sold": "45,021",
+    "isAI": false,
+    "score": 4,
+    "campaignId": "TABOOST045",
+    "campaignName": "Holiday Haul",
+    "campaignIds": [
+      "TABOOST045"
+    ]
+  },
+  {
+    "id": "1731334600618906154",
+    "name": "Lifewit Portable Shampoo Basin & Bowl - Modern Self C...",
+    "creator": "Unknown Shop",
+    "price": "$33.01-$36.79",
+    "commission": "9%",
+    "vsText": "",
+    "category": "Beauty & Personal Care",
+    "type": "campaign",
+    "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/ddb830b44b8e47acb749880ea4ec1537~tplv-fhlh96nyum-crop-webp:1657:1657.webp?dr=12190&amp;t=555f072d&amp;ps=933b5bde&amp;shp=8dbd94bf&amp;shcp=607f11de&amp;idc=useast5&amp;from=2378011839",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKJLoqxBoSwX",
+    "rank": 1,
+    "sold": "17,628",
+    "isAI": false,
+    "score": 4,
+    "campaignId": "TABOOST045",
+    "campaignName": "Holiday Haul",
+    "campaignIds": [
+      "TABOOST045"
+    ]
+  },
+  {
+    "id": "1731360478416310494",
+    "name": "Hahaland Montessori BPA-Free Farm Train Multi-Activity Plays...",
+    "creator": "Unknown Shop",
+    "price": "$19.66-$40.18",
+    "commission": "11%",
+    "vsText": "",
+    "category": "Other",
+    "type": "campaign",
+    "image": "",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKJLoqxBoSwX",
+    "rank": 1,
+    "sold": "29,932",
+    "isAI": false,
+    "score": 4,
+    "campaignId": "TABOOST045",
+    "campaignName": "Holiday Haul",
+    "campaignIds": [
+      "TABOOST045"
+    ]
+  },
+  {
+    "id": "1731362299346325726",
+    "name": "hahaland Surprise Barn / Jungle Plush Animal Set with Sounds...",
+    "creator": "Unknown Shop",
+    "price": "$17.09-$51.29",
+    "commission": "11%",
+    "vsText": "",
+    "category": "Phones & Electronics",
+    "type": "campaign",
+    "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/74bdda11b503464e92c760243fb2bc9e~tplv-fhlh96nyum-crop-webp:1601:1601.webp?dr=12190&amp;t=555f072d&amp;ps=933b5bde&amp;shp=8dbd94bf&amp;shcp=607f11de&amp;idc=useast5&amp;from=2378011839",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKJLoqxBoSwX",
+    "rank": 1,
+    "sold": "50,986",
+    "isAI": false,
+    "score": 4,
+    "campaignId": "TABOOST045",
+    "campaignName": "Holiday Haul",
+    "campaignIds": [
+      "TABOOST045"
+    ]
+  },
+  {
+    "id": "1731389252602335649",
+    "name": "Bringstar 6ft/7 ft Pre-Lit and Pre-Decorated Pop-Up Christ...",
+    "creator": "Unknown Shop",
+    "price": "$100.00-$107.35",
+    "commission": "10%",
+    "vsText": "",
+    "category": "Home Supplies",
+    "type": "campaign",
+    "image": "",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKJLoqxBoSwX",
+    "rank": 1,
+    "sold": "1,575",
+    "isAI": false,
+    "score": 3,
+    "campaignId": "TABOOST045",
+    "campaignName": "Holiday Haul",
+    "campaignIds": [
+      "TABOOST045"
+    ]
+  },
+  {
+    "id": "1731489419239461281",
+    "name": "6ft 7.5ft Pre-lit Pre-decorated Christmas Tree Pop-up Christ...",
+    "creator": "Unknown Shop",
+    "price": "$92.00-$102.00",
+    "commission": "10%",
+    "vsText": "",
+    "category": "Home Supplies",
+    "type": "campaign",
+    "image": "",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKJLoqxBoSwX",
+    "rank": 1,
+    "sold": "1,511",
+    "isAI": false,
+    "score": 3,
+    "campaignId": "TABOOST045",
+    "campaignName": "Holiday Haul",
+    "campaignIds": [
+      "TABOOST045"
+    ]
+  },
+  {
+    "id": "1731581114818794403",
+    "name": "Ultimate Portable Blender! USB Rechargeable & Compact for ...",
+    "creator": "Unknown Shop",
+    "price": "$19.86",
+    "commission": "10%",
+    "vsText": "",
+    "category": "Kitchenware",
+    "type": "campaign",
+    "image": "",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKJLoqxBoSwX",
+    "rank": 1,
+    "sold": "124,153",
+    "isAI": false,
+    "score": 4,
+    "campaignId": "TABOOST045",
+    "campaignName": "Holiday Haul",
+    "campaignIds": [
+      "TABOOST045"
+    ]
+  },
+  {
+    "id": "1731621879303541721",
+    "name": "YEOREO CoreFlex High Waist Sports Leggings - Tummy Co...",
+    "creator": "Unknown Shop",
+    "price": "$22.13-$52.43",
+    "commission": "12%",
+    "vsText": "",
+    "category": "Womenswear & Underwear",
+    "type": "campaign",
+    "image": "",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKJLoqxBoSwX",
+    "rank": 1,
+    "sold": "55,652",
+    "isAI": false,
+    "score": 4,
+    "campaignId": "TABOOST045",
+    "campaignName": "Holiday Haul",
+    "campaignIds": [
+      "TABOOST045"
+    ]
+  },
+  {
+    "id": "1731651035921551884",
+    "name": "Gift Box Included\u3010Christmas Gifts\u3011GEOKAY 2026 Upgrad...",
+    "creator": "Unknown Shop",
+    "price": "$8.42-$28.98",
+    "commission": "10%",
+    "vsText": "",
+    "category": "Other",
+    "type": "campaign",
+    "image": "",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKJLoqxBoSwX",
+    "rank": 1,
+    "sold": "4,518",
+    "isAI": false,
+    "score": 3,
+    "campaignId": "TABOOST045",
+    "campaignName": "Holiday Haul",
+    "campaignIds": [
+      "TABOOST045"
+    ]
+  },
+  {
+    "id": "1731708156234404831",
+    "name": "ORADO LED Desk Lamp 16-Color Waterproof Color-Chan...",
+    "creator": "Unknown Shop",
+    "price": "$22.49",
+    "commission": "12%",
+    "vsText": "",
+    "category": "Toys & Hobbies",
+    "type": "campaign",
+    "image": "",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKJLoqxBoSwX",
+    "rank": 1,
+    "sold": "23,423",
+    "isAI": false,
+    "score": 4,
+    "campaignId": "TABOOST045",
+    "campaignName": "Holiday Haul",
+    "campaignIds": [
+      "TABOOST045"
+    ]
+  },
+  {
+    "id": "1731764942359532080",
+    "name": "\u3010Holiday Haul\u3011SkyBound Folding Fitness Trampoline - ...",
+    "creator": "Unknown Shop",
+    "price": "$63.04-$111.54",
+    "commission": "9%",
+    "vsText": "",
+    "category": "Sports & Outdoor",
+    "type": "campaign",
+    "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/9926cc82de3f4fc0b8a43c1bf8bf2327~tplv-fhlh96nyum-crop-webp:1000:1000.webp?dr=12190&amp;t=555f072d&amp;ps=933b5bde&amp;shp=8dbd94bf&amp;shcp=607f11de&amp;idc=useast5&amp;from=2378011839",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKJLoqxBoSwX",
+    "rank": 1,
+    "sold": "13,621",
+    "isAI": false,
+    "score": 4,
+    "campaignId": "TABOOST045",
+    "campaignName": "Holiday Haul",
+    "campaignIds": [
+      "TABOOST045"
+    ]
+  },
+  {
+    "id": "1731801479505350763",
+    "name": "3-Piece 64oz Cylindrical Glass Water Kettle Set - Leakproof ...",
+    "creator": "Unknown Shop",
+    "price": "$22.80",
+    "commission": "12%",
+    "vsText": "",
+    "category": "Food & Beverages",
+    "type": "campaign",
+    "image": "",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKJLoqxBoSwX",
+    "rank": 1,
+    "sold": "28,043",
+    "isAI": false,
+    "score": 4,
+    "campaignId": "TABOOST045",
+    "campaignName": "Holiday Haul",
+    "campaignIds": [
+      "TABOOST045"
+    ]
+  },
+  {
+    "id": "1731876300087661125",
+    "name": "UFORU 5.3 Qt 3-in-1 Rotating Salad Spinner Set - Battery-Fr...",
+    "creator": "Unknown Shop",
+    "price": "$25.99",
+    "commission": "12%",
+    "vsText": "",
+    "category": "Other",
+    "type": "campaign",
+    "image": "",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKJLoqxBoSwX",
+    "rank": 1,
+    "sold": "38,745",
+    "isAI": false,
+    "score": 4,
+    "campaignId": "TABOOST045",
+    "campaignName": "Holiday Haul",
+    "campaignIds": [
+      "TABOOST045"
+    ]
+  },
+  {
+    "id": "1731937908436078949",
+    "name": "Scrambled Dice Word Game for 1-5 Players Brain Exercise Part...",
+    "creator": "Unknown Shop",
+    "price": "$24.99",
+    "commission": "17%",
+    "vsText": "",
+    "category": "Sports & Outdoor",
+    "type": "campaign",
+    "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/3e9fae8557d248c1a82115b7a1ce7753~tplv-fhlh96nyum-crop-webp:1080:1080.webp?dr=12190&amp;t=555f072d&amp;ps=933b5bde&amp;shp=8dbd94bf&amp;shcp=607f11de&amp;idc=useast5&amp;from=2378011839",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKJLoqxBoSwX",
+    "rank": 1,
+    "sold": "10,778",
+    "isAI": false,
+    "score": 4,
+    "campaignId": "TABOOST045",
+    "campaignName": "Holiday Haul",
+    "campaignIds": [
+      "TABOOST045"
+    ]
+  },
+  {
+    "id": "1732024827487293591",
+    "name": "\u3010Free 3-Day Delivery\u30111/3/5-PACK Adjustable Straps Built-...",
+    "creator": "Unknown Shop",
+    "price": "$11.62-$39.98",
+    "commission": "12%",
+    "vsText": "",
+    "category": "Furniture",
+    "type": "campaign",
+    "image": "",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKJLoqxBoSwX",
+    "rank": 1,
+    "sold": "42,702",
+    "isAI": false,
+    "score": 4,
+    "campaignId": "TABOOST045",
+    "campaignName": "Holiday Haul",
+    "campaignIds": [
+      "TABOOST045"
+    ]
+  },
+  {
+    "id": "1732063892744540311",
+    "name": "\u3010Free 3-day Shipping\u30112/3/4-Piece Workout Set S-2XL - Lo...",
+    "creator": "Unknown Shop",
+    "price": "$19.98-$35.98",
+    "commission": "12%",
+    "vsText": "",
+    "category": "Sports & Outdoor",
+    "type": "campaign",
+    "image": "",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKJLoqxBoSwX",
+    "rank": 1,
+    "sold": "11,383",
+    "isAI": false,
+    "score": 4,
+    "campaignId": "TABOOST045",
+    "campaignName": "Holiday Haul",
+    "campaignIds": [
+      "TABOOST045"
+    ]
+  },
+  {
+    "id": "1732068087703311321",
+    "name": "YEOREO Ease Women Off Shoulder Long Sleeve Shirts ...",
+    "creator": "Unknown Shop",
+    "price": "$18.37-$26.67",
+    "commission": "12%",
+    "vsText": "",
+    "category": "Other",
+    "type": "campaign",
+    "image": "",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKJLoqxBoSwX",
+    "rank": 1,
+    "sold": "93,579",
+    "isAI": false,
+    "score": 4,
+    "campaignId": "TABOOST045",
+    "campaignName": "Holiday Haul",
+    "campaignIds": [
+      "TABOOST045"
+    ]
+  },
+  {
+    "id": "1732070400116035941",
+    "name": "I Can Name\u2026 The Fast-Paced Party Card Game of Bragging,...",
+    "creator": "Unknown Shop",
+    "price": "$16.49",
+    "commission": "17%",
+    "vsText": "",
+    "category": "Toys & Hobbies",
+    "type": "campaign",
+    "image": "",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKJLoqxBoSwX",
+    "rank": 1,
+    "sold": "6,249",
+    "isAI": false,
+    "score": 3,
+    "campaignId": "TABOOST045",
+    "campaignName": "Holiday Haul",
+    "campaignIds": [
+      "TABOOST045"
+    ]
+  },
+  {
+    "id": "1732071803240878381",
+    "name": "Gynable Myo & D-Chiro Inositol Supplement 40:1 Natural Diet...",
+    "creator": "Unknown Shop",
+    "price": "$24.99-$200.00",
+    "commission": "17%",
+    "vsText": "",
+    "category": "Health",
+    "type": "campaign",
+    "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/8fdb78c7220c43afbf5e5e26c863a6c7~tplv-fhlh96nyum-crop-webp:1500:1500.webp?dr=12190&amp;t=555f072d&amp;ps=933b5bde&amp;shp=8dbd94bf&amp;shcp=607f11de&amp;idc=useast5&amp;from=2378011839",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKJLoqxBoSwX",
+    "rank": 1,
+    "sold": "39,207",
+    "isAI": false,
+    "score": 4,
+    "campaignId": "TABOOST045",
+    "campaignName": "Holiday Haul",
+    "campaignIds": [
+      "TABOOST045"
+    ]
+  },
+  {
+    "id": "1732095437244961689",
+    "name": "Wireless CarPlay & Android Auto Digital Media Receiver A...",
+    "creator": "Unknown Shop",
+    "price": "$19.49-$26.49",
+    "commission": "13%",
+    "vsText": "",
+    "category": "Phones & Electronics",
+    "type": "campaign",
+    "image": "",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKJLoqxBoSwX",
+    "rank": 1,
+    "sold": "38,966",
+    "isAI": false,
+    "score": 4,
+    "campaignId": "TABOOST045",
+    "campaignName": "Holiday Haul",
+    "campaignIds": [
+      "TABOOST045"
+    ]
+  },
+  {
+    "id": "1732121380530393150",
+    "name": "Renegade Cleaning Pine 80 Multi-Surface Cleaner - Refill ...",
+    "creator": "Unknown Shop",
+    "price": "$21.60-$65.57",
+    "commission": "18%",
+    "vsText": "",
+    "category": "Home Supplies",
+    "type": "campaign",
+    "image": "",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKJLoqxBoSwX",
+    "rank": 1,
+    "sold": "24,085",
+    "isAI": false,
+    "score": 4,
+    "campaignId": "TABOOST045",
+    "campaignName": "Holiday Haul",
+    "campaignIds": [
+      "TABOOST045"
+    ]
+  },
+  {
+    "id": "1732122892505813470",
+    "name": "Outdoor Faucet Cover Pack (4 Pcs / 8 Pcs) - 5.5x7.9 in Acryli...",
+    "creator": "Unknown Shop",
+    "price": "$10.98-$16.98",
+    "commission": "14%",
+    "vsText": "",
+    "category": "Other",
+    "type": "campaign",
+    "image": "",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKJLoqxBoSwX",
+    "rank": 1,
+    "sold": "40,234",
+    "isAI": false,
+    "score": 4,
+    "campaignId": "TABOOST045",
+    "campaignName": "Holiday Haul",
+    "campaignIds": [
+      "TABOOST045"
+    ]
+  },
+  {
+    "id": "1732195182250922665",
+    "name": "Havenity BBQ Prep Tub Combo - 3-in-1 Collapsible Camping ...",
+    "creator": "Unknown Shop",
+    "price": "$67.99-$218.99",
+    "commission": "12%",
+    "vsText": "",
+    "category": "Sports & Outdoor",
+    "type": "campaign",
+    "image": "",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKJLoqxBoSwX",
+    "rank": 1,
+    "sold": "4,435",
+    "isAI": false,
+    "score": 3,
+    "campaignId": "TABOOST045",
+    "campaignName": "Holiday Haul",
+    "campaignIds": [
+      "TABOOST045"
+    ]
+  },
+  {
+    "id": "1732321324337959493",
+    "name": "UFORU PP Plastic Wheeled Laundry Basket - 19x13.78x24...",
+    "creator": "Unknown Shop",
+    "price": "$37.99-$73.99",
+    "commission": "12%",
+    "vsText": "",
+    "category": "Home Supplies",
+    "type": "campaign",
+    "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/ed0807a4c0a44b34b32d6b9a0c1840ee~tplv-fhlh96nyum-crop-webp:1600:1600.webp?dr=12190&amp;t=555f072d&amp;ps=933b5bde&amp;shp=8dbd94bf&amp;shcp=607f11de&amp;idc=useast5&amp;from=2378011839",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKJLoqxBoSwX",
+    "rank": 1,
+    "sold": "24,316",
+    "isAI": false,
+    "score": 4,
+    "campaignId": "TABOOST045",
+    "campaignName": "Holiday Haul",
+    "campaignIds": [
+      "TABOOST045"
+    ]
+  },
+  {
+    "id": "1732347120305082818",
+    "name": "[SKIN1004 Official Shop] Breakout Reset Full Routine S...",
+    "creator": "Unknown Shop",
+    "price": "$49.20",
+    "commission": "23%",
+    "vsText": "",
+    "category": "Other",
+    "type": "campaign",
+    "image": "",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKJLoqxBoSwX",
+    "rank": 1,
+    "sold": "5,651",
+    "isAI": false,
+    "score": 3,
+    "campaignId": "TABOOST045",
+    "campaignName": "Holiday Haul",
+    "campaignIds": [
+      "TABOOST045"
+    ]
+  },
+  {
+    "id": "1732356490094416094",
+    "name": "hahaland 38 PCS Magnetic Tiles Road Toppers Set for Ki...",
+    "creator": "Unknown Shop",
+    "price": "$24.79-$47.02",
+    "commission": "12%",
+    "vsText": "",
+    "category": "Other",
+    "type": "campaign",
+    "image": "",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKJLoqxBoSwX",
+    "rank": 1,
+    "sold": "18,237",
+    "isAI": false,
+    "score": 4,
+    "campaignId": "TABOOST045",
+    "campaignName": "Holiday Haul",
+    "campaignIds": [
+      "TABOOST045"
+    ]
+  },
+  {
+    "id": "1732356672501813829",
+    "name": "UFORU Upgraded Foldable Microwave Splatter Cover - 10...",
+    "creator": "Unknown Shop",
+    "price": "$12.34-$24.69",
+    "commission": "12%",
+    "vsText": "",
+    "category": "Kitchenware",
+    "type": "campaign",
+    "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/f61ef2a0487c46d98b9f7549df6f8980~tplv-fhlh96nyum-crop-webp:1600:1600.webp?dr=12190&amp;t=555f072d&amp;ps=933b5bde&amp;shp=8dbd94bf&amp;shcp=607f11de&amp;idc=useast5&amp;from=2378011839",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKJLoqxBoSwX",
+    "rank": 1,
+    "sold": "32,077",
+    "isAI": false,
+    "score": 4,
+    "campaignId": "TABOOST045",
+    "campaignName": "Holiday Haul",
+    "campaignIds": [
+      "TABOOST045"
+    ]
+  },
+  {
+    "id": "1732394555309461594",
+    "name": "\u3010Christmas Hot Seller\u3011Women's 3-Pack Fleece-Line...",
+    "creator": "Unknown Shop",
+    "price": "$22.99-$45.99",
+    "commission": "10%",
+    "vsText": "",
+    "category": "Womenswear & Underwear",
+    "type": "campaign",
+    "image": "",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKJLoqxBoSwX",
+    "rank": 1,
+    "sold": "4,956",
+    "isAI": false,
+    "score": 3,
+    "campaignId": "TABOOST045",
+    "campaignName": "Holiday Haul",
+    "campaignIds": [
+      "TABOOST045"
+    ]
+  },
+  {
+    "id": "1732474546073211821",
+    "name": "\u3010Litpot\u3011Adults' Foldable Electric Bike (Ebikes), 500W R...",
+    "creator": "Unknown Shop",
+    "price": "$219.00-$249.00",
+    "commission": "6%",
+    "vsText": "",
+    "category": "Household Appliances",
+    "type": "campaign",
+    "image": "",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKJLoqxBoSwX",
+    "rank": 1,
+    "sold": "1,648",
+    "isAI": false,
+    "score": 3,
+    "campaignId": "TABOOST045",
+    "campaignName": "Holiday Haul",
+    "campaignIds": [
+      "TABOOST045"
+    ]
+  },
+  {
+    "id": "1732476659995218479",
+    "name": "BUXOM Plump Shot Fill & Blur Face Primer - Lightweight, Tar...",
+    "creator": "Unknown Shop",
+    "price": "$31.20",
+    "commission": "17%",
+    "vsText": "",
+    "category": "Beauty & Personal Care",
+    "type": "campaign",
+    "image": "",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKJLoqxBoSwX",
+    "rank": 1,
+    "sold": "3,379",
+    "isAI": false,
+    "score": 3,
+    "campaignId": "TABOOST045",
+    "campaignName": "Holiday Haul",
+    "campaignIds": [
+      "TABOOST045"
+    ]
+  },
+  {
+    "id": "1732477755324011514",
+    "name": "5000mAh Portable Power Bank with Built-in Cables, Digital Ba...",
+    "creator": "Unknown Shop",
+    "price": "$15.19",
+    "commission": "10%",
+    "vsText": "",
+    "category": "Phones & Electronics",
+    "type": "campaign",
+    "image": "",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKJLoqxBoSwX",
+    "rank": 1,
+    "sold": "16,574",
+    "isAI": false,
+    "score": 4,
+    "campaignId": "TABOOST045",
+    "campaignName": "Holiday Haul",
+    "campaignIds": [
+      "TABOOST045"
+    ]
+  },
+  {
+    "id": "1732509174213284601",
+    "name": "Glamlite Lip Shakes 3-Piece Lip Kit \u2013 Vitamin E Infused Lipstic...",
+    "creator": "Unknown Shop",
+    "price": "$19.20-$101.20",
+    "commission": "17%",
+    "vsText": "",
+    "category": "Health",
+    "type": "campaign",
+    "image": "",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKJLoqxBoSwX",
+    "rank": 1,
+    "sold": "8,595",
+    "isAI": false,
+    "score": 3,
+    "campaignId": "TABOOST045",
+    "campaignName": "Holiday Haul",
+    "campaignIds": [
+      "TABOOST045"
+    ]
+  },
+  {
+    "id": "1732517477815194591",
+    "name": "ORADO Vintage Pleated Fabric Plug-In Night Light, Dusk-to-...",
+    "creator": "Unknown Shop",
+    "price": "$22.99-$41.99",
+    "commission": "12%",
+    "vsText": "",
+    "category": "Other",
+    "type": "campaign",
+    "image": "",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKJLoqxBoSwX",
+    "rank": 1,
+    "sold": "3,592",
+    "isAI": false,
+    "score": 3,
+    "campaignId": "TABOOST045",
+    "campaignName": "Holiday Haul",
+    "campaignIds": [
+      "TABOOST045"
+    ]
+  },
+  {
+    "id": "1732520381181891545",
+    "name": "YEOREO Women's 2-Piece Minimalist Off-Shoulder Chic ...",
+    "creator": "Unknown Shop",
+    "price": "$36.78",
+    "commission": "12%",
+    "vsText": "",
+    "category": "Womenswear & Underwear",
+    "type": "campaign",
+    "image": "",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKJLoqxBoSwX",
+    "rank": 1,
+    "sold": "9,161",
+    "isAI": false,
+    "score": 3,
+    "campaignId": "TABOOST045",
+    "campaignName": "Holiday Haul",
+    "campaignIds": [
+      "TABOOST045"
+    ]
+  },
+  {
+    "id": "1732524251922403689",
+    "name": "WateLves House Slippers for Women \u2013 Fuzzy Cozy Barefoo...",
+    "creator": "Unknown Shop",
+    "price": "$15.51-$15.99",
+    "commission": "12%",
+    "vsText": "",
+    "category": "Other",
+    "type": "campaign",
+    "image": "",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKJLoqxBoSwX",
+    "rank": 1,
+    "sold": "35,281",
+    "isAI": false,
+    "score": 4,
+    "campaignId": "TABOOST045",
+    "campaignName": "Holiday Haul",
+    "campaignIds": [
+      "TABOOST045"
+    ]
+  },
+  {
+    "id": "1732530624372576929",
+    "name": "JBuds Mini ANC True Wireless Earbuds, Active Noise Cancell...",
+    "creator": "Unknown Shop",
+    "price": "$32.24",
+    "commission": "14%",
+    "vsText": "",
+    "category": "Phones & Electronics",
+    "type": "campaign",
+    "image": "",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKJLoqxBoSwX",
+    "rank": 1,
+    "sold": "9,150",
+    "isAI": false,
+    "score": 3,
+    "campaignId": "TABOOST045",
+    "campaignName": "Holiday Haul",
+    "campaignIds": [
+      "TABOOST045"
+    ]
+  },
+  {
+    "id": "1732538261766508994",
+    "name": "[SKIN1004 Official Shop] Hyalu-Teca Glass Skin Milk (21...",
+    "creator": "Unknown Shop",
+    "price": "$14.30",
+    "commission": "18%",
+    "vsText": "",
+    "category": "Beauty & Personal Care",
+    "type": "campaign",
+    "image": "",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKJLoqxBoSwX",
+    "rank": 1,
+    "sold": "4,935",
+    "isAI": false,
+    "score": 3,
+    "campaignId": "TABOOST045",
+    "campaignName": "Holiday Haul",
+    "campaignIds": [
+      "TABOOST045"
+    ]
+  },
+  {
+    "id": "1732544970651832770",
+    "name": "[SKIN1004 Official Shop] Hyalu-Teca Glow Essentials S...",
+    "creator": "Unknown Shop",
+    "price": "$27.90",
+    "commission": "23%",
+    "vsText": "",
+    "category": "Other",
+    "type": "campaign",
+    "image": "",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKJLoqxBoSwX",
+    "rank": 1,
+    "sold": "4,121",
+    "isAI": false,
+    "score": 3,
+    "campaignId": "TABOOST045",
+    "campaignName": "Holiday Haul",
+    "campaignIds": [
+      "TABOOST045"
+    ]
+  },
+  {
+    "id": "1732548484494758886",
+    "name": "\u3010Black Friday\u30113/6 PCS Women High Waist Thermal Fl...",
+    "creator": "Unknown Shop",
+    "price": "$16.99-$42.99",
+    "commission": "10%",
+    "vsText": "",
+    "category": "Other",
+    "type": "campaign",
+    "image": "",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKJLoqxBoSwX",
+    "rank": 1,
+    "sold": "6,277",
+    "isAI": false,
+    "score": 3,
+    "campaignId": "TABOOST045",
+    "campaignName": "Holiday Haul",
+    "campaignIds": [
+      "TABOOST045"
+    ]
+  },
+  {
+    "id": "1732569600692621845",
+    "name": "4-Pack Christmas Squishy Fidgets, Slow Rising Squishy ...",
+    "creator": "Unknown Shop",
+    "price": "$14.39",
+    "commission": "12%",
+    "vsText": "",
+    "category": "Other",
+    "type": "campaign",
+    "image": "",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKJLoqxBoSwX",
+    "rank": 1,
+    "sold": "3,438",
+    "isAI": false,
+    "score": 3,
+    "campaignId": "TABOOST045",
+    "campaignName": "Holiday Haul",
+    "campaignIds": [
+      "TABOOST045"
+    ]
+  },
+  {
+    "id": "1732598639225377320",
+    "name": "Black Friday Women's High Waisted Light Sculpting Skinn...",
+    "creator": "Unknown Shop",
+    "price": "$25.21-$29.99",
+    "commission": "12%",
+    "vsText": "",
+    "category": "Womenswear & Underwear",
+    "type": "campaign",
+    "image": "",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKJLoqxBoSwX",
+    "rank": 1,
+    "sold": "3,845",
+    "isAI": false,
+    "score": 3,
+    "campaignId": "TABOOST045",
+    "campaignName": "Holiday Haul",
+    "campaignIds": [
+      "TABOOST045"
+    ]
+  },
+  {
+    "id": "1732624848143946145",
+    "name": "Bringstar 6FT/7FT Premium Pre-Lit and Pre-Decorated Po...",
+    "creator": "Unknown Shop",
+    "price": "$98.99-$132.00",
+    "commission": "10%",
+    "vsText": "",
+    "category": "Home Supplies",
+    "type": "campaign",
+    "image": "",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKJLoqxBoSwX",
+    "rank": 1,
+    "sold": "647",
+    "isAI": false,
+    "score": 2,
+    "campaignId": "TABOOST045",
+    "campaignName": "Holiday Haul",
+    "campaignIds": [
+      "TABOOST045"
+    ]
+  },
+  {
+    "id": "1732671028641960526",
+    "name": "Aroma Diffuser Humidifier - 300ml Portable Essential Oil ...",
+    "creator": "Unknown Shop",
+    "price": "$16.18-$50.39",
+    "commission": "13%",
+    "vsText": "",
+    "category": "Household Appliances",
+    "type": "campaign",
+    "image": "",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKJLoqxBoSwX",
+    "rank": 1,
+    "sold": "1,371",
+    "isAI": false,
+    "score": 3,
+    "campaignId": "TABOOST045",
+    "campaignName": "Holiday Haul",
+    "campaignIds": [
+      "TABOOST045"
+    ]
+  },
+  {
+    "id": "1732673592564879384",
+    "name": "PECHOIN Polypeptide Collagen Illuminating Mask\uff5cNo-Rinse ...",
+    "creator": "Unknown Shop",
+    "price": "$8.82-$26.82",
+    "commission": "17%",
+    "vsText": "",
+    "category": "Beauty & Personal Care",
+    "type": "campaign",
+    "image": "",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKJLoqxBoSwX",
+    "rank": 1,
+    "sold": "2,604",
+    "isAI": false,
+    "score": 3,
+    "campaignId": "TABOOST045",
+    "campaignName": "Holiday Haul",
+    "campaignIds": [
+      "TABOOST045"
+    ]
+  },
+  {
+    "id": "1732673889188680270",
+    "name": "300ML Flame Cool Mist Humidifier & Essential Oil Diff...",
+    "creator": "Unknown Shop",
+    "price": "$8.98-$49.49",
+    "commission": "15%",
+    "vsText": "",
+    "category": "Household Appliances",
+    "type": "campaign",
+    "image": "",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKJLoqxBoSwX",
+    "rank": 1,
+    "sold": "4,222",
+    "isAI": false,
+    "score": 3,
+    "campaignId": "TABOOST045",
+    "campaignName": "Holiday Haul",
+    "campaignIds": [
+      "TABOOST045"
+    ]
+  },
+  {
+    "id": "1732715164594573822",
+    "name": "NEW WINTER '27 Pick-a-Scent: Ultra-Concentrated Perfume ...",
+    "creator": "Unknown Shop",
+    "price": "$17.05-$24.95",
+    "commission": "17%",
+    "vsText": "",
+    "category": "Beauty & Personal Care",
+    "type": "campaign",
+    "image": "",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKJLoqxBoSwX",
+    "rank": 1,
+    "sold": "14,456",
+    "isAI": false,
+    "score": 4,
+    "campaignId": "TABOOST045",
+    "campaignName": "Holiday Haul",
+    "campaignIds": [
+      "TABOOST045"
+    ]
+  },
+  {
+    "id": "1729414532202795425",
+    "name": "5-Pack Nursing Bra Set, Pregnancy Nursing Bras, Mate...",
+    "creator": "Unknown Shop",
+    "price": "$14.05-$17.70",
+    "commission": "11%",
+    "vsText": "",
+    "category": "Womenswear & Underwear",
+    "type": "campaign",
+    "image": "",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKMqqyuFICN8",
+    "rank": 1,
+    "sold": "58,766",
+    "isAI": false,
+    "score": 4,
+    "campaignId": "TABOOST046",
+    "campaignName": "GS Fashion / Accessories",
+    "campaignIds": [
+      "TABOOST046"
+    ]
+  },
+  {
+    "id": "1729421679011401894",
+    "name": "25 fall&winter Women's Casual Solid Color Zipper Crossbody ...",
+    "creator": "CharmBag",
+    "price": "$12.18-$19.58",
+    "commission": "11%",
+    "vsText": "",
+    "category": "Luggage & Bags",
+    "type": "campaign",
+    "image": "",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKMqqyuFICN8",
+    "rank": 1,
+    "sold": "60,710",
+    "isAI": false,
+    "score": 4,
+    "campaignId": "TABOOST046",
+    "campaignName": "GS Fashion / Accessories",
+    "campaignIds": [
+      "TABOOST046"
+    ]
+  },
+  {
+    "id": "1729421687222538543",
+    "name": "Six-Piece Set Women's Basic Plain Fitted Ribbed Shorts Set...",
+    "creator": "Unknown Shop",
+    "price": "$28.25",
+    "commission": "11%",
+    "vsText": "",
+    "category": "Womenswear & Underwear",
+    "type": "campaign",
+    "image": "",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKMqqyuFICN8",
+    "rank": 1,
+    "sold": "23,984",
+    "isAI": false,
+    "score": 4,
+    "campaignId": "TABOOST046",
+    "campaignName": "GS Fashion / Accessories",
+    "campaignIds": [
+      "TABOOST046"
+    ]
+  },
+  {
+    "id": "1729436993408111248",
+    "name": "Women's Fashion Solid Color Nylon Crossbody Bag, Large-...",
+    "creator": "Huanqiu Small Store",
+    "price": "$9.07-$15.57",
+    "commission": "11%",
+    "vsText": "",
+    "category": "Luggage & Bags",
+    "type": "campaign",
+    "image": "",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKMqqyuFICN8",
+    "rank": 1,
+    "sold": "40,209",
+    "isAI": false,
+    "score": 4,
+    "campaignId": "TABOOST046",
+    "campaignName": "GS Fashion / Accessories",
+    "campaignIds": [
+      "TABOOST046"
+    ]
+  },
+  {
+    "id": "1729449318398792153",
+    "name": "Minimalist Seamless Body-Sculpting Spaghetti Strap Bo...",
+    "creator": "TIANFUC",
+    "price": "$6.03-$28.25",
+    "commission": "11%",
+    "vsText": "",
+    "category": "Womenswear & Underwear",
+    "type": "campaign",
+    "image": "",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKMqqyuFICN8",
+    "rank": 1,
+    "sold": "79,859",
+    "isAI": false,
+    "score": 4,
+    "campaignId": "TABOOST046",
+    "campaignName": "GS Fashion / Accessories",
+    "campaignIds": [
+      "TABOOST046"
+    ]
+  },
+  {
+    "id": "1729478799361216919",
+    "name": "Women's elegant simple fashion handbag, fashionable...",
+    "creator": "QK BAG",
+    "price": "$19.78-$25.32",
+    "commission": "11%",
+    "vsText": "",
+    "category": "Luggage & Bags",
+    "type": "campaign",
+    "image": "",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKMqqyuFICN8",
+    "rank": 1,
+    "sold": "42,206",
+    "isAI": false,
+    "score": 4,
+    "campaignId": "TABOOST046",
+    "campaignName": "GS Fashion / Accessories",
+    "campaignIds": [
+      "TABOOST046"
+    ]
+  },
+  {
+    "id": "1729480969923825818",
+    "name": "Cute Soft Goose Plush Toy, Huggable Stuffed Animal for ...",
+    "creator": "Unknown Shop",
+    "price": "$6.83-$48.08",
+    "commission": "11%",
+    "vsText": "",
+    "category": "Toys & Hobbies",
+    "type": "campaign",
+    "image": "",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKMqqyuFICN8",
+    "rank": 1,
+    "sold": "29,501",
+    "isAI": false,
+    "score": 4,
+    "campaignId": "TABOOST046",
+    "campaignName": "GS Fashion / Accessories",
+    "campaignIds": [
+      "TABOOST046"
+    ]
+  },
+  {
+    "id": "1729495001119429015",
+    "name": "Women's Random Leopard Print Shoulder Bag, Style Larg...",
+    "creator": "Unknown Shop",
+    "price": "$13.06-$34.73",
+    "commission": "11%",
+    "vsText": "",
+    "category": "Womenswear & Underwear",
+    "type": "campaign",
+    "image": "",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKMqqyuFICN8",
+    "rank": 1,
+    "sold": "25,138",
+    "isAI": false,
+    "score": 4,
+    "campaignId": "TABOOST046",
+    "campaignName": "GS Fashion / Accessories",
+    "campaignIds": [
+      "TABOOST046"
+    ]
+  },
+  {
+    "id": "1729550377993343383",
+    "name": "Christmas, Elegant Personalized Handbags, Wom...",
+    "creator": "Unknown Shop",
+    "price": "$13.93-$22.02",
+    "commission": "11%",
+    "vsText": "",
+    "category": "Fashion Accessories",
+    "type": "campaign",
+    "image": "",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKMqqyuFICN8",
+    "rank": 1,
+    "sold": "11,775",
+    "isAI": false,
+    "score": 4,
+    "campaignId": "TABOOST046",
+    "campaignName": "GS Fashion / Accessories",
+    "campaignIds": [
+      "TABOOST046"
+    ]
+  },
+  {
+    "id": "1729609330115580360",
+    "name": "Two-Piece Set Women's Patchwork High Elastic Soft R...",
+    "creator": "NcmRyu",
+    "price": "$17.91-$49.02",
+    "commission": "11%",
+    "vsText": "",
+    "category": "Sports & Outdoor",
+    "type": "campaign",
+    "image": "",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKMqqyuFICN8",
+    "rank": 1,
+    "sold": "182,916",
+    "isAI": false,
+    "score": 4,
+    "campaignId": "TABOOST046",
+    "campaignName": "GS Fashion / Accessories",
+    "campaignIds": [
+      "TABOOST046"
+    ]
+  },
+  {
+    "id": "1729620328453804227",
+    "name": "Men's Ethnic Pattern Zip Up Plush Sweatshirt, Casual Long...",
+    "creator": "Unknown Shop",
+    "price": "$10.25-$60.99",
+    "commission": "11%",
+    "vsText": "",
+    "category": "Womenswear & Underwear",
+    "type": "campaign",
+    "image": "",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKMqqyuFICN8",
+    "rank": 1,
+    "sold": "50,362",
+    "isAI": false,
+    "score": 4,
+    "campaignId": "TABOOST046",
+    "campaignName": "GS Fashion / Accessories",
+    "campaignIds": [
+      "TABOOST046"
+    ]
+  },
+  {
+    "id": "1729653802349400662",
+    "name": "Weeme Electric Shaver Set, USB Rechargeable Trimmer, I...",
+    "creator": "WEEME PERSONAL CARE",
+    "price": "$6.10-$24.83",
+    "commission": "11%",
+    "vsText": "",
+    "category": "Beauty & Personal Care",
+    "type": "campaign",
+    "image": "",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKMqqyuFICN8",
+    "rank": 1,
+    "sold": "24,197",
+    "isAI": false,
+    "score": 4,
+    "campaignId": "TABOOST046",
+    "campaignName": "GS Fashion / Accessories",
+    "campaignIds": [
+      "TABOOST046"
+    ]
+  },
+  {
+    "id": "1729664240695939238",
+    "name": "Women's Strawberry Pattern Tote Bag & Pouch, Casual Ver...",
+    "creator": "Unknown Shop",
+    "price": "$15.11-$17.00",
+    "commission": "11%",
+    "vsText": "",
+    "category": "Womenswear & Underwear",
+    "type": "campaign",
+    "image": "",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKMqqyuFICN8",
+    "rank": 1,
+    "sold": "14,852",
+    "isAI": false,
+    "score": 4,
+    "campaignId": "TABOOST046",
+    "campaignName": "GS Fashion / Accessories",
+    "campaignIds": [
+      "TABOOST046"
+    ]
+  },
+  {
+    "id": "1729665580582998643",
+    "name": "Women's Plain Drawstring Waist Cargo Pants, Casual Re...",
+    "creator": "Unknown Shop",
+    "price": "$10.84-$10.93",
+    "commission": "11%",
+    "vsText": "",
+    "category": "Womenswear & Underwear",
+    "type": "campaign",
+    "image": "",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKMqqyuFICN8",
+    "rank": 1,
+    "sold": "29,091",
+    "isAI": false,
+    "score": 4,
+    "campaignId": "TABOOST046",
+    "campaignName": "GS Fashion / Accessories",
+    "campaignIds": [
+      "TABOOST046"
+    ]
+  },
+  {
+    "id": "1729670933383975275",
+    "name": "Women's Checked Pattern Fanny Pack, with Headphone ...",
+    "creator": "Lynis vogue",
+    "price": "$14.90-$17.01",
+    "commission": "11%",
+    "vsText": "",
+    "category": "Luggage & Bags",
+    "type": "campaign",
+    "image": "",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKMqqyuFICN8",
+    "rank": 1,
+    "sold": "46,828",
+    "isAI": false,
+    "score": 4,
+    "campaignId": "TABOOST046",
+    "campaignName": "GS Fashion / Accessories",
+    "campaignIds": [
+      "TABOOST046"
+    ]
+  },
+  {
+    "id": "1729709327086686344",
+    "name": "Women's Knee-High Pointed-Toe Heeled, Elegant Solid Col...",
+    "creator": "Hellen Shoes",
+    "price": "$27.74-$33.46",
+    "commission": "11%",
+    "vsText": "",
+    "category": "Shoes",
+    "type": "campaign",
+    "image": "",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKMqqyuFICN8",
+    "rank": 1,
+    "sold": "39,968",
+    "isAI": false,
+    "score": 4,
+    "campaignId": "TABOOST046",
+    "campaignName": "GS Fashion / Accessories",
+    "campaignIds": [
+      "TABOOST046"
+    ]
+  },
+  {
+    "id": "1729724246835171735",
+    "name": "27 fall&winter Women's Elegant Solid Color Handbag, Fashion...",
+    "creator": "Unknown Shop",
+    "price": "$17.44-$36.84",
+    "commission": "11%",
+    "vsText": "",
+    "category": "Womenswear & Underwear",
+    "type": "campaign",
+    "image": "",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKMqqyuFICN8",
+    "rank": 1,
+    "sold": "26,658",
+    "isAI": false,
+    "score": 4,
+    "campaignId": "TABOOST046",
+    "campaignName": "GS Fashion / Accessories",
+    "campaignIds": [
+      "TABOOST046"
+    ]
+  },
+  {
+    "id": "1729737447767380093",
+    "name": "Women's Solid Patched Drop Shoulder Sweatshirt & Elastic ...",
+    "creator": "Unknown Shop",
+    "price": "$25.38",
+    "commission": "11%",
+    "vsText": "",
+    "category": "Womenswear & Underwear",
+    "type": "campaign",
+    "image": "",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKMqqyuFICN8",
+    "rank": 1,
+    "sold": "11,746",
+    "isAI": false,
+    "score": 4,
+    "campaignId": "TABOOST046",
+    "campaignName": "GS Fashion / Accessories",
+    "campaignIds": [
+      "TABOOST046"
+    ]
+  },
+  {
+    "id": "1729743768231579880",
+    "name": "3D-Printed Dragon Statue, Decorative Sculptures, Decor...",
+    "creator": "Unknown Shop",
+    "price": "$4.74-$11.08",
+    "commission": "11%",
+    "vsText": "",
+    "category": "Home Supplies",
+    "type": "campaign",
+    "image": "",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKMqqyuFICN8",
+    "rank": 1,
+    "sold": "25,419",
+    "isAI": false,
+    "score": 4,
+    "campaignId": "TABOOST046",
+    "campaignName": "GS Fashion / Accessories",
+    "campaignIds": [
+      "TABOOST046"
+    ]
+  },
+  {
+    "id": "1729760272315879776",
+    "name": "12.17 oz Stainless Steel Insulated Thermal Cup with L...",
+    "creator": "Unknown Shop",
+    "price": "$10.58",
+    "commission": "11%",
+    "vsText": "",
+    "category": "Kitchenware",
+    "type": "campaign",
+    "image": "",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKMqqyuFICN8",
+    "rank": 1,
+    "sold": "25,322",
+    "isAI": false,
+    "score": 4,
+    "campaignId": "TABOOST046",
+    "campaignName": "GS Fashion / Accessories",
+    "campaignIds": [
+      "TABOOST046"
+    ]
+  },
+  {
+    "id": "1729809956724249163",
+    "name": "Women's Fashionable Solid Color Zipper Knee Boots, Cas...",
+    "creator": "Unknown Shop",
+    "price": "$29.49-$32.15",
+    "commission": "11%",
+    "vsText": "",
+    "category": "Womenswear & Underwear",
+    "type": "campaign",
+    "image": "",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKMqqyuFICN8",
+    "rank": 1,
+    "sold": "11,257",
+    "isAI": false,
+    "score": 4,
+    "campaignId": "TABOOST046",
+    "campaignName": "GS Fashion / Accessories",
+    "campaignIds": [
+      "TABOOST046"
+    ]
+  },
+  {
+    "id": "1729877101776244742",
+    "name": "Autumn Winter New Christmas Gift, Valentine's Day Gift, Fas...",
+    "creator": "Unknown Shop",
+    "price": "$12.40-$15.79",
+    "commission": "11%",
+    "vsText": "",
+    "category": "Other",
+    "type": "campaign",
+    "image": "",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKMqqyuFICN8",
+    "rank": 1,
+    "sold": "26,386",
+    "isAI": false,
+    "score": 4,
+    "campaignId": "TABOOST046",
+    "campaignName": "GS Fashion / Accessories",
+    "campaignIds": [
+      "TABOOST046"
+    ]
+  },
+  {
+    "id": "1729936028358774949",
+    "name": "Men's 3-Pack Heavyweight Jacquard Sweatshirts, New Fa...",
+    "creator": "Unknown Shop",
+    "price": "$16.75-$51.83",
+    "commission": "11%",
+    "vsText": "",
+    "category": "Womenswear & Underwear",
+    "type": "campaign",
+    "image": "",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKMqqyuFICN8",
+    "rank": 1,
+    "sold": "11,255",
+    "isAI": false,
+    "score": 4,
+    "campaignId": "TABOOST046",
+    "campaignName": "GS Fashion / Accessories",
+    "campaignIds": [
+      "TABOOST046"
+    ]
+  },
+  {
+    "id": "1730052125421572735",
+    "name": "Checked Pattern Crossbody Bags for Women, Women's Fa...",
+    "creator": "Unknown Shop",
+    "price": "$18.24-$20.72",
+    "commission": "11%",
+    "vsText": "",
+    "category": "Fashion Accessories",
+    "type": "campaign",
+    "image": "",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKMqqyuFICN8",
+    "rank": 1,
+    "sold": "13,170",
+    "isAI": false,
+    "score": 4,
+    "campaignId": "TABOOST046",
+    "campaignName": "GS Fashion / Accessories",
+    "campaignIds": [
+      "TABOOST046"
+    ]
+  },
+  {
+    "id": "1730059768003334703",
+    "name": "Christmas Decoration Building Blocks Set, Includes Snowma...",
+    "creator": "Unknown Shop",
+    "price": "$2.86-$17.69",
+    "commission": "11%",
+    "vsText": "",
+    "category": "Home Supplies",
+    "type": "campaign",
+    "image": "",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKMqqyuFICN8",
+    "rank": 1,
+    "sold": "119,828",
+    "isAI": false,
+    "score": 4,
+    "campaignId": "TABOOST046",
+    "campaignName": "GS Fashion / Accessories",
+    "campaignIds": [
+      "TABOOST046"
+    ]
+  },
+  {
+    "id": "1730112706966950527",
+    "name": "Mini Tote Bag for Women, Shoulder Bags Crossbody Ba...",
+    "creator": "Unknown Shop",
+    "price": "$10.29-$19.65",
+    "commission": "11%",
+    "vsText": "",
+    "category": "Fashion Accessories",
+    "type": "campaign",
+    "image": "",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKMqqyuFICN8",
+    "rank": 1,
+    "sold": "11,831",
+    "isAI": false,
+    "score": 4,
+    "campaignId": "TABOOST046",
+    "campaignName": "GS Fashion / Accessories",
+    "campaignIds": [
+      "TABOOST046"
+    ]
+  },
+  {
+    "id": "1730316085085180149",
+    "name": "5-Pack Solid-Color Maternity Nursing Bras with Removable ...",
+    "creator": "Unknown Shop",
+    "price": "$18.16",
+    "commission": "11%",
+    "vsText": "",
+    "category": "Toys & Hobbies",
+    "type": "campaign",
+    "image": "",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKMqqyuFICN8",
+    "rank": 1,
+    "sold": "15,429",
+    "isAI": false,
+    "score": 4,
+    "campaignId": "TABOOST046",
+    "campaignName": "GS Fashion / Accessories",
+    "campaignIds": [
+      "TABOOST046"
+    ]
+  },
+  {
+    "id": "1731001988304900638",
+    "name": "Unisex Fashionable All-match Tinted Lens Sunglasses, Tren...",
+    "creator": "Unknown Shop",
+    "price": "$7.68",
+    "commission": "11%",
+    "vsText": "",
+    "category": "Fashion Accessories",
+    "type": "campaign",
+    "image": "",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKMqqyuFICN8",
+    "rank": 1,
+    "sold": "16,593",
+    "isAI": false,
+    "score": 4,
+    "campaignId": "TABOOST046",
+    "campaignName": "GS Fashion / Accessories",
+    "campaignIds": [
+      "TABOOST046"
+    ]
+  },
+  {
+    "id": "1731101445391093809",
+    "name": "Women's Leopard Print Cami Top & Pants Two-piece Pajam...",
+    "creator": "Unknown Shop",
+    "price": "$10.16",
+    "commission": "11%",
+    "vsText": "",
+    "category": "Womenswear & Underwear",
+    "type": "campaign",
+    "image": "",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKMqqyuFICN8",
+    "rank": 1,
+    "sold": "19,523",
+    "isAI": false,
+    "score": 4,
+    "campaignId": "TABOOST046",
+    "campaignName": "GS Fashion / Accessories",
+    "campaignIds": [
+      "TABOOST046"
+    ]
+  },
+  {
+    "id": "1731218245019669254",
+    "name": "Large Twisted Hollow Heart Hoop Earrings for Women, Lig...",
+    "creator": "Unknown Shop",
+    "price": "$2.14",
+    "commission": "11%",
+    "vsText": "",
+    "category": "Fashion Accessories",
+    "type": "campaign",
+    "image": "",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKMqqyuFICN8",
+    "rank": 1,
+    "sold": "11,042",
+    "isAI": false,
+    "score": 4,
+    "campaignId": "TABOOST046",
+    "campaignName": "GS Fashion / Accessories",
+    "campaignIds": [
+      "TABOOST046"
+    ]
+  },
+  {
+    "id": "1731275712944115721",
+    "name": "Men's Square Glasses, Classic Fashion Glasses, Casual Fashi...",
+    "creator": "Unknown Shop",
+    "price": "$2.58-$3.61",
+    "commission": "11%",
+    "vsText": "",
+    "category": "Other",
+    "type": "campaign",
+    "image": "",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKMqqyuFICN8",
+    "rank": 1,
+    "sold": "12,232",
+    "isAI": false,
+    "score": 4,
+    "campaignId": "TABOOST046",
+    "campaignName": "GS Fashion / Accessories",
+    "campaignIds": [
+      "TABOOST046"
+    ]
+  },
+  {
+    "id": "1731290540974641951",
+    "name": "Women's All Over Print Knit Tee & Shorts Pyjama Set, Casual ...",
+    "creator": "Unknown Shop",
+    "price": "$8.23",
+    "commission": "11%",
+    "vsText": "",
+    "category": "Womenswear & Underwear",
+    "type": "campaign",
+    "image": "",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKMqqyuFICN8",
+    "rank": 1,
+    "sold": "14,848",
+    "isAI": false,
+    "score": 4,
+    "campaignId": "TABOOST046",
+    "campaignName": "GS Fashion / Accessories",
+    "campaignIds": [
+      "TABOOST046"
+    ]
+  },
+  {
+    "id": "1731490175053173545",
+    "name": "1 Roll/200 Sheets Christmas-Themed Stickers, includes lab...",
+    "creator": "Unknown Shop",
+    "price": "$2.50",
+    "commission": "11%",
+    "vsText": "",
+    "category": "Toys & Hobbies",
+    "type": "campaign",
+    "image": "",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKMqqyuFICN8",
+    "rank": 1,
+    "sold": "11,637",
+    "isAI": false,
+    "score": 4,
+    "campaignId": "TABOOST046",
+    "campaignName": "GS Fashion / Accessories",
+    "campaignIds": [
+      "TABOOST046"
+    ]
+  },
+  {
+    "id": "1731591110459559955",
+    "name": "2pcs Christmas Cash Gift, Surprise Money Clips for Men ...",
+    "creator": "Unknown Shop",
+    "price": "$1.94-$8.85",
+    "commission": "11%",
+    "vsText": "",
+    "category": "Other",
+    "type": "campaign",
+    "image": "",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKMqqyuFICN8",
+    "rank": 1,
+    "sold": "16,068",
+    "isAI": false,
+    "score": 4,
+    "campaignId": "TABOOST046",
+    "campaignName": "GS Fashion / Accessories",
+    "campaignIds": [
+      "TABOOST046"
+    ]
+  },
+  {
+    "id": "1731593806049742914",
+    "name": "DEFATU \u00b7 S 1pc Winter Warm Hat, Neck Mask Ear Protectio...",
+    "creator": "Unknown Shop",
+    "price": "$6.32-$7.98",
+    "commission": "11%",
+    "vsText": "",
+    "category": "Fashion Accessories",
+    "type": "campaign",
+    "image": "",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKMqqyuFICN8",
+    "rank": 1,
+    "sold": "11,281",
+    "isAI": false,
+    "score": 4,
+    "campaignId": "TABOOST046",
+    "campaignName": "GS Fashion / Accessories",
+    "campaignIds": [
+      "TABOOST046"
+    ]
+  },
+  {
+    "id": "1731697980807548994",
+    "name": "DEFATU\u00b7S 1pc Winter Thermal All-in-One Hat with Integrate...",
+    "creator": "Unknown Shop",
+    "price": "$6.38-$9.27",
+    "commission": "11%",
+    "vsText": "",
+    "category": "Fashion Accessories",
+    "type": "campaign",
+    "image": "",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKMqqyuFICN8",
+    "rank": 1,
+    "sold": "22,956",
+    "isAI": false,
+    "score": 4,
+    "campaignId": "TABOOST046",
+    "campaignName": "GS Fashion / Accessories",
+    "campaignIds": [
+      "TABOOST046"
+    ]
+  },
+  {
+    "id": "1731800957117239639",
+    "name": "Girls' Short Baseball Jacket, Fun Cartoon Girl Pattern, Playf...",
+    "creator": "Unknown Shop",
+    "price": "$9.75",
+    "commission": "11%",
+    "vsText": "",
+    "category": "Sports & Outdoor",
+    "type": "campaign",
+    "image": "",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKMqqyuFICN8",
+    "rank": 1,
+    "sold": "40,814",
+    "isAI": false,
+    "score": 4,
+    "campaignId": "TABOOST046",
+    "campaignName": "GS Fashion / Accessories",
+    "campaignIds": [
+      "TABOOST046"
+    ]
+  },
+  {
+    "id": "1731833711082311995",
+    "name": "American Vintage Fashion Slim-Fit Letter Print Pants, baggy l...",
+    "creator": "Unknown Shop",
+    "price": "$13.05",
+    "commission": "11%",
+    "vsText": "",
+    "category": "Womenswear & Underwear",
+    "type": "campaign",
+    "image": "",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKMqqyuFICN8",
+    "rank": 1,
+    "sold": "26,736",
+    "isAI": false,
+    "score": 4,
+    "campaignId": "TABOOST046",
+    "campaignName": "GS Fashion / Accessories",
+    "campaignIds": [
+      "TABOOST046"
+    ]
+  },
+  {
+    "id": "1731842228738495402",
+    "name": "Large Capacity Quilted Cosmetic & Hair Dryer Organi...",
+    "creator": "Unknown Shop",
+    "price": "$11.47-$17.63",
+    "commission": "11%",
+    "vsText": "",
+    "category": "Beauty & Personal Care",
+    "type": "campaign",
+    "image": "",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKMqqyuFICN8",
+    "rank": 1,
+    "sold": "11,028",
+    "isAI": false,
+    "score": 4,
+    "campaignId": "TABOOST046",
+    "campaignName": "GS Fashion / Accessories",
+    "campaignIds": [
+      "TABOOST046"
+    ]
+  },
+  {
+    "id": "1731954889462616200",
+    "name": "Women's All Over Floral Print Scallop Trim High-Waisted Bri...",
+    "creator": "Unknown Shop",
+    "price": "$7.99",
+    "commission": "11%",
+    "vsText": "",
+    "category": "Womenswear & Underwear",
+    "type": "campaign",
+    "image": "",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKMqqyuFICN8",
+    "rank": 1,
+    "sold": "18,208",
+    "isAI": false,
+    "score": 4,
+    "campaignId": "TABOOST046",
+    "campaignName": "GS Fashion / Accessories",
+    "campaignIds": [
+      "TABOOST046"
+    ]
+  },
+  {
+    "id": "1731986661299622231",
+    "name": "Cartoon Print 2-Piece Set for Girls, Casual Sporty Short Sle...",
+    "creator": "Unknown Shop",
+    "price": "$9.23",
+    "commission": "11%",
+    "vsText": "",
+    "category": "Sports & Outdoor",
+    "type": "campaign",
+    "image": "",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKMqqyuFICN8",
+    "rank": 1,
+    "sold": "17,284",
+    "isAI": false,
+    "score": 4,
+    "campaignId": "TABOOST046",
+    "campaignName": "GS Fashion / Accessories",
+    "campaignIds": [
+      "TABOOST046"
+    ]
+  },
+  {
+    "id": "1732035416239018605",
+    "name": "Stainless Steel 18k Plated Y-Shape Necklace, Heart Penda...",
+    "creator": "Unknown Shop",
+    "price": "$2.67-$4.75",
+    "commission": "11%",
+    "vsText": "",
+    "category": "Fashion Accessories",
+    "type": "campaign",
+    "image": "",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKMqqyuFICN8",
+    "rank": 1,
+    "sold": "11,943",
+    "isAI": false,
+    "score": 4,
+    "campaignId": "TABOOST046",
+    "campaignName": "GS Fashion / Accessories",
+    "campaignIds": [
+      "TABOOST046"
+    ]
+  },
+  {
+    "id": "1732045832207241743",
+    "name": "\u3010Black Friday\u3011Women's Elegant Vintage Square Toe M...",
+    "creator": "Unknown Shop",
+    "price": "$11.92-$13.13",
+    "commission": "11%",
+    "vsText": "",
+    "category": "Womenswear & Underwear",
+    "type": "campaign",
+    "image": "",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKMqqyuFICN8",
+    "rank": 1,
+    "sold": "40,190",
+    "isAI": false,
+    "score": 4,
+    "campaignId": "TABOOST046",
+    "campaignName": "GS Fashion / Accessories",
+    "campaignIds": [
+      "TABOOST046"
+    ]
+  },
+  {
+    "id": "1732258014251487280",
+    "name": "\u3010Black Friday\u3011Women's Classical Linen Palazzo Pants ...",
+    "creator": "Unknown Shop",
+    "price": "$17.65",
+    "commission": "11%",
+    "vsText": "",
+    "category": "Womenswear & Underwear",
+    "type": "campaign",
+    "image": "",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKMqqyuFICN8",
+    "rank": 1,
+    "sold": "23,012",
+    "isAI": false,
+    "score": 4,
+    "campaignId": "TABOOST046",
+    "campaignName": "GS Fashion / Accessories",
+    "campaignIds": [
+      "TABOOST046"
+    ]
+  },
+  {
+    "id": "1732413413838394152",
+    "name": "Women's Polka Dot Print Vintage Elegant Denim Curvy ...",
+    "creator": "Unknown Shop",
+    "price": "$20.95-$23.91",
+    "commission": "11%",
+    "vsText": "",
+    "category": "Womenswear & Underwear",
+    "type": "campaign",
+    "image": "",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKMqqyuFICN8",
+    "rank": 1,
+    "sold": "11,753",
+    "isAI": false,
+    "score": 4,
+    "campaignId": "TABOOST046",
+    "campaignName": "GS Fashion / Accessories",
+    "campaignIds": [
+      "TABOOST046"
+    ]
+  },
+  {
+    "id": "1732466567429263594",
+    "name": "Women's Fashion Lace Trim Tank Top, Pure Desire Slim Fit ...",
+    "creator": "Unknown Shop",
+    "price": "$6.09",
+    "commission": "11%",
+    "vsText": "",
+    "category": "Womenswear & Underwear",
+    "type": "campaign",
+    "image": "",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKMqqyuFICN8",
+    "rank": 1,
+    "sold": "21,591",
+    "isAI": false,
+    "score": 4,
+    "campaignId": "TABOOST046",
+    "campaignName": "GS Fashion / Accessories",
+    "campaignIds": [
+      "TABOOST046"
+    ]
+  },
+  {
+    "id": "1732472656167932176",
+    "name": "Women's Blue Plaid Oversized Pouch Pocket Long Sleeve Sh...",
+    "creator": "Unknown Shop",
+    "price": "$15.35",
+    "commission": "11%",
+    "vsText": "",
+    "category": "Womenswear & Underwear",
+    "type": "campaign",
+    "image": "",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKMqqyuFICN8",
+    "rank": 1,
+    "sold": "12,064",
+    "isAI": false,
+    "score": 4,
+    "campaignId": "TABOOST046",
+    "campaignName": "GS Fashion / Accessories",
+    "campaignIds": [
+      "TABOOST046"
+    ]
+  },
+  {
+    "id": "1732477923578581997",
+    "name": "Women's Fashion Retro Plaid Stand Collar Short Coat Draw...",
+    "creator": "Unknown Shop",
+    "price": "$21.71",
+    "commission": "11%",
+    "vsText": "",
+    "category": "Womenswear & Underwear",
+    "type": "campaign",
+    "image": "",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKMqqyuFICN8",
+    "rank": 1,
+    "sold": "35,527",
+    "isAI": false,
+    "score": 4,
+    "campaignId": "TABOOST046",
+    "campaignName": "GS Fashion / Accessories",
+    "campaignIds": [
+      "TABOOST046"
+    ]
+  },
+  {
+    "id": "1732537371345195804",
+    "name": "Women Low Waist Drawstring Flared Sweatpants, Y2K Low ...",
+    "creator": "Unknown Shop",
+    "price": "$14.44-$39.40",
+    "commission": "11%",
+    "vsText": "",
+    "category": "Womenswear & Underwear",
+    "type": "campaign",
+    "image": "",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKMqqyuFICN8",
+    "rank": 1,
+    "sold": "21,144",
+    "isAI": false,
+    "score": 4,
+    "campaignId": "TABOOST046",
+    "campaignName": "GS Fashion / Accessories",
+    "campaignIds": [
+      "TABOOST046"
+    ]
+  },
+  {
+    "id": "1732553846251295452",
+    "name": "Women's Casual Fall & Winter Basic Two-Piece Set Asymme...",
+    "creator": "Unknown Shop",
+    "price": "$32.19",
+    "commission": "11%",
+    "vsText": "",
+    "category": "Womenswear & Underwear",
+    "type": "campaign",
+    "image": "",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKMqqyuFICN8",
+    "rank": 1,
+    "sold": "35,321",
+    "isAI": false,
+    "score": 4,
+    "campaignId": "TABOOST046",
+    "campaignName": "GS Fashion / Accessories",
+    "campaignIds": [
+      "TABOOST046"
+    ]
+  },
+  {
+    "id": "1732557393413837596",
+    "name": "Women White Low Waist Drawstring Flared Sweatpants...",
+    "creator": "Unknown Shop",
+    "price": "$12.20",
+    "commission": "11%",
+    "vsText": "",
+    "category": "Womenswear & Underwear",
+    "type": "campaign",
+    "image": "",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKMqqyuFICN8",
+    "rank": 1,
+    "sold": "13,075",
+    "isAI": false,
+    "score": 4,
+    "campaignId": "TABOOST046",
+    "campaignName": "GS Fashion / Accessories",
+    "campaignIds": [
+      "TABOOST046"
+    ]
+  },
+  {
+    "id": "1732570628431385047",
+    "name": "Men's Looney Tunes Hoodie Sweatshirt, Graphic Print, Kan...",
+    "creator": "Unknown Shop",
+    "price": "$19.58-$24.20",
+    "commission": "11%",
+    "vsText": "",
+    "category": "Womenswear & Underwear",
+    "type": "campaign",
+    "image": "",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKMqqyuFICN8",
+    "rank": 1,
+    "sold": "13,489",
+    "isAI": false,
+    "score": 4,
+    "campaignId": "TABOOST046",
+    "campaignName": "GS Fashion / Accessories",
+    "campaignIds": [
+      "TABOOST046"
+    ]
+  },
+  {
+    "id": "1732760758032896607",
+    "name": "Autumn Street Fashion Dark Leopard Print Two Piece Outfi...",
+    "creator": "Unknown Shop",
+    "price": "$17.97-$18.97",
+    "commission": "11%",
+    "vsText": "",
+    "category": "Other",
+    "type": "campaign",
+    "image": "",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKMqqyuFICN8",
+    "rank": 1,
+    "sold": "16,393",
+    "isAI": false,
+    "score": 4,
+    "campaignId": "TABOOST046",
+    "campaignName": "GS Fashion / Accessories",
+    "campaignIds": [
+      "TABOOST046"
+    ]
+  },
+  {
+    "id": "1732761936770535623",
+    "name": "Autumn and winter simple stylish letter knit tote bag wit...",
+    "creator": "Unknown Shop",
+    "price": "$18.14-$20.19",
+    "commission": "11%",
+    "vsText": "",
+    "category": "Fashion Accessories",
+    "type": "campaign",
+    "image": "",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKMqqyuFICN8",
+    "rank": 1,
+    "sold": "22,429",
+    "isAI": false,
+    "score": 4,
+    "campaignId": "TABOOST046",
+    "campaignName": "GS Fashion / Accessories",
+    "campaignIds": [
+      "TABOOST046"
+    ]
+  },
+  {
+    "id": "1729616627552523167",
+    "name": "2026 Fall Winter Fashion Simple Multi-Pocket Bag, Lar...",
+    "creator": "BaeBag",
+    "price": "$12.45-$21.10",
+    "commission": "11%",
+    "vsText": "",
+    "category": "Luggage & Bags",
+    "type": "campaign",
+    "image": "",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKMqsgxPq6dg",
+    "rank": 1,
+    "sold": "49,525",
+    "isAI": false,
+    "score": 4,
+    "campaignId": "TABOOST047",
+    "campaignName": "GS Accessories",
+    "campaignIds": [
+      "TABOOST047"
+    ]
+  },
+  {
+    "id": "1729631375911260567",
+    "name": "Women's Halloween Bat Pattern Canvas Crossbody Ba...",
+    "creator": "Unknown Shop",
+    "price": "$12.73-$16.95",
+    "commission": "11%",
+    "vsText": "",
+    "category": "Fashion Accessories",
+    "type": "campaign",
+    "image": "",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKMqsgxPq6dg",
+    "rank": 1,
+    "sold": "15,371",
+    "isAI": false,
+    "score": 4,
+    "campaignId": "TABOOST047",
+    "campaignName": "GS Accessories",
+    "campaignIds": [
+      "TABOOST047"
+    ]
+  },
+  {
+    "id": "1729633764608938607",
+    "name": "Men's Letter & Stars & Striped Print Drawstring Waist Graphi...",
+    "creator": "Unknown Shop",
+    "price": "$15.84-$16.58",
+    "commission": "11%",
+    "vsText": "",
+    "category": "Other",
+    "type": "campaign",
+    "image": "",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKMqsgxPq6dg",
+    "rank": 1,
+    "sold": "10,012",
+    "isAI": false,
+    "score": 4,
+    "campaignId": "TABOOST047",
+    "campaignName": "GS Accessories",
+    "campaignIds": [
+      "TABOOST047"
+    ]
+  },
+  {
+    "id": "1729696584978043287",
+    "name": "Fall/Winter Ladies' elegant flower bow pattern handbag, ...",
+    "creator": "Unknown Shop",
+    "price": "$14.64-$51.84",
+    "commission": "11%",
+    "vsText": "",
+    "category": "Fashion Accessories",
+    "type": "campaign",
+    "image": "",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKMqsgxPq6dg",
+    "rank": 1,
+    "sold": "13,141",
+    "isAI": false,
+    "score": 4,
+    "campaignId": "TABOOST047",
+    "campaignName": "GS Accessories",
+    "campaignIds": [
+      "TABOOST047"
+    ]
+  },
+  {
+    "id": "1731193380193669700",
+    "name": "Solid Color Jacquard Chenille Sofa Cover, Decorative Non-S...",
+    "creator": "Unknown Shop",
+    "price": "$10.83-$52.54",
+    "commission": "11%",
+    "vsText": "",
+    "category": "Toys & Hobbies",
+    "type": "campaign",
+    "image": "",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKMqsgxPq6dg",
+    "rank": 1,
+    "sold": "23,157",
+    "isAI": false,
+    "score": 4,
+    "campaignId": "TABOOST047",
+    "campaignName": "GS Accessories",
+    "campaignIds": [
+      "TABOOST047"
+    ]
+  },
+  {
+    "id": "1731268450240729528",
+    "name": "Women's One Shoulder Dress, Elegant Solid Color Dress for ...",
+    "creator": "Unknown Shop",
+    "price": "$26.38",
+    "commission": "11%",
+    "vsText": "",
+    "category": "Womenswear & Underwear",
+    "type": "campaign",
+    "image": "",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKMqsgxPq6dg",
+    "rank": 1,
+    "sold": "18,619",
+    "isAI": false,
+    "score": 4,
+    "campaignId": "TABOOST047",
+    "campaignName": "GS Accessories",
+    "campaignIds": [
+      "TABOOST047"
+    ]
+  },
+  {
+    "id": "1731394642879942964",
+    "name": "Men's Casual Side-Stripe Jogger Pants with Drawstring ...",
+    "creator": "Unknown Shop",
+    "price": "$6.08-$42.23",
+    "commission": "11%",
+    "vsText": "",
+    "category": "Womenswear & Underwear",
+    "type": "campaign",
+    "image": "",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKMqsgxPq6dg",
+    "rank": 1,
+    "sold": "16,160",
+    "isAI": false,
+    "score": 4,
+    "campaignId": "TABOOST047",
+    "campaignName": "GS Accessories",
+    "campaignIds": [
+      "TABOOST047"
+    ]
+  },
+  {
+    "id": "1731465768442368977",
+    "name": "New Rfid Anti-Theft Passport Holder, Multi-Passport Travel ...",
+    "creator": "Unknown Shop",
+    "price": "$13.41-$15.61",
+    "commission": "11%",
+    "vsText": "",
+    "category": "Home Supplies",
+    "type": "campaign",
+    "image": "",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKMqsgxPq6dg",
+    "rank": 1,
+    "sold": "15,541",
+    "isAI": false,
+    "score": 4,
+    "campaignId": "TABOOST047",
+    "campaignName": "GS Accessories",
+    "campaignIds": [
+      "TABOOST047"
+    ]
+  },
+  {
+    "id": "1731555540084757070",
+    "name": "Women's Fashion Chic Y2K Lace Bow Tie Flounce Sleeve ...",
+    "creator": "ChicVibe Fashion",
+    "price": "$12.63-$27.56",
+    "commission": "11%",
+    "vsText": "",
+    "category": "Womenswear & Underwear",
+    "type": "campaign",
+    "image": "",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKMqsgxPq6dg",
+    "rank": 1,
+    "sold": "27,245",
+    "isAI": false,
+    "score": 4,
+    "campaignId": "TABOOST047",
+    "campaignName": "GS Accessories",
+    "campaignIds": [
+      "TABOOST047"
+    ]
+  },
+  {
+    "id": "1731702201202086469",
+    "name": "2026 New Classic Anti-Slip Lightweight Low Top Sports S...",
+    "creator": "Unknown Shop",
+    "price": "$60.93",
+    "commission": "11%",
+    "vsText": "",
+    "category": "Sports & Outdoor",
+    "type": "campaign",
+    "image": "",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKMqsgxPq6dg",
+    "rank": 1,
+    "sold": "14,043",
+    "isAI": false,
+    "score": 4,
+    "campaignId": "TABOOST047",
+    "campaignName": "GS Accessories",
+    "campaignIds": [
+      "TABOOST047"
+    ]
+  },
+  {
+    "id": "1732020832816239345",
+    "name": "Plus Size Women's Tie Dye Top, Adjustable Straps, Comfortab...",
+    "creator": "Unknown Shop",
+    "price": "$7.62",
+    "commission": "11%",
+    "vsText": "",
+    "category": "Womenswear & Underwear",
+    "type": "campaign",
+    "image": "",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKMqsgxPq6dg",
+    "rank": 1,
+    "sold": "10,474",
+    "isAI": false,
+    "score": 4,
+    "campaignId": "TABOOST047",
+    "campaignName": "GS Accessories",
+    "campaignIds": [
+      "TABOOST047"
+    ]
+  },
+  {
+    "id": "1732042807702884986",
+    "name": "Dr Pepper Soda Can Bow Print Short Sleeve Pajama Set, Car...",
+    "creator": "Unknown Shop",
+    "price": "$10.59",
+    "commission": "11%",
+    "vsText": "",
+    "category": "Womenswear & Underwear",
+    "type": "campaign",
+    "image": "",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKMqsgxPq6dg",
+    "rank": 1,
+    "sold": "13,011",
+    "isAI": false,
+    "score": 4,
+    "campaignId": "TABOOST047",
+    "campaignName": "GS Accessories",
+    "campaignIds": [
+      "TABOOST047"
+    ]
+  },
+  {
+    "id": "1732126646267121792",
+    "name": "Men's Casual Non-Slip EVA Slides, Slippers for All Season...",
+    "creator": "Unknown Shop",
+    "price": "$6.33-$10.06",
+    "commission": "11%",
+    "vsText": "",
+    "category": "Other",
+    "type": "campaign",
+    "image": "",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKMqsgxPq6dg",
+    "rank": 1,
+    "sold": "20,353",
+    "isAI": false,
+    "score": 4,
+    "campaignId": "TABOOST047",
+    "campaignName": "GS Accessories",
+    "campaignIds": [
+      "TABOOST047"
+    ]
+  },
+  {
+    "id": "1732222624717901927",
+    "name": "Women's Loose Striped Two-Piece Set, Drop Shoulder Lon...",
+    "creator": "Unknown Shop",
+    "price": "$26.60",
+    "commission": "11%",
+    "vsText": "",
+    "category": "Womenswear & Underwear",
+    "type": "campaign",
+    "image": "",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKMqsgxPq6dg",
+    "rank": 1,
+    "sold": "24,216",
+    "isAI": false,
+    "score": 4,
+    "campaignId": "TABOOST047",
+    "campaignName": "GS Accessories",
+    "campaignIds": [
+      "TABOOST047"
+    ]
+  },
+  {
+    "id": "1732329447242765244",
+    "name": "Women's Classic Short Sleeve Denim Jacket, Casual Single ...",
+    "creator": "Unknown Shop",
+    "price": "$25.60-$30.88",
+    "commission": "11%",
+    "vsText": "",
+    "category": "Womenswear & Underwear",
+    "type": "campaign",
+    "image": "",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKMqsgxPq6dg",
+    "rank": 1,
+    "sold": "10,521",
+    "isAI": false,
+    "score": 4,
+    "campaignId": "TABOOST047",
+    "campaignName": "GS Accessories",
+    "campaignIds": [
+      "TABOOST047"
+    ]
+  },
+  {
+    "id": "1732346272332682202",
+    "name": "Jelly Bra Strapless Bandeau Push Up Bra, Seamless Invisib...",
+    "creator": "Unknown Shop",
+    "price": "$6.27",
+    "commission": "11%",
+    "vsText": "",
+    "category": "Womenswear & Underwear",
+    "type": "campaign",
+    "image": "",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKMqsgxPq6dg",
+    "rank": 1,
+    "sold": "13,709",
+    "isAI": false,
+    "score": 4,
+    "campaignId": "TABOOST047",
+    "campaignName": "GS Accessories",
+    "campaignIds": [
+      "TABOOST047"
+    ]
+  },
+  {
+    "id": "1732380342623245056",
+    "name": "Elegant Minimalist Women's Shawl Sleeve Midi Dress Slim ...",
+    "creator": "Unknown Shop",
+    "price": "$11.46-$14.20",
+    "commission": "11%",
+    "vsText": "",
+    "category": "Womenswear & Underwear",
+    "type": "campaign",
+    "image": "",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKMqsgxPq6dg",
+    "rank": 1,
+    "sold": "18,387",
+    "isAI": false,
+    "score": 4,
+    "campaignId": "TABOOST047",
+    "campaignName": "GS Accessories",
+    "campaignIds": [
+      "TABOOST047"
+    ]
+  },
+  {
+    "id": "1732445417716618084",
+    "name": "Fully Moldable Non-Rebound Cheese Squishy Soft Gel Stre...",
+    "creator": "Unknown Shop",
+    "price": "$4.64-$5.76",
+    "commission": "11%",
+    "vsText": "",
+    "category": "Other",
+    "type": "campaign",
+    "image": "",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKMqsgxPq6dg",
+    "rank": 1,
+    "sold": "16,286",
+    "isAI": false,
+    "score": 4,
+    "campaignId": "TABOOST047",
+    "campaignName": "GS Accessories",
+    "campaignIds": [
+      "TABOOST047"
+    ]
+  },
+  {
+    "id": "1732455396205957527",
+    "name": "\u3010Black Friday\u3011Compact, lightweight, and versatile han...",
+    "creator": "Unknown Shop",
+    "price": "$8.83-$14.07",
+    "commission": "11%",
+    "vsText": "",
+    "category": "Other",
+    "type": "campaign",
+    "image": "",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKMqsgxPq6dg",
+    "rank": 1,
+    "sold": "19,530",
+    "isAI": false,
+    "score": 4,
+    "campaignId": "TABOOST047",
+    "campaignName": "GS Accessories",
+    "campaignIds": [
+      "TABOOST047"
+    ]
+  },
+  {
     "id": "1732532959287677884",
     "name": "tarte SPOTTED icons best-sellers set - shape tape full coverage concealer + free tubing mascara",
     "creator": "Tarte Cosmetics",
@@ -125484,405 +133884,6 @@ window.CAMPAIGN_DATA_MONTHEND = [
     ]
   },
   {
-    "id": "1729490892152149019",
-    "name": "[Dr.Melaxin Official] Kojic Acid Turmeric Amber Face & Body Care Set, Dark Spot & Pigmentation Care for Uneven Skin Tone, Body Brightening Set, Face Care Products",
-    "creator": "Dr.Melaxin",
-    "price": "$31.50-$46.50",
-    "commission": "21%",
-    "vsText": "vs. open collab 15%",
-    "category": "Beauty & Personal Care",
-    "type": "campaign",
-    "image": "https://p19-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/43231833f1ed4c3c8dc7311287fd26a6~tplv-fhlh96nyum-origin-jpeg.jpeg?dr=12178&from=520841845&idc=useast5&ps=933b5bde&shcp=b3125ac7&shp=1f0b6a75&t=555f072d",
-    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKJLwWptkvOV",
-    "rank": 1,
-    "sold": "59,599",
-    "isAI": false,
-    "score": 0,
-    "campaignId": "7721568527869970189",
-    "campaignName": "Dr.Melaxin BFCM",
-    "campaignIds": [
-      "7721568527869970189"
-    ]
-  },
-  {
-    "id": "1729499157284099099",
-    "name": "[Dr.Melaxin Official] Kojic Acid Turmeric Serum Soap formulated for Dark Spot Removal, Hyperpigmentation, and Elastic Tone Care Cleanse",
-    "creator": "Dr.Melaxin",
-    "price": "$11.25-$33.00",
-    "commission": "21%",
-    "vsText": "vs. open collab 15%",
-    "category": "Beauty & Personal Care",
-    "type": "campaign",
-    "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/4a82b8b5cb384833b014e428c3d4341b~tplv-fhlh96nyum-origin-jpeg.jpeg?dr=12178&from=520841845&idc=useast5&ps=933b5bde&shcp=b3125ac7&shp=1f0b6a75&t=555f072d",
-    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKJLwWptkvOV",
-    "rank": 1,
-    "sold": "57,599",
-    "isAI": false,
-    "score": 0,
-    "campaignId": "7721568527869970189",
-    "campaignName": "Dr.Melaxin BFCM",
-    "campaignIds": [
-      "7721568527869970189"
-    ]
-  },
-  {
-    "id": "1729718097057910811",
-    "name": "[Dr.Melaxin Official] Calcium Dark Spot Eye Cream - Dark Circle Corrector, Anti-Aging, Sagging Reducer, Under-Eye Elasticity, Collagen + Elastin, Unscented with 2-Hexanediol, Korean Skincare Treatment",
-    "creator": "Dr.Melaxin",
-    "price": "$13.80-$24.00",
-    "commission": "21%",
-    "vsText": "vs. open collab 15%",
-    "category": "Beauty & Personal Care",
-    "type": "campaign",
-    "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/7551a5ae43554216b14295f8bce9d569~tplv-fhlh96nyum-origin-jpeg.jpeg?dr=12178&from=520841845&idc=useast5&ps=933b5bde&shcp=b3125ac7&shp=1f0b6a75&t=555f072d",
-    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKJLwWptkvOV",
-    "rank": 1,
-    "sold": "796,179",
-    "isAI": false,
-    "score": 0,
-    "campaignId": "7721568527869970189",
-    "campaignName": "Dr.Melaxin BFCM",
-    "campaignIds": [
-      "7721568527869970189"
-    ]
-  },
-  {
-    "id": "1730145325626134555",
-    "name": "[Dr.Melaxin Official] Calcium Intense Volume Eye Cream | Anti-aging, Elasticity, Volume | Korean Cosmetic | 1.7 fl oz (50 ml)",
-    "creator": "Dr.Melaxin",
-    "price": "$15.40-$26.00",
-    "commission": "21%",
-    "vsText": "vs. open collab 15%",
-    "category": "Beauty & Personal Care",
-    "type": "campaign",
-    "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/80f605702490480f90560d68c2d08a38~tplv-fhlh96nyum-origin-jpeg.jpeg?dr=12178&from=520841845&idc=useast5&ps=933b5bde&shcp=b3125ac7&shp=1f0b6a75&t=555f072d",
-    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKJLwWptkvOV",
-    "rank": 1,
-    "sold": "117,539",
-    "isAI": false,
-    "score": 0,
-    "campaignId": "7721568527869970189",
-    "campaignName": "Dr.Melaxin BFCM",
-    "campaignIds": [
-      "7721568527869970189"
-    ]
-  },
-  {
-    "id": "1730488432499724315",
-    "name": "[Dr.Melaxin Official] Tech Neck Firming Set, 3-Piece | Necksphalt ECM Neck Cream + ECM Neck Ampoule + Necklinephalt Neck Cream | Neck Cream for Firming & Tightening, Smooth-Looking Neck Lines | Korean Skincare",
-    "creator": "Dr.Melaxin",
-    "price": "$39.75",
-    "commission": "21%",
-    "vsText": "vs. open collab 15%",
-    "category": "Beauty & Personal Care",
-    "type": "campaign",
-    "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/804ff1b62832438085df4fe47118f08d~tplv-fhlh96nyum-origin-jpeg.jpeg?dr=12178&from=520841845&idc=useast5&ps=933b5bde&shcp=b3125ac7&shp=1f0b6a75&t=555f072d",
-    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKJLwWptkvOV",
-    "rank": 1,
-    "sold": "126,998",
-    "isAI": false,
-    "score": 0,
-    "campaignId": "7721568527869970189",
-    "campaignName": "Dr.Melaxin BFCM",
-    "campaignIds": [
-      "7721568527869970189"
-    ]
-  },
-  {
-    "id": "1730612955451985947",
-    "name": "[Dr.Melaxin Official] BP Spicule Plumping Lip Shot - Maxi, Non-Sticky Glossy Volumizing Lip Treatment, Korean Cosmetics",
-    "creator": "Dr.Melaxin",
-    "price": "$10.50-$11.25",
-    "commission": "21%",
-    "vsText": "vs. open collab 15%",
-    "category": "Beauty & Personal Care",
-    "type": "campaign",
-    "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/f22865986e8f453f81a14b911b9c4748~tplv-fhlh96nyum-origin-jpeg.jpeg?dr=12178&from=520841845&idc=useast5&ps=933b5bde&shcp=b3125ac7&shp=1f0b6a75&t=555f072d",
-    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKJLwWptkvOV",
-    "rank": 1,
-    "sold": "296,830",
-    "isAI": false,
-    "score": 0,
-    "campaignId": "7721568527869970189",
-    "campaignName": "Dr.Melaxin BFCM",
-    "campaignIds": [
-      "7721568527869970189"
-    ]
-  },
-  {
-    "id": "1732133297298182171",
-    "name": "[Dr.Melaxin Official] CACTOX V-LIFTING MEWING BAND with Cactus Cooling Reduce Puffiness & Pore Tightening for Visible Pore Care Skin Repair",
-    "creator": "Dr.Melaxin",
-    "price": "$12.75",
-    "commission": "21%",
-    "vsText": "vs. open collab 15%",
-    "category": "Beauty & Personal Care",
-    "type": "campaign",
-    "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/e210a74b73064321922ee8f3c9fcff43~tplv-fhlh96nyum-origin-jpeg.jpeg?dr=12178&from=520841845&idc=useast5&ps=933b5bde&shcp=b3125ac7&shp=1f0b6a75&t=555f072d",
-    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKJLwWptkvOV",
-    "rank": 1,
-    "sold": "162,037",
-    "isAI": false,
-    "score": 0,
-    "campaignId": "7721568527869970189",
-    "campaignName": "Dr.Melaxin BFCM",
-    "campaignIds": [
-      "7721568527869970189"
-    ]
-  },
-  {
-    "id": "1732184337828778011",
-    "name": "[Dr.Melaxin Official] Peel Shot TX Dark Spot Duo, 2-Piece | Exfoliating TX Serum + TX Cream | Tranexamic Acid & Niacinamide | Gentle Peeling for Dark Spots & Uneven Skin Tone | Korean Skincare",
-    "creator": "Dr.Melaxin",
-    "price": "$33.75",
-    "commission": "21%",
-    "vsText": "vs. open collab 15%",
-    "category": "Beauty & Personal Care",
-    "type": "campaign",
-    "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/2f89aada661e4bb0a9ae251da072c9fe~tplv-fhlh96nyum-origin-jpeg.jpeg?dr=12178&from=520841845&idc=useast5&ps=933b5bde&shcp=b3125ac7&shp=1f0b6a75&t=555f072d",
-    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKJLwWptkvOV",
-    "rank": 1,
-    "sold": "34,837",
-    "isAI": false,
-    "score": 0,
-    "campaignId": "7721568527869970189",
-    "campaignName": "Dr.Melaxin BFCM",
-    "campaignIds": [
-      "7721568527869970189"
-    ]
-  },
-  {
-    "id": "1732243946083160091",
-    "name": "[Dr.Melaxin Official] Kojic Acid Turmeric TX Toner Pad 70pads, Dark Spot & Pigmentation Care for Uneven Skin Tone",
-    "creator": "Dr.Melaxin",
-    "price": "$15.40",
-    "commission": "21%",
-    "vsText": "vs. open collab 15%",
-    "category": "Beauty & Personal Care",
-    "type": "campaign",
-    "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/48d38670da0449d0a7e5fc585edad937~tplv-fhlh96nyum-origin-jpeg.jpeg?dr=12178&from=520841845&idc=useast5&ps=933b5bde&shcp=b3125ac7&shp=1f0b6a75&t=555f072d",
-    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKJLwWptkvOV",
-    "rank": 1,
-    "sold": "108,505",
-    "isAI": false,
-    "score": 0,
-    "campaignId": "7721568527869970189",
-    "campaignName": "Dr.Melaxin BFCM",
-    "campaignIds": [
-      "7721568527869970189"
-    ]
-  },
-  {
-    "id": "1732268813241258011",
-    "name": "[Dr.Melaxin Official] Kojic Acid Turmeric Body Glow Duo, 2-Piece | Peel Shot Exfoliating Body Spray + Capsule Body Cream | Dark Spot & Uneven Tone Care for Smooth, Bright Body Skin | Korean Skincare",
-    "creator": "Dr.Melaxin",
-    "price": "$33.75",
-    "commission": "21%",
-    "vsText": "vs. open collab 15%",
-    "category": "Beauty & Personal Care",
-    "type": "campaign",
-    "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/86fdd0583c2142799acc7cff79bf837f~tplv-fhlh96nyum-origin-jpeg.jpeg?dr=12178&from=520841845&idc=useast5&ps=933b5bde&shcp=b3125ac7&shp=1f0b6a75&t=555f072d",
-    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKJLwWptkvOV",
-    "rank": 1,
-    "sold": "58,311",
-    "isAI": false,
-    "score": 0,
-    "campaignId": "7721568527869970189",
-    "campaignName": "Dr.Melaxin BFCM",
-    "campaignIds": [
-      "7721568527869970189"
-    ]
-  },
-  {
-    "id": "1732273382370938907",
-    "name": "[Dr.Melaxin Official] 8-Piece Glass Skin Glow & Firming Routine Set | Peel Shot Exfoliator, Calcium Volume Multi Balm & Cream, Spicule Serum, Cactox Hydrogel Mask | Korean Skin Care Set for Glowy, Bouncy Skin",
-    "creator": "Dr.Melaxin",
-    "price": "$60.00",
-    "commission": "21%",
-    "vsText": "vs. open collab 15%",
-    "category": "Beauty & Personal Care",
-    "type": "campaign",
-    "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/94acecabb1a245848475e5a11974631e~tplv-fhlh96nyum-origin-jpeg.jpeg?dr=12178&from=520841845&idc=useast5&ps=933b5bde&shcp=b3125ac7&shp=1f0b6a75&t=555f072d",
-    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKJLwWptkvOV",
-    "rank": 1,
-    "sold": "40,378",
-    "isAI": false,
-    "score": 0,
-    "campaignId": "7721568527869970189",
-    "campaignName": "Dr.Melaxin BFCM",
-    "campaignIds": [
-      "7721568527869970189"
-    ]
-  },
-  {
-    "id": "1732275087424393243",
-    "name": "[Dr.Melaxin Official] Peel Shot Exfoliating Cactox Serum with AHA & PHA for Blackhead & Whitehead Improvement and Pore Tightening",
-    "creator": "Dr.Melaxin",
-    "price": "$13.50",
-    "commission": "21%",
-    "vsText": "vs. open collab 15%",
-    "category": "Beauty & Personal Care",
-    "type": "campaign",
-    "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/ccd54903dac54e50b1b86f4feab7bb07~tplv-fhlh96nyum-origin-jpeg.jpeg?dr=12178&from=520841845&idc=useast5&ps=933b5bde&shcp=b3125ac7&shp=1f0b6a75&t=555f072d",
-    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKJLwWptkvOV",
-    "rank": 1,
-    "sold": "45,147",
-    "isAI": false,
-    "score": 0,
-    "campaignId": "7721568527869970189",
-    "campaignName": "Dr.Melaxin BFCM",
-    "campaignIds": [
-      "7721568527869970189"
-    ]
-  },
-  {
-    "id": "1732335755292348443",
-    "name": "[Dr.Melaxin Official] Face & Body Dark Spot Brightening Set, 6-Piece | Kojic Acid Turmeric Spray, Toner Pad, Soap & Body Cream + Peel Shot TX Serum & TX Cream | Tranexamic Acid & Niacinamide | Even Skin Tone Care | Korean Skincare",
-    "creator": "Dr.Melaxin",
-    "price": "$51.75",
-    "commission": "21%",
-    "vsText": "vs. open collab 15%",
-    "category": "Beauty & Personal Care",
-    "type": "campaign",
-    "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/9dc679768e1244c3830c665a0a14face~tplv-fhlh96nyum-origin-jpeg.jpeg?dr=12178&from=520841845&idc=useast5&ps=933b5bde&shcp=b3125ac7&shp=1f0b6a75&t=555f072d",
-    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKJLwWptkvOV",
-    "rank": 1,
-    "sold": "22,735",
-    "isAI": false,
-    "score": 0,
-    "campaignId": "7721568527869970189",
-    "campaignName": "Dr.Melaxin BFCM",
-    "campaignIds": [
-      "7721568527869970189"
-    ]
-  },
-  {
-    "id": "1732544791635398683",
-    "name": "[Dr.Melaxin Official] Zero-Fit Korean Pimple Patch Duo, 144 Patches (72 x 2) | S-ZINC Blemish Spot Patch + MELA-C\u00b7E Dark Spot Patch | Ultra-Thin Invisible Micro Patches, Pre-Makeup Fit | Korean Skincare, Dark Spot Remover, Acne Treatments",
-    "creator": "Dr.Melaxin",
-    "price": "$17.25-$32.25",
-    "commission": "21%",
-    "vsText": "vs. open collab 15%",
-    "category": "Beauty & Personal Care",
-    "type": "campaign",
-    "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/d053775026324607afa2ac012b2c524d~tplv-fhlh96nyum-crop-webp:600:600.webp?dr=12190&amp;t=555f072d&amp;ps=933b5bde&amp;shp=8dbd94bf&amp;shcp=607f11de&amp;idc=useast5&amp;from=2378011839",
-    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKJLwWptkvOV",
-    "rank": 1,
-    "sold": "58,560",
-    "isAI": false,
-    "score": 0,
-    "campaignId": "7721568527869970189",
-    "campaignName": "Dr.Melaxin BFCM",
-    "campaignIds": [
-      "7721568527869970189"
-    ]
-  },
-  {
-    "id": "1732624146236543003",
-    "name": "[Dr.Melaxin Official] MELA-C\u00b7E Vitamin C Glow Reset Set, 7-Piece | Bubble Toner, Ferulic Serum, Cream, Eye Cream, Multi Balm, Dark Spot Patch + Peel Shot | Vitamin C, E, Ferulic & Retinal | Dark Spot & Dullness Care | Korean Skincare",
-    "creator": "Dr.Melaxin",
-    "price": "$46.50-$60.00",
-    "commission": "21%",
-    "vsText": "vs. open collab 15%",
-    "category": "Beauty & Personal Care",
-    "type": "campaign",
-    "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/5b7395a044fd447f99350a2814b80042~tplv-fhlh96nyum-origin-jpeg.jpeg?dr=12178&from=520841845&idc=useast5&ps=933b5bde&shcp=b3125ac7&shp=1f0b6a75&t=555f072d",
-    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKJLwWptkvOV",
-    "rank": 1,
-    "sold": "327",
-    "isAI": false,
-    "score": 0,
-    "campaignId": "7721568527869970189",
-    "campaignName": "Dr.Melaxin BFCM",
-    "campaignIds": [
-      "7721568527869970189"
-    ]
-  },
-  {
-    "id": "1732630800732491803",
-    "name": "[Dr.Melaxin Official] Calcium Skin Longevity Routine Set, 5-Piece | Barrier Toner, Bonding Serum, Volume Cream, Multi Balm & Eye Patch | REBORNIC Calcium & Collagen | Firming, Plumping & Barrier Care | Korean Skincare Skin Repair",
-    "creator": "Dr.Melaxin",
-    "price": "$42.00",
-    "commission": "21%",
-    "vsText": "vs. open collab 15%",
-    "category": "Beauty & Personal Care",
-    "type": "campaign",
-    "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/0e69337061c04594afd6a276fbbc5e7b~tplv-fhlh96nyum-origin-jpeg.jpeg?dr=12178&from=520841845&idc=useast5&ps=933b5bde&shcp=b3125ac7&shp=1f0b6a75&t=555f072d",
-    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKJLwWptkvOV",
-    "rank": 1,
-    "sold": "18,180",
-    "isAI": false,
-    "score": 0,
-    "campaignId": "7721568527869970189",
-    "campaignName": "Dr.Melaxin BFCM",
-    "campaignIds": [
-      "7721568527869970189"
-    ]
-  },
-  {
-    "id": "1732630827059548187",
-    "name": "[Dr.Melaxin Official] Post-Blemish Dark Spot Glow Set, 5-Piece | Kojic Peel Shot, Kojic Toner Pad, MELA-C\u00b7E Vitamin C Serum & Cream + Tinted Eye Cream | Dark Spot & Uneven Tone Care | Korean Skincare Skin Repair",
-    "creator": "Dr.Melaxin",
-    "price": "$44.25",
-    "commission": "21%",
-    "vsText": "vs. open collab 15%",
-    "category": "Beauty & Personal Care",
-    "type": "campaign",
-    "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/1fe4e846bdb64839ac1ab225df28219c~tplv-fhlh96nyum-origin-jpeg.jpeg?dr=12178&from=520841845&idc=useast5&ps=933b5bde&shcp=b3125ac7&shp=1f0b6a75&t=555f072d",
-    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKJLwWptkvOV",
-    "rank": 1,
-    "sold": "204",
-    "isAI": false,
-    "score": 0,
-    "campaignId": "7721568527869970189",
-    "campaignName": "Dr.Melaxin BFCM",
-    "campaignIds": [
-      "7721568527869970189"
-    ]
-  },
-  {
-    "id": "1732630893397315611",
-    "name": "[Dr.Melaxin Official] TXA & Kojic Acid Dark Spot Reset Routine, 7-Piece | Kojic Toner Pad, Bubble Toner, Vitamin C Serum, Eye Cream, Multi Balm, TX Cream & Eye Patch | Brightening & Even Skin Tone Care | Korean Skincare",
-    "creator": "Dr.Melaxin",
-    "price": "$57.75",
-    "commission": "21%",
-    "vsText": "vs. open collab 15%",
-    "category": "Beauty & Personal Care",
-    "type": "campaign",
-    "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/422411eb35fb480f82ab37e4dbb3fb47~tplv-fhlh96nyum-origin-jpeg.jpeg?dr=12178&from=520841845&idc=useast5&ps=933b5bde&shcp=b3125ac7&shp=1f0b6a75&t=555f072d",
-    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKJLwWptkvOV",
-    "rank": 1,
-    "sold": "430",
-    "isAI": false,
-    "score": 0,
-    "campaignId": "7721568527869970189",
-    "campaignName": "Dr.Melaxin BFCM",
-    "campaignIds": [
-      "7721568527869970189"
-    ]
-  },
-  {
-    "id": "1732748601885954075",
-    "name": "[FREE GIFT_Dr.Melaxin Official] Top Shelf Face-to-Neck Set, 8-Piece | Tranexamic Acid, Niacinamide, Kojic Acid & Calcium | Eye Cream, Under Eye Patches & Neck Cream for Dark Spot & Firming Care | Korean Skincare",
-    "creator": "Dr.Melaxin",
-    "price": "$79.20",
-    "commission": "21%",
-    "vsText": "vs. open collab 15%",
-    "category": "Beauty & Personal Care",
-    "type": "campaign",
-    "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/c566a0a0c0a24b95a94ba51c20fb6bed~tplv-fhlh96nyum-origin-jpeg.jpeg?dr=12178&from=520841845&idc=useast5&ps=933b5bde&shcp=b3125ac7&shp=1f0b6a75&t=555f072d",
-    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKJLwWptkvOV",
-    "rank": 1,
-    "sold": "1,887",
-    "isAI": false,
-    "score": 0,
-    "campaignId": "7721568527869970189",
-    "campaignName": "Dr.Melaxin BFCM",
-    "campaignIds": [
-      "7721568527869970189"
-    ]
-  },
-  {
     "id": "1732748712063111195",
     "name": "[FREE GIFT_Dr.Melaxin Official] Kojic Glow & Calcium Bounce Set, 8-Piece | Turmeric Face Pads, Exfoliating Serum & Body Spray + Eye Cream, Under Eye Patches & Multi Balm | Dark Spot, Glow & Firming Care | Korean Skincare, Skin Products, Gift Sets",
     "creator": "Dr.Melaxin",
@@ -125898,408 +133899,9 @@ window.CAMPAIGN_DATA_MONTHEND = [
     "isAI": false,
     "score": 0,
     "campaignId": "7721568527869970189",
-    "campaignName": "Dr.Melaxin BFCM",
+    "campaignName": "DR.MELAXIN",
     "campaignIds": [
       "7721568527869970189"
-    ]
-  },
-  {
-    "id": "1729606769780232427",
-    "name": "[medicube] Affordable Glass Glow Skincare Set | Includes 8 products for Gentle Skin Glow Routine",
-    "creator": "medicube US Store",
-    "price": "$93.00-$94.00",
-    "commission": "18%",
-    "vsText": "vs. open collab 15%",
-    "category": "Beauty & Personal Care",
-    "type": "campaign",
-    "image": "https://p19-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/6c01ec0aede541e1a803d102c4ad953e~tplv-fhlh96nyum-crop-webp:1000:1000.webp?dr=12190&amp;t=555f072d&amp;ps=933b5bde&amp;shp=8dbd94bf&amp;shcp=607f11de&amp;idc=useast5&amp;from=2378011839",
-    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKJLyK0EqUyz",
-    "rank": 1,
-    "sold": "627,254",
-    "isAI": false,
-    "score": 0,
-    "campaignId": "7721567457782712077",
-    "campaignName": "medicube BFCM",
-    "campaignIds": [
-      "7721567457782712077"
-    ]
-  },
-  {
-    "id": "1730460271165542635",
-    "name": "[medicube] Pore-fect SET\u3163Deep Pore Cleansing, Gentle Exfoliating Foam Cleanser, Mud Clay Mask\u3163Excess Sebum,  Korean Skincare",
-    "creator": "medicube US Store",
-    "price": "$37.00-$57.00",
-    "commission": "18%",
-    "vsText": "vs. open collab 15%",
-    "category": "Beauty & Personal Care",
-    "type": "campaign",
-    "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/8ae7a960b35e41279f2d9348dc92920e~tplv-fhlh96nyum-crop-webp:1080:1080.webp?dr=12190&amp;t=555f072d&amp;ps=933b5bde&amp;shp=8dbd94bf&amp;shcp=607f11de&amp;idc=useast5&amp;from=2378011839",
-    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKJLyK0EqUyz",
-    "rank": 1,
-    "sold": "86,354",
-    "isAI": false,
-    "score": 0,
-    "campaignId": "7721567457782712077",
-    "campaignName": "medicube BFCM",
-    "campaignIds": [
-      "7721567457782712077"
-    ]
-  },
-  {
-    "id": "1731192157304754411",
-    "name": "[medicube] Mix & Match Toner Pads Set\u3163 Pore, Use After Spot, Brightening Care for Clear & Glass Glow Skin\u3163TikTok Viral Toner Pads",
-    "creator": "medicube US Store",
-    "price": "$36.90-$54.00",
-    "commission": "18%",
-    "vsText": "vs. open collab 15%",
-    "category": "Beauty & Personal Care",
-    "type": "campaign",
-    "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/888b71f6640b4b8fafdd44437e6ae6df~tplv-fhlh96nyum-crop-webp:600:600.webp?dr=12190&amp;t=555f072d&amp;ps=933b5bde&amp;shp=8dbd94bf&amp;shcp=607f11de&amp;idc=useast5&amp;from=2378011839",
-    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKJLyK0EqUyz",
-    "rank": 1,
-    "sold": "218,787",
-    "isAI": false,
-    "score": 0,
-    "campaignId": "7721567457782712077",
-    "campaignName": "medicube BFCM",
-    "campaignIds": [
-      "7721567457782712077"
-    ]
-  },
-  {
-    "id": "1731513004788453611",
-    "name": "[medicube] Mix & Match Boba Cream Set | Tiktok Viral Capsule Creams for Uneven Skin Tone, Glow Hydration, Korean Skincare, K-beauty Skin Repair",
-    "creator": "medicube US Store",
-    "price": "$38.00-$53.99",
-    "commission": "18%",
-    "vsText": "vs. open collab 15%",
-    "category": "Beauty & Personal Care",
-    "type": "campaign",
-    "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/9a838cd493b74fe184f5289e19bb4d90~tplv-fhlh96nyum-crop-webp:931:931.webp?dr=12190&amp;t=555f072d&amp;ps=933b5bde&amp;shp=8dbd94bf&amp;shcp=607f11de&amp;idc=useast5&amp;from=2378011839",
-    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKJLyK0EqUyz",
-    "rank": 1,
-    "sold": "182,400",
-    "isAI": false,
-    "score": 0,
-    "campaignId": "7721567457782712077",
-    "campaignName": "medicube BFCM",
-    "campaignIds": [
-      "7721567457782712077"
-    ]
-  },
-  {
-    "id": "1731761697513836779",
-    "name": "[medicube] Kojic Acid Turmeric Power Duo for Face & body | Ideal for Troubled Skin & Use After Spot Care | Soothing & Calming with Kojic Acid, Turmeric, Niacinamide",
-    "creator": "medicube US Store",
-    "price": "$36.00-$54.00",
-    "commission": "18%",
-    "vsText": "vs. open collab 15%",
-    "category": "Beauty & Personal Care",
-    "type": "campaign",
-    "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/bea72008c55c478b9a9b02dd27e239c8~tplv-fhlh96nyum-crop-webp:600:600.webp?dr=12190&amp;t=555f072d&amp;ps=933b5bde&amp;shp=8dbd94bf&amp;shcp=607f11de&amp;idc=useast5&amp;from=2378011839",
-    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKJLyK0EqUyz",
-    "rank": 1,
-    "sold": "164,655",
-    "isAI": false,
-    "score": 0,
-    "campaignId": "7721567457782712077",
-    "campaignName": "medicube BFCM",
-    "campaignIds": [
-      "7721567457782712077"
-    ]
-  },
-  {
-    "id": "1732052189676081387",
-    "name": "[medicube] Smooth & Clear Body Care Set | Hypochlorous Acid Body Peel Shot, Kojic Acid Turmeric Body Wash, Toner Pad, Toner, Mist | Exfoliating for Dead Skin Cells & Excess Sebum & Clearing for After Spots, Texture & Uneven Skin Tone | K-Beauty",
-    "creator": "medicube US Store",
-    "price": "$31.00-$85.00",
-    "commission": "18%",
-    "vsText": "vs. open collab 15%",
-    "category": "Beauty & Personal Care",
-    "type": "campaign",
-    "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/29510943b3664843abfd17e5371edd44~tplv-fhlh96nyum-crop-webp:2000:2000.webp?dr=12190&amp;t=555f072d&amp;ps=933b5bde&amp;shp=8dbd94bf&amp;shcp=607f11de&amp;idc=useast5&amp;from=2378011839",
-    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKJLyK0EqUyz",
-    "rank": 1,
-    "sold": "956,502",
-    "isAI": false,
-    "score": 0,
-    "campaignId": "7721567457782712077",
-    "campaignName": "medicube BFCM",
-    "campaignIds": [
-      "7721567457782712077"
-    ]
-  },
-  {
-    "id": "1732403887776764139",
-    "name": "[NEW] [medicube Official] Pilates for Your Face SET\u3163Pink Booster Pro X2 + Serum\u3163Intensive Delivery for Long-lasting Hydration, Skin Definition & Glow Boosting\u3163Visible Glow-Boosting Facial Dual Mode Device\u3163NAD+ or Kojic Acid or PDRN Serum\u3163Korean Skincare",
-    "creator": "medicube US Store",
-    "price": "$250.00",
-    "commission": "18%",
-    "vsText": "vs. open collab 15%",
-    "category": "Beauty & Personal Care",
-    "type": "campaign",
-    "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/af682ef74ed24f539fe9eaed1e2445d0~tplv-fhlh96nyum-origin-jpeg.jpeg?dr=12178&from=520841845&idc=useast5&ps=933b5bde&shcp=b3125ac7&shp=1f0b6a75&t=555f072d",
-    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKJLyK0EqUyz",
-    "rank": 1,
-    "sold": "6,489",
-    "isAI": false,
-    "score": 0,
-    "campaignId": "7721567457782712077",
-    "campaignName": "medicube BFCM",
-    "campaignIds": [
-      "7721567457782712077"
-    ]
-  },
-  {
-    "id": "1732463578397708523",
-    "name": "[medicube] Youth-Lock Gua Sha Routine Set l Firming, Sculpting, De-Puffing Care for Face & Body l Volufiline, PDRN, Retinol, NAD, Collagen, l  Fine Lines, Jawline, Neck, Dark Circles, Underarms, Chest, D\u00e9collet\u00e9, Legs, Shoulder l Korean Skincare",
-    "creator": "medicube US Store",
-    "price": "$74.00-$120.40",
-    "commission": "18%",
-    "vsText": "vs. open collab 15%",
-    "category": "Beauty & Personal Care",
-    "type": "campaign",
-    "image": "https://p19-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/6514832ba99a48a19a9587fe5b97cc0b~tplv-fhlh96nyum-origin-jpeg.jpeg?dr=12178&from=520841845&idc=useast5&ps=933b5bde&shcp=b3125ac7&shp=1f0b6a75&t=555f072d",
-    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKJLyK0EqUyz",
-    "rank": 1,
-    "sold": "18,778",
-    "isAI": false,
-    "score": 0,
-    "campaignId": "7721567457782712077",
-    "campaignName": "medicube BFCM",
-    "campaignIds": [
-      "7721567457782712077"
-    ]
-  },
-  {
-    "id": "1732507573713932523",
-    "name": "[medicube] NAD+ EGF Power Duo | NAD+, EGF, Collagen Extract, Anti-aging, Plumping, Radiance Boosting | Cares for Look of Fine Lines, Skin Elasticity & Firmness For Youthful-looking Skin | NAD+ EGF Firming Serum & Gel Mask | Korean Skincare, K-Beauty",
-    "creator": "medicube US Store",
-    "price": "$34.99",
-    "commission": "18%",
-    "vsText": "vs. open collab 15%",
-    "category": "Beauty & Personal Care",
-    "type": "campaign",
-    "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/62ad511a0c414209ab8a4eeb143b6f33~tplv-fhlh96nyum-origin-jpeg.jpeg?dr=12178&from=520841845&idc=useast5&ps=933b5bde&shcp=b3125ac7&shp=1f0b6a75&t=555f072d",
-    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKJLyK0EqUyz",
-    "rank": 1,
-    "sold": "40,081",
-    "isAI": false,
-    "score": 0,
-    "campaignId": "7721567457782712077",
-    "campaignName": "medicube BFCM",
-    "campaignIds": [
-      "7721567457782712077"
-    ]
-  },
-  {
-    "id": "1732621368377970923",
-    "name": "[medicube] Tangle-Free Silky Hair Set | Conditioner Spray & Hair Oil & Hair Brush | Rosemary PDRN, Biotin, Keratin | For Curly, Dry & Damaged Hair | Reduces Breakage, Heat Protection, Lightweight Anti-Frizz, Effortless Detangling | Korean Hair Care",
-    "creator": "medicube US Store",
-    "price": "$35.00-$47.00",
-    "commission": "18%",
-    "vsText": "vs. open collab 15%",
-    "category": "Beauty & Personal Care",
-    "type": "campaign",
-    "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/29c3bf5fdf4a4d41b15f086952c90d47~tplv-fhlh96nyum-origin-jpeg.jpeg?dr=12178&from=520841845&idc=useast5&ps=933b5bde&shcp=b3125ac7&shp=1f0b6a75&t=555f072d",
-    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKJLyK0EqUyz",
-    "rank": 1,
-    "sold": "11,310",
-    "isAI": false,
-    "score": 0,
-    "campaignId": "7721567457782712077",
-    "campaignName": "medicube BFCM",
-    "campaignIds": [
-      "7721567457782712077"
-    ]
-  },
-  {
-    "id": "1732682478459195627",
-    "name": "[medicube] Azelaic \u00d7 Retinal Power Duo I Retinal, Volufiline, Niacinamide, Pantothenic Acid, 4X-Retinoid, 4X Micro Boost I Anti-aging, After Spots & Pores &  Look of Fine Lines Care I Intensive Soothing, Excess Sebum & Texture Care | Korean Skincare",
-    "creator": "medicube US Store",
-    "price": "$35.00",
-    "commission": "18%",
-    "vsText": "vs. open collab 15%",
-    "category": "Beauty & Personal Care",
-    "type": "campaign",
-    "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/870b90bce2d944f99a85e27dcd0370ab~tplv-fhlh96nyum-origin-jpeg.jpeg?dr=12178&from=520841845&idc=useast5&ps=933b5bde&shcp=b3125ac7&shp=1f0b6a75&t=555f072d",
-    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKJLyK0EqUyz",
-    "rank": 1,
-    "sold": "2,677",
-    "isAI": false,
-    "score": 0,
-    "campaignId": "7721567457782712077",
-    "campaignName": "medicube BFCM",
-    "campaignIds": [
-      "7721567457782712077"
-    ]
-  },
-  {
-    "id": "1732702287607402731",
-    "name": "[medicube] [NEW] NAD+ EGF Firming Multi Balm | NAD+, EGF, Volufiline, Collagen | Anti-aging, Plumping, Radiance, Cares for Look of Fine Lines, Skin Elasticity, Firmness, Youthful-looking | For Under-Eyes, Forehead, Smile Lines, Lip Care | Korean Skincare",
-    "creator": "medicube US Store",
-    "price": "$19.99-$34.00",
-    "commission": "18%",
-    "vsText": "vs. open collab 15%",
-    "category": "Beauty & Personal Care",
-    "type": "campaign",
-    "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/f75eea728ae74899aa7ba7bfe56785d4~tplv-fhlh96nyum-origin-jpeg.jpeg?dr=12178&from=520841845&idc=useast5&ps=933b5bde&shcp=b3125ac7&shp=1f0b6a75&t=555f072d",
-    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKJLyK0EqUyz",
-    "rank": 1,
-    "sold": "174,411",
-    "isAI": false,
-    "score": 0,
-    "campaignId": "7721567457782712077",
-    "campaignName": "medicube BFCM",
-    "campaignIds": [
-      "7721567457782712077"
-    ]
-  },
-  {
-    "id": "1732750540154835179",
-    "name": "[NEW] [medicube] Affordable PDRN Pink Glow Edit | Ultimate 7-step Dewy Glow Routine | PDRN & Volufiline & Collagen & SPF 50 |  Anti-Aging, Firming, Puffiness, Glow, Hydration | For Dark Circles, After Spots, Rough, Hyperpigmentation | Korean Skincare",
-    "creator": "medicube US Store",
-    "price": "$69.99",
-    "commission": "18%",
-    "vsText": "vs. open collab 15%",
-    "category": "Beauty & Personal Care",
-    "type": "campaign",
-    "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/aef0267e69eb4f8c95580c551ea0afd9~tplv-fhlh96nyum-origin-jpeg.jpeg?dr=12178&from=520841845&idc=useast5&ps=933b5bde&shcp=b3125ac7&shp=1f0b6a75&t=555f072d",
-    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKJLyK0EqUyz",
-    "rank": 1,
-    "sold": "33,600",
-    "isAI": false,
-    "score": 0,
-    "campaignId": "7721567457782712077",
-    "campaignName": "medicube BFCM",
-    "campaignIds": [
-      "7721567457782712077"
-    ]
-  },
-  {
-    "id": "1732775254864072939",
-    "name": "[NEW][medicube] Deep Moisture Body Lotion, Creamy Vanilla, 16.9 fl.oz",
-    "creator": "medicube US Store",
-    "price": "$19.90-$66.00",
-    "commission": "18%",
-    "vsText": "vs. open collab 15%",
-    "category": "Beauty & Personal Care",
-    "type": "campaign",
-    "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/5ce91a602b4a4fb89aba97c0cf950798~tplv-fhlh96nyum-origin-jpeg.jpeg?dr=12178&from=520841845&idc=useast5&ps=933b5bde&shcp=b3125ac7&shp=1f0b6a75&t=555f072d",
-    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKJLyK0EqUyz",
-    "rank": 1,
-    "sold": "22,038",
-    "isAI": false,
-    "score": 0,
-    "campaignId": "7721567457782712077",
-    "campaignName": "medicube BFCM",
-    "campaignIds": [
-      "7721567457782712077"
-    ]
-  },
-  {
-    "id": "1732775258662080747",
-    "name": "[NEW] [medicube] Vita A Retinal Body Peel Shot Spray I Exfoliating Body Spray with Retinal & Vitamins I For Rough Texture, Uneven Tone & Smoothing, Fine Lines I Korean Body Care",
-    "creator": "medicube US Store",
-    "price": "$19.99",
-    "commission": "18%",
-    "vsText": "vs. open collab 15%",
-    "category": "Beauty & Personal Care",
-    "type": "campaign",
-    "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/2b42de21c19c49ce830c02944a895d6b~tplv-fhlh96nyum-origin-jpeg.jpeg?dr=12178&from=520841845&idc=useast5&ps=933b5bde&shcp=b3125ac7&shp=1f0b6a75&t=555f072d",
-    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKJLyK0EqUyz",
-    "rank": 1,
-    "sold": "1,987",
-    "isAI": false,
-    "score": 0,
-    "campaignId": "7721567457782712077",
-    "campaignName": "medicube BFCM",
-    "campaignIds": [
-      "7721567457782712077"
-    ]
-  },
-  {
-    "id": "1732775265460981995",
-    "name": "[NEW] [medicube] PDRN Peptide Glow Mist | Hydrating Face Mist with PDRN & Hyaluronic Acid | Hydrating Face Mist, Lightweight, Soothing, Makeup Prep & Midday Refresh | Travel Essentials | Korean Skincare, K-Beauty",
-    "creator": "medicube US Store",
-    "price": "$19.90",
-    "commission": "18%",
-    "vsText": "vs. open collab 15%",
-    "category": "Beauty & Personal Care",
-    "type": "campaign",
-    "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/04d28a00aa404b029c7e6b0ad8fb288b~tplv-fhlh96nyum-origin-jpeg.jpeg?dr=12178&from=520841845&idc=useast5&ps=933b5bde&shcp=b3125ac7&shp=1f0b6a75&t=555f072d",
-    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKJLyK0EqUyz",
-    "rank": 1,
-    "sold": "3,214",
-    "isAI": false,
-    "score": 0,
-    "campaignId": "7721567457782712077",
-    "campaignName": "medicube BFCM",
-    "campaignIds": [
-      "7721567457782712077"
-    ]
-  },
-  {
-    "id": "1732793362960453867",
-    "name": "[NEW] [medicube] AGE-R Glow Booster - Rose Pink / Grey | Glow-Boosting Facial Device | TikTok Shop Exclusive New Launch | Ultrasound Technology LDM for Hydration & Glow Boosting | Korean Skincare at Home Spa | Korean Skincare, K-Beauty, K-Pop Sars' Pick",
-    "creator": "medicube US Store",
-    "price": "$139.99",
-    "commission": "18%",
-    "vsText": "vs. open collab 15%",
-    "category": "Beauty & Personal Care",
-    "type": "campaign",
-    "image": "https://p19-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/02d4c1710b1d492fb31c40b51c776978~tplv-fhlh96nyum-origin-jpeg.jpeg?dr=12178&from=520841845&idc=useast5&ps=933b5bde&shcp=b3125ac7&shp=1f0b6a75&t=555f072d",
-    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKJLyK0EqUyz",
-    "rank": 1,
-    "sold": "8,834",
-    "isAI": false,
-    "score": 0,
-    "campaignId": "7721567457782712077",
-    "campaignName": "medicube BFCM",
-    "campaignIds": [
-      "7721567457782712077"
-    ]
-  },
-  {
-    "id": "1732835223317745899",
-    "name": "[NEW] [medicube] Smooth & Clear Body Care Set Ver.2-Hydration Care | Kojic Acid Body Peel Shot, Kojic Acid Turmeric Body Wash, Deep Moisture Body Lotion | Exfoliating for Dead Skin Cells & Excess Sebum & Clearing for After Spots,Texture &Uneven Skin Tone",
-    "creator": "medicube US Store",
-    "price": "$49.00-$66.00",
-    "commission": "18%",
-    "vsText": "vs. open collab 15%",
-    "category": "Beauty & Personal Care",
-    "type": "campaign",
-    "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/c009717c68104da2a303bc14cee4652d~tplv-fhlh96nyum-origin-jpeg.jpeg?dr=12178&from=520841845&idc=useast5&ps=933b5bde&shcp=b3125ac7&shp=1f0b6a75&t=555f072d",
-    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKJLyK0EqUyz",
-    "rank": 1,
-    "sold": "5,866",
-    "isAI": false,
-    "score": 0,
-    "campaignId": "7721567457782712077",
-    "campaignName": "medicube BFCM",
-    "campaignIds": [
-      "7721567457782712077"
-    ]
-  },
-  {
-    "id": "1732634500101214256",
-    "name": "TikTok Shop Exclusive - Soft Glam Essentials Matte Lip Velvet Trio",
-    "creator": "Anastasia Beverly Hills",
-    "price": "$42.00",
-    "commission": "11%",
-    "vsText": "vs. open collab 10%",
-    "category": "Beauty & Personal Care",
-    "type": "campaign",
-    "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/b06214b27ec143c7a8182c859168a18c~tplv-fhlh96nyum-origin-jpeg.jpeg?dr=12178&from=520841845&idc=useast5&ps=933b5bde&shcp=b3125ac7&shp=1f0b6a75&t=555f072d",
-    "link": "https://affiliate-us.tiktok.com/api/v1/share/AJmvZG265S4S",
-    "rank": 1,
-    "sold": "1,778",
-    "isAI": false,
-    "score": 0,
-    "campaignId": "7691470121210677006",
-    "campaignName": "Anastasia Beverly Hills",
-    "campaignIds": [
-      "7691470121210677006"
     ]
   }
 ];
@@ -126377,13 +133979,13 @@ window.TAP_CAMPAIGNS_MONTHEND = [
   },
   {
     "id": "7558513652259014413",
-    "name": "ColourPop 2026",
+    "name": "ColourPop 2027",
     "priority": "- Featured -",
     "link": "https://affiliate-us.tiktok.com/api/v1/share/AKMfgNo4jfrd",
     "productCount": 42,
     "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/a100ff70ce4a44d0ab8c5bbf0f411b16~tplv-fhlh96nyum-crop-webp:2400:2400.webp?dr=12190&amp;t=555f072d&amp;ps=933b5bde&amp;shp=8dbd94bf&amp;shcp=607f11de&amp;idc=useast5&amp;from=2378011839",
     "featured": true,
-    "startDate": "2025-10-07"
+    "startDate": "2025-06-17"
   },
   {
     "id": "7610535434176169742",
@@ -126394,6 +133996,16 @@ window.TAP_CAMPAIGNS_MONTHEND = [
     "image": "https://p16-oec-general-useast8.ttcdn-us.com/tos-useast8-i-rt0ujvrtvp-tx2/ae73696908f841fa8a5d90410a824d47~tplv-fhlh96nyum-crop-webp:2000:1778.webp?dr=12190&amp;t=555f072d&amp;ps=933b5bde&amp;shp=8dbd94bf&amp;shcp=607f11de&amp;idc=useast5&amp;from=2378011839",
     "featured": true,
     "startDate": "2026-02-24"
+  },
+  {
+    "id": "7584251740517304119",
+    "name": "medicube",
+    "priority": "- Featured -",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AJOuztiA7MeH",
+    "productCount": 39,
+    "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/805ddeca08184d8a81dc40da7e23ad93~tplv-fhlh96nyum-crop-webp:1000:1000.webp?dr=12190&amp;t=555f072d&amp;ps=933b5bde&amp;shp=8dbd94bf&amp;shcp=607f11de&amp;idc=useast5&amp;from=2378011839",
+    "featured": true,
+    "startDate": "2025-12-15"
   },
   {
     "id": "TABOOST040",
@@ -126466,6 +134078,16 @@ window.TAP_CAMPAIGNS_MONTHEND = [
     "startDate": "2024-07-26"
   },
   {
+    "id": "7721567457782712077",
+    "name": "medicube 2027",
+    "priority": "- Featured -",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKJLyK0EqUyz",
+    "productCount": 12,
+    "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/af682ef74ed24f539fe9eaed1e2445d0~tplv-fhlh96nyum-origin-jpeg.jpeg?dr=12178&from=520841845&idc=useast5&ps=933b5bde&shcp=b3125ac7&shp=1f0b6a75&t=555f072d",
+    "featured": true,
+    "startDate": "2026-11-09"
+  },
+  {
     "id": "7561503047819314999",
     "name": "Dr.Melaxin Global",
     "priority": "- Featured -",
@@ -126496,14 +134118,14 @@ window.TAP_CAMPAIGNS_MONTHEND = [
     "startDate": "2025-11-18"
   },
   {
-    "id": "7572694956437079863",
-    "name": "EVELLYHOOTD",
+    "id": "7691470121210677006",
+    "name": "Anastasia Beverly Hills",
     "priority": "- Featured -",
-    "link": "https://affiliate-us.tiktok.com/api/v1/share/AJOuwhk045Qy",
-    "productCount": 5,
-    "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/15f8a738238946cab660730b39758a68~tplv-fhlh96nyum-crop-webp:1600:1600.webp?dr=12190&amp;t=555f072d&amp;ps=933b5bde&amp;shp=8dbd94bf&amp;shcp=607f11de&amp;idc=useast5&amp;from=2378011839",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AJmvZG265S4S",
+    "productCount": 7,
+    "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/b06214b27ec143c7a8182c859168a18c~tplv-fhlh96nyum-origin-jpeg.jpeg?dr=12178&from=520841845&idc=useast5&ps=933b5bde&shcp=b3125ac7&shp=1f0b6a75&t=555f072d",
     "featured": true,
-    "startDate": "2025-11-14"
+    "startDate": "2026-09-30"
   },
   {
     "id": "7556302416360605495",
@@ -126524,6 +134146,16 @@ window.TAP_CAMPAIGNS_MONTHEND = [
     "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/7a376bfcab464e059613aee73cc966db~tplv-fhlh96nyum-crop-webp:1604:1604.webp?dr=12190&amp;t=555f072d&amp;ps=933b5bde&amp;shp=8dbd94bf&amp;shcp=607f11de&amp;idc=useast5&amp;from=2378011839",
     "featured": true,
     "startDate": "2026-04-08"
+  },
+  {
+    "id": "7721570225212524301",
+    "name": "medicube Q1",
+    "priority": "- Featured -",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKJM2aEtWf3J",
+    "productCount": 1,
+    "image": "",
+    "featured": true,
+    "startDate": "2026-12-01"
   },
   {
     "id": "TABOOST020",
@@ -126566,16 +134198,6 @@ window.TAP_CAMPAIGNS_MONTHEND = [
     "startDate": "2026-01-01"
   },
   {
-    "id": "TABOOST028",
-    "name": "Home / Furniture",
-    "priority": "Other",
-    "link": "https://affiliate-us.tiktok.com/api/v1/share/AJWoYWaKJWkK",
-    "productCount": 88,
-    "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/9277ee6c3d5349c6a96b6908c23e5a35~tplv-fhlh96nyum-crop-webp:1600:1600.webp?dr=12190&amp;t=555f072d&amp;ps=933b5bde&amp;shp=8dbd94bf&amp;shcp=607f11de&amp;idc=useast5&amp;from=2378011839",
-    "featured": false,
-    "startDate": "2026-05-13"
-  },
-  {
     "id": "7541262390878652174",
     "name": "Cider",
     "priority": "Other",
@@ -126596,6 +134218,26 @@ window.TAP_CAMPAIGNS_MONTHEND = [
     "startDate": "2025-08-18"
   },
   {
+    "id": "TABOOST028",
+    "name": "Home / Furniture",
+    "priority": "Other",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AJWoYWaKJWkK",
+    "productCount": 82,
+    "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/9277ee6c3d5349c6a96b6908c23e5a35~tplv-fhlh96nyum-crop-webp:1600:1600.webp?dr=12190&amp;t=555f072d&amp;ps=933b5bde&amp;shp=8dbd94bf&amp;shcp=607f11de&amp;idc=useast5&amp;from=2378011839",
+    "featured": false,
+    "startDate": "2026-05-13"
+  },
+  {
+    "id": "TABOOST045",
+    "name": "Holiday Haul",
+    "priority": "Other",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKJLoqxBoSwX",
+    "productCount": 80,
+    "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/fdd35f90a43842faa49def95b5aac66a~tplv-fhlh96nyum-crop-webp:2000:2000.webp?dr=12190&amp;t=555f072d&amp;ps=933b5bde&amp;shp=8dbd94bf&amp;shcp=607f11de&amp;idc=useast5&amp;from=2378011839",
+    "featured": false,
+    "startDate": "2026-11-20"
+  },
+  {
     "id": "TABOOST012",
     "name": "Home Q4",
     "priority": "Other",
@@ -126604,6 +134246,16 @@ window.TAP_CAMPAIGNS_MONTHEND = [
     "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/92f9bf3ad5f94da98f2b63339783c116~tplv-fhlh96nyum-crop-webp:800:800.webp?dr=12190&amp;t=555f072d&amp;ps=933b5bde&amp;shp=8dbd94bf&amp;shcp=607f11de&amp;idc=useast5&amp;from=2378011839",
     "featured": false,
     "startDate": "2026-01-01"
+  },
+  {
+    "id": "TABOOST029",
+    "name": "Tech / Tools",
+    "priority": "Other",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AJWoZ6fuIk28",
+    "productCount": 75,
+    "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/30222d5dac18421eb4d978a395836ab3~tplv-fhlh96nyum-crop-webp:1257:1257.webp?dr=12190&amp;t=555f072d&amp;ps=933b5bde&amp;shp=8dbd94bf&amp;shcp=607f11de&amp;idc=useast5&amp;from=2378011839",
+    "featured": false,
+    "startDate": "2026-05-13"
   },
   {
     "id": "7525216997775410957",
@@ -126626,26 +134278,6 @@ window.TAP_CAMPAIGNS_MONTHEND = [
     "startDate": "2026-01-01"
   },
   {
-    "id": "TABOOST029",
-    "name": "Tech / Tools",
-    "priority": "Other",
-    "link": "https://affiliate-us.tiktok.com/api/v1/share/AJWoZ6fuIk28",
-    "productCount": 69,
-    "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/30222d5dac18421eb4d978a395836ab3~tplv-fhlh96nyum-crop-webp:1257:1257.webp?dr=12190&amp;t=555f072d&amp;ps=933b5bde&amp;shp=8dbd94bf&amp;shcp=607f11de&amp;idc=useast5&amp;from=2378011839",
-    "featured": false,
-    "startDate": "2026-05-13"
-  },
-  {
-    "id": "TABOOST026",
-    "name": "Beauty / Personal Care",
-    "priority": "Other",
-    "link": "https://affiliate-us.tiktok.com/api/v1/share/AJWoUpCZiwDk",
-    "productCount": 65,
-    "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/5421429883b343b7b4f5890c00de87d5~tplv-fhlh96nyum-crop-webp:1200:1200.webp?dr=12190&amp;t=555f072d&amp;ps=933b5bde&amp;shp=8dbd94bf&amp;shcp=607f11de&amp;idc=useast5&amp;from=2378011839",
-    "featured": false,
-    "startDate": "2026-05-13"
-  },
-  {
     "id": "TABOOST027",
     "name": "Fashion / Accessories",
     "priority": "Other",
@@ -126666,11 +134298,21 @@ window.TAP_CAMPAIGNS_MONTHEND = [
     "startDate": "2026-01-01"
   },
   {
+    "id": "TABOOST026",
+    "name": "Beauty / Personal Care",
+    "priority": "Other",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AJWoUpCZiwDk",
+    "productCount": 62,
+    "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/5421429883b343b7b4f5890c00de87d5~tplv-fhlh96nyum-crop-webp:1200:1200.webp?dr=12190&amp;t=555f072d&amp;ps=933b5bde&amp;shp=8dbd94bf&amp;shcp=607f11de&amp;idc=useast5&amp;from=2378011839",
+    "featured": false,
+    "startDate": "2026-05-13"
+  },
+  {
     "id": "TABOOST031",
     "name": "Health / Food & Bev",
     "priority": "Other",
     "link": "https://affiliate-us.tiktok.com/api/v1/share/AJWoaZSxbhVN",
-    "productCount": 63,
+    "productCount": 62,
     "image": "https://p16-oec-general-useast8.ttcdn-us.com/tos-useast8-i-rt0ujvrtvp-tx2/dd8b89cc38864a218b0d95f3ecda2e22~tplv-fhlh96nyum-crop-webp:3000:3000.webp?dr=12190&amp;t=555f072d&amp;ps=933b5bde&amp;shp=8dbd94bf&amp;shcp=607f11de&amp;idc=useast5&amp;from=2378011839",
     "featured": false,
     "startDate": "2026-05-13"
@@ -126684,6 +134326,16 @@ window.TAP_CAMPAIGNS_MONTHEND = [
     "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/e73e2e2fd5e441f1b17b9d2de51e09fc~tplv-fhlh96nyum-crop-webp:1000:1000.webp?dr=12190&amp;t=555f072d&amp;ps=933b5bde&amp;shp=8dbd94bf&amp;shcp=607f11de&amp;idc=useast5&amp;from=2378011839",
     "featured": false,
     "startDate": "2026-01-01"
+  },
+  {
+    "id": "TABOOST046",
+    "name": "GS Fashion / Accessories",
+    "priority": "Other",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKMqqyuFICN8",
+    "productCount": 54,
+    "image": "",
+    "featured": false,
+    "startDate": "2026-11-26"
   },
   {
     "id": "TABOOST023",
@@ -126826,16 +134478,6 @@ window.TAP_CAMPAIGNS_MONTHEND = [
     "startDate": "2025-02-18"
   },
   {
-    "id": "7429407679239391019",
-    "name": "Ole Henriksen",
-    "priority": "Other",
-    "link": "https://affiliate-us.tiktok.com/api/v1/share/AJYOUKG5z9gY",
-    "productCount": 23,
-    "image": "https://p19-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/e138f5ebb119453395732ef905f4a46a~tplv-fhlh96nyum-crop-webp:800:800.webp?dr=12178&from=520841845&idc=useast5&ps=933b5bde&shcp=b3125ac7&shp=1f0b6a75&t=555f072d",
-    "featured": false,
-    "startDate": "2024-10-24"
-  },
-  {
     "id": "TABOOST034",
     "name": "Beauty Potential",
     "priority": "Other",
@@ -126846,6 +134488,16 @@ window.TAP_CAMPAIGNS_MONTHEND = [
     "startDate": "2026-02-26"
   },
   {
+    "id": "7429407679239391019",
+    "name": "Ole Henriksen",
+    "priority": "Other",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AJYOUKG5z9gY",
+    "productCount": 23,
+    "image": "https://p19-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/e138f5ebb119453395732ef905f4a46a~tplv-fhlh96nyum-crop-webp:800:800.webp?dr=12178&from=520841845&idc=useast5&ps=933b5bde&shcp=b3125ac7&shp=1f0b6a75&t=555f072d",
+    "featured": false,
+    "startDate": "2024-10-24"
+  },
+  {
     "id": "7515083370353461034",
     "name": "LEVAO",
     "priority": "Other",
@@ -126854,6 +134506,16 @@ window.TAP_CAMPAIGNS_MONTHEND = [
     "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/734adc69dc11401dadbf028c799f39ba~tplv-fhlh96nyum-crop-webp:1600:1600.webp?dr=12190&amp;t=555f072d&amp;ps=933b5bde&amp;shp=8dbd94bf&amp;shcp=607f11de&amp;idc=useast5&amp;from=2378011839",
     "featured": false,
     "startDate": "2025-06-12"
+  },
+  {
+    "id": "7721568527869970189",
+    "name": "DR.MELAXIN",
+    "priority": "Other",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKJLwWptkvOV",
+    "productCount": 20,
+    "image": "https://p19-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/43231833f1ed4c3c8dc7311287fd26a6~tplv-fhlh96nyum-origin-jpeg.jpeg?dr=12178&from=520841845&idc=useast5&ps=933b5bde&shcp=b3125ac7&shp=1f0b6a75&t=555f072d",
+    "featured": false,
+    "startDate": "2026-10-15"
   },
   {
     "id": "7522978308595599159",
@@ -126876,16 +134538,6 @@ window.TAP_CAMPAIGNS_MONTHEND = [
     "startDate": "2025-08-27"
   },
   {
-    "id": "7721568527869970189",
-    "name": "Dr.Melaxin BFCM",
-    "priority": "Other",
-    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKJLwWptkvOV",
-    "productCount": 20,
-    "image": "https://p19-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/43231833f1ed4c3c8dc7311287fd26a6~tplv-fhlh96nyum-origin-jpeg.jpeg?dr=12178&from=520841845&idc=useast5&ps=933b5bde&shcp=b3125ac7&shp=1f0b6a75&t=555f072d",
-    "featured": false,
-    "startDate": "2026-10-15"
-  },
-  {
     "id": "TABOOST030",
     "name": "Textiles / Luggage",
     "priority": "Other",
@@ -126894,6 +134546,16 @@ window.TAP_CAMPAIGNS_MONTHEND = [
     "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/39064ce70dca4bd9b9c7af4742ca0e4c~tplv-fhlh96nyum-crop-webp:2000:2000.webp?dr=12190&amp;t=555f072d&amp;ps=933b5bde&amp;shp=8dbd94bf&amp;shcp=607f11de&amp;idc=useast5&amp;from=2378011839",
     "featured": false,
     "startDate": "2026-05-13"
+  },
+  {
+    "id": "TABOOST047",
+    "name": "GS Accessories",
+    "priority": "Other",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKMqsgxPq6dg",
+    "productCount": 19,
+    "image": "",
+    "featured": false,
+    "startDate": "2026-11-26"
   },
   {
     "id": "7503971111379044138",
@@ -126916,16 +134578,6 @@ window.TAP_CAMPAIGNS_MONTHEND = [
     "startDate": "2025-06-12"
   },
   {
-    "id": "7721567457782712077",
-    "name": "medicube BFCM",
-    "priority": "Other",
-    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKJLyK0EqUyz",
-    "productCount": 18,
-    "image": "https://p19-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/6c01ec0aede541e1a803d102c4ad953e~tplv-fhlh96nyum-crop-webp:1000:1000.webp?dr=12190&amp;t=555f072d&amp;ps=933b5bde&amp;shp=8dbd94bf&amp;shcp=607f11de&amp;idc=useast5&amp;from=2378011839",
-    "featured": false,
-    "startDate": "2026-11-09"
-  },
-  {
     "id": "7504811782663128875",
     "name": "TimeOFF",
     "priority": "Other",
@@ -126936,16 +134588,6 @@ window.TAP_CAMPAIGNS_MONTHEND = [
     "startDate": "2025-05-15"
   },
   {
-    "id": "TABOOST033",
-    "name": "Toys / Books",
-    "priority": "Other",
-    "link": "https://affiliate-us.tiktok.com/api/v1/share/AJWoe67O5s19",
-    "productCount": 17,
-    "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/f1b3c010fe67440c9078a38a7547054f~tplv-fhlh96nyum-crop-webp:3375:3375.webp?dr=12190&amp;t=555f072d&amp;ps=933b5bde&amp;shp=8dbd94bf&amp;shcp=607f11de&amp;idc=useast5&amp;from=2378011839",
-    "featured": false,
-    "startDate": "2026-05-13"
-  },
-  {
     "id": "7503992558582843178",
     "name": "CUPSHE",
     "priority": "Other",
@@ -126954,6 +134596,16 @@ window.TAP_CAMPAIGNS_MONTHEND = [
     "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/05402f6b2ee44964917291743b18c8a0~tplv-fhlh96nyum-crop-webp:1080:1080.webp?dr=12190&amp;t=555f072d&amp;ps=933b5bde&amp;shp=8dbd94bf&amp;shcp=607f11de&amp;idc=useast5&amp;from=2378011839",
     "featured": false,
     "startDate": "2025-05-13"
+  },
+  {
+    "id": "TABOOST033",
+    "name": "Toys / Books",
+    "priority": "Other",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AJWoe67O5s19",
+    "productCount": 15,
+    "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/f1b3c010fe67440c9078a38a7547054f~tplv-fhlh96nyum-crop-webp:3375:3375.webp?dr=12190&amp;t=555f072d&amp;ps=933b5bde&amp;shp=8dbd94bf&amp;shcp=607f11de&amp;idc=useast5&amp;from=2378011839",
+    "featured": false,
+    "startDate": "2026-05-13"
   },
   {
     "id": "7560646603628824334",
@@ -126986,16 +134638,6 @@ window.TAP_CAMPAIGNS_MONTHEND = [
     "startDate": "2025-03-07"
   },
   {
-    "id": "TABOOST032",
-    "name": "Sports / Pets",
-    "priority": "Other",
-    "link": "https://affiliate-us.tiktok.com/api/v1/share/AJWoXmGK1mhm",
-    "productCount": 13,
-    "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/e81898679cd44ca589490207505f486a~tplv-fhlh96nyum-crop-webp:1080:1080.webp?dr=12190&amp;t=555f072d&amp;ps=933b5bde&amp;shp=8dbd94bf&amp;shcp=607f11de&amp;idc=useast5&amp;from=2378011839",
-    "featured": false,
-    "startDate": "2026-05-13"
-  },
-  {
     "id": "7558567210550888247",
     "name": "Bask and Lather",
     "priority": "Other",
@@ -127006,6 +134648,16 @@ window.TAP_CAMPAIGNS_MONTHEND = [
     "startDate": "2025-10-07"
   },
   {
+    "id": "TABOOST032",
+    "name": "Sports / Pets",
+    "priority": "Other",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AJWoXmGK1mhm",
+    "productCount": 12,
+    "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/e81898679cd44ca589490207505f486a~tplv-fhlh96nyum-crop-webp:1080:1080.webp?dr=12190&amp;t=555f072d&amp;ps=933b5bde&amp;shp=8dbd94bf&amp;shcp=607f11de&amp;idc=useast5&amp;from=2378011839",
+    "featured": false,
+    "startDate": "2026-05-13"
+  },
+  {
     "id": "7468433870054278954",
     "name": "Jewelry",
     "priority": "Other",
@@ -127014,6 +134666,16 @@ window.TAP_CAMPAIGNS_MONTHEND = [
     "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/734a29108ac743d6be7435615657fa01~tplv-fhlh96nyum-crop-webp:1024:1024.webp?dr=12190&amp;t=555f072d&amp;ps=933b5bde&amp;shp=8dbd94bf&amp;shcp=607f11de&amp;idc=useast5&amp;from=2378011839",
     "featured": false,
     "startDate": "2025-02-06"
+  },
+  {
+    "id": "7641358366681433870",
+    "name": "Rowan Appliance",
+    "priority": "Other",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKMfjta3oNk3",
+    "productCount": 9,
+    "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/8aa1a2abbb8940fa8ab357f03b3e0722~tplv-fhlh96nyum-crop-webp:4118:4118.webp?dr=12190&amp;t=555f072d&amp;ps=933b5bde&amp;shp=8dbd94bf&amp;shcp=607f11de&amp;idc=useast5&amp;from=2378011839",
+    "featured": false,
+    "startDate": "2026-03-24"
   },
   {
     "id": "7472934965693990699",
@@ -127034,16 +134696,6 @@ window.TAP_CAMPAIGNS_MONTHEND = [
     "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/bd2bcb5ec9704e8b8fc54bfcddc7d981~tplv-fhlh96nyum-crop-webp:1080:1080.webp?dr=12190&amp;t=555f072d&amp;ps=933b5bde&amp;shp=8dbd94bf&amp;shcp=607f11de&amp;idc=useast5&amp;from=2378011839",
     "featured": false,
     "startDate": "2024-08-27"
-  },
-  {
-    "id": "7641358366681433870",
-    "name": "Rowan Appliance",
-    "priority": "Other",
-    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKMfjta3oNk3",
-    "productCount": 9,
-    "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/8aa1a2abbb8940fa8ab357f03b3e0722~tplv-fhlh96nyum-crop-webp:4118:4118.webp?dr=12190&amp;t=555f072d&amp;ps=933b5bde&amp;shp=8dbd94bf&amp;shcp=607f11de&amp;idc=useast5&amp;from=2378011839",
-    "featured": false,
-    "startDate": "2026-03-24"
   },
   {
     "id": "7481310509762807595",
@@ -127196,6 +134848,16 @@ window.TAP_CAMPAIGNS_MONTHEND = [
     "startDate": "2025-09-15"
   },
   {
+    "id": "7558566080497321742",
+    "name": "Rainbow Boutique",
+    "priority": "Other",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKMfsuZSa8Sh",
+    "productCount": 5,
+    "image": "https://p16-oec-general-useast8.ttcdn-us.com/tos-useast8-i-rt0ujvrtvp-tx2/a2ead15c9e1249e7b708ba256af6ccbd~tplv-fhlh96nyum-crop-webp:1708:1708.webp?dr=12190&amp;t=555f072d&amp;ps=933b5bde&amp;shp=8dbd94bf&amp;shcp=607f11de&amp;idc=useast5&amp;from=2378011839",
+    "featured": false,
+    "startDate": "2025-10-07"
+  },
+  {
     "id": "7620585725516187406",
     "name": "Arrae",
     "priority": "Other",
@@ -127224,16 +134886,6 @@ window.TAP_CAMPAIGNS_MONTHEND = [
     "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/736c8302a26d40b990db9518a0806c51~tplv-fhlh96nyum-crop-webp:1555:1555.webp?dr=12190&amp;t=555f072d&amp;ps=933b5bde&amp;shp=8dbd94bf&amp;shcp=607f11de&amp;idc=useast5&amp;from=2378011839",
     "featured": false,
     "startDate": "2025-09-02"
-  },
-  {
-    "id": "7558566080497321742",
-    "name": "Rainbow Boutique",
-    "priority": "Other",
-    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKMfsuZSa8Sh",
-    "productCount": 5,
-    "image": "https://p16-oec-general-useast8.ttcdn-us.com/tos-useast8-i-rt0ujvrtvp-tx2/a2ead15c9e1249e7b708ba256af6ccbd~tplv-fhlh96nyum-crop-webp:1708:1708.webp?dr=12190&amp;t=555f072d&amp;ps=933b5bde&amp;shp=8dbd94bf&amp;shcp=607f11de&amp;idc=useast5&amp;from=2378011839",
-    "featured": false,
-    "startDate": "2025-10-07"
   },
   {
     "id": "7706961535436048141",
@@ -127374,15 +135026,5 @@ window.TAP_CAMPAIGNS_MONTHEND = [
     "image": "https://p19-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/593ce1b427284a89ae935e4cbbdc1bc9~tplv-fhlh96nyum-crop-webp:1280:1280.webp?dr=12190&amp;t=555f072d&amp;ps=933b5bde&amp;shp=8dbd94bf&amp;shcp=607f11de&amp;idc=useast5&amp;from=2378011839",
     "featured": false,
     "startDate": "2025-10-03"
-  },
-  {
-    "id": "7691470121210677006",
-    "name": "Anastasia Beverly Hills",
-    "priority": "Other",
-    "link": "https://affiliate-us.tiktok.com/api/v1/share/AJmvZG265S4S",
-    "productCount": 1,
-    "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/b06214b27ec143c7a8182c859168a18c~tplv-fhlh96nyum-origin-jpeg.jpeg?dr=12178&from=520841845&idc=useast5&ps=933b5bde&shcp=b3125ac7&shp=1f0b6a75&t=555f072d",
-    "featured": false,
-    "startDate": "2026-09-29"
   }
 ];
