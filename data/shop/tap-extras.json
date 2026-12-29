@@ -1,0 +1,689 @@
+{
+ "campaigns": [
+  {
+   "id": "7706961535436048141",
+   "name": "Tarte BFCM",
+   "link": "https://affiliate-us.tiktok.com/api/v1/share/AK2oNjZEcMOB",
+   "start": "11/11/2026",
+   "end": "12/31/2026",
+   "products": [
+    {
+     "id": "1732422500087993276",
+     "name": "tarte the essential skin duo - CC tinted serum + creaseless SPF 30 on-the-go powder",
+     "shop": "Tarte Cosmetics",
+     "category": "Beauty & Personal Care",
+     "price": "$47.00",
+     "sold": "137,851",
+     "rate": "23%",
+     "open": "20%"
+    },
+    {
+     "id": "1732532959287677884",
+     "name": "tarte SPOTTED icons best-sellers set - shape tape full coverage concealer + free tubing mascara",
+     "shop": "Tarte Cosmetics",
+     "category": "Beauty & Personal Care",
+     "price": "$32.00",
+     "sold": "5,241",
+     "rate": "23%",
+     "open": "15%"
+    },
+    {
+     "id": "1732532962438648764",
+     "name": "tarte SPOTTED icons creamy best-sellers set - shape tape creamy hydrating full coverage concealer + free tubing mascara",
+     "shop": "Tarte Cosmetics",
+     "category": "Beauty & Personal Care",
+     "price": "$32.00",
+     "sold": "1,324",
+     "rate": "23%",
+     "open": "15%"
+    },
+    {
+     "id": "1732704099239826364",
+     "name": "tarte lip & cheek gift set - 3 mini macaron cream & powder blushes & 3 mini lips",
+     "shop": "Tarte Cosmetics",
+     "category": "Beauty & Personal Care",
+     "price": "$35.00",
+     "sold": "4,423",
+     "rate": "23%",
+     "open": "15%"
+    },
+    {
+     "id": "1732780960560354236",
+     "name": "tarte tartelette lash crystals – multi-dimensional mascara glitter toppers",
+     "shop": "Tarte Cosmetics",
+     "category": "Beauty & Personal Care",
+     "price": "$28.00",
+     "sold": "728",
+     "rate": "23%",
+     "open": "15%"
+    },
+    {
+     "id": "1732812859219350460",
+     "name": "tartelette™ underachiever tubing mascara",
+     "shop": "Tarte Cosmetics",
+     "category": "Beauty & Personal Care",
+     "price": "$26.00",
+     "sold": "1,168",
+     "rate": "23%",
+     "open": "15%"
+    }
+   ]
+  },
+  {
+   "id": "7683368705570850573",
+   "name": "Tarte x TABOOST",
+   "link": "https://affiliate-us.tiktok.com/api/v1/share/AJfxHvhaij0S",
+   "start": "9/7/2026",
+   "end": "12/31/2026",
+   "products": [
+    {
+     "id": "1732491751966151612",
+     "name": "tarte face card never declines CC undereye & FREE brush - full coverage undereye corrector",
+     "shop": "Tarte Cosmetics",
+     "category": "Beauty & Personal Care",
+     "price": "$30.00",
+     "sold": "27,922",
+     "rate": "18%",
+     "open": "15%"
+    },
+    {
+     "id": "1732532946021946300",
+     "name": "tarte say less maracuja juicy lip duo - viral lip plump & lip gloss with 2 FREE charms",
+     "shop": "Tarte Cosmetics",
+     "category": "Beauty & Personal Care",
+     "price": "$23.00",
+     "sold": "3,255",
+     "rate": "18%",
+     "open": "15%"
+    },
+    {
+     "id": "1732532959287677884",
+     "name": "tarte SPOTTED icons best-sellers set - shape tape full coverage concealer + free tubing mascara",
+     "shop": "Tarte Cosmetics",
+     "category": "Beauty & Personal Care",
+     "price": "$32.00",
+     "sold": "5,241",
+     "rate": "18%",
+     "open": "15%"
+    },
+    {
+     "id": "1732532962438648764",
+     "name": "tarte SPOTTED icons creamy best-sellers set - shape tape creamy hydrating full coverage concealer + free tubing mascara",
+     "shop": "Tarte Cosmetics",
+     "category": "Beauty & Personal Care",
+     "price": "$32.00",
+     "sold": "1,324",
+     "rate": "18%",
+     "open": "15%"
+    },
+    {
+     "id": "1732532972213081020",
+     "name": "tarte's eyes on me mascara & liner clutch - tartelette tubing primer, mascara & eyeliner, 2 free + clutch",
+     "shop": "Tarte Cosmetics",
+     "category": "Beauty & Personal Care",
+     "price": "$48.00",
+     "sold": "13,659",
+     "rate": "18%",
+     "open": "15%"
+    },
+    {
+     "id": "1732532973640324028",
+     "name": "tarte XOXO blush & glow macaron trio - 3 mini limited edition cream & powder blushes, 1 free",
+     "shop": "Tarte Cosmetics",
+     "category": "Beauty & Personal Care",
+     "price": "$37.00",
+     "sold": "2,993",
+     "rate": "18%",
+     "open": "15%"
+    },
+    {
+     "id": "1732537697905906620",
+     "name": "tarte snatch & conceal duo - shape tape blur concealer stick + snatch stick contour",
+     "shop": "Tarte Cosmetics",
+     "category": "Beauty & Personal Care",
+     "price": "$32.00",
+     "sold": "5,270",
+     "rate": "18%",
+     "open": "15%"
+    }
+   ]
+  },
+  {
+   "id": "7721568527869970189",
+   "name": "Dr.Melaxin BFCM",
+   "link": "https://affiliate-us.tiktok.com/api/v1/share/AKJLwWptkvOV",
+   "start": "10/15/2026",
+   "end": "12/31/2026",
+   "products": [
+    {
+     "id": "1729490892152149019",
+     "name": "[Dr.Melaxin Official] Kojic Acid Turmeric Amber Face & Body Care Set, Dark Spot & Pigmentation Care for Uneven Skin Tone, Body Brightening Set, Face Care Products",
+     "shop": "Dr.Melaxin",
+     "category": "Beauty & Personal Care",
+     "price": "$31.50-$46.50",
+     "sold": "59,599",
+     "rate": "21%",
+     "open": "15%"
+    },
+    {
+     "id": "1729499157284099099",
+     "name": "[Dr.Melaxin Official] Kojic Acid Turmeric Serum Soap formulated for Dark Spot Removal, Hyperpigmentation, and Elastic Tone Care Cleanse",
+     "shop": "Dr.Melaxin",
+     "category": "Beauty & Personal Care",
+     "price": "$11.25-$33.00",
+     "sold": "57,599",
+     "rate": "21%",
+     "open": "15%"
+    },
+    {
+     "id": "1729717561093951515",
+     "name": "[Dr.Melaxin Official] TXA Cream 50ml, Tranexamic Acid & Niacinamide Dark Spot & Hyperpigmentation Care",
+     "shop": "Dr.Melaxin",
+     "category": "Beauty & Personal Care",
+     "price": "$17.40",
+     "sold": "264,973",
+     "rate": "21%",
+     "open": "15%"
+    },
+    {
+     "id": "1729718097057910811",
+     "name": "[Dr.Melaxin Official] Calcium Dark Spot Eye Cream - Dark Circle Corrector, Anti-Aging, Sagging Reducer, Under-Eye Elasticity, Collagen + Elastin, Unscented with 2-Hexanediol, Korean Skincare Treatment",
+     "shop": "Dr.Melaxin",
+     "category": "Beauty & Personal Care",
+     "price": "$13.80-$24.00",
+     "sold": "796,179",
+     "rate": "21%",
+     "open": "15%"
+    },
+    {
+     "id": "1729718141631565851",
+     "name": "[Dr.Melaxin Official] Calcium Multi Balm Eye Care Routine Korean Skin Care Anti-aging Cosmetics Collagen Eye Stick 9g, Persea Gratissima (Avocado) Oil, Normal, Moisturizing, Olea Europaea (Olive) Fruit Oil",
+     "shop": "Dr.Melaxin",
+     "category": "Beauty & Personal Care",
+     "price": "$11.40-$35.28",
+     "sold": "1,341,872",
+     "rate": "21%",
+     "open": "15%"
+    },
+    {
+     "id": "1730145325626134555",
+     "name": "[Dr.Melaxin Official] Calcium Intense Volume Eye Cream | Anti-aging, Elasticity, Volume | Korean Cosmetic | 1.7 fl oz (50 ml)",
+     "shop": "Dr.Melaxin",
+     "category": "Beauty & Personal Care",
+     "price": "$15.40-$26.00",
+     "sold": "117,539",
+     "rate": "21%",
+     "open": "15%"
+    },
+    {
+     "id": "1730488432499724315",
+     "name": "[Dr.Melaxin Official] Tech Neck Firming Set, 3-Piece | Necksphalt ECM Neck Cream + ECM Neck Ampoule + Necklinephalt Neck Cream | Neck Cream for Firming & Tightening, Smooth-Looking Neck Lines | Korean Skincare",
+     "shop": "Dr.Melaxin",
+     "category": "Beauty & Personal Care",
+     "price": "$39.75",
+     "sold": "126,998",
+     "rate": "21%",
+     "open": "15%"
+    },
+    {
+     "id": "1730612955451985947",
+     "name": "[Dr.Melaxin Official] BP Spicule Plumping Lip Shot - Maxi, Non-Sticky Glossy Volumizing Lip Treatment, Korean Cosmetics",
+     "shop": "Dr.Melaxin",
+     "category": "Beauty & Personal Care",
+     "price": "$10.50-$11.25",
+     "sold": "296,830",
+     "rate": "21%",
+     "open": "15%"
+    },
+    {
+     "id": "1731572915654201371",
+     "name": "[Dr.Melaxin Official] Peel Shot Keratin Care Spray 200ml, Kojic Acid Turmeric Formula, Pore Clearing Exfoliating Skin Repair Scrub, Body Care Products, Exfoliating Solution Body Peels, Dead Skin Treatment, Dark Spots Treatment, Gentle Exfoliant, Dead Skin",
+     "shop": "Dr.Melaxin",
+     "category": "Beauty & Personal Care",
+     "price": "$19.50",
+     "sold": "879,878",
+     "rate": "21%",
+     "open": "15%"
+    },
+    {
+     "id": "1731997189863477275",
+     "name": "[Dr.Melaxin Official] Radiant Blowout Routine Set - Dark Spot Repair Skin Care Kits, Bubble Glow Up Skin Products, Peeling Care for 1 Week Korean Radiant Glow, Gift Sets",
+     "shop": "Dr.Melaxin",
+     "category": "Beauty & Personal Care",
+     "price": "$60.00",
+     "sold": "169,979",
+     "rate": "21%",
+     "open": "15%"
+    },
+    {
+     "id": "1731997246433955867",
+     "name": "[Dr.Melaxin Official] Gifted Collagen Boost Set Pore Spot Skin Care Calcium Collagen Volume Firming Balm for Enhanced Skin Health routine, Skin Products, Moisturizer For Face",
+     "shop": "Dr.Melaxin",
+     "category": "Beauty & Personal Care",
+     "price": "$46.50",
+     "sold": "582,530",
+     "rate": "21%",
+     "open": "15%"
+    },
+    {
+     "id": "1732133297298182171",
+     "name": "[Dr.Melaxin Official] CACTOX V-LIFTING MEWING BAND with Cactus Cooling Reduce Puffiness & Pore Tightening for Visible Pore Care Skin Repair",
+     "shop": "Dr.Melaxin",
+     "category": "Beauty & Personal Care",
+     "price": "$12.75",
+     "sold": "162,037",
+     "rate": "21%",
+     "open": "15%"
+    },
+    {
+     "id": "1732184337828778011",
+     "name": "[Dr.Melaxin Official] Peel Shot TX Dark Spot Duo, 2-Piece | Exfoliating TX Serum + TX Cream | Tranexamic Acid & Niacinamide | Gentle Peeling for Dark Spots & Uneven Skin Tone | Korean Skincare",
+     "shop": "Dr.Melaxin",
+     "category": "Beauty & Personal Care",
+     "price": "$33.75",
+     "sold": "34,837",
+     "rate": "21%",
+     "open": "15%"
+    },
+    {
+     "id": "1732243946083160091",
+     "name": "[Dr.Melaxin Official] Kojic Acid Turmeric TX Toner Pad 70pads, Dark Spot & Pigmentation Care for Uneven Skin Tone",
+     "shop": "Dr.Melaxin",
+     "category": "Beauty & Personal Care",
+     "price": "$15.40",
+     "sold": "108,505",
+     "rate": "21%",
+     "open": "15%"
+    },
+    {
+     "id": "1732268813241258011",
+     "name": "[Dr.Melaxin Official] Kojic Acid Turmeric Body Glow Duo, 2-Piece | Peel Shot Exfoliating Body Spray + Capsule Body Cream | Dark Spot & Uneven Tone Care for Smooth, Bright Body Skin | Korean Skincare",
+     "shop": "Dr.Melaxin",
+     "category": "Beauty & Personal Care",
+     "price": "$33.75",
+     "sold": "58,311",
+     "rate": "21%",
+     "open": "15%"
+    },
+    {
+     "id": "1732273382370938907",
+     "name": "[Dr.Melaxin Official] 8-Piece Glass Skin Glow & Firming Routine Set | Peel Shot Exfoliator, Calcium Volume Multi Balm & Cream, Spicule Serum, Cactox Hydrogel Mask | Korean Skin Care Set for Glowy, Bouncy Skin",
+     "shop": "Dr.Melaxin",
+     "category": "Beauty & Personal Care",
+     "price": "$60.00",
+     "sold": "40,378",
+     "rate": "21%",
+     "open": "15%"
+    },
+    {
+     "id": "1732275087424393243",
+     "name": "[Dr.Melaxin Official] Peel Shot Exfoliating Cactox Serum with AHA & PHA for Blackhead & Whitehead Improvement and Pore Tightening",
+     "shop": "Dr.Melaxin",
+     "category": "Beauty & Personal Care",
+     "price": "$13.50",
+     "sold": "45,147",
+     "rate": "21%",
+     "open": "15%"
+    },
+    {
+     "id": "1732335755292348443",
+     "name": "[Dr.Melaxin Official] Face & Body Dark Spot Brightening Set, 6-Piece | Kojic Acid Turmeric Spray, Toner Pad, Soap & Body Cream + Peel Shot TX Serum & TX Cream | Tranexamic Acid & Niacinamide | Even Skin Tone Care | Korean Skincare",
+     "shop": "Dr.Melaxin",
+     "category": "Beauty & Personal Care",
+     "price": "$51.75",
+     "sold": "22,735",
+     "rate": "21%",
+     "open": "15%"
+    },
+    {
+     "id": "1732544791635398683",
+     "name": "[Dr.Melaxin Official] Zero-Fit Korean Pimple Patch Duo, 144 Patches (72 x 2) | S-ZINC Blemish Spot Patch + MELA-C·E Dark Spot Patch | Ultra-Thin Invisible Micro Patches, Pre-Makeup Fit | Korean Skincare, Dark Spot Remover, Acne Treatments",
+     "shop": "Dr.Melaxin",
+     "category": "Beauty & Personal Care",
+     "price": "$17.25-$32.25",
+     "sold": "58,560",
+     "rate": "21%",
+     "open": "15%"
+    },
+    {
+     "id": "1732624146236543003",
+     "name": "[Dr.Melaxin Official] MELA-C·E Vitamin C Glow Reset Set, 7-Piece | Bubble Toner, Ferulic Serum, Cream, Eye Cream, Multi Balm, Dark Spot Patch + Peel Shot | Vitamin C, E, Ferulic & Retinal | Dark Spot & Dullness Care | Korean Skincare",
+     "shop": "Dr.Melaxin",
+     "category": "Beauty & Personal Care",
+     "price": "$46.50-$60.00",
+     "sold": "327",
+     "rate": "21%",
+     "open": "15%"
+    },
+    {
+     "id": "1732630800732491803",
+     "name": "[Dr.Melaxin Official] Calcium Skin Longevity Routine Set, 5-Piece | Barrier Toner, Bonding Serum, Volume Cream, Multi Balm & Eye Patch | REBORNIC Calcium & Collagen | Firming, Plumping & Barrier Care | Korean Skincare Skin Repair",
+     "shop": "Dr.Melaxin",
+     "category": "Beauty & Personal Care",
+     "price": "$42.00",
+     "sold": "18,180",
+     "rate": "21%",
+     "open": "15%"
+    },
+    {
+     "id": "1732630827059548187",
+     "name": "[Dr.Melaxin Official] Post-Blemish Dark Spot Glow Set, 5-Piece | Kojic Peel Shot, Kojic Toner Pad, MELA-C·E Vitamin C Serum & Cream + Tinted Eye Cream | Dark Spot & Uneven Tone Care | Korean Skincare Skin Repair",
+     "shop": "Dr.Melaxin",
+     "category": "Beauty & Personal Care",
+     "price": "$44.25",
+     "sold": "204",
+     "rate": "21%",
+     "open": "15%"
+    },
+    {
+     "id": "1732630893397315611",
+     "name": "[Dr.Melaxin Official] TXA & Kojic Acid Dark Spot Reset Routine, 7-Piece | Kojic Toner Pad, Bubble Toner, Vitamin C Serum, Eye Cream, Multi Balm, TX Cream & Eye Patch | Brightening & Even Skin Tone Care | Korean Skincare",
+     "shop": "Dr.Melaxin",
+     "category": "Beauty & Personal Care",
+     "price": "$57.75",
+     "sold": "430",
+     "rate": "21%",
+     "open": "15%"
+    },
+    {
+     "id": "1732748601885954075",
+     "name": "[FREE GIFT_Dr.Melaxin Official] Top Shelf Face-to-Neck Set, 8-Piece | Tranexamic Acid, Niacinamide, Kojic Acid & Calcium | Eye Cream, Under Eye Patches & Neck Cream for Dark Spot & Firming Care | Korean Skincare",
+     "shop": "Dr.Melaxin",
+     "category": "Beauty & Personal Care",
+     "price": "$79.20",
+     "sold": "1,887",
+     "rate": "21%",
+     "open": "15%"
+    },
+    {
+     "id": "1732748712063111195",
+     "name": "[FREE GIFT_Dr.Melaxin Official] Kojic Glow & Calcium Bounce Set, 8-Piece | Turmeric Face Pads, Exfoliating Serum & Body Spray + Eye Cream, Under Eye Patches & Multi Balm | Dark Spot, Glow & Firming Care | Korean Skincare, Skin Products, Gift Sets",
+     "shop": "Dr.Melaxin",
+     "category": "Beauty & Personal Care",
+     "price": "$71.20",
+     "sold": "21,798",
+     "rate": "21%",
+     "open": "15%"
+    }
+   ]
+  },
+  {
+   "id": "7721567457782712077",
+   "name": "medicube BFCM",
+   "link": "https://affiliate-us.tiktok.com/api/v1/share/AKJLyK0EqUyz",
+   "start": "11/9/2026",
+   "end": "11/3/2027",
+   "products": [
+    {
+     "id": "1729508370969629931",
+     "name": "[medicube] PDRN Pink Collagen Volume Multi Balm | All In One Volufiline, PDRN, NAD Stick for Youthful-Looking, Helping Look of Fine Lines, Firming Care, Anti-Aging Care | For Under-Eyes, Neck, Forehead, Smile Lines, Lip Care | Korean Skincare",
+     "shop": "medicube US Store",
+     "category": "Beauty & Personal Care",
+     "price": "$19.90-$34.00",
+     "sold": "1,261,564",
+     "rate": "18%",
+     "open": "15%"
+    },
+    {
+     "id": "1729606769780232427",
+     "name": "[medicube] Affordable Glass Glow Skincare Set | Includes 8 products for Gentle Skin Glow Routine",
+     "shop": "medicube US Store",
+     "category": "Beauty & Personal Care",
+     "price": "$93.00-$94.00",
+     "sold": "627,254",
+     "rate": "18%",
+     "open": "15%"
+    },
+    {
+     "id": "1730460271165542635",
+     "name": "[medicube] Pore-fect SETㅣDeep Pore Cleansing, Gentle Exfoliating Foam Cleanser, Mud Clay MaskㅣExcess Sebum,  Korean Skincare",
+     "shop": "medicube US Store",
+     "category": "Beauty & Personal Care",
+     "price": "$37.00-$57.00",
+     "sold": "86,354",
+     "rate": "18%",
+     "open": "15%"
+    },
+    {
+     "id": "1731192157304754411",
+     "name": "[medicube] Mix & Match Toner Pads Setㅣ Pore, Use After Spot, Brightening Care for Clear & Glass Glow SkinㅣTikTok Viral Toner Pads",
+     "shop": "medicube US Store",
+     "category": "Beauty & Personal Care",
+     "price": "$36.90-$54.00",
+     "sold": "218,787",
+     "rate": "18%",
+     "open": "15%"
+    },
+    {
+     "id": "1731513004788453611",
+     "name": "[medicube] Mix & Match Boba Cream Set | Tiktok Viral Capsule Creams for Uneven Skin Tone, Glow Hydration, Korean Skincare, K-beauty Skin Repair",
+     "shop": "medicube US Store",
+     "category": "Beauty & Personal Care",
+     "price": "$38.00-$53.99",
+     "sold": "182,400",
+     "rate": "18%",
+     "open": "15%"
+    },
+    {
+     "id": "1731761697513836779",
+     "name": "[medicube] Kojic Acid Turmeric Power Duo for Face & body | Ideal for Troubled Skin & Use After Spot Care | Soothing & Calming with Kojic Acid, Turmeric, Niacinamide",
+     "shop": "medicube US Store",
+     "category": "Beauty & Personal Care",
+     "price": "$36.00-$54.00",
+     "sold": "164,655",
+     "rate": "18%",
+     "open": "15%"
+    },
+    {
+     "id": "1732052189676081387",
+     "name": "[medicube] Smooth & Clear Body Care Set | Hypochlorous Acid Body Peel Shot, Kojic Acid Turmeric Body Wash, Toner Pad, Toner, Mist | Exfoliating for Dead Skin Cells & Excess Sebum & Clearing for After Spots, Texture & Uneven Skin Tone | K-Beauty",
+     "shop": "medicube US Store",
+     "category": "Beauty & Personal Care",
+     "price": "$31.00-$85.00",
+     "sold": "956,502",
+     "rate": "18%",
+     "open": "15%"
+    },
+    {
+     "id": "1732224555871080683",
+     "name": "[medicube] Rosemary PDRN Scalp-to-Hair Strengthening Care | 2-Step to 6-Step Full Routine Set | Hair Thinning Care for Dry & Oily, Damaged, Frizzy Hair, Oily Flaky-looking Scalp | Korea Hair Care",
+     "shop": "medicube US Store",
+     "category": "Beauty & Personal Care",
+     "price": "$35.00-$105.00",
+     "sold": "248,781",
+     "rate": "18%",
+     "open": "15%"
+    },
+    {
+     "id": "1732293553906094315",
+     "name": "[medicube] NAD+ EGF Firming Serum | NAD+, EGF, Collagen Extract, Anti-aging, Plumping, Radiance Boosting Serum | Cares for Look of Fine Lines, Skin Elasticity & Firmness For Youthful-looking Skin (30ml / 1.01 fl. oz.) | Korean Skincare, K-Beauty",
+     "shop": "medicube US Store",
+     "category": "Beauty & Personal Care",
+     "price": "$19.99",
+     "sold": "767,934",
+     "rate": "18%",
+     "open": "15%"
+    },
+    {
+     "id": "1732363645554692331",
+     "name": "[medicube] Gatekeeping My Real Age Set | 5-step Longevity, Anti- Aging Routine l PDRN & Volufiline & Collagen & NAD+ EGF Complex l Cares for Look of Fine Lines, Firming Care, Radiant & Youthful Looking, Plumping | Korean Skincare, K-Beauty",
+     "shop": "medicube US Store",
+     "category": "Beauty & Personal Care",
+     "price": "$79.00",
+     "sold": "179,819",
+     "rate": "18%",
+     "open": "15%"
+    },
+    {
+     "id": "1732399179294806251",
+     "name": "[medicube] PDRN Collagen Gua Sha Neck Wrinkle Cream | Built-In Gua Sha Massager with Volufiline 5% + PDRN | Firming, Contour Care for the Look of Fine Lines, Jawline, Neck, Décolleté,Underarms, Chest, Legs, Shoulder | Massage Cream | Korean Skincare",
+     "shop": "medicube US Store",
+     "category": "Beauty & Personal Care",
+     "price": "$29.99-$74.00",
+     "sold": "247,502",
+     "rate": "18%",
+     "open": "15%"
+    },
+    {
+     "id": "1732403887776764139",
+     "name": "[NEW] [medicube Official] Pilates for Your Face SETㅣPink Booster Pro X2 + SerumㅣIntensive Delivery for Long-lasting Hydration, Skin Definition & Glow BoostingㅣVisible Glow-Boosting Facial Dual Mode DeviceㅣNAD+ or Kojic Acid or PDRN SerumㅣKorean Skincare",
+     "shop": "medicube US Store",
+     "category": "Beauty & Personal Care",
+     "price": "$250.00",
+     "sold": "6,489",
+     "rate": "18%",
+     "open": "15%"
+    },
+    {
+     "id": "1732406488217719019",
+     "name": "[medicube] Deoxyribose Scalp Serum | For Fuller-Looking Hair & Scalp Strengthening Roll-On Serum | Deoxyribose, Rosemary, EGF, Caffeine for Fine, Thin Hair | Korean Hair Care, K-Beauty",
+     "shop": "medicube US Store",
+     "category": "Beauty & Personal Care",
+     "price": "$19.00-$44.00",
+     "sold": "165,055",
+     "rate": "18%",
+     "open": "15%"
+    },
+    {
+     "id": "1732463578397708523",
+     "name": "[medicube] Youth-Lock Gua Sha Routine Set l Firming, Sculpting, De-Puffing Care for Face & Body l Volufiline, PDRN, Retinol, NAD, Collagen, l  Fine Lines, Jawline, Neck, Dark Circles, Underarms, Chest, Décolleté, Legs, Shoulder l Korean Skincare",
+     "shop": "medicube US Store",
+     "category": "Beauty & Personal Care",
+     "price": "$74.00-$120.40",
+     "sold": "18,778",
+     "rate": "18%",
+     "open": "15%"
+    },
+    {
+     "id": "1732507573713932523",
+     "name": "[medicube] NAD+ EGF Power Duo | NAD+, EGF, Collagen Extract, Anti-aging, Plumping, Radiance Boosting | Cares for Look of Fine Lines, Skin Elasticity & Firmness For Youthful-looking Skin | NAD+ EGF Firming Serum & Gel Mask | Korean Skincare, K-Beauty",
+     "shop": "medicube US Store",
+     "category": "Beauty & Personal Care",
+     "price": "$34.99",
+     "sold": "40,081",
+     "rate": "18%",
+     "open": "15%"
+    },
+    {
+     "id": "1732553939604639979",
+     "name": "[medicube] 5% Volufiline Day & Night Plump It Up Set | 5% Volufiline + PDRN + Retinal | Volufiline AM & PM Routine for Youthful-looking Skin | Plumping Care, Firming Care, Anti-Aging Care, Contour Care | Helping Look of Fine Lines | Korean Skincare",
+     "shop": "medicube US Store",
+     "category": "Beauty & Personal Care",
+     "price": "$51.00",
+     "sold": "6,031",
+     "rate": "18%",
+     "open": "15%"
+    },
+    {
+     "id": "1732621368377970923",
+     "name": "[medicube] Tangle-Free Silky Hair Set | Conditioner Spray & Hair Oil & Hair Brush | Rosemary PDRN, Biotin, Keratin | For Curly, Dry & Damaged Hair | Reduces Breakage, Heat Protection, Lightweight Anti-Frizz, Effortless Detangling | Korean Hair Care",
+     "shop": "medicube US Store",
+     "category": "Beauty & Personal Care",
+     "price": "$35.00-$47.00",
+     "sold": "11,310",
+     "rate": "18%",
+     "open": "15%"
+    },
+    {
+     "id": "1732682478459195627",
+     "name": "[medicube] Azelaic × Retinal Power Duo I Retinal, Volufiline, Niacinamide, Pantothenic Acid, 4X-Retinoid, 4X Micro Boost I Anti-aging, After Spots & Pores &  Look of Fine Lines Care I Intensive Soothing, Excess Sebum & Texture Care | Korean Skincare",
+     "shop": "medicube US Store",
+     "category": "Beauty & Personal Care",
+     "price": "$35.00",
+     "sold": "2,677",
+     "rate": "18%",
+     "open": "15%"
+    },
+    {
+     "id": "1732702287607402731",
+     "name": "[medicube] [NEW] NAD+ EGF Firming Multi Balm | NAD+, EGF, Volufiline, Collagen | Anti-aging, Plumping, Radiance, Cares for Look of Fine Lines, Skin Elasticity, Firmness, Youthful-looking | For Under-Eyes, Forehead, Smile Lines, Lip Care | Korean Skincare",
+     "shop": "medicube US Store",
+     "category": "Beauty & Personal Care",
+     "price": "$19.99-$34.00",
+     "sold": "174,411",
+     "rate": "18%",
+     "open": "15%"
+    },
+    {
+     "id": "1732750540154835179",
+     "name": "[NEW] [medicube] Affordable PDRN Pink Glow Edit | Ultimate 7-step Dewy Glow Routine | PDRN & Volufiline & Collagen & SPF 50 |  Anti-Aging, Firming, Puffiness, Glow, Hydration | For Dark Circles, After Spots, Rough, Hyperpigmentation | Korean Skincare",
+     "shop": "medicube US Store",
+     "category": "Beauty & Personal Care",
+     "price": "$69.99",
+     "sold": "33,600",
+     "rate": "18%",
+     "open": "15%"
+    },
+    {
+     "id": "1732775254864072939",
+     "name": "[NEW][medicube] Deep Moisture Body Lotion, Creamy Vanilla, 16.9 fl.oz",
+     "shop": "medicube US Store",
+     "category": "Beauty & Personal Care",
+     "price": "$19.90-$66.00",
+     "sold": "22,038",
+     "rate": "18%",
+     "open": "15%"
+    },
+    {
+     "id": "1732775258662080747",
+     "name": "[NEW] [medicube] Vita A Retinal Body Peel Shot Spray I Exfoliating Body Spray with Retinal & Vitamins I For Rough Texture, Uneven Tone & Smoothing, Fine Lines I Korean Body Care",
+     "shop": "medicube US Store",
+     "category": "Beauty & Personal Care",
+     "price": "$19.99",
+     "sold": "1,987",
+     "rate": "18%",
+     "open": "15%"
+    },
+    {
+     "id": "1732775265460981995",
+     "name": "[NEW] [medicube] PDRN Peptide Glow Mist | Hydrating Face Mist with PDRN & Hyaluronic Acid | Hydrating Face Mist, Lightweight, Soothing, Makeup Prep & Midday Refresh | Travel Essentials | Korean Skincare, K-Beauty",
+     "shop": "medicube US Store",
+     "category": "Beauty & Personal Care",
+     "price": "$19.90",
+     "sold": "3,214",
+     "rate": "18%",
+     "open": "15%"
+    },
+    {
+     "id": "1732793362960453867",
+     "name": "[NEW] [medicube] AGE-R Glow Booster - Rose Pink / Grey | Glow-Boosting Facial Device | TikTok Shop Exclusive New Launch | Ultrasound Technology LDM for Hydration & Glow Boosting | Korean Skincare at Home Spa | Korean Skincare, K-Beauty, K-Pop Sars' Pick",
+     "shop": "medicube US Store",
+     "category": "Beauty & Personal Care",
+     "price": "$139.99",
+     "sold": "8,834",
+     "rate": "18%",
+     "open": "15%"
+    },
+    {
+     "id": "1732835223317745899",
+     "name": "[NEW] [medicube] Smooth & Clear Body Care Set Ver.2-Hydration Care | Kojic Acid Body Peel Shot, Kojic Acid Turmeric Body Wash, Deep Moisture Body Lotion | Exfoliating for Dead Skin Cells & Excess Sebum & Clearing for After Spots,Texture &Uneven Skin Tone",
+     "shop": "medicube US Store",
+     "category": "Beauty & Personal Care",
+     "price": "$49.00-$66.00",
+     "sold": "5,866",
+     "rate": "18%",
+     "open": "15%"
+    }
+   ]
+  },
+  {
+   "id": "7691470121210677006",
+   "name": "Anastasia Beverly Hills",
+   "link": "https://affiliate-us.tiktok.com/api/v1/share/AJmvZG265S4S",
+   "start": "9/29/2026",
+   "end": "1/31/2027",
+   "products": [
+    {
+     "id": "1732634500101214256",
+     "name": "TikTok Shop Exclusive - Soft Glam Essentials Matte Lip Velvet Trio",
+     "shop": "Anastasia Beverly Hills",
+     "category": "Beauty & Personal Care",
+     "price": "$42.00",
+     "sold": "1,778",
+     "rate": "11%",
+     "open": "10%"
+    }
+   ]
+  }
+ ]
+}

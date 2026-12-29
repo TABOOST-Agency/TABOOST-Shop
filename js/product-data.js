@@ -1,8 +1,8 @@
 // TABOOST Discovery Platform - Product & Campaign Data Pipeline
-// Generated: 2026-12-28T23:30:37.191Z
+// Generated: 2026-12-29T00:10:13.881Z
 // Dataset: midmonth
-// Total Products: 2958 | Active Campaigns: 2958 | TAP Campaigns: 103
-// Unique de-duped names: 2958
+// Total Products: 3007 | Active Campaigns: 3007 | TAP Campaigns: 108
+// Unique de-duped names: 3007
 
 window.PRODUCT_DATA = [
   {
@@ -62121,6 +62121,1035 @@ window.PRODUCT_DATA = [
     "campaignName": "medicube NEW",
     "campaignIds": [
       "TABOOST041"
+    ]
+  },
+  {
+    "id": "1732532959287677884",
+    "name": "tarte SPOTTED icons best-sellers set - shape tape full coverage concealer + free tubing mascara",
+    "creator": "Tarte Cosmetics",
+    "price": "$32.00",
+    "commission": "23%",
+    "vsText": "vs. open collab 15%",
+    "category": "Beauty & Personal Care",
+    "type": "campaign",
+    "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/6572639a44da45cab910ae5b18a968d3~tplv-fhlh96nyum-origin-jpeg.jpeg?dr=12178&from=520841845&idc=useast5&ps=933b5bde&shcp=b3125ac7&shp=1f0b6a75&t=555f072d",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AK2oNjZEcMOB",
+    "rank": 1,
+    "sold": "5,241",
+    "isAI": false,
+    "score": 0,
+    "campaignId": "7706961535436048141",
+    "campaignName": "Tarte BFCM",
+    "campaignIds": [
+      "7706961535436048141"
+    ]
+  },
+  {
+    "id": "1732532962438648764",
+    "name": "tarte SPOTTED icons creamy best-sellers set - shape tape creamy hydrating full coverage concealer + free tubing mascara",
+    "creator": "Tarte Cosmetics",
+    "price": "$32.00",
+    "commission": "23%",
+    "vsText": "vs. open collab 15%",
+    "category": "Beauty & Personal Care",
+    "type": "campaign",
+    "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/d35b29f8baf94f2db1d81d2b16c10566~tplv-fhlh96nyum-origin-jpeg.jpeg?dr=12178&from=520841845&idc=useast5&ps=933b5bde&shcp=b3125ac7&shp=1f0b6a75&t=555f072d",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AK2oNjZEcMOB",
+    "rank": 1,
+    "sold": "1,324",
+    "isAI": false,
+    "score": 0,
+    "campaignId": "7706961535436048141",
+    "campaignName": "Tarte BFCM",
+    "campaignIds": [
+      "7706961535436048141"
+    ]
+  },
+  {
+    "id": "1732704099239826364",
+    "name": "tarte lip & cheek gift set - 3 mini macaron cream & powder blushes & 3 mini lips",
+    "creator": "Tarte Cosmetics",
+    "price": "$35.00",
+    "commission": "23%",
+    "vsText": "vs. open collab 15%",
+    "category": "Beauty & Personal Care",
+    "type": "campaign",
+    "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/b0f945548d9d48baba43c3aa2fad957c~tplv-fhlh96nyum-origin-jpeg.jpeg?dr=12178&from=520841845&idc=useast5&ps=933b5bde&shcp=b3125ac7&shp=1f0b6a75&t=555f072d",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AK2oNjZEcMOB",
+    "rank": 1,
+    "sold": "4,423",
+    "isAI": false,
+    "score": 0,
+    "campaignId": "7706961535436048141",
+    "campaignName": "Tarte BFCM",
+    "campaignIds": [
+      "7706961535436048141"
+    ]
+  },
+  {
+    "id": "1732780960560354236",
+    "name": "tarte tartelette lash crystals \u2013 multi-dimensional mascara glitter toppers",
+    "creator": "Tarte Cosmetics",
+    "price": "$28.00",
+    "commission": "23%",
+    "vsText": "vs. open collab 15%",
+    "category": "Beauty & Personal Care",
+    "type": "campaign",
+    "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/344c64cefa934e83b74f63250c04887d~tplv-fhlh96nyum-origin-jpeg.jpeg?dr=12178&from=520841845&idc=useast5&ps=933b5bde&shcp=b3125ac7&shp=1f0b6a75&t=555f072d",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AK2oNjZEcMOB",
+    "rank": 1,
+    "sold": "728",
+    "isAI": false,
+    "score": 0,
+    "campaignId": "7706961535436048141",
+    "campaignName": "Tarte BFCM",
+    "campaignIds": [
+      "7706961535436048141"
+    ]
+  },
+  {
+    "id": "1732812859219350460",
+    "name": "tartelette\u2122 underachiever tubing mascara",
+    "creator": "Tarte Cosmetics",
+    "price": "$26.00",
+    "commission": "23%",
+    "vsText": "vs. open collab 15%",
+    "category": "Beauty & Personal Care",
+    "type": "campaign",
+    "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/1ecc889e188341ecab064baa28609567~tplv-fhlh96nyum-origin-jpeg.jpeg?dr=12178&from=520841845&idc=useast5&ps=933b5bde&shcp=b3125ac7&shp=1f0b6a75&t=555f072d",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AK2oNjZEcMOB",
+    "rank": 1,
+    "sold": "1,168",
+    "isAI": false,
+    "score": 0,
+    "campaignId": "7706961535436048141",
+    "campaignName": "Tarte BFCM",
+    "campaignIds": [
+      "7706961535436048141"
+    ]
+  },
+  {
+    "id": "1732491751966151612",
+    "name": "tarte face card never declines CC undereye & FREE brush - full coverage undereye corrector",
+    "creator": "Tarte Cosmetics",
+    "price": "$30.00",
+    "commission": "18%",
+    "vsText": "vs. open collab 15%",
+    "category": "Beauty & Personal Care",
+    "type": "campaign",
+    "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/7b553263d10848f1b680aee765ad3c96~tplv-fhlh96nyum-origin-jpeg.jpeg?dr=12178&from=520841845&idc=useast5&ps=933b5bde&shcp=b3125ac7&shp=1f0b6a75&t=555f072d",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AJfxHvhaij0S",
+    "rank": 1,
+    "sold": "27,922",
+    "isAI": false,
+    "score": 0,
+    "campaignId": "7683368705570850573",
+    "campaignName": "Tarte x TABOOST",
+    "campaignIds": [
+      "7683368705570850573"
+    ]
+  },
+  {
+    "id": "1732532946021946300",
+    "name": "tarte say less maracuja juicy lip duo - viral lip plump & lip gloss with 2 FREE charms",
+    "creator": "Tarte Cosmetics",
+    "price": "$23.00",
+    "commission": "18%",
+    "vsText": "vs. open collab 15%",
+    "category": "Beauty & Personal Care",
+    "type": "campaign",
+    "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/31453a2dbdf844adbd78b3054f04068d~tplv-fhlh96nyum-origin-jpeg.jpeg?dr=12178&from=520841845&idc=useast5&ps=933b5bde&shcp=b3125ac7&shp=1f0b6a75&t=555f072d",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AJfxHvhaij0S",
+    "rank": 1,
+    "sold": "3,255",
+    "isAI": false,
+    "score": 0,
+    "campaignId": "7683368705570850573",
+    "campaignName": "Tarte x TABOOST",
+    "campaignIds": [
+      "7683368705570850573"
+    ]
+  },
+  {
+    "id": "1732532972213081020",
+    "name": "tarte's eyes on me mascara & liner clutch - tartelette tubing primer, mascara & eyeliner, 2 free + clutch",
+    "creator": "Tarte Cosmetics",
+    "price": "$48.00",
+    "commission": "18%",
+    "vsText": "vs. open collab 15%",
+    "category": "Beauty & Personal Care",
+    "type": "campaign",
+    "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/4971acca47884a568d449e722c035676~tplv-fhlh96nyum-origin-jpeg.jpeg?dr=12178&from=520841845&idc=useast5&ps=933b5bde&shcp=b3125ac7&shp=1f0b6a75&t=555f072d",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AJfxHvhaij0S",
+    "rank": 1,
+    "sold": "13,659",
+    "isAI": false,
+    "score": 0,
+    "campaignId": "7683368705570850573",
+    "campaignName": "Tarte x TABOOST",
+    "campaignIds": [
+      "7683368705570850573"
+    ]
+  },
+  {
+    "id": "1732532973640324028",
+    "name": "tarte XOXO blush & glow macaron trio - 3 mini limited edition cream & powder blushes, 1 free",
+    "creator": "Tarte Cosmetics",
+    "price": "$37.00",
+    "commission": "18%",
+    "vsText": "vs. open collab 15%",
+    "category": "Beauty & Personal Care",
+    "type": "campaign",
+    "image": "https://p19-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/061703b7ba9b4e0b95d29cc4a23f1801~tplv-fhlh96nyum-origin-jpeg.jpeg?dr=12178&from=520841845&idc=useast5&ps=933b5bde&shcp=b3125ac7&shp=1f0b6a75&t=555f072d",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AJfxHvhaij0S",
+    "rank": 1,
+    "sold": "2,993",
+    "isAI": false,
+    "score": 0,
+    "campaignId": "7683368705570850573",
+    "campaignName": "Tarte x TABOOST",
+    "campaignIds": [
+      "7683368705570850573"
+    ]
+  },
+  {
+    "id": "1732537697905906620",
+    "name": "tarte snatch & conceal duo - shape tape blur concealer stick + snatch stick contour",
+    "creator": "Tarte Cosmetics",
+    "price": "$32.00",
+    "commission": "18%",
+    "vsText": "vs. open collab 15%",
+    "category": "Beauty & Personal Care",
+    "type": "campaign",
+    "image": "https://p19-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/cf0bed65d04b4892941254f265a57481~tplv-fhlh96nyum-origin-jpeg.jpeg?dr=12178&from=520841845&idc=useast5&ps=933b5bde&shcp=b3125ac7&shp=1f0b6a75&t=555f072d",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AJfxHvhaij0S",
+    "rank": 1,
+    "sold": "5,270",
+    "isAI": false,
+    "score": 0,
+    "campaignId": "7683368705570850573",
+    "campaignName": "Tarte x TABOOST",
+    "campaignIds": [
+      "7683368705570850573"
+    ]
+  },
+  {
+    "id": "1729490892152149019",
+    "name": "[Dr.Melaxin Official] Kojic Acid Turmeric Amber Face & Body Care Set, Dark Spot & Pigmentation Care for Uneven Skin Tone, Body Brightening Set, Face Care Products",
+    "creator": "Dr.Melaxin",
+    "price": "$31.50-$46.50",
+    "commission": "21%",
+    "vsText": "vs. open collab 15%",
+    "category": "Beauty & Personal Care",
+    "type": "campaign",
+    "image": "https://p19-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/43231833f1ed4c3c8dc7311287fd26a6~tplv-fhlh96nyum-origin-jpeg.jpeg?dr=12178&from=520841845&idc=useast5&ps=933b5bde&shcp=b3125ac7&shp=1f0b6a75&t=555f072d",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKJLwWptkvOV",
+    "rank": 1,
+    "sold": "59,599",
+    "isAI": false,
+    "score": 0,
+    "campaignId": "7721568527869970189",
+    "campaignName": "Dr.Melaxin BFCM",
+    "campaignIds": [
+      "7721568527869970189"
+    ]
+  },
+  {
+    "id": "1729499157284099099",
+    "name": "[Dr.Melaxin Official] Kojic Acid Turmeric Serum Soap formulated for Dark Spot Removal, Hyperpigmentation, and Elastic Tone Care Cleanse",
+    "creator": "Dr.Melaxin",
+    "price": "$11.25-$33.00",
+    "commission": "21%",
+    "vsText": "vs. open collab 15%",
+    "category": "Beauty & Personal Care",
+    "type": "campaign",
+    "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/4a82b8b5cb384833b014e428c3d4341b~tplv-fhlh96nyum-origin-jpeg.jpeg?dr=12178&from=520841845&idc=useast5&ps=933b5bde&shcp=b3125ac7&shp=1f0b6a75&t=555f072d",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKJLwWptkvOV",
+    "rank": 1,
+    "sold": "57,599",
+    "isAI": false,
+    "score": 0,
+    "campaignId": "7721568527869970189",
+    "campaignName": "Dr.Melaxin BFCM",
+    "campaignIds": [
+      "7721568527869970189"
+    ]
+  },
+  {
+    "id": "1729718097057910811",
+    "name": "[Dr.Melaxin Official] Calcium Dark Spot Eye Cream - Dark Circle Corrector, Anti-Aging, Sagging Reducer, Under-Eye Elasticity, Collagen + Elastin, Unscented with 2-Hexanediol, Korean Skincare Treatment",
+    "creator": "Dr.Melaxin",
+    "price": "$13.80-$24.00",
+    "commission": "21%",
+    "vsText": "vs. open collab 15%",
+    "category": "Beauty & Personal Care",
+    "type": "campaign",
+    "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/7551a5ae43554216b14295f8bce9d569~tplv-fhlh96nyum-origin-jpeg.jpeg?dr=12178&from=520841845&idc=useast5&ps=933b5bde&shcp=b3125ac7&shp=1f0b6a75&t=555f072d",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKJLwWptkvOV",
+    "rank": 1,
+    "sold": "796,179",
+    "isAI": false,
+    "score": 0,
+    "campaignId": "7721568527869970189",
+    "campaignName": "Dr.Melaxin BFCM",
+    "campaignIds": [
+      "7721568527869970189"
+    ]
+  },
+  {
+    "id": "1730145325626134555",
+    "name": "[Dr.Melaxin Official] Calcium Intense Volume Eye Cream | Anti-aging, Elasticity, Volume | Korean Cosmetic | 1.7 fl oz (50 ml)",
+    "creator": "Dr.Melaxin",
+    "price": "$15.40-$26.00",
+    "commission": "21%",
+    "vsText": "vs. open collab 15%",
+    "category": "Beauty & Personal Care",
+    "type": "campaign",
+    "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/80f605702490480f90560d68c2d08a38~tplv-fhlh96nyum-origin-jpeg.jpeg?dr=12178&from=520841845&idc=useast5&ps=933b5bde&shcp=b3125ac7&shp=1f0b6a75&t=555f072d",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKJLwWptkvOV",
+    "rank": 1,
+    "sold": "117,539",
+    "isAI": false,
+    "score": 0,
+    "campaignId": "7721568527869970189",
+    "campaignName": "Dr.Melaxin BFCM",
+    "campaignIds": [
+      "7721568527869970189"
+    ]
+  },
+  {
+    "id": "1730488432499724315",
+    "name": "[Dr.Melaxin Official] Tech Neck Firming Set, 3-Piece | Necksphalt ECM Neck Cream + ECM Neck Ampoule + Necklinephalt Neck Cream | Neck Cream for Firming & Tightening, Smooth-Looking Neck Lines | Korean Skincare",
+    "creator": "Dr.Melaxin",
+    "price": "$39.75",
+    "commission": "21%",
+    "vsText": "vs. open collab 15%",
+    "category": "Beauty & Personal Care",
+    "type": "campaign",
+    "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/804ff1b62832438085df4fe47118f08d~tplv-fhlh96nyum-origin-jpeg.jpeg?dr=12178&from=520841845&idc=useast5&ps=933b5bde&shcp=b3125ac7&shp=1f0b6a75&t=555f072d",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKJLwWptkvOV",
+    "rank": 1,
+    "sold": "126,998",
+    "isAI": false,
+    "score": 0,
+    "campaignId": "7721568527869970189",
+    "campaignName": "Dr.Melaxin BFCM",
+    "campaignIds": [
+      "7721568527869970189"
+    ]
+  },
+  {
+    "id": "1730612955451985947",
+    "name": "[Dr.Melaxin Official] BP Spicule Plumping Lip Shot - Maxi, Non-Sticky Glossy Volumizing Lip Treatment, Korean Cosmetics",
+    "creator": "Dr.Melaxin",
+    "price": "$10.50-$11.25",
+    "commission": "21%",
+    "vsText": "vs. open collab 15%",
+    "category": "Beauty & Personal Care",
+    "type": "campaign",
+    "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/f22865986e8f453f81a14b911b9c4748~tplv-fhlh96nyum-origin-jpeg.jpeg?dr=12178&from=520841845&idc=useast5&ps=933b5bde&shcp=b3125ac7&shp=1f0b6a75&t=555f072d",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKJLwWptkvOV",
+    "rank": 1,
+    "sold": "296,830",
+    "isAI": false,
+    "score": 0,
+    "campaignId": "7721568527869970189",
+    "campaignName": "Dr.Melaxin BFCM",
+    "campaignIds": [
+      "7721568527869970189"
+    ]
+  },
+  {
+    "id": "1732133297298182171",
+    "name": "[Dr.Melaxin Official] CACTOX V-LIFTING MEWING BAND with Cactus Cooling Reduce Puffiness & Pore Tightening for Visible Pore Care Skin Repair",
+    "creator": "Dr.Melaxin",
+    "price": "$12.75",
+    "commission": "21%",
+    "vsText": "vs. open collab 15%",
+    "category": "Beauty & Personal Care",
+    "type": "campaign",
+    "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/e210a74b73064321922ee8f3c9fcff43~tplv-fhlh96nyum-origin-jpeg.jpeg?dr=12178&from=520841845&idc=useast5&ps=933b5bde&shcp=b3125ac7&shp=1f0b6a75&t=555f072d",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKJLwWptkvOV",
+    "rank": 1,
+    "sold": "162,037",
+    "isAI": false,
+    "score": 0,
+    "campaignId": "7721568527869970189",
+    "campaignName": "Dr.Melaxin BFCM",
+    "campaignIds": [
+      "7721568527869970189"
+    ]
+  },
+  {
+    "id": "1732184337828778011",
+    "name": "[Dr.Melaxin Official] Peel Shot TX Dark Spot Duo, 2-Piece | Exfoliating TX Serum + TX Cream | Tranexamic Acid & Niacinamide | Gentle Peeling for Dark Spots & Uneven Skin Tone | Korean Skincare",
+    "creator": "Dr.Melaxin",
+    "price": "$33.75",
+    "commission": "21%",
+    "vsText": "vs. open collab 15%",
+    "category": "Beauty & Personal Care",
+    "type": "campaign",
+    "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/2f89aada661e4bb0a9ae251da072c9fe~tplv-fhlh96nyum-origin-jpeg.jpeg?dr=12178&from=520841845&idc=useast5&ps=933b5bde&shcp=b3125ac7&shp=1f0b6a75&t=555f072d",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKJLwWptkvOV",
+    "rank": 1,
+    "sold": "34,837",
+    "isAI": false,
+    "score": 0,
+    "campaignId": "7721568527869970189",
+    "campaignName": "Dr.Melaxin BFCM",
+    "campaignIds": [
+      "7721568527869970189"
+    ]
+  },
+  {
+    "id": "1732243946083160091",
+    "name": "[Dr.Melaxin Official] Kojic Acid Turmeric TX Toner Pad 70pads, Dark Spot & Pigmentation Care for Uneven Skin Tone",
+    "creator": "Dr.Melaxin",
+    "price": "$15.40",
+    "commission": "21%",
+    "vsText": "vs. open collab 15%",
+    "category": "Beauty & Personal Care",
+    "type": "campaign",
+    "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/48d38670da0449d0a7e5fc585edad937~tplv-fhlh96nyum-origin-jpeg.jpeg?dr=12178&from=520841845&idc=useast5&ps=933b5bde&shcp=b3125ac7&shp=1f0b6a75&t=555f072d",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKJLwWptkvOV",
+    "rank": 1,
+    "sold": "108,505",
+    "isAI": false,
+    "score": 0,
+    "campaignId": "7721568527869970189",
+    "campaignName": "Dr.Melaxin BFCM",
+    "campaignIds": [
+      "7721568527869970189"
+    ]
+  },
+  {
+    "id": "1732268813241258011",
+    "name": "[Dr.Melaxin Official] Kojic Acid Turmeric Body Glow Duo, 2-Piece | Peel Shot Exfoliating Body Spray + Capsule Body Cream | Dark Spot & Uneven Tone Care for Smooth, Bright Body Skin | Korean Skincare",
+    "creator": "Dr.Melaxin",
+    "price": "$33.75",
+    "commission": "21%",
+    "vsText": "vs. open collab 15%",
+    "category": "Beauty & Personal Care",
+    "type": "campaign",
+    "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/86fdd0583c2142799acc7cff79bf837f~tplv-fhlh96nyum-origin-jpeg.jpeg?dr=12178&from=520841845&idc=useast5&ps=933b5bde&shcp=b3125ac7&shp=1f0b6a75&t=555f072d",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKJLwWptkvOV",
+    "rank": 1,
+    "sold": "58,311",
+    "isAI": false,
+    "score": 0,
+    "campaignId": "7721568527869970189",
+    "campaignName": "Dr.Melaxin BFCM",
+    "campaignIds": [
+      "7721568527869970189"
+    ]
+  },
+  {
+    "id": "1732273382370938907",
+    "name": "[Dr.Melaxin Official] 8-Piece Glass Skin Glow & Firming Routine Set | Peel Shot Exfoliator, Calcium Volume Multi Balm & Cream, Spicule Serum, Cactox Hydrogel Mask | Korean Skin Care Set for Glowy, Bouncy Skin",
+    "creator": "Dr.Melaxin",
+    "price": "$60.00",
+    "commission": "21%",
+    "vsText": "vs. open collab 15%",
+    "category": "Beauty & Personal Care",
+    "type": "campaign",
+    "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/94acecabb1a245848475e5a11974631e~tplv-fhlh96nyum-origin-jpeg.jpeg?dr=12178&from=520841845&idc=useast5&ps=933b5bde&shcp=b3125ac7&shp=1f0b6a75&t=555f072d",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKJLwWptkvOV",
+    "rank": 1,
+    "sold": "40,378",
+    "isAI": false,
+    "score": 0,
+    "campaignId": "7721568527869970189",
+    "campaignName": "Dr.Melaxin BFCM",
+    "campaignIds": [
+      "7721568527869970189"
+    ]
+  },
+  {
+    "id": "1732275087424393243",
+    "name": "[Dr.Melaxin Official] Peel Shot Exfoliating Cactox Serum with AHA & PHA for Blackhead & Whitehead Improvement and Pore Tightening",
+    "creator": "Dr.Melaxin",
+    "price": "$13.50",
+    "commission": "21%",
+    "vsText": "vs. open collab 15%",
+    "category": "Beauty & Personal Care",
+    "type": "campaign",
+    "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/ccd54903dac54e50b1b86f4feab7bb07~tplv-fhlh96nyum-origin-jpeg.jpeg?dr=12178&from=520841845&idc=useast5&ps=933b5bde&shcp=b3125ac7&shp=1f0b6a75&t=555f072d",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKJLwWptkvOV",
+    "rank": 1,
+    "sold": "45,147",
+    "isAI": false,
+    "score": 0,
+    "campaignId": "7721568527869970189",
+    "campaignName": "Dr.Melaxin BFCM",
+    "campaignIds": [
+      "7721568527869970189"
+    ]
+  },
+  {
+    "id": "1732335755292348443",
+    "name": "[Dr.Melaxin Official] Face & Body Dark Spot Brightening Set, 6-Piece | Kojic Acid Turmeric Spray, Toner Pad, Soap & Body Cream + Peel Shot TX Serum & TX Cream | Tranexamic Acid & Niacinamide | Even Skin Tone Care | Korean Skincare",
+    "creator": "Dr.Melaxin",
+    "price": "$51.75",
+    "commission": "21%",
+    "vsText": "vs. open collab 15%",
+    "category": "Beauty & Personal Care",
+    "type": "campaign",
+    "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/9dc679768e1244c3830c665a0a14face~tplv-fhlh96nyum-origin-jpeg.jpeg?dr=12178&from=520841845&idc=useast5&ps=933b5bde&shcp=b3125ac7&shp=1f0b6a75&t=555f072d",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKJLwWptkvOV",
+    "rank": 1,
+    "sold": "22,735",
+    "isAI": false,
+    "score": 0,
+    "campaignId": "7721568527869970189",
+    "campaignName": "Dr.Melaxin BFCM",
+    "campaignIds": [
+      "7721568527869970189"
+    ]
+  },
+  {
+    "id": "1732544791635398683",
+    "name": "[Dr.Melaxin Official] Zero-Fit Korean Pimple Patch Duo, 144 Patches (72 x 2) | S-ZINC Blemish Spot Patch + MELA-C\u00b7E Dark Spot Patch | Ultra-Thin Invisible Micro Patches, Pre-Makeup Fit | Korean Skincare, Dark Spot Remover, Acne Treatments",
+    "creator": "Dr.Melaxin",
+    "price": "$17.25-$32.25",
+    "commission": "21%",
+    "vsText": "vs. open collab 15%",
+    "category": "Beauty & Personal Care",
+    "type": "campaign",
+    "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/d053775026324607afa2ac012b2c524d~tplv-fhlh96nyum-crop-webp:600:600.webp?dr=12190&amp;t=555f072d&amp;ps=933b5bde&amp;shp=8dbd94bf&amp;shcp=607f11de&amp;idc=useast5&amp;from=2378011839",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKJLwWptkvOV",
+    "rank": 1,
+    "sold": "58,560",
+    "isAI": false,
+    "score": 0,
+    "campaignId": "7721568527869970189",
+    "campaignName": "Dr.Melaxin BFCM",
+    "campaignIds": [
+      "7721568527869970189"
+    ]
+  },
+  {
+    "id": "1732624146236543003",
+    "name": "[Dr.Melaxin Official] MELA-C\u00b7E Vitamin C Glow Reset Set, 7-Piece | Bubble Toner, Ferulic Serum, Cream, Eye Cream, Multi Balm, Dark Spot Patch + Peel Shot | Vitamin C, E, Ferulic & Retinal | Dark Spot & Dullness Care | Korean Skincare",
+    "creator": "Dr.Melaxin",
+    "price": "$46.50-$60.00",
+    "commission": "21%",
+    "vsText": "vs. open collab 15%",
+    "category": "Beauty & Personal Care",
+    "type": "campaign",
+    "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/5b7395a044fd447f99350a2814b80042~tplv-fhlh96nyum-origin-jpeg.jpeg?dr=12178&from=520841845&idc=useast5&ps=933b5bde&shcp=b3125ac7&shp=1f0b6a75&t=555f072d",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKJLwWptkvOV",
+    "rank": 1,
+    "sold": "327",
+    "isAI": false,
+    "score": 0,
+    "campaignId": "7721568527869970189",
+    "campaignName": "Dr.Melaxin BFCM",
+    "campaignIds": [
+      "7721568527869970189"
+    ]
+  },
+  {
+    "id": "1732630800732491803",
+    "name": "[Dr.Melaxin Official] Calcium Skin Longevity Routine Set, 5-Piece | Barrier Toner, Bonding Serum, Volume Cream, Multi Balm & Eye Patch | REBORNIC Calcium & Collagen | Firming, Plumping & Barrier Care | Korean Skincare Skin Repair",
+    "creator": "Dr.Melaxin",
+    "price": "$42.00",
+    "commission": "21%",
+    "vsText": "vs. open collab 15%",
+    "category": "Beauty & Personal Care",
+    "type": "campaign",
+    "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/0e69337061c04594afd6a276fbbc5e7b~tplv-fhlh96nyum-origin-jpeg.jpeg?dr=12178&from=520841845&idc=useast5&ps=933b5bde&shcp=b3125ac7&shp=1f0b6a75&t=555f072d",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKJLwWptkvOV",
+    "rank": 1,
+    "sold": "18,180",
+    "isAI": false,
+    "score": 0,
+    "campaignId": "7721568527869970189",
+    "campaignName": "Dr.Melaxin BFCM",
+    "campaignIds": [
+      "7721568527869970189"
+    ]
+  },
+  {
+    "id": "1732630827059548187",
+    "name": "[Dr.Melaxin Official] Post-Blemish Dark Spot Glow Set, 5-Piece | Kojic Peel Shot, Kojic Toner Pad, MELA-C\u00b7E Vitamin C Serum & Cream + Tinted Eye Cream | Dark Spot & Uneven Tone Care | Korean Skincare Skin Repair",
+    "creator": "Dr.Melaxin",
+    "price": "$44.25",
+    "commission": "21%",
+    "vsText": "vs. open collab 15%",
+    "category": "Beauty & Personal Care",
+    "type": "campaign",
+    "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/1fe4e846bdb64839ac1ab225df28219c~tplv-fhlh96nyum-origin-jpeg.jpeg?dr=12178&from=520841845&idc=useast5&ps=933b5bde&shcp=b3125ac7&shp=1f0b6a75&t=555f072d",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKJLwWptkvOV",
+    "rank": 1,
+    "sold": "204",
+    "isAI": false,
+    "score": 0,
+    "campaignId": "7721568527869970189",
+    "campaignName": "Dr.Melaxin BFCM",
+    "campaignIds": [
+      "7721568527869970189"
+    ]
+  },
+  {
+    "id": "1732630893397315611",
+    "name": "[Dr.Melaxin Official] TXA & Kojic Acid Dark Spot Reset Routine, 7-Piece | Kojic Toner Pad, Bubble Toner, Vitamin C Serum, Eye Cream, Multi Balm, TX Cream & Eye Patch | Brightening & Even Skin Tone Care | Korean Skincare",
+    "creator": "Dr.Melaxin",
+    "price": "$57.75",
+    "commission": "21%",
+    "vsText": "vs. open collab 15%",
+    "category": "Beauty & Personal Care",
+    "type": "campaign",
+    "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/422411eb35fb480f82ab37e4dbb3fb47~tplv-fhlh96nyum-origin-jpeg.jpeg?dr=12178&from=520841845&idc=useast5&ps=933b5bde&shcp=b3125ac7&shp=1f0b6a75&t=555f072d",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKJLwWptkvOV",
+    "rank": 1,
+    "sold": "430",
+    "isAI": false,
+    "score": 0,
+    "campaignId": "7721568527869970189",
+    "campaignName": "Dr.Melaxin BFCM",
+    "campaignIds": [
+      "7721568527869970189"
+    ]
+  },
+  {
+    "id": "1732748601885954075",
+    "name": "[FREE GIFT_Dr.Melaxin Official] Top Shelf Face-to-Neck Set, 8-Piece | Tranexamic Acid, Niacinamide, Kojic Acid & Calcium | Eye Cream, Under Eye Patches & Neck Cream for Dark Spot & Firming Care | Korean Skincare",
+    "creator": "Dr.Melaxin",
+    "price": "$79.20",
+    "commission": "21%",
+    "vsText": "vs. open collab 15%",
+    "category": "Beauty & Personal Care",
+    "type": "campaign",
+    "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/c566a0a0c0a24b95a94ba51c20fb6bed~tplv-fhlh96nyum-origin-jpeg.jpeg?dr=12178&from=520841845&idc=useast5&ps=933b5bde&shcp=b3125ac7&shp=1f0b6a75&t=555f072d",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKJLwWptkvOV",
+    "rank": 1,
+    "sold": "1,887",
+    "isAI": false,
+    "score": 0,
+    "campaignId": "7721568527869970189",
+    "campaignName": "Dr.Melaxin BFCM",
+    "campaignIds": [
+      "7721568527869970189"
+    ]
+  },
+  {
+    "id": "1732748712063111195",
+    "name": "[FREE GIFT_Dr.Melaxin Official] Kojic Glow & Calcium Bounce Set, 8-Piece | Turmeric Face Pads, Exfoliating Serum & Body Spray + Eye Cream, Under Eye Patches & Multi Balm | Dark Spot, Glow & Firming Care | Korean Skincare, Skin Products, Gift Sets",
+    "creator": "Dr.Melaxin",
+    "price": "$71.20",
+    "commission": "21%",
+    "vsText": "vs. open collab 15%",
+    "category": "Beauty & Personal Care",
+    "type": "campaign",
+    "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/536b22d61e2d4e5e9446763b580b9fd0~tplv-fhlh96nyum-origin-jpeg.jpeg?dr=12178&from=520841845&idc=useast5&ps=933b5bde&shcp=b3125ac7&shp=1f0b6a75&t=555f072d",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKJLwWptkvOV",
+    "rank": 1,
+    "sold": "21,798",
+    "isAI": false,
+    "score": 0,
+    "campaignId": "7721568527869970189",
+    "campaignName": "Dr.Melaxin BFCM",
+    "campaignIds": [
+      "7721568527869970189"
+    ]
+  },
+  {
+    "id": "1729606769780232427",
+    "name": "[medicube] Affordable Glass Glow Skincare Set | Includes 8 products for Gentle Skin Glow Routine",
+    "creator": "medicube US Store",
+    "price": "$93.00-$94.00",
+    "commission": "18%",
+    "vsText": "vs. open collab 15%",
+    "category": "Beauty & Personal Care",
+    "type": "campaign",
+    "image": "https://p19-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/6c01ec0aede541e1a803d102c4ad953e~tplv-fhlh96nyum-crop-webp:1000:1000.webp?dr=12190&amp;t=555f072d&amp;ps=933b5bde&amp;shp=8dbd94bf&amp;shcp=607f11de&amp;idc=useast5&amp;from=2378011839",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKJLyK0EqUyz",
+    "rank": 1,
+    "sold": "627,254",
+    "isAI": false,
+    "score": 0,
+    "campaignId": "7721567457782712077",
+    "campaignName": "medicube BFCM",
+    "campaignIds": [
+      "7721567457782712077"
+    ]
+  },
+  {
+    "id": "1730460271165542635",
+    "name": "[medicube] Pore-fect SET\u3163Deep Pore Cleansing, Gentle Exfoliating Foam Cleanser, Mud Clay Mask\u3163Excess Sebum,  Korean Skincare",
+    "creator": "medicube US Store",
+    "price": "$37.00-$57.00",
+    "commission": "18%",
+    "vsText": "vs. open collab 15%",
+    "category": "Beauty & Personal Care",
+    "type": "campaign",
+    "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/8ae7a960b35e41279f2d9348dc92920e~tplv-fhlh96nyum-crop-webp:1080:1080.webp?dr=12190&amp;t=555f072d&amp;ps=933b5bde&amp;shp=8dbd94bf&amp;shcp=607f11de&amp;idc=useast5&amp;from=2378011839",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKJLyK0EqUyz",
+    "rank": 1,
+    "sold": "86,354",
+    "isAI": false,
+    "score": 0,
+    "campaignId": "7721567457782712077",
+    "campaignName": "medicube BFCM",
+    "campaignIds": [
+      "7721567457782712077"
+    ]
+  },
+  {
+    "id": "1731192157304754411",
+    "name": "[medicube] Mix & Match Toner Pads Set\u3163 Pore, Use After Spot, Brightening Care for Clear & Glass Glow Skin\u3163TikTok Viral Toner Pads",
+    "creator": "medicube US Store",
+    "price": "$36.90-$54.00",
+    "commission": "18%",
+    "vsText": "vs. open collab 15%",
+    "category": "Beauty & Personal Care",
+    "type": "campaign",
+    "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/888b71f6640b4b8fafdd44437e6ae6df~tplv-fhlh96nyum-crop-webp:600:600.webp?dr=12190&amp;t=555f072d&amp;ps=933b5bde&amp;shp=8dbd94bf&amp;shcp=607f11de&amp;idc=useast5&amp;from=2378011839",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKJLyK0EqUyz",
+    "rank": 1,
+    "sold": "218,787",
+    "isAI": false,
+    "score": 0,
+    "campaignId": "7721567457782712077",
+    "campaignName": "medicube BFCM",
+    "campaignIds": [
+      "7721567457782712077"
+    ]
+  },
+  {
+    "id": "1731513004788453611",
+    "name": "[medicube] Mix & Match Boba Cream Set | Tiktok Viral Capsule Creams for Uneven Skin Tone, Glow Hydration, Korean Skincare, K-beauty Skin Repair",
+    "creator": "medicube US Store",
+    "price": "$38.00-$53.99",
+    "commission": "18%",
+    "vsText": "vs. open collab 15%",
+    "category": "Beauty & Personal Care",
+    "type": "campaign",
+    "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/9a838cd493b74fe184f5289e19bb4d90~tplv-fhlh96nyum-crop-webp:931:931.webp?dr=12190&amp;t=555f072d&amp;ps=933b5bde&amp;shp=8dbd94bf&amp;shcp=607f11de&amp;idc=useast5&amp;from=2378011839",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKJLyK0EqUyz",
+    "rank": 1,
+    "sold": "182,400",
+    "isAI": false,
+    "score": 0,
+    "campaignId": "7721567457782712077",
+    "campaignName": "medicube BFCM",
+    "campaignIds": [
+      "7721567457782712077"
+    ]
+  },
+  {
+    "id": "1731761697513836779",
+    "name": "[medicube] Kojic Acid Turmeric Power Duo for Face & body | Ideal for Troubled Skin & Use After Spot Care | Soothing & Calming with Kojic Acid, Turmeric, Niacinamide",
+    "creator": "medicube US Store",
+    "price": "$36.00-$54.00",
+    "commission": "18%",
+    "vsText": "vs. open collab 15%",
+    "category": "Beauty & Personal Care",
+    "type": "campaign",
+    "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/bea72008c55c478b9a9b02dd27e239c8~tplv-fhlh96nyum-crop-webp:600:600.webp?dr=12190&amp;t=555f072d&amp;ps=933b5bde&amp;shp=8dbd94bf&amp;shcp=607f11de&amp;idc=useast5&amp;from=2378011839",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKJLyK0EqUyz",
+    "rank": 1,
+    "sold": "164,655",
+    "isAI": false,
+    "score": 0,
+    "campaignId": "7721567457782712077",
+    "campaignName": "medicube BFCM",
+    "campaignIds": [
+      "7721567457782712077"
+    ]
+  },
+  {
+    "id": "1732052189676081387",
+    "name": "[medicube] Smooth & Clear Body Care Set | Hypochlorous Acid Body Peel Shot, Kojic Acid Turmeric Body Wash, Toner Pad, Toner, Mist | Exfoliating for Dead Skin Cells & Excess Sebum & Clearing for After Spots, Texture & Uneven Skin Tone | K-Beauty",
+    "creator": "medicube US Store",
+    "price": "$31.00-$85.00",
+    "commission": "18%",
+    "vsText": "vs. open collab 15%",
+    "category": "Beauty & Personal Care",
+    "type": "campaign",
+    "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/29510943b3664843abfd17e5371edd44~tplv-fhlh96nyum-crop-webp:2000:2000.webp?dr=12190&amp;t=555f072d&amp;ps=933b5bde&amp;shp=8dbd94bf&amp;shcp=607f11de&amp;idc=useast5&amp;from=2378011839",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKJLyK0EqUyz",
+    "rank": 1,
+    "sold": "956,502",
+    "isAI": false,
+    "score": 0,
+    "campaignId": "7721567457782712077",
+    "campaignName": "medicube BFCM",
+    "campaignIds": [
+      "7721567457782712077"
+    ]
+  },
+  {
+    "id": "1732403887776764139",
+    "name": "[NEW] [medicube Official] Pilates for Your Face SET\u3163Pink Booster Pro X2 + Serum\u3163Intensive Delivery for Long-lasting Hydration, Skin Definition & Glow Boosting\u3163Visible Glow-Boosting Facial Dual Mode Device\u3163NAD+ or Kojic Acid or PDRN Serum\u3163Korean Skincare",
+    "creator": "medicube US Store",
+    "price": "$250.00",
+    "commission": "18%",
+    "vsText": "vs. open collab 15%",
+    "category": "Beauty & Personal Care",
+    "type": "campaign",
+    "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/af682ef74ed24f539fe9eaed1e2445d0~tplv-fhlh96nyum-origin-jpeg.jpeg?dr=12178&from=520841845&idc=useast5&ps=933b5bde&shcp=b3125ac7&shp=1f0b6a75&t=555f072d",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKJLyK0EqUyz",
+    "rank": 1,
+    "sold": "6,489",
+    "isAI": false,
+    "score": 0,
+    "campaignId": "7721567457782712077",
+    "campaignName": "medicube BFCM",
+    "campaignIds": [
+      "7721567457782712077"
+    ]
+  },
+  {
+    "id": "1732463578397708523",
+    "name": "[medicube] Youth-Lock Gua Sha Routine Set l Firming, Sculpting, De-Puffing Care for Face & Body l Volufiline, PDRN, Retinol, NAD, Collagen, l  Fine Lines, Jawline, Neck, Dark Circles, Underarms, Chest, D\u00e9collet\u00e9, Legs, Shoulder l Korean Skincare",
+    "creator": "medicube US Store",
+    "price": "$74.00-$120.40",
+    "commission": "18%",
+    "vsText": "vs. open collab 15%",
+    "category": "Beauty & Personal Care",
+    "type": "campaign",
+    "image": "https://p19-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/6514832ba99a48a19a9587fe5b97cc0b~tplv-fhlh96nyum-origin-jpeg.jpeg?dr=12178&from=520841845&idc=useast5&ps=933b5bde&shcp=b3125ac7&shp=1f0b6a75&t=555f072d",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKJLyK0EqUyz",
+    "rank": 1,
+    "sold": "18,778",
+    "isAI": false,
+    "score": 0,
+    "campaignId": "7721567457782712077",
+    "campaignName": "medicube BFCM",
+    "campaignIds": [
+      "7721567457782712077"
+    ]
+  },
+  {
+    "id": "1732507573713932523",
+    "name": "[medicube] NAD+ EGF Power Duo | NAD+, EGF, Collagen Extract, Anti-aging, Plumping, Radiance Boosting | Cares for Look of Fine Lines, Skin Elasticity & Firmness For Youthful-looking Skin | NAD+ EGF Firming Serum & Gel Mask | Korean Skincare, K-Beauty",
+    "creator": "medicube US Store",
+    "price": "$34.99",
+    "commission": "18%",
+    "vsText": "vs. open collab 15%",
+    "category": "Beauty & Personal Care",
+    "type": "campaign",
+    "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/62ad511a0c414209ab8a4eeb143b6f33~tplv-fhlh96nyum-origin-jpeg.jpeg?dr=12178&from=520841845&idc=useast5&ps=933b5bde&shcp=b3125ac7&shp=1f0b6a75&t=555f072d",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKJLyK0EqUyz",
+    "rank": 1,
+    "sold": "40,081",
+    "isAI": false,
+    "score": 0,
+    "campaignId": "7721567457782712077",
+    "campaignName": "medicube BFCM",
+    "campaignIds": [
+      "7721567457782712077"
+    ]
+  },
+  {
+    "id": "1732621368377970923",
+    "name": "[medicube] Tangle-Free Silky Hair Set | Conditioner Spray & Hair Oil & Hair Brush | Rosemary PDRN, Biotin, Keratin | For Curly, Dry & Damaged Hair | Reduces Breakage, Heat Protection, Lightweight Anti-Frizz, Effortless Detangling | Korean Hair Care",
+    "creator": "medicube US Store",
+    "price": "$35.00-$47.00",
+    "commission": "18%",
+    "vsText": "vs. open collab 15%",
+    "category": "Beauty & Personal Care",
+    "type": "campaign",
+    "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/29c3bf5fdf4a4d41b15f086952c90d47~tplv-fhlh96nyum-origin-jpeg.jpeg?dr=12178&from=520841845&idc=useast5&ps=933b5bde&shcp=b3125ac7&shp=1f0b6a75&t=555f072d",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKJLyK0EqUyz",
+    "rank": 1,
+    "sold": "11,310",
+    "isAI": false,
+    "score": 0,
+    "campaignId": "7721567457782712077",
+    "campaignName": "medicube BFCM",
+    "campaignIds": [
+      "7721567457782712077"
+    ]
+  },
+  {
+    "id": "1732682478459195627",
+    "name": "[medicube] Azelaic \u00d7 Retinal Power Duo I Retinal, Volufiline, Niacinamide, Pantothenic Acid, 4X-Retinoid, 4X Micro Boost I Anti-aging, After Spots & Pores &  Look of Fine Lines Care I Intensive Soothing, Excess Sebum & Texture Care | Korean Skincare",
+    "creator": "medicube US Store",
+    "price": "$35.00",
+    "commission": "18%",
+    "vsText": "vs. open collab 15%",
+    "category": "Beauty & Personal Care",
+    "type": "campaign",
+    "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/870b90bce2d944f99a85e27dcd0370ab~tplv-fhlh96nyum-origin-jpeg.jpeg?dr=12178&from=520841845&idc=useast5&ps=933b5bde&shcp=b3125ac7&shp=1f0b6a75&t=555f072d",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKJLyK0EqUyz",
+    "rank": 1,
+    "sold": "2,677",
+    "isAI": false,
+    "score": 0,
+    "campaignId": "7721567457782712077",
+    "campaignName": "medicube BFCM",
+    "campaignIds": [
+      "7721567457782712077"
+    ]
+  },
+  {
+    "id": "1732702287607402731",
+    "name": "[medicube] [NEW] NAD+ EGF Firming Multi Balm | NAD+, EGF, Volufiline, Collagen | Anti-aging, Plumping, Radiance, Cares for Look of Fine Lines, Skin Elasticity, Firmness, Youthful-looking | For Under-Eyes, Forehead, Smile Lines, Lip Care | Korean Skincare",
+    "creator": "medicube US Store",
+    "price": "$19.99-$34.00",
+    "commission": "18%",
+    "vsText": "vs. open collab 15%",
+    "category": "Beauty & Personal Care",
+    "type": "campaign",
+    "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/f75eea728ae74899aa7ba7bfe56785d4~tplv-fhlh96nyum-origin-jpeg.jpeg?dr=12178&from=520841845&idc=useast5&ps=933b5bde&shcp=b3125ac7&shp=1f0b6a75&t=555f072d",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKJLyK0EqUyz",
+    "rank": 1,
+    "sold": "174,411",
+    "isAI": false,
+    "score": 0,
+    "campaignId": "7721567457782712077",
+    "campaignName": "medicube BFCM",
+    "campaignIds": [
+      "7721567457782712077"
+    ]
+  },
+  {
+    "id": "1732750540154835179",
+    "name": "[NEW] [medicube] Affordable PDRN Pink Glow Edit | Ultimate 7-step Dewy Glow Routine | PDRN & Volufiline & Collagen & SPF 50 |  Anti-Aging, Firming, Puffiness, Glow, Hydration | For Dark Circles, After Spots, Rough, Hyperpigmentation | Korean Skincare",
+    "creator": "medicube US Store",
+    "price": "$69.99",
+    "commission": "18%",
+    "vsText": "vs. open collab 15%",
+    "category": "Beauty & Personal Care",
+    "type": "campaign",
+    "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/aef0267e69eb4f8c95580c551ea0afd9~tplv-fhlh96nyum-origin-jpeg.jpeg?dr=12178&from=520841845&idc=useast5&ps=933b5bde&shcp=b3125ac7&shp=1f0b6a75&t=555f072d",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKJLyK0EqUyz",
+    "rank": 1,
+    "sold": "33,600",
+    "isAI": false,
+    "score": 0,
+    "campaignId": "7721567457782712077",
+    "campaignName": "medicube BFCM",
+    "campaignIds": [
+      "7721567457782712077"
+    ]
+  },
+  {
+    "id": "1732775254864072939",
+    "name": "[NEW][medicube] Deep Moisture Body Lotion, Creamy Vanilla, 16.9 fl.oz",
+    "creator": "medicube US Store",
+    "price": "$19.90-$66.00",
+    "commission": "18%",
+    "vsText": "vs. open collab 15%",
+    "category": "Beauty & Personal Care",
+    "type": "campaign",
+    "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/5ce91a602b4a4fb89aba97c0cf950798~tplv-fhlh96nyum-origin-jpeg.jpeg?dr=12178&from=520841845&idc=useast5&ps=933b5bde&shcp=b3125ac7&shp=1f0b6a75&t=555f072d",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKJLyK0EqUyz",
+    "rank": 1,
+    "sold": "22,038",
+    "isAI": false,
+    "score": 0,
+    "campaignId": "7721567457782712077",
+    "campaignName": "medicube BFCM",
+    "campaignIds": [
+      "7721567457782712077"
+    ]
+  },
+  {
+    "id": "1732775258662080747",
+    "name": "[NEW] [medicube] Vita A Retinal Body Peel Shot Spray I Exfoliating Body Spray with Retinal & Vitamins I For Rough Texture, Uneven Tone & Smoothing, Fine Lines I Korean Body Care",
+    "creator": "medicube US Store",
+    "price": "$19.99",
+    "commission": "18%",
+    "vsText": "vs. open collab 15%",
+    "category": "Beauty & Personal Care",
+    "type": "campaign",
+    "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/2b42de21c19c49ce830c02944a895d6b~tplv-fhlh96nyum-origin-jpeg.jpeg?dr=12178&from=520841845&idc=useast5&ps=933b5bde&shcp=b3125ac7&shp=1f0b6a75&t=555f072d",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKJLyK0EqUyz",
+    "rank": 1,
+    "sold": "1,987",
+    "isAI": false,
+    "score": 0,
+    "campaignId": "7721567457782712077",
+    "campaignName": "medicube BFCM",
+    "campaignIds": [
+      "7721567457782712077"
+    ]
+  },
+  {
+    "id": "1732775265460981995",
+    "name": "[NEW] [medicube] PDRN Peptide Glow Mist | Hydrating Face Mist with PDRN & Hyaluronic Acid | Hydrating Face Mist, Lightweight, Soothing, Makeup Prep & Midday Refresh | Travel Essentials | Korean Skincare, K-Beauty",
+    "creator": "medicube US Store",
+    "price": "$19.90",
+    "commission": "18%",
+    "vsText": "vs. open collab 15%",
+    "category": "Beauty & Personal Care",
+    "type": "campaign",
+    "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/04d28a00aa404b029c7e6b0ad8fb288b~tplv-fhlh96nyum-origin-jpeg.jpeg?dr=12178&from=520841845&idc=useast5&ps=933b5bde&shcp=b3125ac7&shp=1f0b6a75&t=555f072d",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKJLyK0EqUyz",
+    "rank": 1,
+    "sold": "3,214",
+    "isAI": false,
+    "score": 0,
+    "campaignId": "7721567457782712077",
+    "campaignName": "medicube BFCM",
+    "campaignIds": [
+      "7721567457782712077"
+    ]
+  },
+  {
+    "id": "1732793362960453867",
+    "name": "[NEW] [medicube] AGE-R Glow Booster - Rose Pink / Grey | Glow-Boosting Facial Device | TikTok Shop Exclusive New Launch | Ultrasound Technology LDM for Hydration & Glow Boosting | Korean Skincare at Home Spa | Korean Skincare, K-Beauty, K-Pop Sars' Pick",
+    "creator": "medicube US Store",
+    "price": "$139.99",
+    "commission": "18%",
+    "vsText": "vs. open collab 15%",
+    "category": "Beauty & Personal Care",
+    "type": "campaign",
+    "image": "https://p19-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/02d4c1710b1d492fb31c40b51c776978~tplv-fhlh96nyum-origin-jpeg.jpeg?dr=12178&from=520841845&idc=useast5&ps=933b5bde&shcp=b3125ac7&shp=1f0b6a75&t=555f072d",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKJLyK0EqUyz",
+    "rank": 1,
+    "sold": "8,834",
+    "isAI": false,
+    "score": 0,
+    "campaignId": "7721567457782712077",
+    "campaignName": "medicube BFCM",
+    "campaignIds": [
+      "7721567457782712077"
+    ]
+  },
+  {
+    "id": "1732835223317745899",
+    "name": "[NEW] [medicube] Smooth & Clear Body Care Set Ver.2-Hydration Care | Kojic Acid Body Peel Shot, Kojic Acid Turmeric Body Wash, Deep Moisture Body Lotion | Exfoliating for Dead Skin Cells & Excess Sebum & Clearing for After Spots,Texture &Uneven Skin Tone",
+    "creator": "medicube US Store",
+    "price": "$49.00-$66.00",
+    "commission": "18%",
+    "vsText": "vs. open collab 15%",
+    "category": "Beauty & Personal Care",
+    "type": "campaign",
+    "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/c009717c68104da2a303bc14cee4652d~tplv-fhlh96nyum-origin-jpeg.jpeg?dr=12178&from=520841845&idc=useast5&ps=933b5bde&shcp=b3125ac7&shp=1f0b6a75&t=555f072d",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKJLyK0EqUyz",
+    "rank": 1,
+    "sold": "5,866",
+    "isAI": false,
+    "score": 0,
+    "campaignId": "7721567457782712077",
+    "campaignName": "medicube BFCM",
+    "campaignIds": [
+      "7721567457782712077"
+    ]
+  },
+  {
+    "id": "1732634500101214256",
+    "name": "TikTok Shop Exclusive - Soft Glam Essentials Matte Lip Velvet Trio",
+    "creator": "Anastasia Beverly Hills",
+    "price": "$42.00",
+    "commission": "11%",
+    "vsText": "vs. open collab 10%",
+    "category": "Beauty & Personal Care",
+    "type": "campaign",
+    "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/b06214b27ec143c7a8182c859168a18c~tplv-fhlh96nyum-origin-jpeg.jpeg?dr=12178&from=520841845&idc=useast5&ps=933b5bde&shcp=b3125ac7&shp=1f0b6a75&t=555f072d",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AJmvZG265S4S",
+    "rank": 1,
+    "sold": "1,778",
+    "isAI": false,
+    "score": 0,
+    "campaignId": "7691470121210677006",
+    "campaignName": "Anastasia Beverly Hills",
+    "campaignIds": [
+      "7691470121210677006"
     ]
   }
 ];
@@ -124243,6 +125272,1035 @@ window.CAMPAIGN_DATA = [
     "campaignIds": [
       "TABOOST041"
     ]
+  },
+  {
+    "id": "1732532959287677884",
+    "name": "tarte SPOTTED icons best-sellers set - shape tape full coverage concealer + free tubing mascara",
+    "creator": "Tarte Cosmetics",
+    "price": "$32.00",
+    "commission": "23%",
+    "vsText": "vs. open collab 15%",
+    "category": "Beauty & Personal Care",
+    "type": "campaign",
+    "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/6572639a44da45cab910ae5b18a968d3~tplv-fhlh96nyum-origin-jpeg.jpeg?dr=12178&from=520841845&idc=useast5&ps=933b5bde&shcp=b3125ac7&shp=1f0b6a75&t=555f072d",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AK2oNjZEcMOB",
+    "rank": 1,
+    "sold": "5,241",
+    "isAI": false,
+    "score": 0,
+    "campaignId": "7706961535436048141",
+    "campaignName": "Tarte BFCM",
+    "campaignIds": [
+      "7706961535436048141"
+    ]
+  },
+  {
+    "id": "1732532962438648764",
+    "name": "tarte SPOTTED icons creamy best-sellers set - shape tape creamy hydrating full coverage concealer + free tubing mascara",
+    "creator": "Tarte Cosmetics",
+    "price": "$32.00",
+    "commission": "23%",
+    "vsText": "vs. open collab 15%",
+    "category": "Beauty & Personal Care",
+    "type": "campaign",
+    "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/d35b29f8baf94f2db1d81d2b16c10566~tplv-fhlh96nyum-origin-jpeg.jpeg?dr=12178&from=520841845&idc=useast5&ps=933b5bde&shcp=b3125ac7&shp=1f0b6a75&t=555f072d",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AK2oNjZEcMOB",
+    "rank": 1,
+    "sold": "1,324",
+    "isAI": false,
+    "score": 0,
+    "campaignId": "7706961535436048141",
+    "campaignName": "Tarte BFCM",
+    "campaignIds": [
+      "7706961535436048141"
+    ]
+  },
+  {
+    "id": "1732704099239826364",
+    "name": "tarte lip & cheek gift set - 3 mini macaron cream & powder blushes & 3 mini lips",
+    "creator": "Tarte Cosmetics",
+    "price": "$35.00",
+    "commission": "23%",
+    "vsText": "vs. open collab 15%",
+    "category": "Beauty & Personal Care",
+    "type": "campaign",
+    "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/b0f945548d9d48baba43c3aa2fad957c~tplv-fhlh96nyum-origin-jpeg.jpeg?dr=12178&from=520841845&idc=useast5&ps=933b5bde&shcp=b3125ac7&shp=1f0b6a75&t=555f072d",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AK2oNjZEcMOB",
+    "rank": 1,
+    "sold": "4,423",
+    "isAI": false,
+    "score": 0,
+    "campaignId": "7706961535436048141",
+    "campaignName": "Tarte BFCM",
+    "campaignIds": [
+      "7706961535436048141"
+    ]
+  },
+  {
+    "id": "1732780960560354236",
+    "name": "tarte tartelette lash crystals \u2013 multi-dimensional mascara glitter toppers",
+    "creator": "Tarte Cosmetics",
+    "price": "$28.00",
+    "commission": "23%",
+    "vsText": "vs. open collab 15%",
+    "category": "Beauty & Personal Care",
+    "type": "campaign",
+    "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/344c64cefa934e83b74f63250c04887d~tplv-fhlh96nyum-origin-jpeg.jpeg?dr=12178&from=520841845&idc=useast5&ps=933b5bde&shcp=b3125ac7&shp=1f0b6a75&t=555f072d",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AK2oNjZEcMOB",
+    "rank": 1,
+    "sold": "728",
+    "isAI": false,
+    "score": 0,
+    "campaignId": "7706961535436048141",
+    "campaignName": "Tarte BFCM",
+    "campaignIds": [
+      "7706961535436048141"
+    ]
+  },
+  {
+    "id": "1732812859219350460",
+    "name": "tartelette\u2122 underachiever tubing mascara",
+    "creator": "Tarte Cosmetics",
+    "price": "$26.00",
+    "commission": "23%",
+    "vsText": "vs. open collab 15%",
+    "category": "Beauty & Personal Care",
+    "type": "campaign",
+    "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/1ecc889e188341ecab064baa28609567~tplv-fhlh96nyum-origin-jpeg.jpeg?dr=12178&from=520841845&idc=useast5&ps=933b5bde&shcp=b3125ac7&shp=1f0b6a75&t=555f072d",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AK2oNjZEcMOB",
+    "rank": 1,
+    "sold": "1,168",
+    "isAI": false,
+    "score": 0,
+    "campaignId": "7706961535436048141",
+    "campaignName": "Tarte BFCM",
+    "campaignIds": [
+      "7706961535436048141"
+    ]
+  },
+  {
+    "id": "1732491751966151612",
+    "name": "tarte face card never declines CC undereye & FREE brush - full coverage undereye corrector",
+    "creator": "Tarte Cosmetics",
+    "price": "$30.00",
+    "commission": "18%",
+    "vsText": "vs. open collab 15%",
+    "category": "Beauty & Personal Care",
+    "type": "campaign",
+    "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/7b553263d10848f1b680aee765ad3c96~tplv-fhlh96nyum-origin-jpeg.jpeg?dr=12178&from=520841845&idc=useast5&ps=933b5bde&shcp=b3125ac7&shp=1f0b6a75&t=555f072d",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AJfxHvhaij0S",
+    "rank": 1,
+    "sold": "27,922",
+    "isAI": false,
+    "score": 0,
+    "campaignId": "7683368705570850573",
+    "campaignName": "Tarte x TABOOST",
+    "campaignIds": [
+      "7683368705570850573"
+    ]
+  },
+  {
+    "id": "1732532946021946300",
+    "name": "tarte say less maracuja juicy lip duo - viral lip plump & lip gloss with 2 FREE charms",
+    "creator": "Tarte Cosmetics",
+    "price": "$23.00",
+    "commission": "18%",
+    "vsText": "vs. open collab 15%",
+    "category": "Beauty & Personal Care",
+    "type": "campaign",
+    "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/31453a2dbdf844adbd78b3054f04068d~tplv-fhlh96nyum-origin-jpeg.jpeg?dr=12178&from=520841845&idc=useast5&ps=933b5bde&shcp=b3125ac7&shp=1f0b6a75&t=555f072d",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AJfxHvhaij0S",
+    "rank": 1,
+    "sold": "3,255",
+    "isAI": false,
+    "score": 0,
+    "campaignId": "7683368705570850573",
+    "campaignName": "Tarte x TABOOST",
+    "campaignIds": [
+      "7683368705570850573"
+    ]
+  },
+  {
+    "id": "1732532972213081020",
+    "name": "tarte's eyes on me mascara & liner clutch - tartelette tubing primer, mascara & eyeliner, 2 free + clutch",
+    "creator": "Tarte Cosmetics",
+    "price": "$48.00",
+    "commission": "18%",
+    "vsText": "vs. open collab 15%",
+    "category": "Beauty & Personal Care",
+    "type": "campaign",
+    "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/4971acca47884a568d449e722c035676~tplv-fhlh96nyum-origin-jpeg.jpeg?dr=12178&from=520841845&idc=useast5&ps=933b5bde&shcp=b3125ac7&shp=1f0b6a75&t=555f072d",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AJfxHvhaij0S",
+    "rank": 1,
+    "sold": "13,659",
+    "isAI": false,
+    "score": 0,
+    "campaignId": "7683368705570850573",
+    "campaignName": "Tarte x TABOOST",
+    "campaignIds": [
+      "7683368705570850573"
+    ]
+  },
+  {
+    "id": "1732532973640324028",
+    "name": "tarte XOXO blush & glow macaron trio - 3 mini limited edition cream & powder blushes, 1 free",
+    "creator": "Tarte Cosmetics",
+    "price": "$37.00",
+    "commission": "18%",
+    "vsText": "vs. open collab 15%",
+    "category": "Beauty & Personal Care",
+    "type": "campaign",
+    "image": "https://p19-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/061703b7ba9b4e0b95d29cc4a23f1801~tplv-fhlh96nyum-origin-jpeg.jpeg?dr=12178&from=520841845&idc=useast5&ps=933b5bde&shcp=b3125ac7&shp=1f0b6a75&t=555f072d",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AJfxHvhaij0S",
+    "rank": 1,
+    "sold": "2,993",
+    "isAI": false,
+    "score": 0,
+    "campaignId": "7683368705570850573",
+    "campaignName": "Tarte x TABOOST",
+    "campaignIds": [
+      "7683368705570850573"
+    ]
+  },
+  {
+    "id": "1732537697905906620",
+    "name": "tarte snatch & conceal duo - shape tape blur concealer stick + snatch stick contour",
+    "creator": "Tarte Cosmetics",
+    "price": "$32.00",
+    "commission": "18%",
+    "vsText": "vs. open collab 15%",
+    "category": "Beauty & Personal Care",
+    "type": "campaign",
+    "image": "https://p19-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/cf0bed65d04b4892941254f265a57481~tplv-fhlh96nyum-origin-jpeg.jpeg?dr=12178&from=520841845&idc=useast5&ps=933b5bde&shcp=b3125ac7&shp=1f0b6a75&t=555f072d",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AJfxHvhaij0S",
+    "rank": 1,
+    "sold": "5,270",
+    "isAI": false,
+    "score": 0,
+    "campaignId": "7683368705570850573",
+    "campaignName": "Tarte x TABOOST",
+    "campaignIds": [
+      "7683368705570850573"
+    ]
+  },
+  {
+    "id": "1729490892152149019",
+    "name": "[Dr.Melaxin Official] Kojic Acid Turmeric Amber Face & Body Care Set, Dark Spot & Pigmentation Care for Uneven Skin Tone, Body Brightening Set, Face Care Products",
+    "creator": "Dr.Melaxin",
+    "price": "$31.50-$46.50",
+    "commission": "21%",
+    "vsText": "vs. open collab 15%",
+    "category": "Beauty & Personal Care",
+    "type": "campaign",
+    "image": "https://p19-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/43231833f1ed4c3c8dc7311287fd26a6~tplv-fhlh96nyum-origin-jpeg.jpeg?dr=12178&from=520841845&idc=useast5&ps=933b5bde&shcp=b3125ac7&shp=1f0b6a75&t=555f072d",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKJLwWptkvOV",
+    "rank": 1,
+    "sold": "59,599",
+    "isAI": false,
+    "score": 0,
+    "campaignId": "7721568527869970189",
+    "campaignName": "Dr.Melaxin BFCM",
+    "campaignIds": [
+      "7721568527869970189"
+    ]
+  },
+  {
+    "id": "1729499157284099099",
+    "name": "[Dr.Melaxin Official] Kojic Acid Turmeric Serum Soap formulated for Dark Spot Removal, Hyperpigmentation, and Elastic Tone Care Cleanse",
+    "creator": "Dr.Melaxin",
+    "price": "$11.25-$33.00",
+    "commission": "21%",
+    "vsText": "vs. open collab 15%",
+    "category": "Beauty & Personal Care",
+    "type": "campaign",
+    "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/4a82b8b5cb384833b014e428c3d4341b~tplv-fhlh96nyum-origin-jpeg.jpeg?dr=12178&from=520841845&idc=useast5&ps=933b5bde&shcp=b3125ac7&shp=1f0b6a75&t=555f072d",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKJLwWptkvOV",
+    "rank": 1,
+    "sold": "57,599",
+    "isAI": false,
+    "score": 0,
+    "campaignId": "7721568527869970189",
+    "campaignName": "Dr.Melaxin BFCM",
+    "campaignIds": [
+      "7721568527869970189"
+    ]
+  },
+  {
+    "id": "1729718097057910811",
+    "name": "[Dr.Melaxin Official] Calcium Dark Spot Eye Cream - Dark Circle Corrector, Anti-Aging, Sagging Reducer, Under-Eye Elasticity, Collagen + Elastin, Unscented with 2-Hexanediol, Korean Skincare Treatment",
+    "creator": "Dr.Melaxin",
+    "price": "$13.80-$24.00",
+    "commission": "21%",
+    "vsText": "vs. open collab 15%",
+    "category": "Beauty & Personal Care",
+    "type": "campaign",
+    "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/7551a5ae43554216b14295f8bce9d569~tplv-fhlh96nyum-origin-jpeg.jpeg?dr=12178&from=520841845&idc=useast5&ps=933b5bde&shcp=b3125ac7&shp=1f0b6a75&t=555f072d",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKJLwWptkvOV",
+    "rank": 1,
+    "sold": "796,179",
+    "isAI": false,
+    "score": 0,
+    "campaignId": "7721568527869970189",
+    "campaignName": "Dr.Melaxin BFCM",
+    "campaignIds": [
+      "7721568527869970189"
+    ]
+  },
+  {
+    "id": "1730145325626134555",
+    "name": "[Dr.Melaxin Official] Calcium Intense Volume Eye Cream | Anti-aging, Elasticity, Volume | Korean Cosmetic | 1.7 fl oz (50 ml)",
+    "creator": "Dr.Melaxin",
+    "price": "$15.40-$26.00",
+    "commission": "21%",
+    "vsText": "vs. open collab 15%",
+    "category": "Beauty & Personal Care",
+    "type": "campaign",
+    "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/80f605702490480f90560d68c2d08a38~tplv-fhlh96nyum-origin-jpeg.jpeg?dr=12178&from=520841845&idc=useast5&ps=933b5bde&shcp=b3125ac7&shp=1f0b6a75&t=555f072d",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKJLwWptkvOV",
+    "rank": 1,
+    "sold": "117,539",
+    "isAI": false,
+    "score": 0,
+    "campaignId": "7721568527869970189",
+    "campaignName": "Dr.Melaxin BFCM",
+    "campaignIds": [
+      "7721568527869970189"
+    ]
+  },
+  {
+    "id": "1730488432499724315",
+    "name": "[Dr.Melaxin Official] Tech Neck Firming Set, 3-Piece | Necksphalt ECM Neck Cream + ECM Neck Ampoule + Necklinephalt Neck Cream | Neck Cream for Firming & Tightening, Smooth-Looking Neck Lines | Korean Skincare",
+    "creator": "Dr.Melaxin",
+    "price": "$39.75",
+    "commission": "21%",
+    "vsText": "vs. open collab 15%",
+    "category": "Beauty & Personal Care",
+    "type": "campaign",
+    "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/804ff1b62832438085df4fe47118f08d~tplv-fhlh96nyum-origin-jpeg.jpeg?dr=12178&from=520841845&idc=useast5&ps=933b5bde&shcp=b3125ac7&shp=1f0b6a75&t=555f072d",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKJLwWptkvOV",
+    "rank": 1,
+    "sold": "126,998",
+    "isAI": false,
+    "score": 0,
+    "campaignId": "7721568527869970189",
+    "campaignName": "Dr.Melaxin BFCM",
+    "campaignIds": [
+      "7721568527869970189"
+    ]
+  },
+  {
+    "id": "1730612955451985947",
+    "name": "[Dr.Melaxin Official] BP Spicule Plumping Lip Shot - Maxi, Non-Sticky Glossy Volumizing Lip Treatment, Korean Cosmetics",
+    "creator": "Dr.Melaxin",
+    "price": "$10.50-$11.25",
+    "commission": "21%",
+    "vsText": "vs. open collab 15%",
+    "category": "Beauty & Personal Care",
+    "type": "campaign",
+    "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/f22865986e8f453f81a14b911b9c4748~tplv-fhlh96nyum-origin-jpeg.jpeg?dr=12178&from=520841845&idc=useast5&ps=933b5bde&shcp=b3125ac7&shp=1f0b6a75&t=555f072d",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKJLwWptkvOV",
+    "rank": 1,
+    "sold": "296,830",
+    "isAI": false,
+    "score": 0,
+    "campaignId": "7721568527869970189",
+    "campaignName": "Dr.Melaxin BFCM",
+    "campaignIds": [
+      "7721568527869970189"
+    ]
+  },
+  {
+    "id": "1732133297298182171",
+    "name": "[Dr.Melaxin Official] CACTOX V-LIFTING MEWING BAND with Cactus Cooling Reduce Puffiness & Pore Tightening for Visible Pore Care Skin Repair",
+    "creator": "Dr.Melaxin",
+    "price": "$12.75",
+    "commission": "21%",
+    "vsText": "vs. open collab 15%",
+    "category": "Beauty & Personal Care",
+    "type": "campaign",
+    "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/e210a74b73064321922ee8f3c9fcff43~tplv-fhlh96nyum-origin-jpeg.jpeg?dr=12178&from=520841845&idc=useast5&ps=933b5bde&shcp=b3125ac7&shp=1f0b6a75&t=555f072d",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKJLwWptkvOV",
+    "rank": 1,
+    "sold": "162,037",
+    "isAI": false,
+    "score": 0,
+    "campaignId": "7721568527869970189",
+    "campaignName": "Dr.Melaxin BFCM",
+    "campaignIds": [
+      "7721568527869970189"
+    ]
+  },
+  {
+    "id": "1732184337828778011",
+    "name": "[Dr.Melaxin Official] Peel Shot TX Dark Spot Duo, 2-Piece | Exfoliating TX Serum + TX Cream | Tranexamic Acid & Niacinamide | Gentle Peeling for Dark Spots & Uneven Skin Tone | Korean Skincare",
+    "creator": "Dr.Melaxin",
+    "price": "$33.75",
+    "commission": "21%",
+    "vsText": "vs. open collab 15%",
+    "category": "Beauty & Personal Care",
+    "type": "campaign",
+    "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/2f89aada661e4bb0a9ae251da072c9fe~tplv-fhlh96nyum-origin-jpeg.jpeg?dr=12178&from=520841845&idc=useast5&ps=933b5bde&shcp=b3125ac7&shp=1f0b6a75&t=555f072d",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKJLwWptkvOV",
+    "rank": 1,
+    "sold": "34,837",
+    "isAI": false,
+    "score": 0,
+    "campaignId": "7721568527869970189",
+    "campaignName": "Dr.Melaxin BFCM",
+    "campaignIds": [
+      "7721568527869970189"
+    ]
+  },
+  {
+    "id": "1732243946083160091",
+    "name": "[Dr.Melaxin Official] Kojic Acid Turmeric TX Toner Pad 70pads, Dark Spot & Pigmentation Care for Uneven Skin Tone",
+    "creator": "Dr.Melaxin",
+    "price": "$15.40",
+    "commission": "21%",
+    "vsText": "vs. open collab 15%",
+    "category": "Beauty & Personal Care",
+    "type": "campaign",
+    "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/48d38670da0449d0a7e5fc585edad937~tplv-fhlh96nyum-origin-jpeg.jpeg?dr=12178&from=520841845&idc=useast5&ps=933b5bde&shcp=b3125ac7&shp=1f0b6a75&t=555f072d",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKJLwWptkvOV",
+    "rank": 1,
+    "sold": "108,505",
+    "isAI": false,
+    "score": 0,
+    "campaignId": "7721568527869970189",
+    "campaignName": "Dr.Melaxin BFCM",
+    "campaignIds": [
+      "7721568527869970189"
+    ]
+  },
+  {
+    "id": "1732268813241258011",
+    "name": "[Dr.Melaxin Official] Kojic Acid Turmeric Body Glow Duo, 2-Piece | Peel Shot Exfoliating Body Spray + Capsule Body Cream | Dark Spot & Uneven Tone Care for Smooth, Bright Body Skin | Korean Skincare",
+    "creator": "Dr.Melaxin",
+    "price": "$33.75",
+    "commission": "21%",
+    "vsText": "vs. open collab 15%",
+    "category": "Beauty & Personal Care",
+    "type": "campaign",
+    "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/86fdd0583c2142799acc7cff79bf837f~tplv-fhlh96nyum-origin-jpeg.jpeg?dr=12178&from=520841845&idc=useast5&ps=933b5bde&shcp=b3125ac7&shp=1f0b6a75&t=555f072d",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKJLwWptkvOV",
+    "rank": 1,
+    "sold": "58,311",
+    "isAI": false,
+    "score": 0,
+    "campaignId": "7721568527869970189",
+    "campaignName": "Dr.Melaxin BFCM",
+    "campaignIds": [
+      "7721568527869970189"
+    ]
+  },
+  {
+    "id": "1732273382370938907",
+    "name": "[Dr.Melaxin Official] 8-Piece Glass Skin Glow & Firming Routine Set | Peel Shot Exfoliator, Calcium Volume Multi Balm & Cream, Spicule Serum, Cactox Hydrogel Mask | Korean Skin Care Set for Glowy, Bouncy Skin",
+    "creator": "Dr.Melaxin",
+    "price": "$60.00",
+    "commission": "21%",
+    "vsText": "vs. open collab 15%",
+    "category": "Beauty & Personal Care",
+    "type": "campaign",
+    "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/94acecabb1a245848475e5a11974631e~tplv-fhlh96nyum-origin-jpeg.jpeg?dr=12178&from=520841845&idc=useast5&ps=933b5bde&shcp=b3125ac7&shp=1f0b6a75&t=555f072d",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKJLwWptkvOV",
+    "rank": 1,
+    "sold": "40,378",
+    "isAI": false,
+    "score": 0,
+    "campaignId": "7721568527869970189",
+    "campaignName": "Dr.Melaxin BFCM",
+    "campaignIds": [
+      "7721568527869970189"
+    ]
+  },
+  {
+    "id": "1732275087424393243",
+    "name": "[Dr.Melaxin Official] Peel Shot Exfoliating Cactox Serum with AHA & PHA for Blackhead & Whitehead Improvement and Pore Tightening",
+    "creator": "Dr.Melaxin",
+    "price": "$13.50",
+    "commission": "21%",
+    "vsText": "vs. open collab 15%",
+    "category": "Beauty & Personal Care",
+    "type": "campaign",
+    "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/ccd54903dac54e50b1b86f4feab7bb07~tplv-fhlh96nyum-origin-jpeg.jpeg?dr=12178&from=520841845&idc=useast5&ps=933b5bde&shcp=b3125ac7&shp=1f0b6a75&t=555f072d",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKJLwWptkvOV",
+    "rank": 1,
+    "sold": "45,147",
+    "isAI": false,
+    "score": 0,
+    "campaignId": "7721568527869970189",
+    "campaignName": "Dr.Melaxin BFCM",
+    "campaignIds": [
+      "7721568527869970189"
+    ]
+  },
+  {
+    "id": "1732335755292348443",
+    "name": "[Dr.Melaxin Official] Face & Body Dark Spot Brightening Set, 6-Piece | Kojic Acid Turmeric Spray, Toner Pad, Soap & Body Cream + Peel Shot TX Serum & TX Cream | Tranexamic Acid & Niacinamide | Even Skin Tone Care | Korean Skincare",
+    "creator": "Dr.Melaxin",
+    "price": "$51.75",
+    "commission": "21%",
+    "vsText": "vs. open collab 15%",
+    "category": "Beauty & Personal Care",
+    "type": "campaign",
+    "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/9dc679768e1244c3830c665a0a14face~tplv-fhlh96nyum-origin-jpeg.jpeg?dr=12178&from=520841845&idc=useast5&ps=933b5bde&shcp=b3125ac7&shp=1f0b6a75&t=555f072d",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKJLwWptkvOV",
+    "rank": 1,
+    "sold": "22,735",
+    "isAI": false,
+    "score": 0,
+    "campaignId": "7721568527869970189",
+    "campaignName": "Dr.Melaxin BFCM",
+    "campaignIds": [
+      "7721568527869970189"
+    ]
+  },
+  {
+    "id": "1732544791635398683",
+    "name": "[Dr.Melaxin Official] Zero-Fit Korean Pimple Patch Duo, 144 Patches (72 x 2) | S-ZINC Blemish Spot Patch + MELA-C\u00b7E Dark Spot Patch | Ultra-Thin Invisible Micro Patches, Pre-Makeup Fit | Korean Skincare, Dark Spot Remover, Acne Treatments",
+    "creator": "Dr.Melaxin",
+    "price": "$17.25-$32.25",
+    "commission": "21%",
+    "vsText": "vs. open collab 15%",
+    "category": "Beauty & Personal Care",
+    "type": "campaign",
+    "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/d053775026324607afa2ac012b2c524d~tplv-fhlh96nyum-crop-webp:600:600.webp?dr=12190&amp;t=555f072d&amp;ps=933b5bde&amp;shp=8dbd94bf&amp;shcp=607f11de&amp;idc=useast5&amp;from=2378011839",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKJLwWptkvOV",
+    "rank": 1,
+    "sold": "58,560",
+    "isAI": false,
+    "score": 0,
+    "campaignId": "7721568527869970189",
+    "campaignName": "Dr.Melaxin BFCM",
+    "campaignIds": [
+      "7721568527869970189"
+    ]
+  },
+  {
+    "id": "1732624146236543003",
+    "name": "[Dr.Melaxin Official] MELA-C\u00b7E Vitamin C Glow Reset Set, 7-Piece | Bubble Toner, Ferulic Serum, Cream, Eye Cream, Multi Balm, Dark Spot Patch + Peel Shot | Vitamin C, E, Ferulic & Retinal | Dark Spot & Dullness Care | Korean Skincare",
+    "creator": "Dr.Melaxin",
+    "price": "$46.50-$60.00",
+    "commission": "21%",
+    "vsText": "vs. open collab 15%",
+    "category": "Beauty & Personal Care",
+    "type": "campaign",
+    "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/5b7395a044fd447f99350a2814b80042~tplv-fhlh96nyum-origin-jpeg.jpeg?dr=12178&from=520841845&idc=useast5&ps=933b5bde&shcp=b3125ac7&shp=1f0b6a75&t=555f072d",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKJLwWptkvOV",
+    "rank": 1,
+    "sold": "327",
+    "isAI": false,
+    "score": 0,
+    "campaignId": "7721568527869970189",
+    "campaignName": "Dr.Melaxin BFCM",
+    "campaignIds": [
+      "7721568527869970189"
+    ]
+  },
+  {
+    "id": "1732630800732491803",
+    "name": "[Dr.Melaxin Official] Calcium Skin Longevity Routine Set, 5-Piece | Barrier Toner, Bonding Serum, Volume Cream, Multi Balm & Eye Patch | REBORNIC Calcium & Collagen | Firming, Plumping & Barrier Care | Korean Skincare Skin Repair",
+    "creator": "Dr.Melaxin",
+    "price": "$42.00",
+    "commission": "21%",
+    "vsText": "vs. open collab 15%",
+    "category": "Beauty & Personal Care",
+    "type": "campaign",
+    "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/0e69337061c04594afd6a276fbbc5e7b~tplv-fhlh96nyum-origin-jpeg.jpeg?dr=12178&from=520841845&idc=useast5&ps=933b5bde&shcp=b3125ac7&shp=1f0b6a75&t=555f072d",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKJLwWptkvOV",
+    "rank": 1,
+    "sold": "18,180",
+    "isAI": false,
+    "score": 0,
+    "campaignId": "7721568527869970189",
+    "campaignName": "Dr.Melaxin BFCM",
+    "campaignIds": [
+      "7721568527869970189"
+    ]
+  },
+  {
+    "id": "1732630827059548187",
+    "name": "[Dr.Melaxin Official] Post-Blemish Dark Spot Glow Set, 5-Piece | Kojic Peel Shot, Kojic Toner Pad, MELA-C\u00b7E Vitamin C Serum & Cream + Tinted Eye Cream | Dark Spot & Uneven Tone Care | Korean Skincare Skin Repair",
+    "creator": "Dr.Melaxin",
+    "price": "$44.25",
+    "commission": "21%",
+    "vsText": "vs. open collab 15%",
+    "category": "Beauty & Personal Care",
+    "type": "campaign",
+    "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/1fe4e846bdb64839ac1ab225df28219c~tplv-fhlh96nyum-origin-jpeg.jpeg?dr=12178&from=520841845&idc=useast5&ps=933b5bde&shcp=b3125ac7&shp=1f0b6a75&t=555f072d",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKJLwWptkvOV",
+    "rank": 1,
+    "sold": "204",
+    "isAI": false,
+    "score": 0,
+    "campaignId": "7721568527869970189",
+    "campaignName": "Dr.Melaxin BFCM",
+    "campaignIds": [
+      "7721568527869970189"
+    ]
+  },
+  {
+    "id": "1732630893397315611",
+    "name": "[Dr.Melaxin Official] TXA & Kojic Acid Dark Spot Reset Routine, 7-Piece | Kojic Toner Pad, Bubble Toner, Vitamin C Serum, Eye Cream, Multi Balm, TX Cream & Eye Patch | Brightening & Even Skin Tone Care | Korean Skincare",
+    "creator": "Dr.Melaxin",
+    "price": "$57.75",
+    "commission": "21%",
+    "vsText": "vs. open collab 15%",
+    "category": "Beauty & Personal Care",
+    "type": "campaign",
+    "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/422411eb35fb480f82ab37e4dbb3fb47~tplv-fhlh96nyum-origin-jpeg.jpeg?dr=12178&from=520841845&idc=useast5&ps=933b5bde&shcp=b3125ac7&shp=1f0b6a75&t=555f072d",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKJLwWptkvOV",
+    "rank": 1,
+    "sold": "430",
+    "isAI": false,
+    "score": 0,
+    "campaignId": "7721568527869970189",
+    "campaignName": "Dr.Melaxin BFCM",
+    "campaignIds": [
+      "7721568527869970189"
+    ]
+  },
+  {
+    "id": "1732748601885954075",
+    "name": "[FREE GIFT_Dr.Melaxin Official] Top Shelf Face-to-Neck Set, 8-Piece | Tranexamic Acid, Niacinamide, Kojic Acid & Calcium | Eye Cream, Under Eye Patches & Neck Cream for Dark Spot & Firming Care | Korean Skincare",
+    "creator": "Dr.Melaxin",
+    "price": "$79.20",
+    "commission": "21%",
+    "vsText": "vs. open collab 15%",
+    "category": "Beauty & Personal Care",
+    "type": "campaign",
+    "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/c566a0a0c0a24b95a94ba51c20fb6bed~tplv-fhlh96nyum-origin-jpeg.jpeg?dr=12178&from=520841845&idc=useast5&ps=933b5bde&shcp=b3125ac7&shp=1f0b6a75&t=555f072d",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKJLwWptkvOV",
+    "rank": 1,
+    "sold": "1,887",
+    "isAI": false,
+    "score": 0,
+    "campaignId": "7721568527869970189",
+    "campaignName": "Dr.Melaxin BFCM",
+    "campaignIds": [
+      "7721568527869970189"
+    ]
+  },
+  {
+    "id": "1732748712063111195",
+    "name": "[FREE GIFT_Dr.Melaxin Official] Kojic Glow & Calcium Bounce Set, 8-Piece | Turmeric Face Pads, Exfoliating Serum & Body Spray + Eye Cream, Under Eye Patches & Multi Balm | Dark Spot, Glow & Firming Care | Korean Skincare, Skin Products, Gift Sets",
+    "creator": "Dr.Melaxin",
+    "price": "$71.20",
+    "commission": "21%",
+    "vsText": "vs. open collab 15%",
+    "category": "Beauty & Personal Care",
+    "type": "campaign",
+    "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/536b22d61e2d4e5e9446763b580b9fd0~tplv-fhlh96nyum-origin-jpeg.jpeg?dr=12178&from=520841845&idc=useast5&ps=933b5bde&shcp=b3125ac7&shp=1f0b6a75&t=555f072d",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKJLwWptkvOV",
+    "rank": 1,
+    "sold": "21,798",
+    "isAI": false,
+    "score": 0,
+    "campaignId": "7721568527869970189",
+    "campaignName": "Dr.Melaxin BFCM",
+    "campaignIds": [
+      "7721568527869970189"
+    ]
+  },
+  {
+    "id": "1729606769780232427",
+    "name": "[medicube] Affordable Glass Glow Skincare Set | Includes 8 products for Gentle Skin Glow Routine",
+    "creator": "medicube US Store",
+    "price": "$93.00-$94.00",
+    "commission": "18%",
+    "vsText": "vs. open collab 15%",
+    "category": "Beauty & Personal Care",
+    "type": "campaign",
+    "image": "https://p19-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/6c01ec0aede541e1a803d102c4ad953e~tplv-fhlh96nyum-crop-webp:1000:1000.webp?dr=12190&amp;t=555f072d&amp;ps=933b5bde&amp;shp=8dbd94bf&amp;shcp=607f11de&amp;idc=useast5&amp;from=2378011839",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKJLyK0EqUyz",
+    "rank": 1,
+    "sold": "627,254",
+    "isAI": false,
+    "score": 0,
+    "campaignId": "7721567457782712077",
+    "campaignName": "medicube BFCM",
+    "campaignIds": [
+      "7721567457782712077"
+    ]
+  },
+  {
+    "id": "1730460271165542635",
+    "name": "[medicube] Pore-fect SET\u3163Deep Pore Cleansing, Gentle Exfoliating Foam Cleanser, Mud Clay Mask\u3163Excess Sebum,  Korean Skincare",
+    "creator": "medicube US Store",
+    "price": "$37.00-$57.00",
+    "commission": "18%",
+    "vsText": "vs. open collab 15%",
+    "category": "Beauty & Personal Care",
+    "type": "campaign",
+    "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/8ae7a960b35e41279f2d9348dc92920e~tplv-fhlh96nyum-crop-webp:1080:1080.webp?dr=12190&amp;t=555f072d&amp;ps=933b5bde&amp;shp=8dbd94bf&amp;shcp=607f11de&amp;idc=useast5&amp;from=2378011839",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKJLyK0EqUyz",
+    "rank": 1,
+    "sold": "86,354",
+    "isAI": false,
+    "score": 0,
+    "campaignId": "7721567457782712077",
+    "campaignName": "medicube BFCM",
+    "campaignIds": [
+      "7721567457782712077"
+    ]
+  },
+  {
+    "id": "1731192157304754411",
+    "name": "[medicube] Mix & Match Toner Pads Set\u3163 Pore, Use After Spot, Brightening Care for Clear & Glass Glow Skin\u3163TikTok Viral Toner Pads",
+    "creator": "medicube US Store",
+    "price": "$36.90-$54.00",
+    "commission": "18%",
+    "vsText": "vs. open collab 15%",
+    "category": "Beauty & Personal Care",
+    "type": "campaign",
+    "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/888b71f6640b4b8fafdd44437e6ae6df~tplv-fhlh96nyum-crop-webp:600:600.webp?dr=12190&amp;t=555f072d&amp;ps=933b5bde&amp;shp=8dbd94bf&amp;shcp=607f11de&amp;idc=useast5&amp;from=2378011839",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKJLyK0EqUyz",
+    "rank": 1,
+    "sold": "218,787",
+    "isAI": false,
+    "score": 0,
+    "campaignId": "7721567457782712077",
+    "campaignName": "medicube BFCM",
+    "campaignIds": [
+      "7721567457782712077"
+    ]
+  },
+  {
+    "id": "1731513004788453611",
+    "name": "[medicube] Mix & Match Boba Cream Set | Tiktok Viral Capsule Creams for Uneven Skin Tone, Glow Hydration, Korean Skincare, K-beauty Skin Repair",
+    "creator": "medicube US Store",
+    "price": "$38.00-$53.99",
+    "commission": "18%",
+    "vsText": "vs. open collab 15%",
+    "category": "Beauty & Personal Care",
+    "type": "campaign",
+    "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/9a838cd493b74fe184f5289e19bb4d90~tplv-fhlh96nyum-crop-webp:931:931.webp?dr=12190&amp;t=555f072d&amp;ps=933b5bde&amp;shp=8dbd94bf&amp;shcp=607f11de&amp;idc=useast5&amp;from=2378011839",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKJLyK0EqUyz",
+    "rank": 1,
+    "sold": "182,400",
+    "isAI": false,
+    "score": 0,
+    "campaignId": "7721567457782712077",
+    "campaignName": "medicube BFCM",
+    "campaignIds": [
+      "7721567457782712077"
+    ]
+  },
+  {
+    "id": "1731761697513836779",
+    "name": "[medicube] Kojic Acid Turmeric Power Duo for Face & body | Ideal for Troubled Skin & Use After Spot Care | Soothing & Calming with Kojic Acid, Turmeric, Niacinamide",
+    "creator": "medicube US Store",
+    "price": "$36.00-$54.00",
+    "commission": "18%",
+    "vsText": "vs. open collab 15%",
+    "category": "Beauty & Personal Care",
+    "type": "campaign",
+    "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/bea72008c55c478b9a9b02dd27e239c8~tplv-fhlh96nyum-crop-webp:600:600.webp?dr=12190&amp;t=555f072d&amp;ps=933b5bde&amp;shp=8dbd94bf&amp;shcp=607f11de&amp;idc=useast5&amp;from=2378011839",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKJLyK0EqUyz",
+    "rank": 1,
+    "sold": "164,655",
+    "isAI": false,
+    "score": 0,
+    "campaignId": "7721567457782712077",
+    "campaignName": "medicube BFCM",
+    "campaignIds": [
+      "7721567457782712077"
+    ]
+  },
+  {
+    "id": "1732052189676081387",
+    "name": "[medicube] Smooth & Clear Body Care Set | Hypochlorous Acid Body Peel Shot, Kojic Acid Turmeric Body Wash, Toner Pad, Toner, Mist | Exfoliating for Dead Skin Cells & Excess Sebum & Clearing for After Spots, Texture & Uneven Skin Tone | K-Beauty",
+    "creator": "medicube US Store",
+    "price": "$31.00-$85.00",
+    "commission": "18%",
+    "vsText": "vs. open collab 15%",
+    "category": "Beauty & Personal Care",
+    "type": "campaign",
+    "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/29510943b3664843abfd17e5371edd44~tplv-fhlh96nyum-crop-webp:2000:2000.webp?dr=12190&amp;t=555f072d&amp;ps=933b5bde&amp;shp=8dbd94bf&amp;shcp=607f11de&amp;idc=useast5&amp;from=2378011839",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKJLyK0EqUyz",
+    "rank": 1,
+    "sold": "956,502",
+    "isAI": false,
+    "score": 0,
+    "campaignId": "7721567457782712077",
+    "campaignName": "medicube BFCM",
+    "campaignIds": [
+      "7721567457782712077"
+    ]
+  },
+  {
+    "id": "1732403887776764139",
+    "name": "[NEW] [medicube Official] Pilates for Your Face SET\u3163Pink Booster Pro X2 + Serum\u3163Intensive Delivery for Long-lasting Hydration, Skin Definition & Glow Boosting\u3163Visible Glow-Boosting Facial Dual Mode Device\u3163NAD+ or Kojic Acid or PDRN Serum\u3163Korean Skincare",
+    "creator": "medicube US Store",
+    "price": "$250.00",
+    "commission": "18%",
+    "vsText": "vs. open collab 15%",
+    "category": "Beauty & Personal Care",
+    "type": "campaign",
+    "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/af682ef74ed24f539fe9eaed1e2445d0~tplv-fhlh96nyum-origin-jpeg.jpeg?dr=12178&from=520841845&idc=useast5&ps=933b5bde&shcp=b3125ac7&shp=1f0b6a75&t=555f072d",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKJLyK0EqUyz",
+    "rank": 1,
+    "sold": "6,489",
+    "isAI": false,
+    "score": 0,
+    "campaignId": "7721567457782712077",
+    "campaignName": "medicube BFCM",
+    "campaignIds": [
+      "7721567457782712077"
+    ]
+  },
+  {
+    "id": "1732463578397708523",
+    "name": "[medicube] Youth-Lock Gua Sha Routine Set l Firming, Sculpting, De-Puffing Care for Face & Body l Volufiline, PDRN, Retinol, NAD, Collagen, l  Fine Lines, Jawline, Neck, Dark Circles, Underarms, Chest, D\u00e9collet\u00e9, Legs, Shoulder l Korean Skincare",
+    "creator": "medicube US Store",
+    "price": "$74.00-$120.40",
+    "commission": "18%",
+    "vsText": "vs. open collab 15%",
+    "category": "Beauty & Personal Care",
+    "type": "campaign",
+    "image": "https://p19-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/6514832ba99a48a19a9587fe5b97cc0b~tplv-fhlh96nyum-origin-jpeg.jpeg?dr=12178&from=520841845&idc=useast5&ps=933b5bde&shcp=b3125ac7&shp=1f0b6a75&t=555f072d",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKJLyK0EqUyz",
+    "rank": 1,
+    "sold": "18,778",
+    "isAI": false,
+    "score": 0,
+    "campaignId": "7721567457782712077",
+    "campaignName": "medicube BFCM",
+    "campaignIds": [
+      "7721567457782712077"
+    ]
+  },
+  {
+    "id": "1732507573713932523",
+    "name": "[medicube] NAD+ EGF Power Duo | NAD+, EGF, Collagen Extract, Anti-aging, Plumping, Radiance Boosting | Cares for Look of Fine Lines, Skin Elasticity & Firmness For Youthful-looking Skin | NAD+ EGF Firming Serum & Gel Mask | Korean Skincare, K-Beauty",
+    "creator": "medicube US Store",
+    "price": "$34.99",
+    "commission": "18%",
+    "vsText": "vs. open collab 15%",
+    "category": "Beauty & Personal Care",
+    "type": "campaign",
+    "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/62ad511a0c414209ab8a4eeb143b6f33~tplv-fhlh96nyum-origin-jpeg.jpeg?dr=12178&from=520841845&idc=useast5&ps=933b5bde&shcp=b3125ac7&shp=1f0b6a75&t=555f072d",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKJLyK0EqUyz",
+    "rank": 1,
+    "sold": "40,081",
+    "isAI": false,
+    "score": 0,
+    "campaignId": "7721567457782712077",
+    "campaignName": "medicube BFCM",
+    "campaignIds": [
+      "7721567457782712077"
+    ]
+  },
+  {
+    "id": "1732621368377970923",
+    "name": "[medicube] Tangle-Free Silky Hair Set | Conditioner Spray & Hair Oil & Hair Brush | Rosemary PDRN, Biotin, Keratin | For Curly, Dry & Damaged Hair | Reduces Breakage, Heat Protection, Lightweight Anti-Frizz, Effortless Detangling | Korean Hair Care",
+    "creator": "medicube US Store",
+    "price": "$35.00-$47.00",
+    "commission": "18%",
+    "vsText": "vs. open collab 15%",
+    "category": "Beauty & Personal Care",
+    "type": "campaign",
+    "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/29c3bf5fdf4a4d41b15f086952c90d47~tplv-fhlh96nyum-origin-jpeg.jpeg?dr=12178&from=520841845&idc=useast5&ps=933b5bde&shcp=b3125ac7&shp=1f0b6a75&t=555f072d",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKJLyK0EqUyz",
+    "rank": 1,
+    "sold": "11,310",
+    "isAI": false,
+    "score": 0,
+    "campaignId": "7721567457782712077",
+    "campaignName": "medicube BFCM",
+    "campaignIds": [
+      "7721567457782712077"
+    ]
+  },
+  {
+    "id": "1732682478459195627",
+    "name": "[medicube] Azelaic \u00d7 Retinal Power Duo I Retinal, Volufiline, Niacinamide, Pantothenic Acid, 4X-Retinoid, 4X Micro Boost I Anti-aging, After Spots & Pores &  Look of Fine Lines Care I Intensive Soothing, Excess Sebum & Texture Care | Korean Skincare",
+    "creator": "medicube US Store",
+    "price": "$35.00",
+    "commission": "18%",
+    "vsText": "vs. open collab 15%",
+    "category": "Beauty & Personal Care",
+    "type": "campaign",
+    "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/870b90bce2d944f99a85e27dcd0370ab~tplv-fhlh96nyum-origin-jpeg.jpeg?dr=12178&from=520841845&idc=useast5&ps=933b5bde&shcp=b3125ac7&shp=1f0b6a75&t=555f072d",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKJLyK0EqUyz",
+    "rank": 1,
+    "sold": "2,677",
+    "isAI": false,
+    "score": 0,
+    "campaignId": "7721567457782712077",
+    "campaignName": "medicube BFCM",
+    "campaignIds": [
+      "7721567457782712077"
+    ]
+  },
+  {
+    "id": "1732702287607402731",
+    "name": "[medicube] [NEW] NAD+ EGF Firming Multi Balm | NAD+, EGF, Volufiline, Collagen | Anti-aging, Plumping, Radiance, Cares for Look of Fine Lines, Skin Elasticity, Firmness, Youthful-looking | For Under-Eyes, Forehead, Smile Lines, Lip Care | Korean Skincare",
+    "creator": "medicube US Store",
+    "price": "$19.99-$34.00",
+    "commission": "18%",
+    "vsText": "vs. open collab 15%",
+    "category": "Beauty & Personal Care",
+    "type": "campaign",
+    "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/f75eea728ae74899aa7ba7bfe56785d4~tplv-fhlh96nyum-origin-jpeg.jpeg?dr=12178&from=520841845&idc=useast5&ps=933b5bde&shcp=b3125ac7&shp=1f0b6a75&t=555f072d",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKJLyK0EqUyz",
+    "rank": 1,
+    "sold": "174,411",
+    "isAI": false,
+    "score": 0,
+    "campaignId": "7721567457782712077",
+    "campaignName": "medicube BFCM",
+    "campaignIds": [
+      "7721567457782712077"
+    ]
+  },
+  {
+    "id": "1732750540154835179",
+    "name": "[NEW] [medicube] Affordable PDRN Pink Glow Edit | Ultimate 7-step Dewy Glow Routine | PDRN & Volufiline & Collagen & SPF 50 |  Anti-Aging, Firming, Puffiness, Glow, Hydration | For Dark Circles, After Spots, Rough, Hyperpigmentation | Korean Skincare",
+    "creator": "medicube US Store",
+    "price": "$69.99",
+    "commission": "18%",
+    "vsText": "vs. open collab 15%",
+    "category": "Beauty & Personal Care",
+    "type": "campaign",
+    "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/aef0267e69eb4f8c95580c551ea0afd9~tplv-fhlh96nyum-origin-jpeg.jpeg?dr=12178&from=520841845&idc=useast5&ps=933b5bde&shcp=b3125ac7&shp=1f0b6a75&t=555f072d",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKJLyK0EqUyz",
+    "rank": 1,
+    "sold": "33,600",
+    "isAI": false,
+    "score": 0,
+    "campaignId": "7721567457782712077",
+    "campaignName": "medicube BFCM",
+    "campaignIds": [
+      "7721567457782712077"
+    ]
+  },
+  {
+    "id": "1732775254864072939",
+    "name": "[NEW][medicube] Deep Moisture Body Lotion, Creamy Vanilla, 16.9 fl.oz",
+    "creator": "medicube US Store",
+    "price": "$19.90-$66.00",
+    "commission": "18%",
+    "vsText": "vs. open collab 15%",
+    "category": "Beauty & Personal Care",
+    "type": "campaign",
+    "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/5ce91a602b4a4fb89aba97c0cf950798~tplv-fhlh96nyum-origin-jpeg.jpeg?dr=12178&from=520841845&idc=useast5&ps=933b5bde&shcp=b3125ac7&shp=1f0b6a75&t=555f072d",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKJLyK0EqUyz",
+    "rank": 1,
+    "sold": "22,038",
+    "isAI": false,
+    "score": 0,
+    "campaignId": "7721567457782712077",
+    "campaignName": "medicube BFCM",
+    "campaignIds": [
+      "7721567457782712077"
+    ]
+  },
+  {
+    "id": "1732775258662080747",
+    "name": "[NEW] [medicube] Vita A Retinal Body Peel Shot Spray I Exfoliating Body Spray with Retinal & Vitamins I For Rough Texture, Uneven Tone & Smoothing, Fine Lines I Korean Body Care",
+    "creator": "medicube US Store",
+    "price": "$19.99",
+    "commission": "18%",
+    "vsText": "vs. open collab 15%",
+    "category": "Beauty & Personal Care",
+    "type": "campaign",
+    "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/2b42de21c19c49ce830c02944a895d6b~tplv-fhlh96nyum-origin-jpeg.jpeg?dr=12178&from=520841845&idc=useast5&ps=933b5bde&shcp=b3125ac7&shp=1f0b6a75&t=555f072d",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKJLyK0EqUyz",
+    "rank": 1,
+    "sold": "1,987",
+    "isAI": false,
+    "score": 0,
+    "campaignId": "7721567457782712077",
+    "campaignName": "medicube BFCM",
+    "campaignIds": [
+      "7721567457782712077"
+    ]
+  },
+  {
+    "id": "1732775265460981995",
+    "name": "[NEW] [medicube] PDRN Peptide Glow Mist | Hydrating Face Mist with PDRN & Hyaluronic Acid | Hydrating Face Mist, Lightweight, Soothing, Makeup Prep & Midday Refresh | Travel Essentials | Korean Skincare, K-Beauty",
+    "creator": "medicube US Store",
+    "price": "$19.90",
+    "commission": "18%",
+    "vsText": "vs. open collab 15%",
+    "category": "Beauty & Personal Care",
+    "type": "campaign",
+    "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/04d28a00aa404b029c7e6b0ad8fb288b~tplv-fhlh96nyum-origin-jpeg.jpeg?dr=12178&from=520841845&idc=useast5&ps=933b5bde&shcp=b3125ac7&shp=1f0b6a75&t=555f072d",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKJLyK0EqUyz",
+    "rank": 1,
+    "sold": "3,214",
+    "isAI": false,
+    "score": 0,
+    "campaignId": "7721567457782712077",
+    "campaignName": "medicube BFCM",
+    "campaignIds": [
+      "7721567457782712077"
+    ]
+  },
+  {
+    "id": "1732793362960453867",
+    "name": "[NEW] [medicube] AGE-R Glow Booster - Rose Pink / Grey | Glow-Boosting Facial Device | TikTok Shop Exclusive New Launch | Ultrasound Technology LDM for Hydration & Glow Boosting | Korean Skincare at Home Spa | Korean Skincare, K-Beauty, K-Pop Sars' Pick",
+    "creator": "medicube US Store",
+    "price": "$139.99",
+    "commission": "18%",
+    "vsText": "vs. open collab 15%",
+    "category": "Beauty & Personal Care",
+    "type": "campaign",
+    "image": "https://p19-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/02d4c1710b1d492fb31c40b51c776978~tplv-fhlh96nyum-origin-jpeg.jpeg?dr=12178&from=520841845&idc=useast5&ps=933b5bde&shcp=b3125ac7&shp=1f0b6a75&t=555f072d",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKJLyK0EqUyz",
+    "rank": 1,
+    "sold": "8,834",
+    "isAI": false,
+    "score": 0,
+    "campaignId": "7721567457782712077",
+    "campaignName": "medicube BFCM",
+    "campaignIds": [
+      "7721567457782712077"
+    ]
+  },
+  {
+    "id": "1732835223317745899",
+    "name": "[NEW] [medicube] Smooth & Clear Body Care Set Ver.2-Hydration Care | Kojic Acid Body Peel Shot, Kojic Acid Turmeric Body Wash, Deep Moisture Body Lotion | Exfoliating for Dead Skin Cells & Excess Sebum & Clearing for After Spots,Texture &Uneven Skin Tone",
+    "creator": "medicube US Store",
+    "price": "$49.00-$66.00",
+    "commission": "18%",
+    "vsText": "vs. open collab 15%",
+    "category": "Beauty & Personal Care",
+    "type": "campaign",
+    "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/c009717c68104da2a303bc14cee4652d~tplv-fhlh96nyum-origin-jpeg.jpeg?dr=12178&from=520841845&idc=useast5&ps=933b5bde&shcp=b3125ac7&shp=1f0b6a75&t=555f072d",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKJLyK0EqUyz",
+    "rank": 1,
+    "sold": "5,866",
+    "isAI": false,
+    "score": 0,
+    "campaignId": "7721567457782712077",
+    "campaignName": "medicube BFCM",
+    "campaignIds": [
+      "7721567457782712077"
+    ]
+  },
+  {
+    "id": "1732634500101214256",
+    "name": "TikTok Shop Exclusive - Soft Glam Essentials Matte Lip Velvet Trio",
+    "creator": "Anastasia Beverly Hills",
+    "price": "$42.00",
+    "commission": "11%",
+    "vsText": "vs. open collab 10%",
+    "category": "Beauty & Personal Care",
+    "type": "campaign",
+    "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/b06214b27ec143c7a8182c859168a18c~tplv-fhlh96nyum-origin-jpeg.jpeg?dr=12178&from=520841845&idc=useast5&ps=933b5bde&shcp=b3125ac7&shp=1f0b6a75&t=555f072d",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AJmvZG265S4S",
+    "rank": 1,
+    "sold": "1,778",
+    "isAI": false,
+    "score": 0,
+    "campaignId": "7691470121210677006",
+    "campaignName": "Anastasia Beverly Hills",
+    "campaignIds": [
+      "7691470121210677006"
+    ]
   }
 ];
 
@@ -124818,6 +126876,16 @@ window.TAP_CAMPAIGNS = [
     "startDate": "2025-08-27"
   },
   {
+    "id": "7721568527869970189",
+    "name": "Dr.Melaxin BFCM",
+    "priority": "Other",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKJLwWptkvOV",
+    "productCount": 20,
+    "image": "https://p19-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/43231833f1ed4c3c8dc7311287fd26a6~tplv-fhlh96nyum-origin-jpeg.jpeg?dr=12178&from=520841845&idc=useast5&ps=933b5bde&shcp=b3125ac7&shp=1f0b6a75&t=555f072d",
+    "featured": false,
+    "startDate": "2026-10-15"
+  },
+  {
     "id": "TABOOST030",
     "name": "Textiles / Luggage",
     "priority": "Other",
@@ -124846,6 +126914,16 @@ window.TAP_CAMPAIGNS = [
     "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/1b80143e9c47423098becb16e5af253d~tplv-fhlh96nyum-crop-webp:600:600.webp?dr=12190&amp;t=555f072d&amp;ps=933b5bde&amp;shp=8dbd94bf&amp;shcp=607f11de&amp;idc=useast5&amp;from=2378011839",
     "featured": false,
     "startDate": "2025-06-12"
+  },
+  {
+    "id": "7721567457782712077",
+    "name": "medicube BFCM",
+    "priority": "Other",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKJLyK0EqUyz",
+    "productCount": 18,
+    "image": "https://p19-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/6c01ec0aede541e1a803d102c4ad953e~tplv-fhlh96nyum-crop-webp:1000:1000.webp?dr=12190&amp;t=555f072d&amp;ps=933b5bde&amp;shp=8dbd94bf&amp;shcp=607f11de&amp;idc=useast5&amp;from=2378011839",
+    "featured": false,
+    "startDate": "2026-11-09"
   },
   {
     "id": "7504811782663128875",
@@ -125158,6 +127236,26 @@ window.TAP_CAMPAIGNS = [
     "startDate": "2025-10-07"
   },
   {
+    "id": "7706961535436048141",
+    "name": "Tarte BFCM",
+    "priority": "Other",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AK2oNjZEcMOB",
+    "productCount": 5,
+    "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/6572639a44da45cab910ae5b18a968d3~tplv-fhlh96nyum-origin-jpeg.jpeg?dr=12178&from=520841845&idc=useast5&ps=933b5bde&shcp=b3125ac7&shp=1f0b6a75&t=555f072d",
+    "featured": false,
+    "startDate": "2026-11-11"
+  },
+  {
+    "id": "7683368705570850573",
+    "name": "Tarte x TABOOST",
+    "priority": "Other",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AJfxHvhaij0S",
+    "productCount": 5,
+    "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/7b553263d10848f1b680aee765ad3c96~tplv-fhlh96nyum-origin-jpeg.jpeg?dr=12178&from=520841845&idc=useast5&ps=933b5bde&shcp=b3125ac7&shp=1f0b6a75&t=555f072d",
+    "featured": false,
+    "startDate": "2026-09-07"
+  },
+  {
     "id": "7485531342958200619",
     "name": "Costway",
     "priority": "Other",
@@ -125276,5 +127374,15 @@ window.TAP_CAMPAIGNS = [
     "image": "https://p19-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/593ce1b427284a89ae935e4cbbdc1bc9~tplv-fhlh96nyum-crop-webp:1280:1280.webp?dr=12190&amp;t=555f072d&amp;ps=933b5bde&amp;shp=8dbd94bf&amp;shcp=607f11de&amp;idc=useast5&amp;from=2378011839",
     "featured": false,
     "startDate": "2025-10-03"
+  },
+  {
+    "id": "7691470121210677006",
+    "name": "Anastasia Beverly Hills",
+    "priority": "Other",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AJmvZG265S4S",
+    "productCount": 1,
+    "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/b06214b27ec143c7a8182c859168a18c~tplv-fhlh96nyum-origin-jpeg.jpeg?dr=12178&from=520841845&idc=useast5&ps=933b5bde&shcp=b3125ac7&shp=1f0b6a75&t=555f072d",
+    "featured": false,
+    "startDate": "2026-09-29"
   }
 ];

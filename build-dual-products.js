@@ -11,6 +11,8 @@ console.log('Building dual product datasets...\n');
 
 // The sheet sync can bring back dead TAP links; put the replacements in first.
 execSync('node apply-tap-link-fixes.js', { stdio: 'inherit' });
+// Then the campaigns that have a working link but are not in the sheet.
+execSync('node apply-tap-extras.js', { stdio: 'inherit' });
 
 // Build midmonth version
 console.log('=== Building MIDMONTH products ===');
