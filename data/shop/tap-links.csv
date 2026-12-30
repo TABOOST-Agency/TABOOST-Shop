@@ -1,14 +1,4 @@
 CAMPAIGN ID,Name,Link,PRIORITY,Start Date,End Date
-TABOOST020,Beauty 2026,https://affiliate-us.tiktok.com/api/v1/share/AJOJPyLDulG5,Other,1/1/2026,12/31/2026
-TABOOST009,Beauty Q4,https://affiliate-us.tiktok.com/api/v1/share/AJP1VMHwfnJD,Other,1/1/2026,12/31/2026
-TABOOST024,Fashion 2 2026,https://affiliate-us.tiktok.com/api/v1/share/AJKTQp8uAA9N,Other,1/1/2026,12/31/2026
-TABOOST021,Fashion 2026,https://affiliate-us.tiktok.com/api/v1/share/AJOJvkLxqtHe,Other,1/1/2026,12/31/2026
-TABOOST010,Fashion Q4,https://affiliate-us.tiktok.com/api/v1/share/AJP1VwtwmPm9,Other,1/1/2026,12/31/2026
-TABOOST023,Fragrance 2026,https://affiliate-us.tiktok.com/api/v1/share/AJLMMpa2rWrZ,Other,1/1/2026,12/31/2026
-TABOOST022,Health 2026,https://affiliate-us.tiktok.com/api/v1/share/AJOKCB6XQf6S,Other,1/1/2026,12/31/2026
-TABOOST012,Home Q4,https://affiliate-us.tiktok.com/api/v1/share/AJP1byg44ird,Other,1/1/2026,12/31/2026
-TABOOST025,medicube 2026,https://affiliate-us.tiktok.com/api/v1/share/AJP1rUKfe5QD,Other,1/1/2026,12/31/2026
-7558566080497321742,Rainbow Boutique,https://affiliate-us.tiktok.com/api/v1/share/AJOulpHWlTYQ,Other,10/7/2025,12/31/2026
 7721568527869970189,DR.MELAXIN,https://affiliate-us.tiktok.com/api/v1/share/AKJLwWptkvOV,Other,10/15/2026,1/1/2027
 TABOOST018,Misc Products,https://affiliate-us.tiktok.com/api/v1/share/AJP1glTXESSn,Other,2/13/2026,1/1/2027
 7641358366681433870,Rowan Appliance,https://affiliate-us.tiktok.com/api/v1/share/AJVdgEdU14fw,Other,3/24/2026,1/1/2027
@@ -21,7 +11,9 @@ TABOOST035,Misc Potential,https://affiliate-us.tiktok.com/api/v1/share/AJWooRJAE
 7481310509762807595,APRILSKIN,https://affiliate-us.tiktok.com/api/v1/share/AJ5TlTcfCu4k,Other,3/13/2025,3/31/2027
 7620585725516187406,Arrae,https://affiliate-us.tiktok.com/api/v1/share/AJOvE9FGR2oG,Other,3/23/2026,3/31/2027
 7558567210550888247,Bask and Lather,https://affiliate-us.tiktok.com/api/v1/share/AJOupEZWGT0G,Other,10/7/2025,3/31/2027
+TABOOST020,Beauty 2026,https://affiliate-us.tiktok.com/api/v1/share/AJOJPyLDulG5,Other,1/1/2026,3/31/2027
 7472934965693990699,Beauty of Joseon,https://affiliate-us.tiktok.com/api/v1/share/AJYOSZrLPbzX,Other,2/18/2025,3/31/2027
+TABOOST009,Beauty Q4,https://affiliate-us.tiktok.com/api/v1/share/AJP1VMHwfnJD,Other,1/1/2026,3/31/2027
 7536009696122652430,Cata-Kor,https://affiliate-us.tiktok.com/api/v1/share/AJYOTBPUoN6I,Other,8/7/2025,3/31/2027
 7522983523147024183,Catrice,https://affiliate-us.tiktok.com/api/v1/share/AJdncGT3j8YG,Other,7/3/2025,3/31/2027
 7541262390878652174,Cider,https://affiliate-us.tiktok.com/api/v1/share/AJOuQvQGvOe6,Other,8/22/2025,3/31/2027
@@ -39,10 +31,16 @@ TABOOST003,ColourPop 2,https://affiliate-us.tiktok.com/api/v1/share/AJYOSrECJ98F
 7555979052420220685,EVALESS,https://affiliate-us.tiktok.com/api/v1/share/AJOue62wg0Ov,Other,9/30/2025,3/31/2027
 7615393063691241246,Faiable,https://affiliate-us.tiktok.com/api/v1/share/AJJvOe5tWv7N,Other,3/9/2026,3/31/2027
 7608282472586037006,Farmacy,https://affiliate-us.tiktok.com/api/v1/share/AJOv8wKiPYSu,Other,2/18/2026,3/31/2027
+TABOOST024,Fashion 2 2026,https://affiliate-us.tiktok.com/api/v1/share/AJKTQp8uAA9N,Other,1/1/2026,3/31/2027
+TABOOST021,Fashion 2026,https://affiliate-us.tiktok.com/api/v1/share/AJOJvkLxqtHe,Other,1/1/2026,3/31/2027
+TABOOST010,Fashion Q4,https://affiliate-us.tiktok.com/api/v1/share/AJP1VwtwmPm9,Other,1/1/2026,3/31/2027
 7494174595847964462,Fenty,https://affiliate-us.tiktok.com/api/v1/share/AJYOT3M5WXyL,- Featured -,4/17/2025,3/31/2027
 7621025156525573902,Finnsul,https://affiliate-us.tiktok.com/api/v1/share/AJLKRjnHCz4m,Other,3/24/2026,3/31/2027
 7560646603628824334,Fitory,https://affiliate-us.tiktok.com/api/v1/share/AJOus2dfmZ4k,Other,10/13/2025,3/31/2027
+TABOOST023,Fragrance 2026,https://affiliate-us.tiktok.com/api/v1/share/AJLMMpa2rWrZ,Other,1/1/2026,3/31/2027
 7571931552955942670,Halara,https://affiliate-us.tiktok.com/api/v1/share/AJYORwUTKq39,- Featured -,11/12/2025,3/31/2027
+TABOOST022,Health 2026,https://affiliate-us.tiktok.com/api/v1/share/AJOKCB6XQf6S,Other,1/1/2026,3/31/2027
+TABOOST012,Home Q4,https://affiliate-us.tiktok.com/api/v1/share/AJP1byg44ird,Other,1/1/2026,3/31/2027
 7543380837217191735,homeika,https://affiliate-us.tiktok.com/api/v1/share/AJOuWpm9qrj6,Other,8/27/2025,3/31/2027
 7468433870054278954,Jewelry,https://affiliate-us.tiktok.com/api/v1/share/AJYOU5LFHdIg,Other,2/6/2025,3/31/2027
 7387471942794610478,JLab,https://affiliate-us.tiktok.com/api/v1/share/AJOsghdd9nZI,- Featured -,7/3/2024,3/31/2027
@@ -53,6 +51,7 @@ TABOOST003,ColourPop 2,https://affiliate-us.tiktok.com/api/v1/share/AJYOSrECJ98F
 7470835549616506666,LOVEVOOK,https://affiliate-us.tiktok.com/api/v1/share/AJ4sWdMjLJIi,Other,2/13/2025,3/31/2027
 7545657247088330509,Magcomsen,https://affiliate-us.tiktok.com/api/v1/share/AJOuYWn4SDo5,Other,9/2/2025,3/31/2027
 7511443620639016747,Make Up For Ever,https://affiliate-us.tiktok.com/api/v1/share/AJdncbyOJ5aA,Other,6/2/2025,3/31/2027
+TABOOST025,medicube 2026,https://affiliate-us.tiktok.com/api/v1/share/AJP1rUKfe5QD,Other,1/1/2026,3/31/2027
 7574130666121463566,MERACH,https://affiliate-us.tiktok.com/api/v1/share/AJYOU9SZC6Fe,- Featured -,11/18/2025,3/31/2027
 7515087951723693866,mixsoon,https://affiliate-us.tiktok.com/api/v1/share/AJdncibGwmsp,Other,6/12/2025,3/31/2027
 7556302416360605495,NOBULL,https://affiliate-us.tiktok.com/api/v1/share/AJOujBYT7q6C,- Featured -,10/1/2025,3/31/2027
@@ -70,6 +69,7 @@ TABOOST003,ColourPop 2,https://affiliate-us.tiktok.com/api/v1/share/AJYOSrECJ98F
 7543376369016096525,Pretty Garden,https://affiliate-us.tiktok.com/api/v1/share/AJOuSkMOedGN,Other,8/27/2025,3/31/2027
 7407921752879515434,Pure Daily Care,https://affiliate-us.tiktok.com/api/v1/share/AJYOUZvivP9M,Other,8/27/2024,3/31/2027
 7610535434176169742,QVC,https://affiliate-us.tiktok.com/api/v1/share/AJOvAJeHSwH6,- Featured -,2/24/2026,3/31/2027
+7558566080497321742,Rainbow Boutique,https://affiliate-us.tiktok.com/api/v1/share/AJOulpHWlTYQ,Other,10/7/2025,3/31/2027
 7396087893229651754,SACHEU,https://affiliate-us.tiktok.com/api/v1/share/AJYOVabwFxme,- Featured -,7/26/2024,3/31/2027
 7626526299104429837,Sexy Hair,https://affiliate-us.tiktok.com/api/v1/share/AJOvEyTVPqfX,Other,4/8/2026,3/31/2027
 7540003502219708215,Showitty,https://affiliate-us.tiktok.com/api/v1/share/AJOuOEjgVzNd,Other,8/18/2025,3/31/2027
