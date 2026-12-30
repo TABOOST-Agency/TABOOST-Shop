@@ -1,5 +1,5 @@
 // TABOOST Discovery Platform - Product & Campaign Data Pipeline
-// Generated: 2026-12-29T05:06:14.599Z
+// Generated: 2026-12-30T05:20:16.555Z
 // Dataset: monthend
 // Total Products: 3188 | Active Campaigns: 3188 | TAP Campaigns: 112
 // Unique de-duped names: 3188
@@ -134848,16 +134848,6 @@ window.TAP_CAMPAIGNS_MONTHEND = [
     "startDate": "2025-09-15"
   },
   {
-    "id": "7558566080497321742",
-    "name": "Rainbow Boutique",
-    "priority": "Other",
-    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKMfsuZSa8Sh",
-    "productCount": 5,
-    "image": "https://p16-oec-general-useast8.ttcdn-us.com/tos-useast8-i-rt0ujvrtvp-tx2/a2ead15c9e1249e7b708ba256af6ccbd~tplv-fhlh96nyum-crop-webp:1708:1708.webp?dr=12190&amp;t=555f072d&amp;ps=933b5bde&amp;shp=8dbd94bf&amp;shcp=607f11de&amp;idc=useast5&amp;from=2378011839",
-    "featured": false,
-    "startDate": "2025-10-07"
-  },
-  {
     "id": "7620585725516187406",
     "name": "Arrae",
     "priority": "Other",
@@ -134886,6 +134876,16 @@ window.TAP_CAMPAIGNS_MONTHEND = [
     "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/736c8302a26d40b990db9518a0806c51~tplv-fhlh96nyum-crop-webp:1555:1555.webp?dr=12190&amp;t=555f072d&amp;ps=933b5bde&amp;shp=8dbd94bf&amp;shcp=607f11de&amp;idc=useast5&amp;from=2378011839",
     "featured": false,
     "startDate": "2025-09-02"
+  },
+  {
+    "id": "7558566080497321742",
+    "name": "Rainbow Boutique",
+    "priority": "Other",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKMfsuZSa8Sh",
+    "productCount": 5,
+    "image": "https://p16-oec-general-useast8.ttcdn-us.com/tos-useast8-i-rt0ujvrtvp-tx2/a2ead15c9e1249e7b708ba256af6ccbd~tplv-fhlh96nyum-crop-webp:1708:1708.webp?dr=12190&amp;t=555f072d&amp;ps=933b5bde&amp;shp=8dbd94bf&amp;shcp=607f11de&amp;idc=useast5&amp;from=2378011839",
+    "featured": false,
+    "startDate": "2025-10-07"
   },
   {
     "id": "7706961535436048141",
