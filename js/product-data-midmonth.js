@@ -1,8 +1,8 @@
 // TABOOST Discovery Platform - Product & Campaign Data Pipeline
-// Generated: 2026-12-30T05:20:15.536Z
+// Generated: 2026-12-31T07:24:01.841Z
 // Dataset: midmonth
-// Total Products: 3188 | Active Campaigns: 3188 | TAP Campaigns: 112
-// Unique de-duped names: 3188
+// Total Products: 3197 | Active Campaigns: 3197 | TAP Campaigns: 113
+// Unique de-duped names: 3197
 
 window.PRODUCT_DATA = [
   {
@@ -29319,27 +29319,6 @@ window.PRODUCT_DATA = [
     "campaignName": "COSRX",
     "campaignIds": [
       "7611290223394866958"
-    ]
-  },
-  {
-    "id": "1729439482671567205",
-    "name": "FAIABLE FADE CRAFT Unisex Casual Oversized Acid Wash to...",
-    "creator": "Faiable Fashion",
-    "price": "$53.99-$99.99",
-    "commission": "10%",
-    "vsText": "vs. open collab 5%",
-    "category": "Womenswear & Underwear",
-    "type": "campaign",
-    "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/e6d85f4d6e49439bbdb231e4dcc82681~tplv-fhlh96nyum-crop-webp:1600:2133.webp?dr=12190&amp;t=555f072d&amp;ps=933b5bde&amp;shp=8dbd94bf&amp;shcp=607f11de&amp;idc=useast5&amp;from=2378011839",
-    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKMfroLKq591",
-    "rank": 1,
-    "sold": "119,665",
-    "isAI": false,
-    "score": 7,
-    "campaignId": "7615393063691241246",
-    "campaignName": "Faiable",
-    "campaignIds": [
-      "7615393063691241246"
     ]
   },
   {
@@ -60302,7 +60281,7 @@ window.PRODUCT_DATA = [
     "creator": "Unknown Shop",
     "price": "$15.28",
     "commission": "11%",
-    "vsText": "",
+    "vsText": "vs. open collab 8%",
     "category": "Womenswear & Underwear",
     "type": "campaign",
     "image": "https://p19-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/f315f3f4073a44738c089a5b3d175b3c~tplv-fhlh96nyum-crop-webp:1350:1800.webp?dr=12190&amp;t=555f072d&amp;ps=933b5bde&amp;shp=8dbd94bf&amp;shcp=607f11de&amp;idc=useast5&amp;from=2378011839",
@@ -66720,6 +66699,216 @@ window.PRODUCT_DATA = [
     "campaignName": "GS Accessories",
     "campaignIds": [
       "TABOOST047"
+    ]
+  },
+  {
+    "id": "1729439482671567205",
+    "name": "FAIABLE Unisex Oversized Hoodie Vintage Streetwear H...",
+    "creator": "Faiable Fashion",
+    "price": "$46.79-$56.99",
+    "commission": "12%",
+    "vsText": "",
+    "category": "Womenswear & Underwear",
+    "type": "campaign",
+    "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/e6d85f4d6e49439bbdb231e4dcc82681~tplv-fhlh96nyum-crop-webp:1600:2133.webp?dr=12190&amp;t=555f072d&amp;ps=933b5bde&amp;shp=8dbd94bf&amp;shcp=607f11de&amp;idc=useast5&amp;from=2378011839",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKNSkn1OdXYI",
+    "rank": 1,
+    "sold": "127,289",
+    "isAI": false,
+    "score": 3,
+    "campaignId": "7725191561753134861",
+    "campaignName": "Faiable 2",
+    "campaignIds": [
+      "7725191561753134861"
+    ]
+  },
+  {
+    "id": "1729439597925077349",
+    "name": "FAIABLE Unisex Hoodies Pullover Oversized Hoodie Plu...",
+    "creator": "Faiable Fashion",
+    "price": "$48.59-$53.99",
+    "commission": "12%",
+    "vsText": "",
+    "category": "Womenswear & Underwear",
+    "type": "campaign",
+    "image": "",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKNSkn1OdXYI",
+    "rank": 1,
+    "sold": "35,636",
+    "isAI": false,
+    "score": 3,
+    "campaignId": "7725191561753134861",
+    "campaignName": "Faiable 2",
+    "campaignIds": [
+      "7725191561753134861"
+    ]
+  },
+  {
+    "id": "1731186747983171941",
+    "name": "FAIABLE Lightweight Semi Sheer Long Sleeve Blouse for ...",
+    "creator": "Unknown Shop",
+    "price": "$19.99",
+    "commission": "12%",
+    "vsText": "",
+    "category": "Womenswear & Underwear",
+    "type": "campaign",
+    "image": "",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKNSkn1OdXYI",
+    "rank": 1,
+    "sold": "3,708",
+    "isAI": false,
+    "score": 2,
+    "campaignId": "7725191561753134861",
+    "campaignName": "Faiable 2",
+    "campaignIds": [
+      "7725191561753134861"
+    ]
+  },
+  {
+    "id": "1732165842695065957",
+    "name": "FAIABLE Women's Short Sleeve T Shirts Crew Neck Slub 100...",
+    "creator": "Unknown Shop",
+    "price": "$19.99",
+    "commission": "12%",
+    "vsText": "",
+    "category": "Womenswear & Underwear",
+    "type": "campaign",
+    "image": "",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKNSkn1OdXYI",
+    "rank": 1,
+    "sold": "1,882",
+    "isAI": false,
+    "score": 2,
+    "campaignId": "7725191561753134861",
+    "campaignName": "Faiable 2",
+    "campaignIds": [
+      "7725191561753134861"
+    ]
+  },
+  {
+    "id": "1732272260938764645",
+    "name": "FAIABLE Wide Leg Baggy Sweatpants Barrel Cotton Ble...",
+    "creator": "Unknown Shop",
+    "price": "$39.99",
+    "commission": "12%",
+    "vsText": "",
+    "category": "Womenswear & Underwear",
+    "type": "campaign",
+    "image": "",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKNSkn1OdXYI",
+    "rank": 1,
+    "sold": "2,299",
+    "isAI": false,
+    "score": 2,
+    "campaignId": "7725191561753134861",
+    "campaignName": "Faiable 2",
+    "campaignIds": [
+      "7725191561753134861"
+    ]
+  },
+  {
+    "id": "1732358886692000101",
+    "name": "FAIABLE Oversized Quarter Zip Sweatshirt Women Men Fleec...",
+    "creator": "Unknown Shop",
+    "price": "$53.99",
+    "commission": "12%",
+    "vsText": "",
+    "category": "Womenswear & Underwear",
+    "type": "campaign",
+    "image": "",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKNSkn1OdXYI",
+    "rank": 1,
+    "sold": "1,138",
+    "isAI": false,
+    "score": 2,
+    "campaignId": "7725191561753134861",
+    "campaignName": "Faiable 2",
+    "campaignIds": [
+      "7725191561753134861"
+    ]
+  },
+  {
+    "id": "1732358924023402853",
+    "name": "FAIABLE Oversized Henley Sweatshirt Women Men Fleec...",
+    "creator": "Unknown Shop",
+    "price": "$49.99",
+    "commission": "12%",
+    "vsText": "",
+    "category": "Womenswear & Underwear",
+    "type": "campaign",
+    "image": "",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKNSkn1OdXYI",
+    "rank": 1,
+    "sold": "6,263",
+    "isAI": false,
+    "score": 2,
+    "campaignId": "7725191561753134861",
+    "campaignName": "Faiable 2",
+    "campaignIds": [
+      "7725191561753134861"
+    ]
+  },
+  {
+    "id": "1732388156517814629",
+    "name": "FAIABLE Vintage Washed Henley Long Sleeve Shirt 100...",
+    "creator": "Unknown Shop",
+    "price": "$29.99",
+    "commission": "12%",
+    "vsText": "",
+    "category": "Other",
+    "type": "campaign",
+    "image": "",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKNSkn1OdXYI",
+    "rank": 1,
+    "sold": "4,473",
+    "isAI": false,
+    "score": 2,
+    "campaignId": "7725191561753134861",
+    "campaignName": "Faiable 2",
+    "campaignIds": [
+      "7725191561753134861"
+    ]
+  },
+  {
+    "id": "1732388385375162725",
+    "name": "FAIABLE Unisex Vintage Washed T Shirt Heavyweight ...",
+    "creator": "Unknown Shop",
+    "price": "$19.99",
+    "commission": "12%",
+    "vsText": "",
+    "category": "Other",
+    "type": "campaign",
+    "image": "",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKNSkn1OdXYI",
+    "rank": 1,
+    "sold": "1,041",
+    "isAI": false,
+    "score": 2,
+    "campaignId": "7725191561753134861",
+    "campaignName": "Faiable 2",
+    "campaignIds": [
+      "7725191561753134861"
+    ]
+  },
+  {
+    "id": "1732457052692713829",
+    "name": "FAIABLE Unisex Cargo Shorts Loose Fit 100% Cotton Utility ...",
+    "creator": "Unknown Shop",
+    "price": "$45.99-$47.99",
+    "commission": "12%",
+    "vsText": "",
+    "category": "Womenswear & Underwear",
+    "type": "campaign",
+    "image": "",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKNSkn1OdXYI",
+    "rank": 1,
+    "sold": "1,348",
+    "isAI": false,
+    "score": 2,
+    "campaignId": "7725191561753134861",
+    "campaignName": "Faiable 2",
+    "campaignIds": [
+      "7725191561753134861"
     ]
   },
   {
@@ -96273,27 +96462,6 @@ window.CAMPAIGN_DATA = [
     ]
   },
   {
-    "id": "1729439482671567205",
-    "name": "FAIABLE FADE CRAFT Unisex Casual Oversized Acid Wash to...",
-    "creator": "Faiable Fashion",
-    "price": "$53.99-$99.99",
-    "commission": "10%",
-    "vsText": "vs. open collab 5%",
-    "category": "Womenswear & Underwear",
-    "type": "campaign",
-    "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/e6d85f4d6e49439bbdb231e4dcc82681~tplv-fhlh96nyum-crop-webp:1600:2133.webp?dr=12190&amp;t=555f072d&amp;ps=933b5bde&amp;shp=8dbd94bf&amp;shcp=607f11de&amp;idc=useast5&amp;from=2378011839",
-    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKMfroLKq591",
-    "rank": 1,
-    "sold": "119,665",
-    "isAI": false,
-    "score": 7,
-    "campaignId": "7615393063691241246",
-    "campaignName": "Faiable",
-    "campaignIds": [
-      "7615393063691241246"
-    ]
-  },
-  {
     "id": "1731651043684028773",
     "name": "FAIABLE Unisex Oversized Zip-Up Hoodie in Acid Wash Heav...",
     "creator": "Unknown Shop",
@@ -127253,7 +127421,7 @@ window.CAMPAIGN_DATA = [
     "creator": "Unknown Shop",
     "price": "$15.28",
     "commission": "11%",
-    "vsText": "",
+    "vsText": "vs. open collab 8%",
     "category": "Womenswear & Underwear",
     "type": "campaign",
     "image": "https://p19-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/f315f3f4073a44738c089a5b3d175b3c~tplv-fhlh96nyum-crop-webp:1350:1800.webp?dr=12190&amp;t=555f072d&amp;ps=933b5bde&amp;shp=8dbd94bf&amp;shcp=607f11de&amp;idc=useast5&amp;from=2378011839",
@@ -133674,6 +133842,216 @@ window.CAMPAIGN_DATA = [
     ]
   },
   {
+    "id": "1729439482671567205",
+    "name": "FAIABLE Unisex Oversized Hoodie Vintage Streetwear H...",
+    "creator": "Faiable Fashion",
+    "price": "$46.79-$56.99",
+    "commission": "12%",
+    "vsText": "",
+    "category": "Womenswear & Underwear",
+    "type": "campaign",
+    "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/e6d85f4d6e49439bbdb231e4dcc82681~tplv-fhlh96nyum-crop-webp:1600:2133.webp?dr=12190&amp;t=555f072d&amp;ps=933b5bde&amp;shp=8dbd94bf&amp;shcp=607f11de&amp;idc=useast5&amp;from=2378011839",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKNSkn1OdXYI",
+    "rank": 1,
+    "sold": "127,289",
+    "isAI": false,
+    "score": 3,
+    "campaignId": "7725191561753134861",
+    "campaignName": "Faiable 2",
+    "campaignIds": [
+      "7725191561753134861"
+    ]
+  },
+  {
+    "id": "1729439597925077349",
+    "name": "FAIABLE Unisex Hoodies Pullover Oversized Hoodie Plu...",
+    "creator": "Faiable Fashion",
+    "price": "$48.59-$53.99",
+    "commission": "12%",
+    "vsText": "",
+    "category": "Womenswear & Underwear",
+    "type": "campaign",
+    "image": "",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKNSkn1OdXYI",
+    "rank": 1,
+    "sold": "35,636",
+    "isAI": false,
+    "score": 3,
+    "campaignId": "7725191561753134861",
+    "campaignName": "Faiable 2",
+    "campaignIds": [
+      "7725191561753134861"
+    ]
+  },
+  {
+    "id": "1731186747983171941",
+    "name": "FAIABLE Lightweight Semi Sheer Long Sleeve Blouse for ...",
+    "creator": "Unknown Shop",
+    "price": "$19.99",
+    "commission": "12%",
+    "vsText": "",
+    "category": "Womenswear & Underwear",
+    "type": "campaign",
+    "image": "",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKNSkn1OdXYI",
+    "rank": 1,
+    "sold": "3,708",
+    "isAI": false,
+    "score": 2,
+    "campaignId": "7725191561753134861",
+    "campaignName": "Faiable 2",
+    "campaignIds": [
+      "7725191561753134861"
+    ]
+  },
+  {
+    "id": "1732165842695065957",
+    "name": "FAIABLE Women's Short Sleeve T Shirts Crew Neck Slub 100...",
+    "creator": "Unknown Shop",
+    "price": "$19.99",
+    "commission": "12%",
+    "vsText": "",
+    "category": "Womenswear & Underwear",
+    "type": "campaign",
+    "image": "",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKNSkn1OdXYI",
+    "rank": 1,
+    "sold": "1,882",
+    "isAI": false,
+    "score": 2,
+    "campaignId": "7725191561753134861",
+    "campaignName": "Faiable 2",
+    "campaignIds": [
+      "7725191561753134861"
+    ]
+  },
+  {
+    "id": "1732272260938764645",
+    "name": "FAIABLE Wide Leg Baggy Sweatpants Barrel Cotton Ble...",
+    "creator": "Unknown Shop",
+    "price": "$39.99",
+    "commission": "12%",
+    "vsText": "",
+    "category": "Womenswear & Underwear",
+    "type": "campaign",
+    "image": "",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKNSkn1OdXYI",
+    "rank": 1,
+    "sold": "2,299",
+    "isAI": false,
+    "score": 2,
+    "campaignId": "7725191561753134861",
+    "campaignName": "Faiable 2",
+    "campaignIds": [
+      "7725191561753134861"
+    ]
+  },
+  {
+    "id": "1732358886692000101",
+    "name": "FAIABLE Oversized Quarter Zip Sweatshirt Women Men Fleec...",
+    "creator": "Unknown Shop",
+    "price": "$53.99",
+    "commission": "12%",
+    "vsText": "",
+    "category": "Womenswear & Underwear",
+    "type": "campaign",
+    "image": "",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKNSkn1OdXYI",
+    "rank": 1,
+    "sold": "1,138",
+    "isAI": false,
+    "score": 2,
+    "campaignId": "7725191561753134861",
+    "campaignName": "Faiable 2",
+    "campaignIds": [
+      "7725191561753134861"
+    ]
+  },
+  {
+    "id": "1732358924023402853",
+    "name": "FAIABLE Oversized Henley Sweatshirt Women Men Fleec...",
+    "creator": "Unknown Shop",
+    "price": "$49.99",
+    "commission": "12%",
+    "vsText": "",
+    "category": "Womenswear & Underwear",
+    "type": "campaign",
+    "image": "",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKNSkn1OdXYI",
+    "rank": 1,
+    "sold": "6,263",
+    "isAI": false,
+    "score": 2,
+    "campaignId": "7725191561753134861",
+    "campaignName": "Faiable 2",
+    "campaignIds": [
+      "7725191561753134861"
+    ]
+  },
+  {
+    "id": "1732388156517814629",
+    "name": "FAIABLE Vintage Washed Henley Long Sleeve Shirt 100...",
+    "creator": "Unknown Shop",
+    "price": "$29.99",
+    "commission": "12%",
+    "vsText": "",
+    "category": "Other",
+    "type": "campaign",
+    "image": "",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKNSkn1OdXYI",
+    "rank": 1,
+    "sold": "4,473",
+    "isAI": false,
+    "score": 2,
+    "campaignId": "7725191561753134861",
+    "campaignName": "Faiable 2",
+    "campaignIds": [
+      "7725191561753134861"
+    ]
+  },
+  {
+    "id": "1732388385375162725",
+    "name": "FAIABLE Unisex Vintage Washed T Shirt Heavyweight ...",
+    "creator": "Unknown Shop",
+    "price": "$19.99",
+    "commission": "12%",
+    "vsText": "",
+    "category": "Other",
+    "type": "campaign",
+    "image": "",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKNSkn1OdXYI",
+    "rank": 1,
+    "sold": "1,041",
+    "isAI": false,
+    "score": 2,
+    "campaignId": "7725191561753134861",
+    "campaignName": "Faiable 2",
+    "campaignIds": [
+      "7725191561753134861"
+    ]
+  },
+  {
+    "id": "1732457052692713829",
+    "name": "FAIABLE Unisex Cargo Shorts Loose Fit 100% Cotton Utility ...",
+    "creator": "Unknown Shop",
+    "price": "$45.99-$47.99",
+    "commission": "12%",
+    "vsText": "",
+    "category": "Womenswear & Underwear",
+    "type": "campaign",
+    "image": "",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKNSkn1OdXYI",
+    "rank": 1,
+    "sold": "1,348",
+    "isAI": false,
+    "score": 2,
+    "campaignId": "7725191561753134861",
+    "campaignName": "Faiable 2",
+    "campaignIds": [
+      "7725191561753134861"
+    ]
+  },
+  {
     "id": "1732532959287677884",
     "name": "tarte SPOTTED icons best-sellers set - shape tape full coverage concealer + free tubing mascara",
     "creator": "Tarte Cosmetics",
@@ -134668,6 +135046,16 @@ window.TAP_CAMPAIGNS = [
     "startDate": "2025-02-06"
   },
   {
+    "id": "7725191561753134861",
+    "name": "Faiable 2",
+    "priority": "Other",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKNSkn1OdXYI",
+    "productCount": 10,
+    "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/e6d85f4d6e49439bbdb231e4dcc82681~tplv-fhlh96nyum-crop-webp:1600:2133.webp?dr=12190&amp;t=555f072d&amp;ps=933b5bde&amp;shp=8dbd94bf&amp;shcp=607f11de&amp;idc=useast5&amp;from=2378011839",
+    "featured": false,
+    "startDate": "2026-12-30"
+  },
+  {
     "id": "7641358366681433870",
     "name": "Rowan Appliance",
     "priority": "Other",
@@ -134858,16 +135246,6 @@ window.TAP_CAMPAIGNS = [
     "startDate": "2026-03-23"
   },
   {
-    "id": "7615393063691241246",
-    "name": "Faiable",
-    "priority": "Other",
-    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKMfroLKq591",
-    "productCount": 5,
-    "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/e6d85f4d6e49439bbdb231e4dcc82681~tplv-fhlh96nyum-crop-webp:1600:2133.webp?dr=12190&amp;t=555f072d&amp;ps=933b5bde&amp;shp=8dbd94bf&amp;shcp=607f11de&amp;idc=useast5&amp;from=2378011839",
-    "featured": false,
-    "startDate": "2026-03-09"
-  },
-  {
     "id": "7545657247088330509",
     "name": "Magcomsen",
     "priority": "Other",
@@ -134916,6 +135294,16 @@ window.TAP_CAMPAIGNS = [
     "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/29663d0aa7c34f1a982331de75e6467e~tplv-fhlh96nyum-crop-webp:750:750.webp?dr=12190&amp;t=555f072d&amp;ps=933b5bde&amp;shp=8dbd94bf&amp;shcp=607f11de&amp;idc=useast5&amp;from=2378011839",
     "featured": false,
     "startDate": "2025-03-24"
+  },
+  {
+    "id": "7615393063691241246",
+    "name": "Faiable",
+    "priority": "Other",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKMfroLKq591",
+    "productCount": 4,
+    "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/4b4b3b540cc84babae69b96636fa1089~tplv-fhlh96nyum-crop-webp:1600:1600.webp?dr=12190&amp;t=555f072d&amp;ps=933b5bde&amp;shp=8dbd94bf&amp;shcp=607f11de&amp;idc=useast5&amp;from=2378011839",
+    "featured": false,
+    "startDate": "2026-03-09"
   },
   {
     "id": "7535170680670832398",
