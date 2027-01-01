@@ -1,8 +1,8 @@
 // TABOOST Discovery Platform - Product & Campaign Data Pipeline
-// Generated: 2026-12-31T07:24:02.399Z
+// Generated: 2027-01-01T17:12:29.193Z
 // Dataset: monthend
-// Total Products: 3197 | Active Campaigns: 3197 | TAP Campaigns: 113
-// Unique de-duped names: 3197
+// Total Products: 3186 | Active Campaigns: 3186 | TAP Campaigns: 111
+// Unique de-duped names: 3186
 
 window.PRODUCT_DATA_MONTHEND = [
   {
@@ -24753,7 +24753,7 @@ window.PRODUCT_DATA_MONTHEND = [
     "category": "Beauty & Personal Care",
     "type": "campaign",
     "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/a0302760d4f3437b8a832567c9e4f055~tplv-fhlh96nyum-crop-webp:1280:1280.webp?dr=12190&amp;t=555f072d&amp;ps=933b5bde&amp;shp=8dbd94bf&amp;shcp=607f11de&amp;idc=useast5&amp;from=2378011839",
-    "link": "https://affiliate-us.tiktok.com/api/v1/share/AJOupxA0QqvC",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKODhynUIkTe",
     "rank": 1,
     "sold": "107,421",
     "isAI": false,
@@ -24774,7 +24774,7 @@ window.PRODUCT_DATA_MONTHEND = [
     "category": "Beauty & Personal Care",
     "type": "campaign",
     "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/d7912d7b83714c6aac44d9022b1e1921~tplv-fhlh96nyum-crop-webp:1280:1280.webp?dr=12190&amp;t=555f072d&amp;ps=933b5bde&amp;shp=8dbd94bf&amp;shcp=607f11de&amp;idc=useast5&amp;from=2378011839",
-    "link": "https://affiliate-us.tiktok.com/api/v1/share/AJOupxA0QqvC",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKODhynUIkTe",
     "rank": 1,
     "sold": "80,380",
     "isAI": false,
@@ -24795,7 +24795,7 @@ window.PRODUCT_DATA_MONTHEND = [
     "category": "Beauty & Personal Care",
     "type": "campaign",
     "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/cfe117fad6134a7fa00249aa5654c90d~tplv-fhlh96nyum-crop-webp:1280:1280.webp?dr=12190&amp;t=555f072d&amp;ps=933b5bde&amp;shp=8dbd94bf&amp;shcp=607f11de&amp;idc=useast5&amp;from=2378011839",
-    "link": "https://affiliate-us.tiktok.com/api/v1/share/AJOupxA0QqvC",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKODhynUIkTe",
     "rank": 1,
     "sold": "79,815",
     "isAI": false,
@@ -24816,7 +24816,7 @@ window.PRODUCT_DATA_MONTHEND = [
     "category": "Beauty & Personal Care",
     "type": "campaign",
     "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/50cb13dfe4d44d77b7e63e25c1f27265~tplv-fhlh96nyum-crop-webp:1280:1280.webp?dr=12190&amp;t=555f072d&amp;ps=933b5bde&amp;shp=8dbd94bf&amp;shcp=607f11de&amp;idc=useast5&amp;from=2378011839",
-    "link": "https://affiliate-us.tiktok.com/api/v1/share/AJOupxA0QqvC",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKODhynUIkTe",
     "rank": 1,
     "sold": "28,799",
     "isAI": false,
@@ -24837,7 +24837,7 @@ window.PRODUCT_DATA_MONTHEND = [
     "category": "Beauty & Personal Care",
     "type": "campaign",
     "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/e0e8fb578e2c4f6a8805e471e58ddff0~tplv-fhlh96nyum-crop-webp:1280:1280.webp?dr=12190&amp;t=555f072d&amp;ps=933b5bde&amp;shp=8dbd94bf&amp;shcp=607f11de&amp;idc=useast5&amp;from=2378011839",
-    "link": "https://affiliate-us.tiktok.com/api/v1/share/AJOupxA0QqvC",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKODhynUIkTe",
     "rank": 1,
     "sold": "60,714",
     "isAI": false,
@@ -24858,7 +24858,7 @@ window.PRODUCT_DATA_MONTHEND = [
     "category": "Beauty & Personal Care",
     "type": "campaign",
     "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/bc2b181a089f4a1aba9addd4a77c5069~tplv-fhlh96nyum-crop-webp:1280:1280.webp?dr=12190&amp;t=555f072d&amp;ps=933b5bde&amp;shp=8dbd94bf&amp;shcp=607f11de&amp;idc=useast5&amp;from=2378011839",
-    "link": "https://affiliate-us.tiktok.com/api/v1/share/AJOupxA0QqvC",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKODhynUIkTe",
     "rank": 1,
     "sold": "24,254",
     "isAI": false,
@@ -24879,7 +24879,7 @@ window.PRODUCT_DATA_MONTHEND = [
     "category": "Beauty & Personal Care",
     "type": "campaign",
     "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/7c6b27c41fcc4d3c801e841c72c61b43~tplv-fhlh96nyum-crop-webp:1280:1280.webp?dr=12190&amp;t=555f072d&amp;ps=933b5bde&amp;shp=8dbd94bf&amp;shcp=607f11de&amp;idc=useast5&amp;from=2378011839",
-    "link": "https://affiliate-us.tiktok.com/api/v1/share/AJOupxA0QqvC",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKODhynUIkTe",
     "rank": 1,
     "sold": "17,585",
     "isAI": false,
@@ -24900,7 +24900,7 @@ window.PRODUCT_DATA_MONTHEND = [
     "category": "Beauty & Personal Care",
     "type": "campaign",
     "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/faae72dcd836447894a5a701796da9de~tplv-fhlh96nyum-crop-webp:1280:1280.webp?dr=12190&amp;t=555f072d&amp;ps=933b5bde&amp;shp=8dbd94bf&amp;shcp=607f11de&amp;idc=useast5&amp;from=2378011839",
-    "link": "https://affiliate-us.tiktok.com/api/v1/share/AJOupxA0QqvC",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKODhynUIkTe",
     "rank": 1,
     "sold": "21,653",
     "isAI": false,
@@ -66909,237 +66909,6 @@ window.PRODUCT_DATA_MONTHEND = [
     "campaignName": "Faiable 2",
     "campaignIds": [
       "7725191561753134861"
-    ]
-  },
-  {
-    "id": "1732532959287677884",
-    "name": "tarte SPOTTED icons best-sellers set - shape tape full coverage concealer + free tubing mascara",
-    "creator": "Tarte Cosmetics",
-    "price": "$32.00",
-    "commission": "23%",
-    "vsText": "vs. open collab 15%",
-    "category": "Beauty & Personal Care",
-    "type": "campaign",
-    "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/6572639a44da45cab910ae5b18a968d3~tplv-fhlh96nyum-origin-jpeg.jpeg?dr=12178&from=520841845&idc=useast5&ps=933b5bde&shcp=b3125ac7&shp=1f0b6a75&t=555f072d",
-    "link": "https://affiliate-us.tiktok.com/api/v1/share/AK2oNjZEcMOB",
-    "rank": 1,
-    "sold": "5,241",
-    "isAI": false,
-    "score": 0,
-    "campaignId": "7706961535436048141",
-    "campaignName": "Tarte BFCM",
-    "campaignIds": [
-      "7706961535436048141"
-    ]
-  },
-  {
-    "id": "1732532962438648764",
-    "name": "tarte SPOTTED icons creamy best-sellers set - shape tape creamy hydrating full coverage concealer + free tubing mascara",
-    "creator": "Tarte Cosmetics",
-    "price": "$32.00",
-    "commission": "23%",
-    "vsText": "vs. open collab 15%",
-    "category": "Beauty & Personal Care",
-    "type": "campaign",
-    "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/d35b29f8baf94f2db1d81d2b16c10566~tplv-fhlh96nyum-origin-jpeg.jpeg?dr=12178&from=520841845&idc=useast5&ps=933b5bde&shcp=b3125ac7&shp=1f0b6a75&t=555f072d",
-    "link": "https://affiliate-us.tiktok.com/api/v1/share/AK2oNjZEcMOB",
-    "rank": 1,
-    "sold": "1,324",
-    "isAI": false,
-    "score": 0,
-    "campaignId": "7706961535436048141",
-    "campaignName": "Tarte BFCM",
-    "campaignIds": [
-      "7706961535436048141"
-    ]
-  },
-  {
-    "id": "1732704099239826364",
-    "name": "tarte lip & cheek gift set - 3 mini macaron cream & powder blushes & 3 mini lips",
-    "creator": "Tarte Cosmetics",
-    "price": "$35.00",
-    "commission": "23%",
-    "vsText": "vs. open collab 15%",
-    "category": "Beauty & Personal Care",
-    "type": "campaign",
-    "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/b0f945548d9d48baba43c3aa2fad957c~tplv-fhlh96nyum-origin-jpeg.jpeg?dr=12178&from=520841845&idc=useast5&ps=933b5bde&shcp=b3125ac7&shp=1f0b6a75&t=555f072d",
-    "link": "https://affiliate-us.tiktok.com/api/v1/share/AK2oNjZEcMOB",
-    "rank": 1,
-    "sold": "4,423",
-    "isAI": false,
-    "score": 0,
-    "campaignId": "7706961535436048141",
-    "campaignName": "Tarte BFCM",
-    "campaignIds": [
-      "7706961535436048141"
-    ]
-  },
-  {
-    "id": "1732780960560354236",
-    "name": "tarte tartelette lash crystals \u2013 multi-dimensional mascara glitter toppers",
-    "creator": "Tarte Cosmetics",
-    "price": "$28.00",
-    "commission": "23%",
-    "vsText": "vs. open collab 15%",
-    "category": "Beauty & Personal Care",
-    "type": "campaign",
-    "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/344c64cefa934e83b74f63250c04887d~tplv-fhlh96nyum-origin-jpeg.jpeg?dr=12178&from=520841845&idc=useast5&ps=933b5bde&shcp=b3125ac7&shp=1f0b6a75&t=555f072d",
-    "link": "https://affiliate-us.tiktok.com/api/v1/share/AK2oNjZEcMOB",
-    "rank": 1,
-    "sold": "728",
-    "isAI": false,
-    "score": 0,
-    "campaignId": "7706961535436048141",
-    "campaignName": "Tarte BFCM",
-    "campaignIds": [
-      "7706961535436048141"
-    ]
-  },
-  {
-    "id": "1732812859219350460",
-    "name": "tartelette\u2122 underachiever tubing mascara",
-    "creator": "Tarte Cosmetics",
-    "price": "$26.00",
-    "commission": "23%",
-    "vsText": "vs. open collab 15%",
-    "category": "Beauty & Personal Care",
-    "type": "campaign",
-    "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/1ecc889e188341ecab064baa28609567~tplv-fhlh96nyum-origin-jpeg.jpeg?dr=12178&from=520841845&idc=useast5&ps=933b5bde&shcp=b3125ac7&shp=1f0b6a75&t=555f072d",
-    "link": "https://affiliate-us.tiktok.com/api/v1/share/AK2oNjZEcMOB",
-    "rank": 1,
-    "sold": "1,168",
-    "isAI": false,
-    "score": 0,
-    "campaignId": "7706961535436048141",
-    "campaignName": "Tarte BFCM",
-    "campaignIds": [
-      "7706961535436048141"
-    ]
-  },
-  {
-    "id": "1732491751966151612",
-    "name": "tarte face card never declines CC undereye & FREE brush - full coverage undereye corrector",
-    "creator": "Tarte Cosmetics",
-    "price": "$30.00",
-    "commission": "18%",
-    "vsText": "vs. open collab 15%",
-    "category": "Beauty & Personal Care",
-    "type": "campaign",
-    "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/7b553263d10848f1b680aee765ad3c96~tplv-fhlh96nyum-origin-jpeg.jpeg?dr=12178&from=520841845&idc=useast5&ps=933b5bde&shcp=b3125ac7&shp=1f0b6a75&t=555f072d",
-    "link": "https://affiliate-us.tiktok.com/api/v1/share/AJfxHvhaij0S",
-    "rank": 1,
-    "sold": "27,922",
-    "isAI": false,
-    "score": 0,
-    "campaignId": "7683368705570850573",
-    "campaignName": "Tarte x TABOOST",
-    "campaignIds": [
-      "7683368705570850573"
-    ]
-  },
-  {
-    "id": "1732532946021946300",
-    "name": "tarte say less maracuja juicy lip duo - viral lip plump & lip gloss with 2 FREE charms",
-    "creator": "Tarte Cosmetics",
-    "price": "$23.00",
-    "commission": "18%",
-    "vsText": "vs. open collab 15%",
-    "category": "Beauty & Personal Care",
-    "type": "campaign",
-    "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/31453a2dbdf844adbd78b3054f04068d~tplv-fhlh96nyum-origin-jpeg.jpeg?dr=12178&from=520841845&idc=useast5&ps=933b5bde&shcp=b3125ac7&shp=1f0b6a75&t=555f072d",
-    "link": "https://affiliate-us.tiktok.com/api/v1/share/AJfxHvhaij0S",
-    "rank": 1,
-    "sold": "3,255",
-    "isAI": false,
-    "score": 0,
-    "campaignId": "7683368705570850573",
-    "campaignName": "Tarte x TABOOST",
-    "campaignIds": [
-      "7683368705570850573"
-    ]
-  },
-  {
-    "id": "1732532972213081020",
-    "name": "tarte's eyes on me mascara & liner clutch - tartelette tubing primer, mascara & eyeliner, 2 free + clutch",
-    "creator": "Tarte Cosmetics",
-    "price": "$48.00",
-    "commission": "18%",
-    "vsText": "vs. open collab 15%",
-    "category": "Beauty & Personal Care",
-    "type": "campaign",
-    "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/4971acca47884a568d449e722c035676~tplv-fhlh96nyum-origin-jpeg.jpeg?dr=12178&from=520841845&idc=useast5&ps=933b5bde&shcp=b3125ac7&shp=1f0b6a75&t=555f072d",
-    "link": "https://affiliate-us.tiktok.com/api/v1/share/AJfxHvhaij0S",
-    "rank": 1,
-    "sold": "13,659",
-    "isAI": false,
-    "score": 0,
-    "campaignId": "7683368705570850573",
-    "campaignName": "Tarte x TABOOST",
-    "campaignIds": [
-      "7683368705570850573"
-    ]
-  },
-  {
-    "id": "1732532973640324028",
-    "name": "tarte XOXO blush & glow macaron trio - 3 mini limited edition cream & powder blushes, 1 free",
-    "creator": "Tarte Cosmetics",
-    "price": "$37.00",
-    "commission": "18%",
-    "vsText": "vs. open collab 15%",
-    "category": "Beauty & Personal Care",
-    "type": "campaign",
-    "image": "https://p19-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/061703b7ba9b4e0b95d29cc4a23f1801~tplv-fhlh96nyum-origin-jpeg.jpeg?dr=12178&from=520841845&idc=useast5&ps=933b5bde&shcp=b3125ac7&shp=1f0b6a75&t=555f072d",
-    "link": "https://affiliate-us.tiktok.com/api/v1/share/AJfxHvhaij0S",
-    "rank": 1,
-    "sold": "2,993",
-    "isAI": false,
-    "score": 0,
-    "campaignId": "7683368705570850573",
-    "campaignName": "Tarte x TABOOST",
-    "campaignIds": [
-      "7683368705570850573"
-    ]
-  },
-  {
-    "id": "1732537697905906620",
-    "name": "tarte snatch & conceal duo - shape tape blur concealer stick + snatch stick contour",
-    "creator": "Tarte Cosmetics",
-    "price": "$32.00",
-    "commission": "18%",
-    "vsText": "vs. open collab 15%",
-    "category": "Beauty & Personal Care",
-    "type": "campaign",
-    "image": "https://p19-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/cf0bed65d04b4892941254f265a57481~tplv-fhlh96nyum-origin-jpeg.jpeg?dr=12178&from=520841845&idc=useast5&ps=933b5bde&shcp=b3125ac7&shp=1f0b6a75&t=555f072d",
-    "link": "https://affiliate-us.tiktok.com/api/v1/share/AJfxHvhaij0S",
-    "rank": 1,
-    "sold": "5,270",
-    "isAI": false,
-    "score": 0,
-    "campaignId": "7683368705570850573",
-    "campaignName": "Tarte x TABOOST",
-    "campaignIds": [
-      "7683368705570850573"
-    ]
-  },
-  {
-    "id": "1732748712063111195",
-    "name": "[FREE GIFT_Dr.Melaxin Official] Kojic Glow & Calcium Bounce Set, 8-Piece | Turmeric Face Pads, Exfoliating Serum & Body Spray + Eye Cream, Under Eye Patches & Multi Balm | Dark Spot, Glow & Firming Care | Korean Skincare, Skin Products, Gift Sets",
-    "creator": "Dr.Melaxin",
-    "price": "$71.20",
-    "commission": "21%",
-    "vsText": "vs. open collab 15%",
-    "category": "Beauty & Personal Care",
-    "type": "campaign",
-    "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/536b22d61e2d4e5e9446763b580b9fd0~tplv-fhlh96nyum-origin-jpeg.jpeg?dr=12178&from=520841845&idc=useast5&ps=933b5bde&shcp=b3125ac7&shp=1f0b6a75&t=555f072d",
-    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKJLwWptkvOV",
-    "rank": 1,
-    "sold": "21,798",
-    "isAI": false,
-    "score": 0,
-    "campaignId": "7721568527869970189",
-    "campaignName": "DR.MELAXIN",
-    "campaignIds": [
-      "7721568527869970189"
     ]
   }
 ];
@@ -91893,7 +91662,7 @@ window.CAMPAIGN_DATA_MONTHEND = [
     "category": "Beauty & Personal Care",
     "type": "campaign",
     "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/a0302760d4f3437b8a832567c9e4f055~tplv-fhlh96nyum-crop-webp:1280:1280.webp?dr=12190&amp;t=555f072d&amp;ps=933b5bde&amp;shp=8dbd94bf&amp;shcp=607f11de&amp;idc=useast5&amp;from=2378011839",
-    "link": "https://affiliate-us.tiktok.com/api/v1/share/AJOupxA0QqvC",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKODhynUIkTe",
     "rank": 1,
     "sold": "107,421",
     "isAI": false,
@@ -91914,7 +91683,7 @@ window.CAMPAIGN_DATA_MONTHEND = [
     "category": "Beauty & Personal Care",
     "type": "campaign",
     "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/d7912d7b83714c6aac44d9022b1e1921~tplv-fhlh96nyum-crop-webp:1280:1280.webp?dr=12190&amp;t=555f072d&amp;ps=933b5bde&amp;shp=8dbd94bf&amp;shcp=607f11de&amp;idc=useast5&amp;from=2378011839",
-    "link": "https://affiliate-us.tiktok.com/api/v1/share/AJOupxA0QqvC",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKODhynUIkTe",
     "rank": 1,
     "sold": "80,380",
     "isAI": false,
@@ -91935,7 +91704,7 @@ window.CAMPAIGN_DATA_MONTHEND = [
     "category": "Beauty & Personal Care",
     "type": "campaign",
     "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/cfe117fad6134a7fa00249aa5654c90d~tplv-fhlh96nyum-crop-webp:1280:1280.webp?dr=12190&amp;t=555f072d&amp;ps=933b5bde&amp;shp=8dbd94bf&amp;shcp=607f11de&amp;idc=useast5&amp;from=2378011839",
-    "link": "https://affiliate-us.tiktok.com/api/v1/share/AJOupxA0QqvC",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKODhynUIkTe",
     "rank": 1,
     "sold": "79,815",
     "isAI": false,
@@ -91956,7 +91725,7 @@ window.CAMPAIGN_DATA_MONTHEND = [
     "category": "Beauty & Personal Care",
     "type": "campaign",
     "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/50cb13dfe4d44d77b7e63e25c1f27265~tplv-fhlh96nyum-crop-webp:1280:1280.webp?dr=12190&amp;t=555f072d&amp;ps=933b5bde&amp;shp=8dbd94bf&amp;shcp=607f11de&amp;idc=useast5&amp;from=2378011839",
-    "link": "https://affiliate-us.tiktok.com/api/v1/share/AJOupxA0QqvC",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKODhynUIkTe",
     "rank": 1,
     "sold": "28,799",
     "isAI": false,
@@ -91977,7 +91746,7 @@ window.CAMPAIGN_DATA_MONTHEND = [
     "category": "Beauty & Personal Care",
     "type": "campaign",
     "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/e0e8fb578e2c4f6a8805e471e58ddff0~tplv-fhlh96nyum-crop-webp:1280:1280.webp?dr=12190&amp;t=555f072d&amp;ps=933b5bde&amp;shp=8dbd94bf&amp;shcp=607f11de&amp;idc=useast5&amp;from=2378011839",
-    "link": "https://affiliate-us.tiktok.com/api/v1/share/AJOupxA0QqvC",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKODhynUIkTe",
     "rank": 1,
     "sold": "60,714",
     "isAI": false,
@@ -91998,7 +91767,7 @@ window.CAMPAIGN_DATA_MONTHEND = [
     "category": "Beauty & Personal Care",
     "type": "campaign",
     "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/bc2b181a089f4a1aba9addd4a77c5069~tplv-fhlh96nyum-crop-webp:1280:1280.webp?dr=12190&amp;t=555f072d&amp;ps=933b5bde&amp;shp=8dbd94bf&amp;shcp=607f11de&amp;idc=useast5&amp;from=2378011839",
-    "link": "https://affiliate-us.tiktok.com/api/v1/share/AJOupxA0QqvC",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKODhynUIkTe",
     "rank": 1,
     "sold": "24,254",
     "isAI": false,
@@ -92019,7 +91788,7 @@ window.CAMPAIGN_DATA_MONTHEND = [
     "category": "Beauty & Personal Care",
     "type": "campaign",
     "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/7c6b27c41fcc4d3c801e841c72c61b43~tplv-fhlh96nyum-crop-webp:1280:1280.webp?dr=12190&amp;t=555f072d&amp;ps=933b5bde&amp;shp=8dbd94bf&amp;shcp=607f11de&amp;idc=useast5&amp;from=2378011839",
-    "link": "https://affiliate-us.tiktok.com/api/v1/share/AJOupxA0QqvC",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKODhynUIkTe",
     "rank": 1,
     "sold": "17,585",
     "isAI": false,
@@ -92040,7 +91809,7 @@ window.CAMPAIGN_DATA_MONTHEND = [
     "category": "Beauty & Personal Care",
     "type": "campaign",
     "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/faae72dcd836447894a5a701796da9de~tplv-fhlh96nyum-crop-webp:1280:1280.webp?dr=12190&amp;t=555f072d&amp;ps=933b5bde&amp;shp=8dbd94bf&amp;shcp=607f11de&amp;idc=useast5&amp;from=2378011839",
-    "link": "https://affiliate-us.tiktok.com/api/v1/share/AJOupxA0QqvC",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKODhynUIkTe",
     "rank": 1,
     "sold": "21,653",
     "isAI": false,
@@ -134050,237 +133819,6 @@ window.CAMPAIGN_DATA_MONTHEND = [
     "campaignIds": [
       "7725191561753134861"
     ]
-  },
-  {
-    "id": "1732532959287677884",
-    "name": "tarte SPOTTED icons best-sellers set - shape tape full coverage concealer + free tubing mascara",
-    "creator": "Tarte Cosmetics",
-    "price": "$32.00",
-    "commission": "23%",
-    "vsText": "vs. open collab 15%",
-    "category": "Beauty & Personal Care",
-    "type": "campaign",
-    "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/6572639a44da45cab910ae5b18a968d3~tplv-fhlh96nyum-origin-jpeg.jpeg?dr=12178&from=520841845&idc=useast5&ps=933b5bde&shcp=b3125ac7&shp=1f0b6a75&t=555f072d",
-    "link": "https://affiliate-us.tiktok.com/api/v1/share/AK2oNjZEcMOB",
-    "rank": 1,
-    "sold": "5,241",
-    "isAI": false,
-    "score": 0,
-    "campaignId": "7706961535436048141",
-    "campaignName": "Tarte BFCM",
-    "campaignIds": [
-      "7706961535436048141"
-    ]
-  },
-  {
-    "id": "1732532962438648764",
-    "name": "tarte SPOTTED icons creamy best-sellers set - shape tape creamy hydrating full coverage concealer + free tubing mascara",
-    "creator": "Tarte Cosmetics",
-    "price": "$32.00",
-    "commission": "23%",
-    "vsText": "vs. open collab 15%",
-    "category": "Beauty & Personal Care",
-    "type": "campaign",
-    "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/d35b29f8baf94f2db1d81d2b16c10566~tplv-fhlh96nyum-origin-jpeg.jpeg?dr=12178&from=520841845&idc=useast5&ps=933b5bde&shcp=b3125ac7&shp=1f0b6a75&t=555f072d",
-    "link": "https://affiliate-us.tiktok.com/api/v1/share/AK2oNjZEcMOB",
-    "rank": 1,
-    "sold": "1,324",
-    "isAI": false,
-    "score": 0,
-    "campaignId": "7706961535436048141",
-    "campaignName": "Tarte BFCM",
-    "campaignIds": [
-      "7706961535436048141"
-    ]
-  },
-  {
-    "id": "1732704099239826364",
-    "name": "tarte lip & cheek gift set - 3 mini macaron cream & powder blushes & 3 mini lips",
-    "creator": "Tarte Cosmetics",
-    "price": "$35.00",
-    "commission": "23%",
-    "vsText": "vs. open collab 15%",
-    "category": "Beauty & Personal Care",
-    "type": "campaign",
-    "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/b0f945548d9d48baba43c3aa2fad957c~tplv-fhlh96nyum-origin-jpeg.jpeg?dr=12178&from=520841845&idc=useast5&ps=933b5bde&shcp=b3125ac7&shp=1f0b6a75&t=555f072d",
-    "link": "https://affiliate-us.tiktok.com/api/v1/share/AK2oNjZEcMOB",
-    "rank": 1,
-    "sold": "4,423",
-    "isAI": false,
-    "score": 0,
-    "campaignId": "7706961535436048141",
-    "campaignName": "Tarte BFCM",
-    "campaignIds": [
-      "7706961535436048141"
-    ]
-  },
-  {
-    "id": "1732780960560354236",
-    "name": "tarte tartelette lash crystals \u2013 multi-dimensional mascara glitter toppers",
-    "creator": "Tarte Cosmetics",
-    "price": "$28.00",
-    "commission": "23%",
-    "vsText": "vs. open collab 15%",
-    "category": "Beauty & Personal Care",
-    "type": "campaign",
-    "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/344c64cefa934e83b74f63250c04887d~tplv-fhlh96nyum-origin-jpeg.jpeg?dr=12178&from=520841845&idc=useast5&ps=933b5bde&shcp=b3125ac7&shp=1f0b6a75&t=555f072d",
-    "link": "https://affiliate-us.tiktok.com/api/v1/share/AK2oNjZEcMOB",
-    "rank": 1,
-    "sold": "728",
-    "isAI": false,
-    "score": 0,
-    "campaignId": "7706961535436048141",
-    "campaignName": "Tarte BFCM",
-    "campaignIds": [
-      "7706961535436048141"
-    ]
-  },
-  {
-    "id": "1732812859219350460",
-    "name": "tartelette\u2122 underachiever tubing mascara",
-    "creator": "Tarte Cosmetics",
-    "price": "$26.00",
-    "commission": "23%",
-    "vsText": "vs. open collab 15%",
-    "category": "Beauty & Personal Care",
-    "type": "campaign",
-    "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/1ecc889e188341ecab064baa28609567~tplv-fhlh96nyum-origin-jpeg.jpeg?dr=12178&from=520841845&idc=useast5&ps=933b5bde&shcp=b3125ac7&shp=1f0b6a75&t=555f072d",
-    "link": "https://affiliate-us.tiktok.com/api/v1/share/AK2oNjZEcMOB",
-    "rank": 1,
-    "sold": "1,168",
-    "isAI": false,
-    "score": 0,
-    "campaignId": "7706961535436048141",
-    "campaignName": "Tarte BFCM",
-    "campaignIds": [
-      "7706961535436048141"
-    ]
-  },
-  {
-    "id": "1732491751966151612",
-    "name": "tarte face card never declines CC undereye & FREE brush - full coverage undereye corrector",
-    "creator": "Tarte Cosmetics",
-    "price": "$30.00",
-    "commission": "18%",
-    "vsText": "vs. open collab 15%",
-    "category": "Beauty & Personal Care",
-    "type": "campaign",
-    "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/7b553263d10848f1b680aee765ad3c96~tplv-fhlh96nyum-origin-jpeg.jpeg?dr=12178&from=520841845&idc=useast5&ps=933b5bde&shcp=b3125ac7&shp=1f0b6a75&t=555f072d",
-    "link": "https://affiliate-us.tiktok.com/api/v1/share/AJfxHvhaij0S",
-    "rank": 1,
-    "sold": "27,922",
-    "isAI": false,
-    "score": 0,
-    "campaignId": "7683368705570850573",
-    "campaignName": "Tarte x TABOOST",
-    "campaignIds": [
-      "7683368705570850573"
-    ]
-  },
-  {
-    "id": "1732532946021946300",
-    "name": "tarte say less maracuja juicy lip duo - viral lip plump & lip gloss with 2 FREE charms",
-    "creator": "Tarte Cosmetics",
-    "price": "$23.00",
-    "commission": "18%",
-    "vsText": "vs. open collab 15%",
-    "category": "Beauty & Personal Care",
-    "type": "campaign",
-    "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/31453a2dbdf844adbd78b3054f04068d~tplv-fhlh96nyum-origin-jpeg.jpeg?dr=12178&from=520841845&idc=useast5&ps=933b5bde&shcp=b3125ac7&shp=1f0b6a75&t=555f072d",
-    "link": "https://affiliate-us.tiktok.com/api/v1/share/AJfxHvhaij0S",
-    "rank": 1,
-    "sold": "3,255",
-    "isAI": false,
-    "score": 0,
-    "campaignId": "7683368705570850573",
-    "campaignName": "Tarte x TABOOST",
-    "campaignIds": [
-      "7683368705570850573"
-    ]
-  },
-  {
-    "id": "1732532972213081020",
-    "name": "tarte's eyes on me mascara & liner clutch - tartelette tubing primer, mascara & eyeliner, 2 free + clutch",
-    "creator": "Tarte Cosmetics",
-    "price": "$48.00",
-    "commission": "18%",
-    "vsText": "vs. open collab 15%",
-    "category": "Beauty & Personal Care",
-    "type": "campaign",
-    "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/4971acca47884a568d449e722c035676~tplv-fhlh96nyum-origin-jpeg.jpeg?dr=12178&from=520841845&idc=useast5&ps=933b5bde&shcp=b3125ac7&shp=1f0b6a75&t=555f072d",
-    "link": "https://affiliate-us.tiktok.com/api/v1/share/AJfxHvhaij0S",
-    "rank": 1,
-    "sold": "13,659",
-    "isAI": false,
-    "score": 0,
-    "campaignId": "7683368705570850573",
-    "campaignName": "Tarte x TABOOST",
-    "campaignIds": [
-      "7683368705570850573"
-    ]
-  },
-  {
-    "id": "1732532973640324028",
-    "name": "tarte XOXO blush & glow macaron trio - 3 mini limited edition cream & powder blushes, 1 free",
-    "creator": "Tarte Cosmetics",
-    "price": "$37.00",
-    "commission": "18%",
-    "vsText": "vs. open collab 15%",
-    "category": "Beauty & Personal Care",
-    "type": "campaign",
-    "image": "https://p19-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/061703b7ba9b4e0b95d29cc4a23f1801~tplv-fhlh96nyum-origin-jpeg.jpeg?dr=12178&from=520841845&idc=useast5&ps=933b5bde&shcp=b3125ac7&shp=1f0b6a75&t=555f072d",
-    "link": "https://affiliate-us.tiktok.com/api/v1/share/AJfxHvhaij0S",
-    "rank": 1,
-    "sold": "2,993",
-    "isAI": false,
-    "score": 0,
-    "campaignId": "7683368705570850573",
-    "campaignName": "Tarte x TABOOST",
-    "campaignIds": [
-      "7683368705570850573"
-    ]
-  },
-  {
-    "id": "1732537697905906620",
-    "name": "tarte snatch & conceal duo - shape tape blur concealer stick + snatch stick contour",
-    "creator": "Tarte Cosmetics",
-    "price": "$32.00",
-    "commission": "18%",
-    "vsText": "vs. open collab 15%",
-    "category": "Beauty & Personal Care",
-    "type": "campaign",
-    "image": "https://p19-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/cf0bed65d04b4892941254f265a57481~tplv-fhlh96nyum-origin-jpeg.jpeg?dr=12178&from=520841845&idc=useast5&ps=933b5bde&shcp=b3125ac7&shp=1f0b6a75&t=555f072d",
-    "link": "https://affiliate-us.tiktok.com/api/v1/share/AJfxHvhaij0S",
-    "rank": 1,
-    "sold": "5,270",
-    "isAI": false,
-    "score": 0,
-    "campaignId": "7683368705570850573",
-    "campaignName": "Tarte x TABOOST",
-    "campaignIds": [
-      "7683368705570850573"
-    ]
-  },
-  {
-    "id": "1732748712063111195",
-    "name": "[FREE GIFT_Dr.Melaxin Official] Kojic Glow & Calcium Bounce Set, 8-Piece | Turmeric Face Pads, Exfoliating Serum & Body Spray + Eye Cream, Under Eye Patches & Multi Balm | Dark Spot, Glow & Firming Care | Korean Skincare, Skin Products, Gift Sets",
-    "creator": "Dr.Melaxin",
-    "price": "$71.20",
-    "commission": "21%",
-    "vsText": "vs. open collab 15%",
-    "category": "Beauty & Personal Care",
-    "type": "campaign",
-    "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/536b22d61e2d4e5e9446763b580b9fd0~tplv-fhlh96nyum-origin-jpeg.jpeg?dr=12178&from=520841845&idc=useast5&ps=933b5bde&shcp=b3125ac7&shp=1f0b6a75&t=555f072d",
-    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKJLwWptkvOV",
-    "rank": 1,
-    "sold": "21,798",
-    "isAI": false,
-    "score": 0,
-    "campaignId": "7721568527869970189",
-    "campaignName": "DR.MELAXIN",
-    "campaignIds": [
-      "7721568527869970189"
-    ]
   }
 ];
 
@@ -134886,16 +134424,6 @@ window.TAP_CAMPAIGNS_MONTHEND = [
     "startDate": "2025-06-12"
   },
   {
-    "id": "7721568527869970189",
-    "name": "DR.MELAXIN",
-    "priority": "Other",
-    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKJLwWptkvOV",
-    "productCount": 20,
-    "image": "https://p19-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/43231833f1ed4c3c8dc7311287fd26a6~tplv-fhlh96nyum-origin-jpeg.jpeg?dr=12178&from=520841845&idc=useast5&ps=933b5bde&shcp=b3125ac7&shp=1f0b6a75&t=555f072d",
-    "featured": false,
-    "startDate": "2026-10-15"
-  },
-  {
     "id": "7522978308595599159",
     "name": "OYS",
     "priority": "Other",
@@ -134914,6 +134442,16 @@ window.TAP_CAMPAIGNS_MONTHEND = [
     "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/b9877daac3f944ceb7758db1b4f018cd~tplv-fhlh96nyum-crop-webp:1400:1400.webp?dr=12190&amp;t=555f072d&amp;ps=933b5bde&amp;shp=8dbd94bf&amp;shcp=607f11de&amp;idc=useast5&amp;from=2378011839",
     "featured": false,
     "startDate": "2025-08-27"
+  },
+  {
+    "id": "7721568527869970189",
+    "name": "DR.MELAXIN",
+    "priority": "Other",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKJLwWptkvOV",
+    "productCount": 19,
+    "image": "https://p19-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/43231833f1ed4c3c8dc7311287fd26a6~tplv-fhlh96nyum-origin-jpeg.jpeg?dr=12178&from=520841845&idc=useast5&ps=933b5bde&shcp=b3125ac7&shp=1f0b6a75&t=555f072d",
+    "featured": false,
+    "startDate": "2026-10-15"
   },
   {
     "id": "TABOOST030",
@@ -135119,7 +134657,7 @@ window.TAP_CAMPAIGNS_MONTHEND = [
     "id": "7559241408026281783",
     "name": "JudyDoll",
     "priority": "Other",
-    "link": "https://affiliate-us.tiktok.com/api/v1/share/AJOupxA0QqvC",
+    "link": "https://affiliate-us.tiktok.com/api/v1/share/AKODhynUIkTe",
     "productCount": 8,
     "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/a0302760d4f3437b8a832567c9e4f055~tplv-fhlh96nyum-crop-webp:1280:1280.webp?dr=12190&amp;t=555f072d&amp;ps=933b5bde&amp;shp=8dbd94bf&amp;shcp=607f11de&amp;idc=useast5&amp;from=2378011839",
     "featured": false,
@@ -135264,26 +134802,6 @@ window.TAP_CAMPAIGNS_MONTHEND = [
     "image": "https://p16-oec-general-useast8.ttcdn-us.com/tos-useast8-i-rt0ujvrtvp-tx2/a2ead15c9e1249e7b708ba256af6ccbd~tplv-fhlh96nyum-crop-webp:1708:1708.webp?dr=12190&amp;t=555f072d&amp;ps=933b5bde&amp;shp=8dbd94bf&amp;shcp=607f11de&amp;idc=useast5&amp;from=2378011839",
     "featured": false,
     "startDate": "2025-10-07"
-  },
-  {
-    "id": "7706961535436048141",
-    "name": "Tarte BFCM",
-    "priority": "Other",
-    "link": "https://affiliate-us.tiktok.com/api/v1/share/AK2oNjZEcMOB",
-    "productCount": 5,
-    "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/6572639a44da45cab910ae5b18a968d3~tplv-fhlh96nyum-origin-jpeg.jpeg?dr=12178&from=520841845&idc=useast5&ps=933b5bde&shcp=b3125ac7&shp=1f0b6a75&t=555f072d",
-    "featured": false,
-    "startDate": "2026-11-11"
-  },
-  {
-    "id": "7683368705570850573",
-    "name": "Tarte x TABOOST",
-    "priority": "Other",
-    "link": "https://affiliate-us.tiktok.com/api/v1/share/AJfxHvhaij0S",
-    "productCount": 5,
-    "image": "https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/7b553263d10848f1b680aee765ad3c96~tplv-fhlh96nyum-origin-jpeg.jpeg?dr=12178&from=520841845&idc=useast5&ps=933b5bde&shcp=b3125ac7&shp=1f0b6a75&t=555f072d",
-    "featured": false,
-    "startDate": "2026-09-07"
   },
   {
     "id": "7485531342958200619",
