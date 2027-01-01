@@ -1,248 +1,254 @@
 [
- {
-  "campaignId": "7620585725516187406",
-  "name": "Arrae",
-  "old": "https://affiliate-us.tiktok.com/api/v1/share/AJOvE9FGR2oG",
-  "new": "https://affiliate-us.tiktok.com/api/v1/share/AKMg5YYqwW75"
- },
- {
-  "campaignId": "7558567210550888247",
-  "name": "Bask and Lather",
-  "old": "https://affiliate-us.tiktok.com/api/v1/share/AJOupEZWGT0G",
-  "new": "https://affiliate-us.tiktok.com/api/v1/share/AKMfvwfyuka1"
- },
- {
-  "campaignId": "7541262390878652174",
-  "name": "Cider",
-  "old": "https://affiliate-us.tiktok.com/api/v1/share/AJOuQvQGvOe6",
-  "new": "https://affiliate-us.tiktok.com/api/v1/share/AKMfv3m1Erbi"
- },
- {
-  "campaignId": "7558513652259014413",
-  "name": "ColourPop 2026",
-  "old": "https://affiliate-us.tiktok.com/api/v1/share/AJOuipDJ6aFl",
-  "new": "https://affiliate-us.tiktok.com/api/v1/share/AKMfgNo4jfrd"
- },
- {
-  "campaignId": "7611290223394866958",
-  "name": "COSRX",
-  "old": "https://affiliate-us.tiktok.com/api/v1/share/AJJvQbF929mm",
-  "new": "https://affiliate-us.tiktok.com/api/v1/share/AKMhXMP6jMnl"
- },
- {
-  "campaignId": "7515085339021494062",
-  "name": "DIFF Eyewear",
-  "old": "https://affiliate-us.tiktok.com/api/v1/share/AJOthOdA4Um2",
-  "new": "https://affiliate-us.tiktok.com/api/v1/share/AKMfkcqv9xDO"
- },
- {
-  "campaignId": "7468086459283785515",
-  "name": "Dossier",
-  "old": "https://affiliate-us.tiktok.com/api/v1/share/AJLv4GETeWvM",
-  "new": "https://affiliate-us.tiktok.com/api/v1/share/AKMfgbA92sLN"
- },
- {
-  "campaignId": "7555979052420220685",
-  "name": "EVALESS",
-  "old": "https://affiliate-us.tiktok.com/api/v1/share/AJOue62wg0Ov",
-  "new": "https://affiliate-us.tiktok.com/api/v1/share/AKMfhjCwRMPJ"
- },
- {
-  "campaignId": "7615393063691241246",
-  "name": "Faiable",
-  "old": "https://affiliate-us.tiktok.com/api/v1/share/AJJvOe5tWv7N",
-  "new": "https://affiliate-us.tiktok.com/api/v1/share/AKMfroLKq591"
- },
- {
-  "campaignId": "7608282472586037006",
-  "name": "Farmacy",
-  "old": "https://affiliate-us.tiktok.com/api/v1/share/AJOv8wKiPYSu",
-  "new": "https://affiliate-us.tiktok.com/api/v1/share/AKMhWzpYwLLe"
- },
- {
-  "campaignId": "7621025156525573902",
-  "name": "Finnsul",
-  "old": "https://affiliate-us.tiktok.com/api/v1/share/AJLKRjnHCz4m",
-  "new": "https://affiliate-us.tiktok.com/api/v1/share/AKMfugWT5qdw"
- },
- {
-  "campaignId": "7560646603628824334",
-  "name": "Fitory",
-  "old": "https://affiliate-us.tiktok.com/api/v1/share/AJOus2dfmZ4k",
-  "new": "https://affiliate-us.tiktok.com/api/v1/share/AKMfg8GUL0H5"
- },
- {
-  "campaignId": "7543380837217191735",
-  "name": "homeika",
-  "old": "https://affiliate-us.tiktok.com/api/v1/share/AJOuWpm9qrj6",
-  "new": "https://affiliate-us.tiktok.com/api/v1/share/AKMfeJ72Z4qg"
- },
- {
-  "campaignId": "7387471942794610478",
-  "name": "JLab",
-  "old": "https://affiliate-us.tiktok.com/api/v1/share/AJOsghdd9nZI",
-  "new": "https://affiliate-us.tiktok.com/api/v1/share/AIoYJ6Eq88Dv"
- },
- {
-  "campaignId": "7557007310680819511",
-  "name": "JOOCYEE",
-  "old": "https://affiliate-us.tiktok.com/api/v1/share/AJOHpIVDicqd",
-  "new": "https://affiliate-us.tiktok.com/api/v1/share/AKMfVj2bOFD0"
- },
- {
-  "campaignId": "7515083370353461034",
-  "name": "LEVAO",
-  "old": "https://affiliate-us.tiktok.com/api/v1/share/AJOtfuvuBbrf",
-  "new": "https://affiliate-us.tiktok.com/api/v1/share/AKMfweoORSgG"
- },
- {
-  "campaignId": "7545657247088330509",
-  "name": "Magcomsen",
-  "old": "https://affiliate-us.tiktok.com/api/v1/share/AJOuYWn4SDo5",
-  "new": "https://affiliate-us.tiktok.com/api/v1/share/AKMhYiZ82s9q"
- },
- {
-  "campaignId": "7556302416360605495",
-  "name": "NOBULL",
-  "old": "https://affiliate-us.tiktok.com/api/v1/share/AJOujBYT7q6C",
-  "new": "https://affiliate-us.tiktok.com/api/v1/share/AKMfhPiRVzbL"
- },
- {
-  "campaignId": "7603504364066129677",
-  "name": "PAVOI Active",
-  "old": "https://affiliate-us.tiktok.com/api/v1/share/AJOOeyZYpL1q",
-  "new": "https://affiliate-us.tiktok.com/api/v1/share/AKMfkMn3iaGL"
- },
- {
-  "campaignId": "7535589158338447159",
-  "name": "Peach Slices",
-  "old": "https://affiliate-us.tiktok.com/api/v1/share/AJOuErk67JMb",
-  "new": "https://affiliate-us.tiktok.com/api/v1/share/AKMfgrAOedQX"
- },
- {
-  "campaignId": "7595330237195421454",
-  "name": "Physician's Choice",
-  "old": "https://affiliate-us.tiktok.com/api/v1/share/AJOv5MNRrbnf",
-  "new": "https://affiliate-us.tiktok.com/api/v1/share/AKMhXEITnlZP"
- },
- {
-  "campaignId": "7539977563684521783",
-  "name": "PicketPlay",
-  "old": "https://affiliate-us.tiktok.com/api/v1/share/AJOuM2PIqjB6",
-  "new": "https://affiliate-us.tiktok.com/api/v1/share/AKMhaL8uORId"
- },
- {
-  "campaignId": "7550363202767636238",
-  "name": "Pinspark",
-  "old": "https://affiliate-us.tiktok.com/api/v1/share/AJOuZHcGyERI",
-  "new": "https://affiliate-us.tiktok.com/api/v1/share/AKMhYr9V0Mww"
- },
- {
-  "campaignId": "7543376369016096525",
-  "name": "Pretty Garden",
-  "old": "https://affiliate-us.tiktok.com/api/v1/share/AJOuSkMOedGN",
-  "new": "https://affiliate-us.tiktok.com/api/v1/share/AKMfrWSKJkyY"
- },
- {
-  "campaignId": "7610535434176169742",
-  "name": "QVC",
-  "old": "https://affiliate-us.tiktok.com/api/v1/share/AJOvAJeHSwH6",
-  "new": "https://affiliate-us.tiktok.com/api/v1/share/AJWozFMgqDXQ"
- },
- {
-  "campaignId": "7558566080497321742",
-  "name": "Rainbow Boutique",
-  "old": "https://affiliate-us.tiktok.com/api/v1/share/AJOulpHWlTYQ",
-  "new": "https://affiliate-us.tiktok.com/api/v1/share/AKMfsuZSa8Sh"
- },
- {
-  "campaignId": "7626526299104429837",
-  "name": "Sexy Hair",
-  "old": "https://affiliate-us.tiktok.com/api/v1/share/AJOvEyTVPqfX",
-  "new": "https://affiliate-us.tiktok.com/api/v1/share/AKMhZHsjY0yr"
- },
- {
-  "campaignId": "7540003502219708215",
-  "name": "Showitty",
-  "old": "https://affiliate-us.tiktok.com/api/v1/share/AJOuOEjgVzNd",
-  "new": "https://affiliate-us.tiktok.com/api/v1/share/AKMfeW0J8bxh"
- },
- {
-  "campaignId": "7626517312015943437",
-  "name": "Supergoop!",
-  "old": "https://affiliate-us.tiktok.com/api/v1/share/AJOvEEdWl4vl",
-  "new": "https://affiliate-us.tiktok.com/api/v1/share/AKMfh9YB01gu"
- },
- {
-  "campaignId": "7556743577418843917",
-  "name": "Sweet Mayhem",
-  "old": "https://affiliate-us.tiktok.com/api/v1/share/AJOuhoyPOBWT",
-  "new": "https://affiliate-us.tiktok.com/api/v1/share/AKMfcY992Bgo"
- },
- {
-  "campaignId": "7501827984081602346",
-  "name": "Tarte",
-  "old": "https://affiliate-us.tiktok.com/api/v1/share/AJOtSsoPOTy9",
-  "new": "https://affiliate-us.tiktok.com/api/v1/share/AKMfuDNicXru"
- },
- {
-  "campaignId": "7594578162024646413",
-  "name": "Tarte 2026",
-  "old": "https://affiliate-us.tiktok.com/api/v1/share/AJdlMGLGHK0F",
-  "new": "https://affiliate-us.tiktok.com/api/v1/share/AKMhYFZmGOCH"
- },
- {
-  "campaignId": "7652041186354644749",
-  "name": "Tarte New",
-  "old": "https://affiliate-us.tiktok.com/api/v1/share/AJU6RNBmig42",
-  "new": "https://affiliate-us.tiktok.com/api/v1/share/AJdlMGLGHK0F"
- },
- {
-  "campaignId": "7535900817901520653",
-  "name": "TIRTIR",
-  "old": "https://affiliate-us.tiktok.com/api/v1/share/AJOuKvFFHrrL",
-  "new": "https://affiliate-us.tiktok.com/api/v1/share/AKMfVzDTJ6YO"
- },
- {
-  "campaignId": "7615829867703273246",
-  "name": "Von Dutch",
-  "old": "https://affiliate-us.tiktok.com/api/v1/share/AInEYJVNOwdk",
-  "new": "https://affiliate-us.tiktok.com/api/v1/share/AKMfrkW6Zzec"
- },
- {
-  "campaignId": "7641358366681433870",
-  "name": "Rowan Appliance",
-  "old": "https://affiliate-us.tiktok.com/api/v1/share/AJVdgEdU14fw",
-  "new": "https://affiliate-us.tiktok.com/api/v1/share/AKMfjta3oNk3"
- },
- {
-  "campaignId": "7635029820041316110",
-  "name": "DRMTLGY",
-  "old": "https://affiliate-us.tiktok.com/api/v1/share/AJVdgw9Qcd4G",
-  "new": "https://affiliate-us.tiktok.com/api/v1/share/AKMhfBB53c5N"
- },
- {
-  "campaignId": "7642476506280969998",
-  "name": "TRND",
-  "old": "https://affiliate-us.tiktok.com/api/v1/share/AJRNXWVHXxj9",
-  "new": "https://affiliate-us.tiktok.com/api/v1/share/AKMg5rLaLJ27"
- },
- {
-  "campaignId": "7646862903217260302",
-  "name": "BAGSMART",
-  "old": "https://affiliate-us.tiktok.com/api/v1/share/AJSn4ltq9ULQ",
-  "new": "https://affiliate-us.tiktok.com/api/v1/share/AKMfkDN2JQ5i"
- },
- {
-  "campaignId": "7646862904689411853",
-  "name": "BAGSMART Travel",
-  "old": "https://affiliate-us.tiktok.com/api/v1/share/AJSn3b4NhDwg",
-  "new": "https://affiliate-us.tiktok.com/api/v1/share/AKMhZrwFwO4a"
- },
- {
-  "campaignId": "7646862884939908878",
-  "name": "MASKERT GIRL",
-  "old": "https://affiliate-us.tiktok.com/api/v1/share/AJVdfIzt5icp",
-  "new": "https://affiliate-us.tiktok.com/api/v1/share/AKMhXbXX9Rh8"
- }
+  {
+    "campaignId": "7620585725516187406",
+    "name": "Arrae",
+    "old": "https://affiliate-us.tiktok.com/api/v1/share/AJOvE9FGR2oG",
+    "new": "https://affiliate-us.tiktok.com/api/v1/share/AKMg5YYqwW75"
+  },
+  {
+    "campaignId": "7558567210550888247",
+    "name": "Bask and Lather",
+    "old": "https://affiliate-us.tiktok.com/api/v1/share/AJOupEZWGT0G",
+    "new": "https://affiliate-us.tiktok.com/api/v1/share/AKMfvwfyuka1"
+  },
+  {
+    "campaignId": "7541262390878652174",
+    "name": "Cider",
+    "old": "https://affiliate-us.tiktok.com/api/v1/share/AJOuQvQGvOe6",
+    "new": "https://affiliate-us.tiktok.com/api/v1/share/AKMfv3m1Erbi"
+  },
+  {
+    "campaignId": "7558513652259014413",
+    "name": "ColourPop 2026",
+    "old": "https://affiliate-us.tiktok.com/api/v1/share/AJOuipDJ6aFl",
+    "new": "https://affiliate-us.tiktok.com/api/v1/share/AKMfgNo4jfrd"
+  },
+  {
+    "campaignId": "7611290223394866958",
+    "name": "COSRX",
+    "old": "https://affiliate-us.tiktok.com/api/v1/share/AJJvQbF929mm",
+    "new": "https://affiliate-us.tiktok.com/api/v1/share/AKMhXMP6jMnl"
+  },
+  {
+    "campaignId": "7515085339021494062",
+    "name": "DIFF Eyewear",
+    "old": "https://affiliate-us.tiktok.com/api/v1/share/AJOthOdA4Um2",
+    "new": "https://affiliate-us.tiktok.com/api/v1/share/AKMfkcqv9xDO"
+  },
+  {
+    "campaignId": "7468086459283785515",
+    "name": "Dossier",
+    "old": "https://affiliate-us.tiktok.com/api/v1/share/AJLv4GETeWvM",
+    "new": "https://affiliate-us.tiktok.com/api/v1/share/AKMfgbA92sLN"
+  },
+  {
+    "campaignId": "7555979052420220685",
+    "name": "EVALESS",
+    "old": "https://affiliate-us.tiktok.com/api/v1/share/AJOue62wg0Ov",
+    "new": "https://affiliate-us.tiktok.com/api/v1/share/AKMfhjCwRMPJ"
+  },
+  {
+    "campaignId": "7615393063691241246",
+    "name": "Faiable",
+    "old": "https://affiliate-us.tiktok.com/api/v1/share/AJJvOe5tWv7N",
+    "new": "https://affiliate-us.tiktok.com/api/v1/share/AKMfroLKq591"
+  },
+  {
+    "campaignId": "7608282472586037006",
+    "name": "Farmacy",
+    "old": "https://affiliate-us.tiktok.com/api/v1/share/AJOv8wKiPYSu",
+    "new": "https://affiliate-us.tiktok.com/api/v1/share/AKMhWzpYwLLe"
+  },
+  {
+    "campaignId": "7621025156525573902",
+    "name": "Finnsul",
+    "old": "https://affiliate-us.tiktok.com/api/v1/share/AJLKRjnHCz4m",
+    "new": "https://affiliate-us.tiktok.com/api/v1/share/AKMfugWT5qdw"
+  },
+  {
+    "campaignId": "7560646603628824334",
+    "name": "Fitory",
+    "old": "https://affiliate-us.tiktok.com/api/v1/share/AJOus2dfmZ4k",
+    "new": "https://affiliate-us.tiktok.com/api/v1/share/AKMfg8GUL0H5"
+  },
+  {
+    "campaignId": "7543380837217191735",
+    "name": "homeika",
+    "old": "https://affiliate-us.tiktok.com/api/v1/share/AJOuWpm9qrj6",
+    "new": "https://affiliate-us.tiktok.com/api/v1/share/AKMfeJ72Z4qg"
+  },
+  {
+    "campaignId": "7387471942794610478",
+    "name": "JLab",
+    "old": "https://affiliate-us.tiktok.com/api/v1/share/AJOsghdd9nZI",
+    "new": "https://affiliate-us.tiktok.com/api/v1/share/AIoYJ6Eq88Dv"
+  },
+  {
+    "campaignId": "7557007310680819511",
+    "name": "JOOCYEE",
+    "old": "https://affiliate-us.tiktok.com/api/v1/share/AJOHpIVDicqd",
+    "new": "https://affiliate-us.tiktok.com/api/v1/share/AKMfVj2bOFD0"
+  },
+  {
+    "campaignId": "7515083370353461034",
+    "name": "LEVAO",
+    "old": "https://affiliate-us.tiktok.com/api/v1/share/AJOtfuvuBbrf",
+    "new": "https://affiliate-us.tiktok.com/api/v1/share/AKMfweoORSgG"
+  },
+  {
+    "campaignId": "7545657247088330509",
+    "name": "Magcomsen",
+    "old": "https://affiliate-us.tiktok.com/api/v1/share/AJOuYWn4SDo5",
+    "new": "https://affiliate-us.tiktok.com/api/v1/share/AKMhYiZ82s9q"
+  },
+  {
+    "campaignId": "7556302416360605495",
+    "name": "NOBULL",
+    "old": "https://affiliate-us.tiktok.com/api/v1/share/AJOujBYT7q6C",
+    "new": "https://affiliate-us.tiktok.com/api/v1/share/AKMfhPiRVzbL"
+  },
+  {
+    "campaignId": "7603504364066129677",
+    "name": "PAVOI Active",
+    "old": "https://affiliate-us.tiktok.com/api/v1/share/AJOOeyZYpL1q",
+    "new": "https://affiliate-us.tiktok.com/api/v1/share/AKMfkMn3iaGL"
+  },
+  {
+    "campaignId": "7535589158338447159",
+    "name": "Peach Slices",
+    "old": "https://affiliate-us.tiktok.com/api/v1/share/AJOuErk67JMb",
+    "new": "https://affiliate-us.tiktok.com/api/v1/share/AKMfgrAOedQX"
+  },
+  {
+    "campaignId": "7595330237195421454",
+    "name": "Physician's Choice",
+    "old": "https://affiliate-us.tiktok.com/api/v1/share/AJOv5MNRrbnf",
+    "new": "https://affiliate-us.tiktok.com/api/v1/share/AKMhXEITnlZP"
+  },
+  {
+    "campaignId": "7539977563684521783",
+    "name": "PicketPlay",
+    "old": "https://affiliate-us.tiktok.com/api/v1/share/AJOuM2PIqjB6",
+    "new": "https://affiliate-us.tiktok.com/api/v1/share/AKMhaL8uORId"
+  },
+  {
+    "campaignId": "7550363202767636238",
+    "name": "Pinspark",
+    "old": "https://affiliate-us.tiktok.com/api/v1/share/AJOuZHcGyERI",
+    "new": "https://affiliate-us.tiktok.com/api/v1/share/AKMhYr9V0Mww"
+  },
+  {
+    "campaignId": "7543376369016096525",
+    "name": "Pretty Garden",
+    "old": "https://affiliate-us.tiktok.com/api/v1/share/AJOuSkMOedGN",
+    "new": "https://affiliate-us.tiktok.com/api/v1/share/AKMfrWSKJkyY"
+  },
+  {
+    "campaignId": "7610535434176169742",
+    "name": "QVC",
+    "old": "https://affiliate-us.tiktok.com/api/v1/share/AJOvAJeHSwH6",
+    "new": "https://affiliate-us.tiktok.com/api/v1/share/AJWozFMgqDXQ"
+  },
+  {
+    "campaignId": "7558566080497321742",
+    "name": "Rainbow Boutique",
+    "old": "https://affiliate-us.tiktok.com/api/v1/share/AJOulpHWlTYQ",
+    "new": "https://affiliate-us.tiktok.com/api/v1/share/AKMfsuZSa8Sh"
+  },
+  {
+    "campaignId": "7626526299104429837",
+    "name": "Sexy Hair",
+    "old": "https://affiliate-us.tiktok.com/api/v1/share/AJOvEyTVPqfX",
+    "new": "https://affiliate-us.tiktok.com/api/v1/share/AKMhZHsjY0yr"
+  },
+  {
+    "campaignId": "7540003502219708215",
+    "name": "Showitty",
+    "old": "https://affiliate-us.tiktok.com/api/v1/share/AJOuOEjgVzNd",
+    "new": "https://affiliate-us.tiktok.com/api/v1/share/AKMfeW0J8bxh"
+  },
+  {
+    "campaignId": "7626517312015943437",
+    "name": "Supergoop!",
+    "old": "https://affiliate-us.tiktok.com/api/v1/share/AJOvEEdWl4vl",
+    "new": "https://affiliate-us.tiktok.com/api/v1/share/AKMfh9YB01gu"
+  },
+  {
+    "campaignId": "7556743577418843917",
+    "name": "Sweet Mayhem",
+    "old": "https://affiliate-us.tiktok.com/api/v1/share/AJOuhoyPOBWT",
+    "new": "https://affiliate-us.tiktok.com/api/v1/share/AKMfcY992Bgo"
+  },
+  {
+    "campaignId": "7501827984081602346",
+    "name": "Tarte",
+    "old": "https://affiliate-us.tiktok.com/api/v1/share/AJOtSsoPOTy9",
+    "new": "https://affiliate-us.tiktok.com/api/v1/share/AKMfuDNicXru"
+  },
+  {
+    "campaignId": "7594578162024646413",
+    "name": "Tarte 2026",
+    "old": "https://affiliate-us.tiktok.com/api/v1/share/AJdlMGLGHK0F",
+    "new": "https://affiliate-us.tiktok.com/api/v1/share/AKMhYFZmGOCH"
+  },
+  {
+    "campaignId": "7652041186354644749",
+    "name": "Tarte New",
+    "old": "https://affiliate-us.tiktok.com/api/v1/share/AJU6RNBmig42",
+    "new": "https://affiliate-us.tiktok.com/api/v1/share/AJdlMGLGHK0F"
+  },
+  {
+    "campaignId": "7535900817901520653",
+    "name": "TIRTIR",
+    "old": "https://affiliate-us.tiktok.com/api/v1/share/AJOuKvFFHrrL",
+    "new": "https://affiliate-us.tiktok.com/api/v1/share/AKMfVzDTJ6YO"
+  },
+  {
+    "campaignId": "7615829867703273246",
+    "name": "Von Dutch",
+    "old": "https://affiliate-us.tiktok.com/api/v1/share/AInEYJVNOwdk",
+    "new": "https://affiliate-us.tiktok.com/api/v1/share/AKMfrkW6Zzec"
+  },
+  {
+    "campaignId": "7641358366681433870",
+    "name": "Rowan Appliance",
+    "old": "https://affiliate-us.tiktok.com/api/v1/share/AJVdgEdU14fw",
+    "new": "https://affiliate-us.tiktok.com/api/v1/share/AKMfjta3oNk3"
+  },
+  {
+    "campaignId": "7635029820041316110",
+    "name": "DRMTLGY",
+    "old": "https://affiliate-us.tiktok.com/api/v1/share/AJVdgw9Qcd4G",
+    "new": "https://affiliate-us.tiktok.com/api/v1/share/AKMhfBB53c5N"
+  },
+  {
+    "campaignId": "7642476506280969998",
+    "name": "TRND",
+    "old": "https://affiliate-us.tiktok.com/api/v1/share/AJRNXWVHXxj9",
+    "new": "https://affiliate-us.tiktok.com/api/v1/share/AKMg5rLaLJ27"
+  },
+  {
+    "campaignId": "7646862903217260302",
+    "name": "BAGSMART",
+    "old": "https://affiliate-us.tiktok.com/api/v1/share/AJSn4ltq9ULQ",
+    "new": "https://affiliate-us.tiktok.com/api/v1/share/AKMfkDN2JQ5i"
+  },
+  {
+    "campaignId": "7646862904689411853",
+    "name": "BAGSMART Travel",
+    "old": "https://affiliate-us.tiktok.com/api/v1/share/AJSn3b4NhDwg",
+    "new": "https://affiliate-us.tiktok.com/api/v1/share/AKMhZrwFwO4a"
+  },
+  {
+    "campaignId": "7646862884939908878",
+    "name": "MASKERT GIRL",
+    "old": "https://affiliate-us.tiktok.com/api/v1/share/AJVdfIzt5icp",
+    "new": "https://affiliate-us.tiktok.com/api/v1/share/AKMhXbXX9Rh8"
+  },
+  {
+    "campaignId": "7559241408026281783",
+    "name": "JudyDoll",
+    "old": "https://affiliate-us.tiktok.com/api/v1/share/AJOupxA0QqvC",
+    "new": "https://affiliate-us.tiktok.com/api/v1/share/AKODhynUIkTe"
+  }
 ]
