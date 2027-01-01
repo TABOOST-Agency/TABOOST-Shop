@@ -250,5 +250,71 @@
     "name": "JudyDoll",
     "old": "https://affiliate-us.tiktok.com/api/v1/share/AJOupxA0QqvC",
     "new": "https://affiliate-us.tiktok.com/api/v1/share/AKODhynUIkTe"
+  },
+  {
+    "campaignId": "TABOOST020",
+    "name": "Beauty 2026",
+    "old": "https://affiliate-us.tiktok.com/api/v1/share/AJOJPyLDulG5",
+    "new": "https://affiliate-us.tiktok.com/api/v1/share/AKOIf3HYfW5u"
+  },
+  {
+    "campaignId": "TABOOST022",
+    "name": "Health 2026",
+    "old": "https://affiliate-us.tiktok.com/api/v1/share/AJOKCB6XQf6S",
+    "new": "https://affiliate-us.tiktok.com/api/v1/share/AKOIZSjGk6xm"
+  },
+  {
+    "campaignId": "TABOOST021",
+    "name": "Fashion 2026",
+    "old": "https://affiliate-us.tiktok.com/api/v1/share/AJOJvkLxqtHe",
+    "new": "https://affiliate-us.tiktok.com/api/v1/share/AKOIf3Cl8hHt"
+  },
+  {
+    "campaignId": "TABOOST012",
+    "name": "Home Q4",
+    "old": "https://affiliate-us.tiktok.com/api/v1/share/AJP1byg44ird",
+    "new": "https://affiliate-us.tiktok.com/api/v1/share/AKOIZPXc9a2g"
+  },
+  {
+    "campaignId": "TABOOST024",
+    "name": "Fashion 2 2026",
+    "old": "https://affiliate-us.tiktok.com/api/v1/share/AJKTQp8uAA9N",
+    "new": "https://affiliate-us.tiktok.com/api/v1/share/AKOIZPTuXjSI"
+  },
+  {
+    "campaignId": "TABOOST010",
+    "name": "Fashion Q4",
+    "old": "https://affiliate-us.tiktok.com/api/v1/share/AJP1VwtwmPm9",
+    "new": "https://affiliate-us.tiktok.com/api/v1/share/AKOIZPRRvVhR"
+  },
+  {
+    "campaignId": "TABOOST009",
+    "name": "Beauty Q4",
+    "old": "https://affiliate-us.tiktok.com/api/v1/share/AJP1VMHwfnJD",
+    "new": "https://affiliate-us.tiktok.com/api/v1/share/AKOIZPND2rNh"
+  },
+  {
+    "campaignId": "TABOOST023",
+    "name": "Fragrance 2026",
+    "old": "https://affiliate-us.tiktok.com/api/v1/share/AJLMMpa2rWrZ",
+    "new": "https://affiliate-us.tiktok.com/api/v1/share/AKOIZSFkSPEF"
+  },
+  {
+    "campaignId": "TABOOST018",
+    "name": "Misc Products",
+    "old": "https://affiliate-us.tiktok.com/api/v1/share/AJP1glTXESSn",
+    "new": "https://affiliate-us.tiktok.com/api/v1/share/AKOIf2m9F0wo"
+  },
+  {
+    "campaignId": "TABOOST019",
+    "name": "High Opportunity",
+    "old": "https://affiliate-us.tiktok.com/api/v1/share/AJP1hSWqHNxl",
+    "new": "https://affiliate-us.tiktok.com/api/v1/share/AKOIZM6Lcmbm"
+  },
+  {
+    "campaignId": "TABOOST025",
+    "name": "medicube 2026",
+    "old": "https://affiliate-us.tiktok.com/api/v1/share/AJP1rUKfe5QD",
+    "new": "https://affiliate-us.tiktok.com/api/v1/share/AKOIZSCkIKmt"
   }
 ]
