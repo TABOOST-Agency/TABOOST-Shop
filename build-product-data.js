@@ -369,6 +369,13 @@ for (const row of linksRows) {
 
 console.log(`Active campaign links loaded: ${linksMap.size} (expired filtered: ${expiredLinksSkipped})`);
 
+// One-product links of our own, for products whose list link TikTok no longer opens
+// (made by Shop-api: python -m tapsvc.liveshop). Used only while the campaign still has
+// that old link, so a new link typed in the sheet wins.
+const ownLinksFile = path.join(csvDir, 'tap-product-links.json');
+const ownLinks = new Map((fs.existsSync(ownLinksFile) ? JSON.parse(fs.readFileSync(ownLinksFile, 'utf8')) : [])
+    .map(f => [f.productId + ' ' + f.old, f.new]));
+
 // -- 1B. LOAD IMAGE CACHE -----------------------------------------------------
 const imageCacheFile = path.join(csvDir, 'product-images.json');
 let imageCache = {};
@@ -399,7 +406,7 @@ for (const row of productsRows) {
     const cid = strip(get(row, 'Campaign ID'));
 
     const linkInfo = linksMap.get(cid) || {};
-    const productLink = linkInfo.link || '#';
+    const productLink = ownLinks.get(pid + ' ' + linkInfo.link) || linkInfo.link || '#';
     if (productLink === '#') continue;
     const isPriority = true;
 
